@@ -63,7 +63,14 @@ def send(d):
     d["active_message_id"] = mid
 
 
-def send_alternatives(d, max_stock=4, max_ai=2):
+def gemini_prompt(d):
+    return (f"Create a photorealistic image: {d['ai_prompt']}. "
+            "Style: candid editorial news photograph, shot on a full-frame camera, 35mm lens, "
+            "natural light, realistic skin texture, slightly muted colors, Israeli setting. "
+            "Landscape 4:3. No text, no logos, no watermark.")
+
+
+def send_alternatives(d, max_stock=5, max_ai=0):
     """Album of other candidate images + number buttons, so the editor picks visually."""
     cands, used = d.get("candidates", []), d.get("image_index", 0)
     stock = [i for i, c in enumerate(cands) if not c.get("ai") and i != used][:max_stock]
@@ -101,6 +108,11 @@ def process_new():
             d["status"] = "sent"
             store.save(d)
             try:
+                if d.get("ai_prompt"):
+                    pmid = telegram.send_code(
+                        "🎨 לתמונה ריאליסטית: העתק את הפרומפט לאפליקציית Gemini, "
+                        "ושלח את התמונה שיצאה כ-Reply לפוסט.", gemini_prompt(d), reply_to=d.get("active_message_id"))
+                    d.setdefault("tg_message_ids", []).append(pmid)
                 send_alternatives(d)
                 store.save(d)
             except Exception as e:

@@ -49,7 +49,7 @@
 - `image_queries`: 3 חיפושים שונים באנגלית, **2–3 מילים כל אחד** (מאגרים מחזירים זבל על חיפושים ארוכים), למאגר תמונות. **התמונה מראה את הפאנץ', לא את הנושא.** שאל: מה הרגע האנושי בבדיחה? בכותרת "AI שיסביר לאמא שלך מה אתה עושה בעבודה" הנושא הוא סטארט-אפ, אבל הרגע הוא אמא מבולבלת. לכן מחפשים "confused grandmother", "grandma laptop", "mother son talking", ולא "startup office".
   כל חיפוש הוא זווית אחרת של אותו רגע: אנשים, חפץ מרכזי, מקום. מילים פשוטות שצלמי מאגר משתמשים בהן (confused, waiting, celebrating, office, family). בלי שמות של מקומות בישראל, כי מאגרים לא מכירים אותם.
 - `needs_ai_image`: true רק כשהסצנה בלתי אפשרית לצילום מאגר (עוגה בתחנת אוטובוס).
-- `ai_prompt`: תמיד למלא; משמש גיבוי. לעולם לא אדם אמיתי מזוהה.
+- `ai_prompt`: תמיד למלא, באנגלית, 1–2 משפטים. העורך מדביק אותו באפליקציית Gemini כדי לקבל תמונה ריאליסטית, לכן תאר סצנה מצולמת ספציפית: מי, מה הם עושים, הבעת פנים, מקום, תאורה. למשל: "an elderly Israeli mother at her kitchen table squinting at a laptop while her adult son in a hoodie points at the screen, late afternoon light". לעולם לא אדם אמיתי מזוהה. בלי טקסט בתמונה.
 
 ## שלב 4: דחיפה
 `git add posts/drafts && git commit -m "drafts: YYYY-MM-DD" && git push` לענף main.

@@ -1,6 +1,6 @@
 {
   "id": "test-01",
-  "status": "sent",
+  "status": "new",
   "headline": "סטארט-אפ ישראלי גייס 40 מיליון דולר לפיתוח בינה מלאכותית שתסביר לאמא שלך מה אתה עושה בעבודה",
   "caption": "לדברי החברה, המודל עדיין מתקשה. בגרסת הבטא כל שיחה הסתיימה בשאלה \"אז אתה מתכנת?\"",
   "section": "הייטק",
@@ -11,7 +11,7 @@
     "mother son talking"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a puzzled elderly mother sitting at a kitchen table looking at a laptop screen while her adult son explains something, realistic press photo",
+  "ai_prompt": "an elderly Israeli mother at her kitchen table squinting in confusion at a laptop while her adult son in a hoodie patiently points at the screen, late afternoon window light",
   "version": 5,
   "image_index": 0,
   "image_credit": "Pixabay / sabinevanerp",
@@ -25,70 +25,5 @@
     23,
     30
   ],
-  "active_message_id": 23,
-  "candidates": [
-    {
-      "url": "https://pixabay.com/get/g77fd5f908de2dc4feb6c2519a7cce96bff27dc0902b6dcbc1b051001286e0df916611737223b4871bd03fa81ee8bd6c046167a371f97f91d70cc059f571a3891_1280.jpg",
-      "credit": "Pixabay / sabinevanerp"
-    },
-    {
-      "url": "https://pixabay.com/get/gd471b023c46dd5a2197f31aa9735a3bd2d7117bcc4832108bf2a40d4738df476ade4cf93012e943159180b8afc726472dd179a053a812eb1e0865e01e0770bbc_1280.jpg",
-      "credit": "Pixabay / StartupStockPhotos"
-    },
-    {
-      "url": "https://pixabay.com/get/g0140fe1775a5fc641900d381104401a61d09e0bbf9bcf7bf5f0db5baf355dd077a49b9caa0779829ddd6c99870907cfe71acd0b865c812cce523bfad714e1709_1280.jpg",
-      "credit": "Pixabay / chillla70"
-    },
-    {
-      "url": "https://pixabay.com/get/g336b1a1825c898996b6e7d50a3a0439e5dedcb62c38150adeb1345fc323a9ed7397e085aa24f0d489431cbbf65958c877a5ac119e2273615461bff83bf528ca1_1280.jpg",
-      "credit": "Pixabay / congerdesign"
-    },
-    {
-      "url": "https://pixabay.com/get/g6c82990c04750e23adf95cac5869a05dfdaca75fc9cc76f9b96fec120d00216d911e33ef9580248565b3e776c7938fbe4243b53f1dfffc1b9627bfaddac981e4_1280.jpg",
-      "credit": "Pixabay / StartupStockPhotos"
-    },
-    {
-      "url": "https://pixabay.com/get/g8db54eda5f5a60c126f2cd57dcc784725af5a44ce95ed55a949c09ee52b2c601311e44ef01bdd6a4b8a1a00d856a9a887469769302c96ccad0de2fafa29edbd4_1280.jpg",
-      "credit": "Pixabay / marvelmozhko"
-    },
-    {
-      "url": "https://pixabay.com/get/g6c8220a3b6c9f3d8d03208d492ddaf607d23afa13273075afef95728933805dd4e8637d5434ee3d6c113719f9033b1bbe9cdcbc61ef94f876046df4bf1a8357e_1280.jpg",
-      "credit": "Pixabay / sasint"
-    },
-    {
-      "url": "https://pixabay.com/get/gd1c3fad32ed622af528addd74d270b22713158ca1f3db58841eb54178dd7e78d481e5a5446d6f53afeb6f566e75aaa6a677113a8f5a54884b24a96f2efa46549_1280.jpg",
-      "credit": "Pixabay / StartupStockPhotos"
-    },
-    {
-      "url": "https://pixabay.com/get/gb515be8829f2d1849b03a90f6fbff91cb8a3e12b1c102ac0cf2824ab1faa01c737242a524aa711e69c9e5e38ca01555bfbafa8c21eb9d5fca3437e3193c99573_1280.jpg",
-      "credit": "Pixabay / AlisaDyson"
-    },
-    {
-      "url": "https://pixabay.com/get/gbfe2cd8d39f97daffaa6aa9c087d8556643128719dbb85dab4413caae223cfe8306f902f1c4ddb403ba3414be43eb8dc8178d83a5611a359e463db218bd11d29_1280.jpg",
-      "credit": "Pixabay / geralt"
-    },
-    {
-      "url": "https://pixabay.com/get/g2db6a53e61f3e3f846881346cfa6113adb8cab74754eeeba4c79c7f904a7bee88aed2f59aa9a3bfeceb87c776895baa4afeccc62ba98994a692a13b53a480c44_1280.jpg",
-      "credit": "Pixabay / StartupStockPhotos"
-    },
-    {
-      "url": "https://pixabay.com/get/gdcd2ee917ef6c860c56ab5f1503b1bfec25a0f5195f7af859ed266a260f815312039ad906b81a21c947e3c74bb3205d3d90feba29f16784d26d8ff4639f54823_1280.jpg",
-      "credit": "Pixabay / justamonster"
-    },
-    {
-      "url": "https://image.pollinations.ai/prompt/a%20puzzled%20elderly%20mother%20sitting%20at%20a%20kitchen%20table%20looking%20at%20a%20laptop%20screen%20while%20her%20adult%20son%20explains%20something%2C%20realistic%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
-      "credit": "AI",
-      "ai": true
-    },
-    {
-      "url": "https://image.pollinations.ai/prompt/a%20puzzled%20elderly%20mother%20sitting%20at%20a%20kitchen%20table%20looking%20at%20a%20laptop%20screen%20while%20her%20adult%20son%20explains%20something%2C%20realistic%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
-      "credit": "AI",
-      "ai": true
-    },
-    {
-      "url": "https://image.pollinations.ai/prompt/a%20puzzled%20elderly%20mother%20sitting%20at%20a%20kitchen%20table%20looking%20at%20a%20laptop%20screen%20while%20her%20adult%20son%20explains%20something%2C%20realistic%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
-      "credit": "AI",
-      "ai": true
-    }
-  ]
+  "active_message_id": 23
 }

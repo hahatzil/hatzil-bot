@@ -18,8 +18,6 @@ def buttons(draft_id):
         {"text": "✅ פרסם", "callback_data": f"pub:{draft_id}"},
         {"text": "🔄 תמונה אחרת", "callback_data": f"img:{draft_id}"},
         {"text": "❌ גנוז", "callback_data": f"rej:{draft_id}"},
-    ], [
-        {"text": "🎨 תמונת AI", "callback_data": f"ai:{draft_id}"},
     ]]}
 
 
@@ -103,3 +101,13 @@ def send_picker(text, draft_id, options):
         rows.append(row)
     return _post("sendMessage", data={"chat_id": TELEGRAM_CHAT_ID, "text": text,
                                       "reply_markup": json.dumps({"inline_keyboard": rows})})["message_id"]
+
+
+def send_code(title, code, reply_to=None):
+    """A message whose body is tap-to-copy in Telegram."""
+    import html
+    data = {"chat_id": TELEGRAM_CHAT_ID, "parse_mode": "HTML",
+            "text": f"{html.escape(title)}\n\n<code>{html.escape(code)}</code>"}
+    if reply_to:
+        data["reply_to_message_id"] = reply_to
+    return _post("sendMessage", data=data)["message_id"]
