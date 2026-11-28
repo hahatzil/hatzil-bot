@@ -18,6 +18,8 @@ def buttons(draft_id):
         {"text": "✅ פרסם", "callback_data": f"pub:{draft_id}"},
         {"text": "🔄 תמונה אחרת", "callback_data": f"img:{draft_id}"},
         {"text": "❌ גנוז", "callback_data": f"rej:{draft_id}"},
+    ], [
+        {"text": "🎨 תמונת AI", "callback_data": f"ai:{draft_id}"},
     ]]}
 
 

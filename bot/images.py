@@ -5,11 +5,10 @@ import requests
 from .config import PIXABAY_KEY, PEXELS_KEY, POLLINATIONS_KEY, MAX_IMAGE_CANDIDATES
 
 
-def pexels_candidates(keywords):
-    """Return a list of {url, credit} for the draft's stock keywords."""
-    if not PEXELS_KEY or not keywords:
+def pexels_candidates(query):
+    """Return a list of {url, credit} for one search query."""
+    if not PEXELS_KEY or not query:
         return []
-    query = " ".join(keywords[:4])
     r = requests.get(
         "https://api.pexels.com/v1/search",
         headers={"Authorization": PEXELS_KEY},
@@ -23,11 +22,11 @@ def pexels_candidates(keywords):
     ]
 
 
-def pixabay_candidates(keywords):
-    if not PIXABAY_KEY or not keywords:
+def pixabay_candidates(query):
+    if not PIXABAY_KEY or not query:
         return []
     r = requests.get("https://pixabay.com/api/", params={
-        "key": PIXABAY_KEY, "q": " ".join(keywords[:4]), "image_type": "photo",
+        "key": PIXABAY_KEY, "q": query[:100], "image_type": "photo",
         "safesearch": "true", "per_page": MAX_IMAGE_CANDIDATES}, timeout=30)
     r.raise_for_status()
     return [{"url": h["largeImageURL"], "credit": f"Pixabay / {h.get('user', '')}"}
@@ -46,11 +45,23 @@ def build_candidates(draft):
     """Stock first; AI images appended when the draft asks for one (or stock is empty)."""
     cands = []
     if not draft.get("needs_ai_image"):
-        for source in (pixabay_candidates, pexels_candidates):
-            try:
-                cands += source(draft.get("stock_keywords", []))
-            except Exception as e:  # keep going with the next source / AI fallback
-                print(source.__name__, "error:", e)
+        queries = draft.get("image_queries") or [" ".join(draft.get("stock_keywords", [])[:4])]
+        per_query = []
+        for q in queries[:4]:
+            found = []
+            for source in (pixabay_candidates, pexels_candidates):
+                try:
+                    found += source(q)[:4]
+                except Exception as e:  # keep going with the next source / AI fallback
+                    print(source.__name__, "error:", e)
+            per_query.append(found)
+        # interleave: best result of each query first, so "next image" changes the idea, not just the photo
+        seen = set()
+        for i in range(max((len(f) for f in per_query), default=0)):
+            for f in per_query:
+                if i < len(f) and f[i]["url"] not in seen:
+                    seen.add(f[i]["url"])
+                    cands.append(f[i])
     prompt = draft.get("ai_prompt") or ", ".join(draft.get("stock_keywords", []))
     if prompt:
         style = ", realistic press photo, natural light, Israel, editorial news photography"

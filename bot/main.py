@@ -120,9 +120,14 @@ def on_callback(cb):
         d["status"] = "rejected"
         telegram.clear_buttons(old_mid)
         telegram.answer(cb["id"], "נגנז")
-    elif action == "img":
-        d["image_index"] = d.get("image_index", 0) + 1
-        telegram.answer(cb["id"], "מחפש תמונה אחרת…")
+    elif action in ("img", "ai"):
+        cands = d.get("candidates", [])
+        i = d.get("image_index", 0) + 1
+        if action == "ai":
+            later_ai = [j for j, c in enumerate(cands) if c.get("ai") and j >= i]
+            i = later_ai[0] if later_ai else len(cands)
+        d["image_index"] = i
+        telegram.answer(cb["id"], "מכין תמונה אחרת…")
         if make_version(d):
             telegram.clear_buttons(old_mid)
             send(d)

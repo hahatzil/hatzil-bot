@@ -1,75 +1,12 @@
 {
   "id": "test-01",
-  "status": "sent",
+  "status": "new",
   "headline": "סטארט-אפ ישראלי גייס 40 מיליון דולר לפיתוח בינה מלאכותית שתסביר לאמא שלך מה אתה עושה בעבודה",
   "caption": "לדברי החברה, המודל עדיין מתקשה. בגרסת הבטא כל שיחה הסתיימה בשאלה \"אז אתה מתכנת?\"",
   "section": "הייטק",
-  "visual_brief": "שלושה מייסדים בקפוצ'ונים מול קיר לבנים במשרד",
-  "stock_keywords": [
-    "startup team",
-    "office",
-    "young entrepreneurs"
-  ],
+  "visual_brief": "אמא מבוגרת מבולבלת מול לפטופ או בשיחת טלפון עם הבן",
+  "image_queries": ["confused senior woman looking at laptop", "elderly mother puzzled phone call", "mother and adult son talking at kitchen table"],
   "needs_ai_image": false,
-  "ai_prompt": "three young startup founders in hoodies posing with crossed arms in front of an exposed brick wall in a modern office",
-  "candidates": [
-    {
-      "url": "https://pixabay.com/get/gc830ce9a85b3de26d8fd199f2aad3bb805911a6be0c3df89817d01750ea3587883a2ac6b020f7b343ab6ea87f7e92cf521e093b2c0b3723ad333f56d2f9685ee_1280.jpg",
-      "credit": "Pixabay / StartupStockPhotos"
-    },
-    {
-      "url": "https://pixabay.com/get/g5fb7e44b38ae6181793cab914cc887348a2666c1ecd4a7fcd3050c0885baa925b49da2274460273dcd2259718897b3936a5fc9540f2819533e9cbaa90d9a0035_1280.jpg",
-      "credit": "Pixabay / StartupStockPhotos"
-    },
-    {
-      "url": "https://pixabay.com/get/g6def9249ef4ca7a08c0886f6ca70e839849892d38425d7e11ba22248dd4933e32b678a4ba5f9d172ebefae8c64684d984132e0431660d56f97680fce8c021a76_1280.jpg",
-      "credit": "Pixabay / StartupStockPhotos"
-    },
-    {
-      "url": "https://pixabay.com/get/g36b22d4f99c6c9b09417a319cdf2ba07595a6691c28403341af7ab6dee64fb4d559ada4f5ccc2330dd4dc6d7d22ad1e5008876fc57a9550d5c22d435f48720a8_1280.png",
-      "credit": "Pixabay / geralt"
-    },
-    {
-      "url": "https://pixabay.com/get/g8a0d7a3cc61444ae7ef8a177bcb6ef320e008f92d974aa4eb3c2bad7aab384b9e5c6163a59dc3a91fc7956e6fd1ad4a8bfd9ec4a375b3dacde6da0336ffe2b43_1280.jpg",
-      "credit": "Pixabay / StartupStockPhotos"
-    },
-    {
-      "url": "https://pixabay.com/get/g18fed6a05b343ebac80abf4a4db2a5c7dff1b5f2ed8eb881fd0c975898261f7b44f337c9e4da5aa99e56899f0b45cba22cb2e52671beade0206547c25561d215_1280.jpg",
-      "credit": "Pixabay / RonaldCandonga"
-    },
-    {
-      "url": "https://pixabay.com/get/gb0f33cf3da21821f613508d206af22024a252a51539710fa35e03c6485ae016decb6e130d70358cd8263ed686e64d7b2a6ffb88d50609596ac4db8ea9a1b71ef_1280.jpg",
-      "credit": "Pixabay / StartupStockPhotos"
-    },
-    {
-      "url": "https://pixabay.com/get/g5a169b595dcbba60624557196105d07dcb889afcfff5f0ec5ab2b6636559fe86ba8bcb047095b95a4259b40d5b433deca93e2e06563b0880ac655c446c3e9a8a_1280.png",
-      "credit": "Pixabay / ThankYouFantasyPictures"
-    },
-    {
-      "url": "https://image.pollinations.ai/prompt/three%20young%20startup%20founders%20in%20hoodies%20posing%20with%20crossed%20arms%20in%20front%20of%20an%20exposed%20brick%20wall%20in%20a%20modern%20office%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
-      "credit": "AI",
-      "ai": true
-    },
-    {
-      "url": "https://image.pollinations.ai/prompt/three%20young%20startup%20founders%20in%20hoodies%20posing%20with%20crossed%20arms%20in%20front%20of%20an%20exposed%20brick%20wall%20in%20a%20modern%20office%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
-      "credit": "AI",
-      "ai": true
-    },
-    {
-      "url": "https://image.pollinations.ai/prompt/three%20young%20startup%20founders%20in%20hoodies%20posing%20with%20crossed%20arms%20in%20front%20of%20an%20exposed%20brick%20wall%20in%20a%20modern%20office%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
-      "credit": "AI",
-      "ai": true
-    }
-  ],
-  "image_index": 2,
-  "image_credit": "Pixabay / StartupStockPhotos",
-  "ai_image": false,
-  "version": 3,
-  "media": "media/test-01-v3.jpg",
-  "tg_message_ids": [
-    4,
-    7,
-    8
-  ],
-  "active_message_id": 8
+  "ai_prompt": "a puzzled elderly mother sitting at a kitchen table looking at a laptop screen while her adult son explains something, realistic press photo",
+  "version": 1
 }
