@@ -40,6 +40,7 @@ jobs:
         run: python -m bot.main
 
       - name: Save state
+        if: always()
         run: |
           git config user.name "hatzil-bot"
           git config user.email "hatzil-bot@users.noreply.github.com"

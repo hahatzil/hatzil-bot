@@ -188,10 +188,26 @@ def poll():
     store.set_offset(offset)
 
 
+def write_status(**kw):
+    """Non-secret diagnostics, committed to the repo so problems are visible without logs."""
+    import json, datetime
+    kw["time"] = datetime.datetime.utcnow().isoformat() + "Z"
+    (config.ROOT / "state" / "last_run.json").write_text(json.dumps(kw, ensure_ascii=False, indent=2) + "\n")
+
+
 if __name__ == "__main__":
+    status = {"token_set": bool(config.TELEGRAM_TOKEN), "chat_id_set": bool(config.TELEGRAM_CHAT_ID),
+              "pexels_set": bool(config.PEXELS_KEY), "instagram_set": config.ig_enabled()}
     if not config.TELEGRAM_TOKEN:
         print("TELEGRAM_BOT_TOKEN not set yet — see SETUP.md. Skipping.")
+        write_status(**status, result="skipped: no token")
         raise SystemExit(0)
-    poll()
-    if config.TELEGRAM_CHAT_ID:
-        process_new()
+    try:
+        status["bot"] = telegram.whoami()
+        poll()
+        if config.TELEGRAM_CHAT_ID:
+            process_new()
+        write_status(**status, result="ok", offset=store.get_offset())
+    except Exception as e:
+        write_status(**status, result="error", error=str(e).replace(config.TELEGRAM_TOKEN, "***"))
+        raise

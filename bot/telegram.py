@@ -72,3 +72,10 @@ def download_photo(file_id):
     info = _post("getFile", data={"file_id": file_id})
     url = f"https://api.telegram.org/file/bot{TELEGRAM_TOKEN}/{info['file_path']}"
     return requests.get(url, timeout=60).content
+
+
+def whoami():
+    r = requests.get(f"{API}/getMe", timeout=30).json()
+    if not r.get("ok"):
+        raise RuntimeError(f"Telegram rejected the bot token: {r.get('description')}")
+    return r["result"].get("username")
