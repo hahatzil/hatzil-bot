@@ -61,6 +61,26 @@ def send(d):
     d["active_message_id"] = mid
 
 
+def send_alternatives(d, max_stock=4, max_ai=2):
+    """Album of other candidate images + number buttons, so the editor picks visually."""
+    cands, used = d.get("candidates", []), d.get("image_index", 0)
+    stock = [i for i, c in enumerate(cands) if not c.get("ai") and i != used][:max_stock]
+    ai = [i for i, c in enumerate(cands) if c.get("ai") and i != used][:max_ai]
+    picked, imgs = [], []
+    for i in stock + ai:
+        b = images.download(cands[i]["url"], tries=2)
+        if b:
+            picked.append(i)
+            imgs.append(b)
+    if not imgs:
+        return
+    labels = [f"{n + 1}{' · AI' if cands[i].get('ai') else ''}" for n, i in enumerate(picked)]
+    telegram.send_album(imgs, labels)
+    mid = telegram.send_picker("תמונות נוספות לפוסט הזה — בחר מספר:", d["id"],
+                               [(str(n + 1), i) for n, i in enumerate(picked)])
+    d.setdefault("tg_message_ids", []).append(mid)
+
+
 def process_new():
     sent = 0
     for d in store.load_all():
@@ -77,6 +97,11 @@ def process_new():
             send(d)
             d["status"] = "sent"
             store.save(d)
+            try:
+                send_alternatives(d)
+                store.save(d)
+            except Exception as e:
+                print("alternatives failed", d.get("id"), e)
             sent += 1
         except Exception as e:
             print("draft failed", d.get("id"), e)
@@ -106,7 +131,8 @@ def publish(d, callback_id):
 
 
 def on_callback(cb):
-    action, _, draft_id = cb.get("data", "").partition(":")
+    action, _, rest = cb.get("data", "").partition(":")
+    draft_id, _, arg = rest.partition(":")
     d = store.load(draft_id)
     if not d or d.get("status") in ("published", "rejected"):
         telegram.answer(cb["id"], "הטיוטה כבר טופלה")
@@ -120,6 +146,14 @@ def on_callback(cb):
         d["status"] = "rejected"
         telegram.clear_buttons(old_mid)
         telegram.answer(cb["id"], "נגנז")
+    elif action == "pick":
+        d["image_index"] = int(arg)
+        telegram.answer(cb["id"], "מרנדר עם התמונה שבחרת…")
+        if make_version(d):
+            telegram.clear_buttons(old_mid)
+            send(d)
+        else:
+            telegram.send("לא הצלחתי להוריד את התמונה הזו. נסה מספר אחר.")
     elif action in ("img", "ai"):
         cands = d.get("candidates", [])
         i = d.get("image_index", 0) + 1

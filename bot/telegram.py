@@ -81,3 +81,25 @@ def whoami():
     if not r.get("ok"):
         raise RuntimeError(f"Telegram rejected the bot token: {r.get('description')}")
     return r["result"].get("username")
+
+
+def send_album(images_bytes, labels):
+    """Send up to 10 photos as one album; returns nothing (albums can't carry buttons)."""
+    media, files = [], {}
+    for i, (b, label) in enumerate(zip(images_bytes, labels)):
+        files[f"p{i}"] = (f"p{i}.jpg", b, "image/jpeg")
+        media.append({"type": "photo", "media": f"attach://p{i}", "caption": label})
+    _post("sendMediaGroup", data={"chat_id": TELEGRAM_CHAT_ID, "media": json.dumps(media)}, files=files)
+
+
+def send_picker(text, draft_id, options):
+    """options: list of (label, candidate_index). One row of number buttons."""
+    rows, row = [], []
+    for label, idx in options:
+        row.append({"text": label, "callback_data": f"pick:{draft_id}:{idx}"})
+        if len(row) == 6:
+            rows.append(row); row = []
+    if row:
+        rows.append(row)
+    return _post("sendMessage", data={"chat_id": TELEGRAM_CHAT_ID, "text": text,
+                                      "reply_markup": json.dumps({"inline_keyboard": rows})})["message_id"]
