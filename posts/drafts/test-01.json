@@ -1,0 +1,11 @@
+{
+  "id": "test-01",
+  "status": "new",
+  "headline": "סטארט-אפ ישראלי גייס 40 מיליון דולר לפיתוח בינה מלאכותית שתסביר לאמא שלך מה אתה עושה בעבודה",
+  "caption": "לדברי החברה, המודל עדיין מתקשה. בגרסת הבטא כל שיחה הסתיימה בשאלה \"אז אתה מתכנת?\"",
+  "section": "הייטק",
+  "visual_brief": "שלושה מייסדים בקפוצ'ונים מול קיר לבנים במשרד",
+  "stock_keywords": ["startup team", "office", "young entrepreneurs"],
+  "needs_ai_image": false,
+  "ai_prompt": "three young startup founders in hoodies posing with crossed arms in front of an exposed brick wall in a modern office"
+}
