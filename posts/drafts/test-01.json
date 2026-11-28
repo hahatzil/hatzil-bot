@@ -12,11 +12,11 @@
   ],
   "needs_ai_image": false,
   "ai_prompt": "an elderly Israeli mother at her kitchen table squinting in confusion at a laptop while her adult son in a hoodie patiently points at the screen, late afternoon window light",
-  "version": 6,
+  "version": 7,
   "image_index": 0,
-  "image_credit": "Pixabay / sabinevanerp",
+  "image_credit": "user",
   "ai_image": false,
-  "media": "media/test-01-v6.jpg",
+  "media": "media/test-01-v7.jpg",
   "tg_message_ids": [
     9,
     13,
@@ -26,9 +26,10 @@
     30,
     32,
     33,
-    39
+    39,
+    43
   ],
-  "active_message_id": 32,
+  "active_message_id": 43,
   "candidates": [
     {
       "url": "https://pixabay.com/get/g09de1373f9ffdb228909002fd271a62546da987e76b6f86e02953959516c1698546683ee580ab58599332066770945fc8d3b68dd41faf6e99cb86941986bc53a_1280.jpg",
