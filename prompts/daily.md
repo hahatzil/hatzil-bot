@@ -40,13 +40,13 @@
   "caption": "...",
   "section": "תחבורה",
   "visual_brief": "תיאור התמונה בעברית",
-  "image_queries": ["family celebrating birthday at bus stop", "woman waiting at bus stop tired", "birthday cake candles outdoors"],
+  "image_queries": ["bus stop waiting", "birthday cake candles", "tired woman bench"],
   "needs_ai_image": false,
   "ai_prompt": "English prompt for an AI image, realistic press-photo style, no text, no real people"
 }
 ```
 
-- `image_queries`: 3 חיפושים שונים באנגלית (3–6 מילים כל אחד) למאגר תמונות. **התמונה מראה את הפאנץ', לא את הנושא.** שאל: מה הרגע האנושי בבדיחה? בכותרת "AI שיסביר לאמא שלך מה אתה עושה בעבודה" הנושא הוא סטארט-אפ, אבל הרגע הוא אמא מבולבלת. לכן מחפשים "confused mother looking at laptop", "elderly woman puzzled phone call", "mother and adult son talking kitchen", ולא "startup office".
+- `image_queries`: 3 חיפושים שונים באנגלית, **2–3 מילים כל אחד** (מאגרים מחזירים זבל על חיפושים ארוכים), למאגר תמונות. **התמונה מראה את הפאנץ', לא את הנושא.** שאל: מה הרגע האנושי בבדיחה? בכותרת "AI שיסביר לאמא שלך מה אתה עושה בעבודה" הנושא הוא סטארט-אפ, אבל הרגע הוא אמא מבולבלת. לכן מחפשים "confused grandmother", "grandma laptop", "mother son talking", ולא "startup office".
   כל חיפוש הוא זווית אחרת של אותו רגע: אנשים, חפץ מרכזי, מקום. מילים פשוטות שצלמי מאגר משתמשים בהן (confused, waiting, celebrating, office, family). בלי שמות של מקומות בישראל, כי מאגרים לא מכירים אותם.
 - `needs_ai_image`: true רק כשהסצנה בלתי אפשרית לצילום מאגר (עוגה בתחנת אוטובוס).
 - `ai_prompt`: תמיד למלא; משמש גיבוי. לעולם לא אדם אמיתי מזוהה.
