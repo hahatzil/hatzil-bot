@@ -2,7 +2,7 @@
 import time
 import urllib.parse
 import requests
-from .config import PEXELS_KEY, POLLINATIONS_KEY, MAX_IMAGE_CANDIDATES
+from .config import PIXABAY_KEY, PEXELS_KEY, POLLINATIONS_KEY, MAX_IMAGE_CANDIDATES
 
 
 def pexels_candidates(keywords):
@@ -23,6 +23,17 @@ def pexels_candidates(keywords):
     ]
 
 
+def pixabay_candidates(keywords):
+    if not PIXABAY_KEY or not keywords:
+        return []
+    r = requests.get("https://pixabay.com/api/", params={
+        "key": PIXABAY_KEY, "q": " ".join(keywords[:4]), "image_type": "photo",
+        "safesearch": "true", "per_page": MAX_IMAGE_CANDIDATES}, timeout=30)
+    r.raise_for_status()
+    return [{"url": h["largeImageURL"], "credit": f"Pixabay / {h.get('user', '')}"}
+            for h in r.json().get("hits", [])]
+
+
 def pollinations_url(prompt, seed):
     params = {"width": 1080, "height": 900, "nologo": "true", "model": "flux", "seed": seed}
     if POLLINATIONS_KEY:
@@ -35,10 +46,11 @@ def build_candidates(draft):
     """Stock first; AI images appended when the draft asks for one (or stock is empty)."""
     cands = []
     if not draft.get("needs_ai_image"):
-        try:
-            cands = pexels_candidates(draft.get("stock_keywords", []))
-        except Exception as e:  # keep going with AI fallback
-            print("pexels error:", e)
+        for source in (pixabay_candidates, pexels_candidates):
+            try:
+                cands += source(draft.get("stock_keywords", []))
+            except Exception as e:  # keep going with the next source / AI fallback
+                print(source.__name__, "error:", e)
     prompt = draft.get("ai_prompt") or ", ".join(draft.get("stock_keywords", []))
     if prompt:
         style = ", realistic press photo, natural light, Israel, editorial news photography"

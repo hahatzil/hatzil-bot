@@ -197,7 +197,7 @@ def write_status(**kw):
 
 if __name__ == "__main__":
     status = {"token_set": bool(config.TELEGRAM_TOKEN), "chat_id_set": bool(config.TELEGRAM_CHAT_ID),
-              "pexels_set": bool(config.PEXELS_KEY), "instagram_set": config.ig_enabled()}
+              "pexels_set": bool(config.PEXELS_KEY), "pixabay_set": bool(config.PIXABAY_KEY), "instagram_set": config.ig_enabled()}
     if not config.TELEGRAM_TOKEN:
         print("TELEGRAM_BOT_TOKEN not set yet — see SETUP.md. Skipping.")
         write_status(**status, result="skipped: no token")
