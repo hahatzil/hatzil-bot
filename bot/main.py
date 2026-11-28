@@ -190,7 +190,8 @@ def poll():
 
 if __name__ == "__main__":
     if not config.TELEGRAM_TOKEN:
-        raise SystemExit("TELEGRAM_BOT_TOKEN missing")
+        print("TELEGRAM_BOT_TOKEN not set yet — see SETUP.md. Skipping.")
+        raise SystemExit(0)
     poll()
     if config.TELEGRAM_CHAT_ID:
         process_new()
