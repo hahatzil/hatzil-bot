@@ -61,7 +61,11 @@ def clear_buttons(message_id):
 
 def updates(offset):
     r = requests.get(f"{API}/getUpdates", params={"offset": offset, "timeout": 0}, timeout=60)
-    return r.json().get("result", [])
+    data = r.json()
+    if not data.get("ok"):
+        raise RuntimeError(f"Telegram rejected the bot token or request: {data.get('description')}")
+    print(f"telegram: {len(data['result'])} new updates")
+    return data["result"]
 
 
 def download_photo(file_id):
