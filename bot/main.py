@@ -6,6 +6,8 @@
 import requests
 from . import config, store, images, render, telegram, instagram
 
+WARNINGS = []
+
 HELP = ("עריכה: השב (Reply) להודעה של הפוסט עם\n"
         "• טקסט חדש — מחליף את הכותרת\n"
         "• קפשן: ... — מחליף את הקפשן\n"
@@ -72,6 +74,7 @@ def send_alternatives(d, max_stock=4, max_ai=2):
         if b:
             picked.append(i)
             imgs.append(b)
+    WARNINGS.append(f"alternatives {d['id']}: {len(imgs)}/{len(stock + ai)} images downloaded")
     if not imgs:
         return
     labels = [f"{n + 1}{' · AI' if cands[i].get('ai') else ''}" for n, i in enumerate(picked)]
@@ -102,9 +105,11 @@ def process_new():
                 store.save(d)
             except Exception as e:
                 print("alternatives failed", d.get("id"), e)
+                WARNINGS.append(f"alternatives {d.get('id')}: {str(e)[:300]}")
             sent += 1
         except Exception as e:
             print("draft failed", d.get("id"), e)
+            WARNINGS.append(f"draft {d.get('id')}: {str(e)[:300]}")
     if sent:
         telegram.send(f"{sent} טיוטות חדשות מחכות לך.\n\n{HELP}")
 
@@ -246,7 +251,7 @@ if __name__ == "__main__":
         poll()
         if config.TELEGRAM_CHAT_ID:
             process_new()
-        write_status(**status, result="ok", offset=store.get_offset())
+        write_status(**status, result="ok", offset=store.get_offset(), warnings=WARNINGS)
     except Exception as e:
         write_status(**status, result="error", error=str(e).replace(config.TELEGRAM_TOKEN, "***"))
         raise
