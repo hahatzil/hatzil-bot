@@ -1,0 +1,51 @@
+name: hatzil-bot
+
+on:
+  push:
+    paths: ["posts/drafts/**"]
+  schedule:
+    - cron: "*/10 * * * *"   # check Telegram for your approvals
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hatzil-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          POLLINATIONS_KEY: ${{ secrets.POLLINATIONS_KEY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          CHROME_PATH: /usr/bin/google-chrome   # preinstalled on GitHub runners
+        run: python -m bot.main
+
+      - name: Save state
+        run: |
+          git config user.name "hatzil-bot"
+          git config user.email "hatzil-bot@users.noreply.github.com"
+          git add posts state media
+          if ! git diff --cached --quiet; then
+            git commit -m "bot: update drafts/state"
+            git pull --rebase
+            git push
+          fi

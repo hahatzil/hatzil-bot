@@ -1,0 +1,196 @@
+"""Entry point, run by GitHub Actions every ~10 minutes and on every new draft.
+
+1. New drafts  -> find image -> render -> send to Telegram with buttons.
+2. Telegram updates -> publish / next image / reject / edit headline / edit caption / own photo.
+"""
+import requests
+from . import config, store, images, render, telegram, instagram
+
+HELP = ("עריכה: השב (Reply) להודעה של הפוסט עם\n"
+        "• טקסט חדש — מחליף את הכותרת\n"
+        "• קפשן: ... — מחליף את הקפשן\n"
+        "• תמונה — מחליף את התמונה")
+
+
+def source_path(d):
+    return config.MEDIA / "src" / f"{d['id']}.jpg"
+
+
+def make_version(d, new_image=None, reuse_source=False):
+    """Render the next version of the post. Returns True on success."""
+    src = source_path(d)
+    src.parent.mkdir(parents=True, exist_ok=True)
+    img = None
+    if new_image is not None:
+        img = new_image
+        d["image_credit"] = "user"
+    elif reuse_source and src.exists():
+        img = src.read_bytes()
+    else:
+        cands = d.get("candidates", [])
+        i = d.get("image_index", 0)
+        while i < len(cands) and img is None:
+            img = images.download(cands[i]["url"])
+            if img is None:
+                i += 1
+        d["image_index"] = i
+        if img is not None:
+            d["image_credit"] = cands[i]["credit"]
+            d["ai_image"] = bool(cands[i].get("ai"))
+    if img is None:
+        return False
+    src.write_bytes(img)
+    v = d.get("version", 0) + 1
+    rel = f"media/{d['id']}-v{v}.jpg"
+    render.render(d["headline"], img, d.get("section", ""), config.ROOT / rel)
+    d["version"], d["media"] = v, rel
+    return True
+
+
+def tg_caption(d):
+    parts = [d.get("caption", "")]
+    if d.get("story_url"):
+        parts.append(f"מקור: {d['story_url']}")
+    parts.append(f"תמונה: {d.get('image_credit', '?')}")
+    return "\n\n".join(p for p in parts if p)
+
+
+def send(d):
+    mid = telegram.send_post(config.ROOT / d["media"], tg_caption(d), d["id"])
+    d.setdefault("tg_message_ids", []).append(mid)
+    d["active_message_id"] = mid
+
+
+def process_new():
+    sent = 0
+    for d in store.load_all():
+        if d.get("status", "new") != "new":
+            continue
+        try:
+            d["candidates"] = images.build_candidates(d)
+            d["image_index"] = 0
+            if not make_version(d):
+                telegram.send(f"לא מצאתי תמונה לטיוטה:\n{d['headline']}\nשלח תמונה כתשובה להודעה הזו.")
+                d["status"] = "needs_image"
+                store.save(d)
+                continue
+            send(d)
+            d["status"] = "sent"
+            store.save(d)
+            sent += 1
+        except Exception as e:
+            print("draft failed", d.get("id"), e)
+    if sent:
+        telegram.send(f"{sent} טיוטות חדשות מחכות לך.\n\n{HELP}")
+
+
+def publish(d, callback_id):
+    caption = d.get("caption", "") + config.HASHTAGS
+    if not config.ig_enabled():
+        telegram.send_document(config.ROOT / d["media"], caption)
+        d["status"] = "approved_manual"
+        telegram.answer(callback_id, "מוכן לפרסום ידני")
+        return
+    url = config.raw_url(d["media"])
+    if requests.head(url, timeout=20).status_code != 200:
+        telegram.answer(callback_id, "התמונה עדיין עולה לגיטהאב. נסה שוב בעוד כמה דקות.")
+        return
+    try:
+        post_id = instagram.publish(url, caption, ai_generated=d.get("ai_image", False))
+        d["status"], d["ig_post_id"] = "published", post_id
+        telegram.answer(callback_id, "פורסם")
+        telegram.send("פורסם באינסטגרם ✅", reply_to=d.get("active_message_id"))
+    except Exception as e:
+        telegram.answer(callback_id, "שגיאה בפרסום")
+        telegram.send(f"שגיאה בפרסום:\n{e}", reply_to=d.get("active_message_id"))
+
+
+def on_callback(cb):
+    action, _, draft_id = cb.get("data", "").partition(":")
+    d = store.load(draft_id)
+    if not d or d.get("status") in ("published", "rejected"):
+        telegram.answer(cb["id"], "הטיוטה כבר טופלה")
+        return
+    old_mid = d.get("active_message_id")
+    if action == "pub":
+        publish(d, cb["id"])
+        if d["status"] in ("published", "approved_manual"):
+            telegram.clear_buttons(old_mid)
+    elif action == "rej":
+        d["status"] = "rejected"
+        telegram.clear_buttons(old_mid)
+        telegram.answer(cb["id"], "נגנז")
+    elif action == "img":
+        d["image_index"] = d.get("image_index", 0) + 1
+        telegram.answer(cb["id"], "מחפש תמונה אחרת…")
+        if make_version(d):
+            telegram.clear_buttons(old_mid)
+            send(d)
+        else:
+            telegram.send("נגמרו התמונות. שלח תמונה משלך כתשובה להודעה.", reply_to=old_mid)
+    store.save(d)
+
+
+def on_message(msg):
+    reply = msg.get("reply_to_message")
+    if not reply:
+        if msg.get("text", "").startswith(("/help", "/start")):
+            telegram.send(HELP)
+        return
+    d = store.by_message_id(reply["message_id"])
+    if not d or d.get("status") in ("published", "rejected"):
+        return
+    old_mid = d.get("active_message_id")
+    text = (msg.get("text") or "").strip()
+    if msg.get("photo"):
+        ok = make_version(d, new_image=telegram.download_photo(msg["photo"][-1]["file_id"]))
+    elif text.startswith("קפשן:"):
+        d["caption"] = text[len("קפשן:"):].strip()
+        store.save(d)
+        telegram.send("הקפשן עודכן ✔", reply_to=old_mid)
+        return
+    elif text:
+        d["headline"] = text
+        ok = make_version(d, reuse_source=True)
+    else:
+        return
+    if ok:
+        if old_mid:
+            telegram.clear_buttons(old_mid)
+        send(d)
+        if d.get("status") == "needs_image":
+            d["status"] = "sent"
+    store.save(d)
+
+
+def poll():
+    offset = store.get_offset()
+    for u in telegram.updates(offset):
+        offset = u["update_id"] + 1
+        msg = u.get("message") or {}
+        cb = u.get("callback_query") or {}
+        sender = str((msg.get("chat") or cb.get("message", {}).get("chat") or {}).get("id", ""))
+        if not config.TELEGRAM_CHAT_ID:
+            # Setup helper: tell the user their chat id
+            if msg:
+                requests.post(f"{telegram.API}/sendMessage", data={
+                    "chat_id": sender, "text": f"ה-chat id שלך: {sender}\nהוסף אותו ל-GitHub Secrets בשם TELEGRAM_CHAT_ID"})
+            continue
+        if sender != str(config.TELEGRAM_CHAT_ID):
+            continue  # ignore strangers
+        try:
+            if cb:
+                on_callback(cb)
+            elif msg:
+                on_message(msg)
+        except Exception as e:
+            print("update failed", e)
+    store.set_offset(offset)
+
+
+if __name__ == "__main__":
+    if not config.TELEGRAM_TOKEN:
+        raise SystemExit("TELEGRAM_BOT_TOKEN missing")
+    poll()
+    if config.TELEGRAM_CHAT_ID:
+        process_new()

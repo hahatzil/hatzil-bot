@@ -1,0 +1,70 @@
+import json
+import requests
+from .config import TELEGRAM_TOKEN, TELEGRAM_CHAT_ID
+
+API = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}"
+
+
+def _post(method, **kw):
+    r = requests.post(f"{API}/{method}", timeout=60, **kw)
+    data = r.json()
+    if not data.get("ok"):
+        raise RuntimeError(f"telegram {method}: {data}")
+    return data["result"]
+
+
+def buttons(draft_id):
+    return {"inline_keyboard": [[
+        {"text": "✅ פרסם", "callback_data": f"pub:{draft_id}"},
+        {"text": "🔄 תמונה אחרת", "callback_data": f"img:{draft_id}"},
+        {"text": "❌ גנוז", "callback_data": f"rej:{draft_id}"},
+    ]]}
+
+
+def send_post(path, caption_text, draft_id):
+    with open(path, "rb") as f:
+        res = _post("sendPhoto",
+                    data={"chat_id": TELEGRAM_CHAT_ID,
+                          "caption": caption_text[:1024],
+                          "reply_markup": json.dumps(buttons(draft_id))},
+                    files={"photo": f})
+    return res["message_id"]
+
+
+def send_document(path, caption_text):
+    with open(path, "rb") as f:
+        _post("sendDocument", data={"chat_id": TELEGRAM_CHAT_ID, "caption": caption_text[:1024]},
+              files={"document": f})
+
+
+def send(text, reply_to=None):
+    data = {"chat_id": TELEGRAM_CHAT_ID, "text": text}
+    if reply_to:
+        data["reply_to_message_id"] = reply_to
+    return _post("sendMessage", data=data)
+
+
+def answer(callback_id, text=""):
+    try:
+        _post("answerCallbackQuery", data={"callback_query_id": callback_id, "text": text})
+    except Exception as e:
+        print("answer error:", e)
+
+
+def clear_buttons(message_id):
+    try:
+        _post("editMessageReplyMarkup", data={"chat_id": TELEGRAM_CHAT_ID, "message_id": message_id,
+                                              "reply_markup": json.dumps({"inline_keyboard": []})})
+    except Exception as e:
+        print("clear buttons error:", e)
+
+
+def updates(offset):
+    r = requests.get(f"{API}/getUpdates", params={"offset": offset, "timeout": 0}, timeout=60)
+    return r.json().get("result", [])
+
+
+def download_photo(file_id):
+    info = _post("getFile", data={"file_id": file_id})
+    url = f"https://api.telegram.org/file/bot{TELEGRAM_TOKEN}/{info['file_path']}"
+    return requests.get(url, timeout=60).content

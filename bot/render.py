@@ -1,0 +1,33 @@
+"""Render a post (headline + image bytes) to a 1080x1350 JPEG using the HTML template."""
+import base64
+import json
+import os
+import shutil
+from playwright.sync_api import sync_playwright
+from .config import TEMPLATE
+
+
+def _chrome():
+    for p in [os.environ.get("CHROME_PATH"), shutil.which("google-chrome"), shutil.which("chromium")]:
+        if p:
+            return p
+    return None  # fall back to Playwright's bundled browser
+
+
+def render(headline, image_bytes, section, out_path, date=""):
+    src = ""
+    if image_bytes:
+        src = "data:image/jpeg;base64," + base64.b64encode(image_bytes).decode()
+    post = {"headline": headline, "image": src, "section": section or "", "date": date}
+    with sync_playwright() as p:
+        exe = _chrome()
+        browser = p.chromium.launch(**({"executable_path": exe} if exe else {}))
+        page = browser.new_page(viewport={"width": 1080, "height": 1350})
+        page.add_init_script(f"window.POST = {json.dumps(post, ensure_ascii=False)};")
+        page.goto(TEMPLATE.as_uri())
+        page.wait_for_selector("body[data-ready='1']", timeout=30000)
+        page.wait_for_timeout(300)
+        page.screenshot(path=str(out_path), type="jpeg", quality=90,
+                        clip={"x": 0, "y": 0, "width": 1080, "height": 1350})
+        browser.close()
+    return out_path
