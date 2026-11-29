@@ -14,11 +14,11 @@ def _chrome():
     return None  # fall back to Playwright's bundled browser
 
 
-def render(headline, image_bytes, section, out_path, date=""):
+def render(headline, image_bytes, section, out_path, date="", theme="light"):
     src = ""
     if image_bytes:
         src = "data:image/jpeg;base64," + base64.b64encode(image_bytes).decode()
-    post = {"headline": headline, "image": src, "section": section or "", "date": date}
+    post = {"headline": headline, "image": src, "section": section or "", "date": date, "theme": theme}
     with sync_playwright() as p:
         exe = _chrome()
         browser = p.chromium.launch(**({"executable_path": exe} if exe else {}))

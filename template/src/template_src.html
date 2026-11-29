@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>החציל — תבנית פוסט</title>
+<style>
+/*FONTS*/
+:root{
+  --purple:#410a39;
+  --green:#4f672d;
+  --paper:#ffffff;
+  --ink:#410a39;
+  --rule:#410a39;
+  --band:#ffffff;
+}
+body.dark{ --band:#410a39; --ink:#ffffff; --rule:#ffffff; }
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;background:var(--band)}
+#post{width:1080px;height:1350px;display:flex;flex-direction:column;background:var(--band);overflow:hidden}
+
+#photo{flex:0 0 770px;background:#cfd3d6 center/cover no-repeat}
+#photo.placeholder{background:linear-gradient(160deg,#9aa4ad,#5d6872)}
+#seam{flex:0 0 6px;background:var(--purple)}
+body.dark #seam{display:none}
+
+#band{flex:1 1 auto;display:flex;flex-direction:column;padding:0 64px 54px}
+#headline-wrap{flex:1 1 auto;display:flex;align-items:center;justify-content:center}
+#headline{font:900 76px/1.16 'Frank Ruhl Libre';color:var(--ink);text-align:center;text-wrap:balance;max-width:950px}
+
+#footer{flex:0 0 auto;display:flex;align-items:center;gap:30px;margin:0 -64px}
+#footer .rule{flex:1;height:3px;background:var(--rule)}
+#footer img{height:70px;display:block}
+#footer img.logo-white{display:none}
+body.dark #footer img.logo-color{display:none}
+body.dark #footer img.logo-white{display:block}
+</style>
+</head>
+<body>
+<div id="post">
+  <div id="photo" class="placeholder"></div>
+  <div id="seam"></div>
+  <div id="band">
+    <div id="headline-wrap"><h1 id="headline">כותרת</h1></div>
+    <div id="footer">
+      <div class="rule"></div>
+      <img class="logo-color" alt="החציל" src="data:image/png;base64,%%LOGO_COLOR%%">
+      <img class="logo-white" alt="החציל" src="data:image/png;base64,%%LOGO_WHITE%%">
+      <div class="rule"></div>
+    </div>
+  </div>
+</div>
+<script>
+/*
+  Parameters (URL query string or window.POST before load):
+    headline – required
+    image    – photo URL (https:// or data:). Empty → grey placeholder
+    theme    – "light" (white band, purple text) or "dark" (purple band, white text)
+*/
+(function(){
+  const q=new URLSearchParams(location.search);
+  const P=Object.assign({},window.POST||{});
+  for(const k of ['headline','image','theme']) if(q.get(k)) P[k]=q.get(k);
+  const $=id=>document.getElementById(id);
+  if(P.headline) $('headline').textContent=P.headline;
+  if(P.theme==='dark') document.body.classList.add('dark');
+  if(P.image){const ph=$('photo');ph.classList.remove('placeholder');ph.style.backgroundImage=`url("${P.image}")`;}
+  // Auto-fit: shrink the headline until it fits its area with some breathing room
+  const h=$('headline'), wrap=$('headline-wrap'); let size=76;
+  const imgs=[...document.images].map(i=>i.complete?Promise.resolve():new Promise(r=>{i.onload=i.onerror=r;}));
+  Promise.all([document.fonts.ready,...imgs]).then(()=>{
+    while(h.scrollHeight>wrap.clientHeight-40 && size>44){size-=2;h.style.fontSize=size+'px';}
+    document.body.dataset.ready='1';
+  });
+})();
+</script>
+</body>
+</html>

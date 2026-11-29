@@ -18,6 +18,14 @@ def source_path(d):
     return config.MEDIA / "src" / f"{d['id']}.jpg"
 
 
+def post_theme(d):
+    """'light' (white band) or 'dark' (purple band). Drafts can set "theme"; otherwise alternate."""
+    if d.get("theme") in ("light", "dark"):
+        return d["theme"]
+    import zlib
+    return "dark" if zlib.crc32(d["id"].encode()) % 2 else "light"
+
+
 def make_version(d, new_image=None, reuse_source=False):
     """Render the next version of the post. Returns True on success."""
     src = source_path(d)
@@ -44,7 +52,7 @@ def make_version(d, new_image=None, reuse_source=False):
     src.write_bytes(img)
     v = d.get("version", 0) + 1
     rel = f"media/{d['id']}-v{v}.jpg"
-    render.render(d["headline"], img, d.get("section", ""), config.ROOT / rel)
+    render.render(d["headline"], img, d.get("section", ""), config.ROOT / rel, theme=post_theme(d))
     d["version"], d["media"] = v, rel
     return True
 
