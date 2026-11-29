@@ -4,9 +4,7 @@
   "pexels_set": false,
   "pixabay_set": true,
   "instagram_set": false,
-  "bot": "hatzil_editor_bot",
-  "result": "ok",
-  "offset": 591262391,
-  "warnings": [],
-  "time": "2026-11-29T03:41:55.994206Z"
+  "result": "error",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+  "time": "2026-11-29T04:49:24.474876Z"
 }
