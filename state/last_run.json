@@ -12,9 +12,9 @@
     "error": ""
   },
   "result": "ok",
-  "offset": 591262395,
+  "offset": 591262396,
   "warnings": [
-    "telegram updates: reply"
+    "telegram updates: callback:pub:2026-11-29-14"
   ],
-  "time": "2026-11-29T16:42:20.971207Z"
+  "time": "2026-11-29T16:45:16.653969Z"
 }

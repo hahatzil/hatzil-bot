@@ -11,7 +11,7 @@
     "server room lights"
   ],
   "ai_prompt": "an empty modern Israeli high-tech open-space office at night, rows of glowing monitors at unoccupied desks, a half-eaten tray of bourekas on the meeting table, a single sticky note on a screen, cinematic editorial photo",
-  "status": "sent",
+  "status": "published",
   "created": "2026-11-29T18:45:00+02:00",
   "needs_ai_image": false,
   "candidates": [
@@ -90,5 +90,6 @@
     153,
     164
   ],
-  "active_message_id": 164
+  "active_message_id": 164,
+  "ig_post_id": "18117535772624906"
 }
