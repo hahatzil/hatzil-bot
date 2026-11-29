@@ -12,13 +12,9 @@
     "error": ""
   },
   "result": "ok",
-  "offset": 591262405,
+  "offset": 591262408,
   "warnings": [
-    "telegram updates: reply",
-    "alternatives 2026-11-29-26: 5/5 images downloaded",
-    "alternatives 2026-11-29-27: 5/5 images downloaded",
-    "alternatives 2026-11-29-28: 5/5 images downloaded",
-    "alternatives 2026-11-29-29: 5/5 images downloaded"
+    "telegram updates: reply"
   ],
-  "time": "2026-11-29T17:16:38.256302Z"
+  "time": "2026-11-29T17:20:43.564043Z"
 }
