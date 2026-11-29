@@ -61,9 +61,7 @@ def make_version(d, new_image=None, reuse_source=False):
                 if png:
                     cpath.write_bytes(png)
             cut = cpath.read_bytes() if cpath.exists() else None
-        ppath = people_path(d)
-        render.render_layout(d, img, config.ROOT / rel, cutout_png=cut,
-                             people_png=ppath.read_bytes() if ppath.exists() else None)
+        render.render_layout(d, img, config.ROOT / rel, cutout_png=cut, people_pngs=people_files(d))
     else:
         render.render(d["headline"], img, d.get("section", ""), config.ROOT / rel, theme=post_theme(d))
     d["version"], d["media"] = v, rel
@@ -103,19 +101,81 @@ def people_path(d):
 
 
 def set_people(d, raw):
-    """The editor's image of the characters: keep its transparency, or cut the figures out."""
+    """The editor's image of the characters: cut the figures out (unless already transparent),
+    drop leftover smudges, and save each figure separately so the layout can place them apart."""
     import io
+    import numpy as np
     from PIL import Image
+    from scipy import ndimage
     im = Image.open(io.BytesIO(raw))
     has_alpha = im.mode in ("RGBA", "LA") and im.getextrema()[-1][0] < 250
     if not has_alpha:
         from rembg import remove, new_session
         im = remove(im.convert("RGB"), session=new_session("isnet-general-use"))
-    box = im.getbbox()
-    if box:
-        im = im.crop(box)
-    people_path(d).parent.mkdir(parents=True, exist_ok=True)
-    im.save(people_path(d), "PNG")
+    im = im.convert("RGBA")
+    a = np.array(im)
+    alpha = a[:, :, 3]
+    alpha[alpha < 120] = 0                      # soft halo / blurry leftovers out
+    lab, n = ndimage.label(alpha > 200)
+    h, w = alpha.shape
+    parts = []
+    for k in range(1, n + 1):
+        ys, xs = np.nonzero(lab == k)
+        if len(ys) < 0.02 * h * w or ys.min() > 0.7 * h:   # tiny bits, or a smear along the bottom
+            continue
+        parts.append((len(ys), k))
+    parts = [k for _, k in sorted(parts, reverse=True)[:2]]
+    keep = np.isin(lab, parts)
+    keep = ndimage.binary_dilation(keep, iterations=3)
+    a[:, :, 3] = np.where(keep, alpha, 0)
+    figures = []
+    if len(parts) == 2:
+        for k in parts:
+            m = ndimage.binary_dilation(lab == k, iterations=3)
+            f = a.copy(); f[:, :, 3] = np.where(m, alpha, 0)
+            figures.append(Image.fromarray(f))
+    else:  # touching figures: split at the emptiest column in the middle
+        cols = (a[:, :, 3] > 0).sum(axis=0)
+        lo, hi = int(w * 0.3), int(w * 0.7)
+        cut = lo + int(np.argmin(cols[lo:hi]))
+        left, right = a.copy(), a.copy()
+        left[:, cut:, 3] = 0; right[:, :cut, 3] = 0
+        figures = [Image.fromarray(left), Image.fromarray(right)]
+    figures = [_trim_bottom_smear(f) for f in figures]
+    figures = sorted((f.getbbox()[0], f.crop(f.getbbox())) for f in figures if f.getbbox())
+    figures = [f for _, f in figures]   # left to right, as in the editor's image
+    src = people_path(d).parent
+    src.mkdir(parents=True, exist_ok=True)
+    for old in src.glob(f"{d['id']}-people*.png"):
+        old.unlink()
+    for i, f in enumerate(figures[:2], 1):
+        f.save(src / f"{d['id']}-people-{i}.png", "PNG")
+
+
+def _trim_bottom_smear(img):
+    """Background removal often leaves a pale band under waist-up figures; cut rows of it from the bottom."""
+    import numpy as np
+    from PIL import Image
+    box = img.getbbox()
+    if not box:
+        return img
+    a = np.array(img)
+    top, bottom = box[1], box[3]
+    y = bottom - 1
+    while y > top + 0.6 * (bottom - top):
+        op = a[y, :, 3] > 200
+        if op.sum() and a[y][op][:, :3].mean() > 200:
+            a[y, :, 3] = 0
+            y -= 1
+        else:
+            break
+    return Image.fromarray(a)
+
+
+def people_files(d):
+    src = people_path(d).parent
+    files = sorted(src.glob(f"{d['id']}-people-*.png")) or ([people_path(d)] if people_path(d).exists() else [])
+    return [f.read_bytes() for f in files]
 
 
 def people_prompt(d):
@@ -144,10 +204,24 @@ def ask_people(d):
     d["people_asked"] = True
 
 
+def process_rerenders():
+    """Drafts flagged "rerender": true (e.g. after a layout fix) get a fresh version in Telegram."""
+    for d in store.load_all():
+        if d.pop("rerender", False) and d.get("status") == "sent":
+            try:
+                old_mid = d.get("active_message_id")
+                if make_version(d, reuse_source=True):
+                    telegram.clear_buttons(old_mid)
+                    send(d)
+            except Exception as e:
+                WARNINGS.append(f"rerender {d['id']}: {str(e)[:200]}")
+            store.save(d)
+
+
 def ask_missing_people():
     for d in store.load_all():
         if d.get("characters") and d.get("status") == "sent" and not d.get("people_asked") \
-                and not people_path(d).exists():
+                and not people_files(d):
             try:
                 ask_people(d)
                 store.save(d)
@@ -445,6 +519,7 @@ if __name__ == "__main__":
         if config.TELEGRAM_CHAT_ID:
             process_new()
             refresh_keyboards()
+            process_rerenders()
             ask_missing_people()
             if config.ig_enabled():
                 ig_health(status)
