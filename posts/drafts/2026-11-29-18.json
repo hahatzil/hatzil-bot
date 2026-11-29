@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-18",
+  "story_url": "",
+  "headline": "תושבת גבעתיים מצאה חניה פנויה ליד הבית; המשפחה חוששת שמדובר במלכודת",
+  "caption": "תושבת גבעתיים שחזרה מהעבודה בשבוע שעבר מצאה חניה פנויה בדיוק מול הבניין, ובמשפחה חוששים מאז שמדובר בניסיון הונאה מתוחכם. \"נסעתי סביב הבלוק עוד שלוש פעמים, רק כדי לוודא שזה לא חלום,\" סיפרה טל אוחיון, 44. \"בפעם הרביעית כבר התקשרתי לאחי. הוא אמר לי לא לגעת בכלום ולא להתקרב לרכב.\"\n\nלדבריה, המשפחה קיימה דיון חירום בקבוצת הוואטסאפ, שבמהלכו הועלו כמה תרחישים, ובהם צילום לתוכנית מתיחות, שלט אדום-לבן שנעלם, וקרוב משפחה שמת ומוריש לה את החניה. בסופו של דבר החליטה לחנות, אך לדבריה היא \"לא ישנה טוב מאז, ויוצאת למרפסת כל שעה לבדוק שהאוטו עוד שם\".",
+  "section": "מקומי",
+  "visual_brief": "רחוב צפוף מכוניות משני הצדדים ובאמצע מקום חניה פנוי אחד",
+  "image_queries": [
+    "empty parking space street",
+    "parked cars street",
+    "city street parking"
+  ],
+  "ai_prompt": "a narrow residential street in Givatayim packed bumper-to-bumper with parked cars on both sides and one single empty parking spot glowing in a beam of sunlight, a woman in her car staring at it suspiciously, editorial photo",
+  "status": "new",
+  "created": "2026-11-29T19:00:00+02:00",
+  "needs_ai_image": false
+}
