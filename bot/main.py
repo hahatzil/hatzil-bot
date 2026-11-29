@@ -11,7 +11,8 @@ WARNINGS = []
 HELP = ("עריכה: השב (Reply) להודעה של הפוסט עם\n"
         "• טקסט חדש — מחליף את הכותרת\n"
         "• קפשן: ... — מחליף את הקפשן\n"
-        "• תמונה — מחליף את התמונה")
+        "• תמונה — מחליף את התמונה\n"
+        "• פרסם — מפרסם (עובד גם בתשובה לתמונה מתוך קרוסלה)")
 
 
 def source_path(d):
@@ -92,7 +93,8 @@ def send_slides(d):
     d.setdefault("image_credit", "עיצוב")
     if len(slides) > 1:
         imgs = [(config.ROOT / s).read_bytes() for s in slides[:10]]
-        telegram.send_album(imgs, [f"{i + 1}/{len(slides)}" for i in range(len(imgs))])
+        ids = telegram.send_album(imgs, [f"{i + 1}/{len(slides)}" for i in range(len(imgs))])
+        d.setdefault("tg_message_ids", []).extend(ids or [])
     send(d)
 
 
@@ -437,6 +439,12 @@ def on_message(msg):
         d["caption"] = text
         store.save(d)
         telegram.send("הטקסט עודכן ✔ זה מה שיעלה לאינסטגרם מתחת לפוסט.", reply_to=old_mid)
+        return
+    if text.strip(" .!") in ("פרסם", "לפרסם", "תפרסם", "✅"):
+        publish(d, None)
+        if d["status"] in ("published", "approved_manual") and old_mid:
+            telegram.clear_buttons(old_mid)
+        store.save(d)
         return
     if d.get("slides") and not text.startswith("קפשן:"):
         telegram.send("בפוסט מעוצב אפשר לתקן רק את הטקסט שמתחת לפוסט (כתוב \"קפשן: ...\").", reply_to=old_mid)

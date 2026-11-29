@@ -92,12 +92,13 @@ def whoami():
 
 
 def send_album(images_bytes, labels):
-    """Send up to 10 photos as one album; returns nothing (albums can't carry buttons)."""
+    """Send up to 10 photos as one album; returns their message ids (albums can't carry buttons)."""
     media, files = [], {}
     for i, (b, label) in enumerate(zip(images_bytes, labels)):
         files[f"p{i}"] = (f"p{i}.jpg", b, "image/jpeg")
         media.append({"type": "photo", "media": f"attach://p{i}", "caption": label})
-    _post("sendMediaGroup", data={"chat_id": TELEGRAM_CHAT_ID, "media": json.dumps(media)}, files=files)
+    res = _post("sendMediaGroup", data={"chat_id": TELEGRAM_CHAT_ID, "media": json.dumps(media)}, files=files)
+    return [m["message_id"] for m in res]
 
 
 def send_picker(text, draft_id, options):
