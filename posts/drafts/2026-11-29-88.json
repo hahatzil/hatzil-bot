@@ -1,0 +1,41 @@
+{
+  "id": "2026-11-29-88",
+  "status": "new",
+  "created": "2026-11-29T23:35:00+02:00",
+  "story_url": "",
+  "needs_ai_image": false,
+  "layout": "social",
+  "section": "מזג אוויר",
+  "headline": "תושבת קרני שומרון שאלה בקבוצת היישוב על שעות הפתיחה של הרחוב",
+  "banners": [
+    "תושבת קרני שומרון שאלה בקבוצת היישוב.",
+    "על שעות הפתיחה של הרחוב."
+  ],
+  "social": {
+    "name": "אורית ב.",
+    "handle": "@orit_ks",
+    "text": "מישהו יודע אם הרחוב הראשי פתוח לשחייה גם מחר? לא מצאתי שעות פעילות באתר של המועצה",
+    "time": "21:12 · 29.11.26",
+    "views": "12K",
+    "stats": [
+      "86",
+      "340",
+      "2.1K",
+      "95"
+    ],
+    "color": "#3d7a5a",
+    "reply": {
+      "name": "משה ק.",
+      "handle": "@moshe_k",
+      "text": "עד 19:00, ובשבת רק מנוי",
+      "color": "#8a5a2b"
+    }
+  },
+  "caption": "אחרי ש-48 מ\"מ גשם ירדו בשעה אחת בקרני שומרון ואדם תועד שוחה ברחוב, תושבים מבקשים הבהרות לקראת יום רביעי. במועצה טרם פרסמו שעות פעילות.",
+  "image_queries": [
+    "flooded street rain",
+    "flooded road town",
+    "heavy rain street"
+  ],
+  "ai_prompt": "a flooded suburban street in heavy rain, water up to the curbs, editorial news photo"
+}

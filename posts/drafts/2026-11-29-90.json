@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-90",
+  "status": "new",
+  "created": "2026-11-29T23:45:00+02:00",
+  "story_url": "",
+  "headline": "האוצר מבקש לבטל את הטבת המס בקרנות ההשתלמות; מיליוני ישראלים גילו שיש להם קרן השתלמות",
+  "caption": "לפי טיוטת החוק, ההפקדות של המעסיקים יעברו לשכר או לחיסכון חייב במס. בהסתדרות מאיימים בשביתה כללית, ובקופות הגמל דיווחו על עלייה חדה בשיחות של לקוחות ששואלים \"כמה יש לי שם\" ו\"מה זה\".",
+  "section": "כלכלה",
+  "visual_brief": "confused man laptop bank",
+  "image_queries": [
+    "confused man laptop bank",
+    "man looking at bank statement",
+    "surprised man reading letter"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a surprised Israeli man in his 40s reading a savings statement at a kitchen table, editorial news photo"
+}

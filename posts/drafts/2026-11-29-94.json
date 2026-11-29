@@ -1,0 +1,42 @@
+{
+  "id": "2026-11-29-94",
+  "status": "new",
+  "created": "2026-11-29T23:45:00+02:00",
+  "story_url": "",
+  "needs_ai_image": false,
+  "layout": "social",
+  "section": "צרכנות",
+  "headline": "טוגו נסגרת אחרי 24 שנה; ישראלים שלא היו שם שנים מרגישים שזה קצת באשמתם",
+  "banners": [
+    "טוגו נסגרת אחרי 24 שנה.",
+    "ישראלים שלא היו שם שנים",
+    "מרגישים שזה קצת באשמתם."
+  ],
+  "social": {
+    "name": "רועי",
+    "handle": "@roei_m",
+    "text": "הייתי בטוגו פעם אחת ב-2009. אני מרגיש שזה קצת עליי",
+    "time": "22:47 · 29.11.26",
+    "views": "64K",
+    "stats": [
+      "310",
+      "2.2K",
+      "14K",
+      "880"
+    ],
+    "color": "#9f5a2f",
+    "reply": {
+      "name": "דנה",
+      "handle": "@dana_rs",
+      "text": "אני הייתי ב-2012. לפחות החזקתי אותם עוד שלוש שנים",
+      "color": "#3d7a5a"
+    }
+  },
+  "caption": "רשת טוגו סוגרת את 34 הסניפים האחרונים שלה אחרי 24 שנה. ברשתות החברתיות פרסמו ישראלים רבים את ביקורם האחרון בסניף, ורובם התקשו לזכור באיזה עשור.",
+  "image_queries": [
+    "closed restaurant sign",
+    "empty restaurant chairs",
+    "closing sale shop window"
+  ],
+  "ai_prompt": "an empty closed casual restaurant in a mall with chairs on the tables, editorial news photo"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-11-29-89",
+  "status": "new",
+  "created": "2026-11-29T23:35:00+02:00",
+  "story_url": "",
+  "needs_ai_image": false,
+  "layout": "social",
+  "section": "פוליטיקה",
+  "headline": "לח\"כ אסור לטוס עד יום שני, אז המשפחה בכנרת והוא פתח את הארוחה בהצבעה על סדר היום",
+  "banners": [
+    "לח\"כ אסור לטוס עד יום שני.",
+    "אז המשפחה נסעה לכנרת,",
+    "והוא פתח בהצבעה על סדר היום."
+  ],
+  "social": {
+    "name": "עמית",
+    "handle": "@amit_k17",
+    "text": "אבא שלי ח\"כ ואסור לו לטוס עד שני אז אנחנו בכנרת. הוא פתח את ארוחת הערב בהצבעה על סדר היום ואמא הגישה הסתייגות",
+    "time": "21:20 · 29.11.26",
+    "views": "31K",
+    "stats": [
+      "154",
+      "880",
+      "6.2K",
+      "410"
+    ],
+    "color": "#5a4a9f",
+    "reply": {
+      "name": "שירה",
+      "handle": "@shira_k",
+      "text": "וזה עבר בקריאה ראשונה???",
+      "color": "#b04a7a"
+    }
+  },
+  "caption": "בעקבות בקשת יש\"ר מחברי הכנסת לא לטוס לחו\"ל עד יום שני, משפחות רבות של נבחרי ציבור נאלצות לבלות בארץ. לפי הדיווחים, בכנרת כבר נרשמה הצעת אי-אמון בבעל הצימר.",
+  "image_queries": [
+    "sea of galilee family",
+    "lake kinneret",
+    "family dinner table outdoors"
+  ],
+  "ai_prompt": "a family dinner table on a balcony overlooking the Sea of Galilee at dusk, editorial news photo"
+}

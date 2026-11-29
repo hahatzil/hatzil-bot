@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-91",
+  "status": "new",
+  "created": "2026-11-29T23:45:00+02:00",
+  "story_url": "",
+  "headline": "למ\"ס: 58.5% ממורי המתמטיקה ביסודי לא עברו הכשרה מתאימה; רובם בטוחים שזה פחות מחצי",
+  "caption": "לפי נתוני הלשכה המרכזית לסטטיסטיקה, בחינוך הממלכתי-דתי השיעור מגיע ל-73.4%. במשרד החינוך הודיעו כי יקימו צוות לבחינת הנתונים, ברגע שימצאו מישהו שיודע לקרוא אותם.",
+  "section": "חינוך",
+  "visual_brief": "math teacher blackboard",
+  "image_queries": [
+    "math teacher blackboard",
+    "classroom blackboard numbers",
+    "teacher chalkboard confused"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a teacher standing in front of a chalkboard full of numbers, scratching head, Israeli elementary classroom, editorial news photo"
+}

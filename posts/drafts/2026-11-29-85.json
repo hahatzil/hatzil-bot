@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-85",
+  "status": "new",
+  "created": "2026-11-29T23:35:00+02:00",
+  "story_url": "",
+  "headline": "נתניהו ואייזנקוט נפגשו שעתיים בקריה; שעה וחצי מתוכן הוקדשו לשאלה מי יושב ליד החלון",
+  "caption": "לפי גורמים בסביבת השניים, הפגישה נפתחה בעדכון ביטחוני ונמשכה בדיון על סידורי הישיבה. הוסכם בסופו של דבר על רוטציה: אייזנקוט ליד החלון בחצי הראשון, נתניהו בחצי השני ובכל הפגישות הבאות.",
+  "section": "פוליטיקה",
+  "visual_brief": "conference room window chairs",
+  "image_queries": [
+    "conference room window chairs",
+    "meeting table window",
+    "office chairs window"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an empty formal meeting room with two chairs and a large window, editorial news photo"
+}

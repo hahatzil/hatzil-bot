@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-95",
+  "status": "new",
+  "created": "2026-11-29T23:45:00+02:00",
+  "story_url": "",
+  "headline": "אב שעצר \"רק לשנייה\" בהום סנטר בדרך לטיול משפחתי אותר כעבור שעתיים במחלקת האינסטלציה",
+  "caption": "לפי בני המשפחה, הוא נכנס לקנות סוללות לפנס. כשאותר, החזיק שני חלקי ברז שאינם קשורים לשום דבר בבית ואמר שהם \"תמיד טובים שיהיו\". הטיול נדחה לשבת הבאה.",
+  "section": "צרכנות",
+  "visual_brief": "man hardware store aisle",
+  "image_queries": [
+    "man hardware store aisle",
+    "plumbing aisle store",
+    "hardware store pipes"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a middle-aged man in a hardware store plumbing aisle holding two faucet parts, fascinated, editorial news photo"
+}

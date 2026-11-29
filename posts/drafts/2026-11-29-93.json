@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-93",
+  "status": "new",
+  "created": "2026-11-29T23:45:00+02:00",
+  "story_url": "",
+  "headline": "סמסונג חשפה רובוט דמוי אדם בגובה 1.76 מ' ובמשקל 75 ק\"ג; זה הגבר הראשון שהנתונים שלו באפליקציית היכרויות נכונים",
+  "caption": "הרובוט צפוי להיחשף בקרוב. לפי הערכות, הוא יצטרך עוד כמה שנות פיתוח עד שילמד לכתוב בפרופיל \"1.80\".",
+  "section": "טכנולוגיה",
+  "visual_brief": "humanoid robot",
+  "image_queries": [
+    "humanoid robot",
+    "robot standing white background",
+    "android robot face"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a sleek humanoid robot standing upright in a showroom, editorial tech news photo"
+}
