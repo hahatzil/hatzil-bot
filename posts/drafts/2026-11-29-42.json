@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-42",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:10:00+02:00",
   "story_url": "",
   "headline": "סבא סיפר איך הכיר את סבתא בפעם ה-40, והפעם זה קרה בכלל בחיפה",
@@ -13,5 +13,82 @@
     "old couple laughing"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an elderly Israeli couple on a living room sofa, the grandfather gesturing enthusiastically while telling a story and the grandmother smiling patiently, editorial news photo"
+  "ai_prompt": "an elderly Israeli couple on a living room sofa, the grandfather gesturing enthusiastically while telling a story and the grandmother smiling patiently, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g1798b612503156584814714725d695f9c0f17424e815f08c651391f661ee81bddadbc13b87986f96c51ab6dcae2365de4aae10da471aefd1a426e3201f9fcfba_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g79c23023b7bacc81ba09fe247a5d52383b91d7c2131374f3e50fc76e183102ddcfb214eaa59de3494cd57bd4eaa8ade88e078d1f103cd91b71a1094d2abd1146_1280.jpg",
+      "credit": "Pixabay / MiraCosic"
+    },
+    {
+      "url": "https://pixabay.com/get/g53236cb69c6e4924df1390ac6667c8bdb8ef93bded4acd770aaed76e71af735420ea0e676e4e5160f923e28512fdc735e4e163ab6226d40b5b9d0ed9d1d1e6d1_1280.jpg",
+      "credit": "Pixabay / 5688709"
+    },
+    {
+      "url": "https://pixabay.com/get/g5675041ad45be4cd18cae7ef22de86be9d77852e2f2c5f5788f2c3f2f47fb16504f18eac79c8d94467a3032c36467cf0479cb981acdcac1b3caabc7b3a8ac5b5_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gc6ff60ff139f6e7230002955f4a8de3651ab2fc7b989fed6cdd8d34bab4995d9dce2c56869e96083093e792ad7f8e9532a582d140e6b597616203adb1e2d610f_1280.jpg",
+      "credit": "Pixabay / Joko_Narimo"
+    },
+    {
+      "url": "https://pixabay.com/get/g31f1c86311e58521df186476951b37df5db1289d205b2893b9ae6f5720ec8fb19c34337621970f7fb1b64b05ddd4d1a2818df94b1018abb00317b2a8ebee83e9_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g03ad0839a155f78a3576c539c4b6bca42e11fe8e70a51d4965aafba183af8c5bdacd66daca482cd5de1870c67dcd1449e9fe3c6c1252d4e0c9226fab6bce7e02_1280.jpg",
+      "credit": "Pixabay / Alanjvm"
+    },
+    {
+      "url": "https://pixabay.com/get/g665b4f24d6b3be2a2ae5f73ce7096cb5e2e787b2796202a594fadfed06efdc830abbca39b0591ba34407b2155d5adfbab625a00453525b58183ecc94a27e8f49_1280.jpg",
+      "credit": "Pixabay / MiraCosic"
+    },
+    {
+      "url": "https://pixabay.com/get/g051cc30dc228e8ed4672f84a4d7e85a426a4960b33fbf2f3069d80fd25e014adb764090c17dfcd23a090ea7d8d647c03cab201154d9212ab65180e53a37f0e83_1280.jpg",
+      "credit": "Pixabay / Marion_22"
+    },
+    {
+      "url": "https://pixabay.com/get/g5d832ef44250690fc20b45c83040380ad390100ae00e967fc1c554fb1eb9a3a1636097624a680155e6afcc07eb6fbc2eff3f1d2b9edd1966902c7d79c37fea7c_1280.jpg",
+      "credit": "Pixabay / MabelAmber"
+    },
+    {
+      "url": "https://pixabay.com/get/gf4e0d4a1da113382f3e34af8ceffe937c6f66c70c03173abf89cc55a4737fe3cfc8f1cc11386008f3551c1e6c4538b2d2d5b0fd0cec7a9bc1ac0b7b44d4c958d_1280.jpg",
+      "credit": "Pixabay / JessBaileyDesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g3edb56d08e3827a7d7ed240a0dbb67aa2a0e93bee473b91445ebe1b0a72b8ad740fc4cc9c9a0e2bac71e08373ac842a545ada498823d4e5f840bfd30c7c2883b_1280.jpg",
+      "credit": "Pixabay / OmarMedinaFilms"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20elderly%20Israeli%20couple%20on%20a%20living%20room%20sofa%2C%20the%20grandfather%20gesturing%20enthusiastically%20while%20telling%20a%20story%20and%20the%20grandmother%20smiling%20patiently%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20elderly%20Israeli%20couple%20on%20a%20living%20room%20sofa%2C%20the%20grandfather%20gesturing%20enthusiastically%20while%20telling%20a%20story%20and%20the%20grandmother%20smiling%20patiently%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20elderly%20Israeli%20couple%20on%20a%20living%20room%20sofa%2C%20the%20grandfather%20gesturing%20enthusiastically%20while%20telling%20a%20story%20and%20the%20grandmother%20smiling%20patiently%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / geralt",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-42-v1.jpg",
+  "tg_message_ids": [
+    348,
+    349,
+    355
+  ],
+  "active_message_id": 348,
+  "kb": 3
 }

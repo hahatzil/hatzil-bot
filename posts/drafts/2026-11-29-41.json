@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-41",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:10:00+02:00",
   "story_url": "",
   "headline": "המשפחה הסכימה לא לדבר על פוליטיקה בארוחת שישי; הארוחה נמשכה 11 דקות",
@@ -13,5 +13,82 @@
     "friday dinner chicken"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an Israeli family sitting around a Friday night dinner table in awkward silence, roast chicken barely touched, everyone looking at their plates, editorial news photo"
+  "ai_prompt": "an Israeli family sitting around a Friday night dinner table in awkward silence, roast chicken barely touched, everyone looking at their plates, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf865104e8f5b869cb1faf11003b7cc5ca4397234a7c5b711c098972606b048132a998ec4b5497a840d1cebfcdc8edfcc1608d04bc18d70637b45355e20d49d74_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/ged234e5f8da6968c05f503a4ec3d6b2bfaccaf6aa0564ec843020ddb8b161770bff23f40f9d3052adb453ffc488bfc5c4c345b00a71e477f54c1400c98ce1a5a_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/g363d6447c5b1a2ceeb24fda7317c819ed6ac6f03c678857b0c7ecb939f4672340960d00dc219128893db5ba6632660911bdb0687a967b1455b0852e491c89ca3_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/gb025be8778b206a8bee6baf0643234547591f6fcecf7e4408e7317800f78ac9e5329c2f20b107b1d109f1081567f223e3073dc2e5cba3a5f57a7e65af9e34c4e_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/gc28d23b23d1ee197562613b722e6390d8c93096c2bea23d472004353dc68415912c95496fbb74db5af2b17e211ada9aac398185e9ee1b08a48c22accaaaf2313_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/gd0e9705500cf7ff8e59ea3a4ea9f0d42f2ad1b7e58e26ca9e0046bd2b89aa15a59caf820f97c27c11ff1510d76f32b23d2fbfed14392cafb616546a4aadd3241_1280.jpg",
+      "credit": "Pixabay / joannawielgosz"
+    },
+    {
+      "url": "https://pixabay.com/get/ga4e922fd50d8a88871f5777c96fc016e5924d6ea51721213924c814eea3e7f4169677f19ee69f07c980bb945298fc63231a73943efe3a7985982ab098646a66d_1280.jpg",
+      "credit": "Pixabay / HeartlandMom"
+    },
+    {
+      "url": "https://pixabay.com/get/g7c95f8d3738c040a2bc882e6e254a121a26d1a80e93d820b7fd0e26adb214855aefdd5b8598318ba69b95d3f628cbda38985ce5e4fce6ebb98a61c90f9eddcbe_1280.jpg",
+      "credit": "Pixabay / knuckles_echidna"
+    },
+    {
+      "url": "https://pixabay.com/get/g4ccb36e97d8e6debaf9191a9a4b346f327e3d95cd2b1e3b3dd7ea9672168b3d14ab65d9724a99242f7462bce3362316dc409de9f0281ce2a8b9f8df9747848a6_1280.png",
+      "credit": "Pixabay / u_zo3rgrmzh7"
+    },
+    {
+      "url": "https://pixabay.com/get/gf5977a89b3eacb01510a9eb60d2dbafbb9d940c5b2baa119da52c7d48f0ac7313e1fd2db11dce40ef8ff3b0a7f87b78841fb4882af2c0768e619b2741896b7a0_1280.jpg",
+      "credit": "Pixabay / inoehren"
+    },
+    {
+      "url": "https://pixabay.com/get/g160b196536a9075978b5a16285b7ba1e6b1ca1b3f02696a7f9c3e3051b2f495294514e211465f3c560edcb56d66641c3126013182bd645902c92e09aa2fcdaad_1280.jpg",
+      "credit": "Pixabay / inoehren"
+    },
+    {
+      "url": "https://pixabay.com/get/gbeb6a5ed65bab017a382c02ac7217b0ec826baed905f2be1c55b275fa242757af78926062e42e9db80df4270fdddfe3e64d92ad5739e651044d6710162e3e56d_1280.jpg",
+      "credit": "Pixabay / jclk8888"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20family%20sitting%20around%20a%20Friday%20night%20dinner%20table%20in%20awkward%20silence%2C%20roast%20chicken%20barely%20touched%2C%20everyone%20looking%20at%20their%20plates%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20family%20sitting%20around%20a%20Friday%20night%20dinner%20table%20in%20awkward%20silence%2C%20roast%20chicken%20barely%20touched%2C%20everyone%20looking%20at%20their%20plates%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20family%20sitting%20around%20a%20Friday%20night%20dinner%20table%20in%20awkward%20silence%2C%20roast%20chicken%20barely%20touched%2C%20everyone%20looking%20at%20their%20plates%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StarFlames",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-41-v1.jpg",
+  "tg_message_ids": [
+    340,
+    341,
+    347
+  ],
+  "active_message_id": 340,
+  "kb": 3
 }

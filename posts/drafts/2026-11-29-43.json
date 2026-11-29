@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-43",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:10:00+02:00",
   "story_url": "",
   "headline": "אבא קנה אוזניות אלחוטיות, ועכשיו כל השכונה יודעת מה קורה עם הביטוח של הרכב",
@@ -13,5 +13,82 @@
     "wireless earbuds man"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a middle-aged Israeli man on an apartment balcony talking loudly with wireless earbuds, gesturing with both hands, neighbors visible on nearby balconies, editorial news photo"
+  "ai_prompt": "a middle-aged Israeli man on an apartment balcony talking loudly with wireless earbuds, gesturing with both hands, neighbors visible on nearby balconies, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g39ab09e66ee7ad3e6019008b7c5d226980169a88104f9ae9d578c573e0ce374649eea09434627fa2ca05d51e264f324090ed5e4a19889f4fedc6a81ef803e7e4_1280.jpg",
+      "credit": "Pixabay / FunkyFocus"
+    },
+    {
+      "url": "https://pixabay.com/get/g010f6a771d78ad99b4107c0d163676ac1b54bf3bea8186278c5b62bead25df0e5cee3bbdcf979b17d9d08689f41930c568eb0a711da5cf7964c4c5995a6d3b77_1280.jpg",
+      "credit": "Pixabay / isakarakus"
+    },
+    {
+      "url": "https://pixabay.com/get/g5352b26d521aa7266d8e422cad1a84b9b229b909d377a8757cfed119b0b31194569efab3fc1f257f1ef60b7167370a52c98eb8eb1452ab574ce23d609ab0cfb8_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/gd940335e7c4662e2f9a4e9e14adc2329ca65226069104330e41c3f177c04bd43e963c2e7bf1a00fc4912286563d10e405777140af462e3c826f8d9b94749a6c8_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://pixabay.com/get/g5ec9dde632df5e140c23b213c94d4153ef836300da67521074e65f76879d20dcd8a45753e038598b4778399582286fba43cf70f67192218835389937f879d5af_1280.jpg",
+      "credit": "Pixabay / cubajuan"
+    },
+    {
+      "url": "https://pixabay.com/get/gb08dc83d1c35d69ccb5cbaa98b93e93a7655d913c479b85728edce44666a4a496e19dcdaf3b126e10990b1d630f774ca5e60baaf5f05cd186947c78b641f6268_1280.jpg",
+      "credit": "Pixabay / Icsilviu"
+    },
+    {
+      "url": "https://pixabay.com/get/g148b3cd1514d3ad43e16f4915ad8c752498e246517464048f8bd79a6464893ef36d2c0e00c3229af3007990e82fd59e8d941db920bd234cca739eb403506687d_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc1261cc4ade0b7973df37d60b19d7490cbc6b934931db272dbc0949b33f6a3e9a55a204f30f96311a440e5a045b1e14f08a0890ef4e882145ca70313f84b3b7f_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g71fcf99069ea8d4b4b9c0f45ccd2bf7e9d1d0ef9d85c938e4f1e68341b0abc019ea388c354e3e80b7f66143e82917760e70af95b3300e45ee25693952c53d43a_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/ge882709d751e8220c64055d32afe5d6b9b1115f96da92267c8d9b8eb54fb9ef432c0c6c6af53c3ec5b1348f576208ec584609010966706b1b3963061a6e04966_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g21f53087e1ecf10586b8ce082095399cb2e9753cd7b4248a9c1374896ed3e5b7b0d97fa52464967ccd38b9ef1af04afca6a4e4b727de233d2c3c6381c0df219e_1280.jpg",
+      "credit": "Pixabay / ransharir"
+    },
+    {
+      "url": "https://pixabay.com/get/g32f852ea22a4b27f627126af3a61e04f0ee333e4430a547637fbe4a3e6e4d65de3087d40a450ffb7a46003a0af0b24a35d0a92091f3afcd73bacc8f8c514ffbe_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20man%20on%20an%20apartment%20balcony%20talking%20loudly%20with%20wireless%20earbuds%2C%20gesturing%20with%20both%20hands%2C%20neighbors%20visible%20on%20nearby%20balconies%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20man%20on%20an%20apartment%20balcony%20talking%20loudly%20with%20wireless%20earbuds%2C%20gesturing%20with%20both%20hands%2C%20neighbors%20visible%20on%20nearby%20balconies%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20man%20on%20an%20apartment%20balcony%20talking%20loudly%20with%20wireless%20earbuds%2C%20gesturing%20with%20both%20hands%2C%20neighbors%20visible%20on%20nearby%20balconies%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / FunkyFocus",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-43-v1.jpg",
+  "tg_message_ids": [
+    356,
+    357,
+    363
+  ],
+  "active_message_id": 356,
+  "kb": 3
 }

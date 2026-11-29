@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-40",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:10:00+02:00",
   "story_url": "",
   "headline": "אמא שלחה \"תתקשר כשתוכל\", והבן מנסה להבין עד כמה זה דחוף",
@@ -13,5 +13,82 @@
     "text message phone screen"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a young Israeli man in his thirties standing in a small kitchen staring at his phone with a worried, puzzled expression, editorial news photo"
+  "ai_prompt": "a young Israeli man in his thirties standing in a small kitchen staring at his phone with a worried, puzzled expression, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd854cee605ed8861e2044f61a5b2595e4de2fafe1fd29c506c37680c336a35d8ecdc3b6b64d9f8567a595a235c1f2c0ca7ed0b9e1b5e453a7df0a03afddf8b42_1280.jpg",
+      "credit": "Pixabay / Bessi"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd6dd76efe9b981f88aa2a38827250d3fbf9e77eb1564be0aa24f25703859fd8ec76897b98a44d77123ef4264e6701d5599bb61d896c121a4d401e7b1bf6721b_1280.jpg",
+      "credit": "Pixabay / erwinbosman"
+    },
+    {
+      "url": "https://pixabay.com/get/gc2554797c5bafc581c7239fbce4423b709da16e8dcc068da4fb3daaf9bd04a87ffee13599dd4c033555a8816bbe034d30af5a9063cf01e7ec49beb872e15d912_1280.jpg",
+      "credit": "Pixabay / niekverlaan"
+    },
+    {
+      "url": "https://pixabay.com/get/g98055e9ecea100f20c7fb954468c69f8cf6bcb6285502aa36e2765c150c30030d2edff1556983c1b0fc7b84bca27ca352444a27eecd1a8d921103182d126d8e9_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/gcc5c12981788643694d5ec1b723c2fb47a5693fb9b56579479d3cbdbf4417773281d8d67943dd8b6f79e7c77a3657c5607899368f5cc2684c812b4599e176929_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g0cdc00164395cfdd30b754f941f71656ebea385942acf9aa681efff4682194448981a6fb7f95bd44fa4f0da623778de4e54a7fc8a19db8409738488ecc372a7d_1280.jpg",
+      "credit": "Pixabay / niekverlaan"
+    },
+    {
+      "url": "https://pixabay.com/get/gbf3a3954910c89986b7a89ab484ed48d302216715ba3aeccaef2a088b73c53763cacd5ff1233a87653c66a983b19663385eba8bfb86a0ec36c9a00ec405b916b_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gbc5c98ff18541643d5bdb016bd0d6454ada3187c52fcf1dd78176e33951c2b413646d5396c46cb3cf7c4b9f35f6c132797083eb9f40f0b09c8893bfeb8aedcbc_1280.jpg",
+      "credit": "Pixabay / FunkyFocus"
+    },
+    {
+      "url": "https://pixabay.com/get/g41f79d42d4c377f248cf303eebde37a3b33591133eba0c540465f8316b4a7278aefc415a65735d07f6db9223b81a4b054cc8773bfe112ce19af4aa4c29a436c1_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gbc299a19112682171875ea786e6272da92fb2d52ccc88ec3047f8951869d96c268f603b2703c7a5966b6b299d48df86abea3d50891fd302a2086bb0b16b508ed_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g37f92c6f7308565e2a25a6f0c902153bc5eb6c2a4687cb3db17d9805b8d4332e19373b4df25ecbdb673c26d72f47f25fcb934284fa7383fb5e00c9ba99533ad4_1280.jpg",
+      "credit": "Pixabay / VinzentWeinbeer"
+    },
+    {
+      "url": "https://pixabay.com/get/gb7acb644dbf9f71168171e06eec91cca8a96f6f727b5196ac534970309b730faa1fbf99cd9b6c2607a10d3c6e885e1f98888abb4280a323fc25e40d500abe5a1_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20man%20in%20his%20thirties%20standing%20in%20a%20small%20kitchen%20staring%20at%20his%20phone%20with%20a%20worried%2C%20puzzled%20expression%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20man%20in%20his%20thirties%20standing%20in%20a%20small%20kitchen%20staring%20at%20his%20phone%20with%20a%20worried%2C%20puzzled%20expression%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20man%20in%20his%20thirties%20standing%20in%20a%20small%20kitchen%20staring%20at%20his%20phone%20with%20a%20worried%2C%20puzzled%20expression%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Bessi",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-40-v1.jpg",
+  "tg_message_ids": [
+    332,
+    333,
+    339
+  ],
+  "active_message_id": 332,
+  "kb": 3
 }

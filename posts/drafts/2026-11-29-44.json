@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-44",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:10:00+02:00",
   "story_url": "",
   "headline": "בן 38 עדיין מבקש רשות לפתוח את המקרר בבית של ההורים",
@@ -13,5 +13,82 @@
     "kitchen fridge hesitant"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a 38-year-old Israeli man standing hesitantly in front of a half-open refrigerator in his parents' old-fashioned kitchen, editorial news photo"
+  "ai_prompt": "a 38-year-old Israeli man standing hesitantly in front of a half-open refrigerator in his parents' old-fashioned kitchen, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g724bb42c23189ef69edafc42608691e66759f062bee5bae430027f01adac716597d9fffb2c7f3c5c358144d675d4f92b6e72683b84b22695caaa22210f5165e7_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd2d4b794b65ac23b666ca05cf18befa4f8fffbc62fb966e93a8bcaac1f2a07c83172e8702690808cbaef63e84318b30d8998c1b2c6cdd5e4b17bd1282d446662_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gf8bb249b158205f0bddf265232b8d0a2ac4bf4e09fc1ee7c209c73d07fa0b5f909cc2c046e84be74a32baafbeac391e3abec1bd5ad8c5a2b6b87a286c828c612_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gfc5a3ad00a2f35cd0ab8dee80d925d085956170009256777ebab214a0ee02914731535b63d22e7503488b77ba7789c5e656a320ec31faff34706c4e85d80943f_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g4ffaca7eabbf0e76b5dc1a63148712ba85c68c49d5a1050cbddccb78601e74ac0eb4846ead3cfa1a1f32921aae9ffd6e000a97e02aa597f27e04ee4cc8e071cf_1280.jpg",
+      "credit": "Pixabay / pasja1000"
+    },
+    {
+      "url": "https://pixabay.com/get/gc70d39d8bc97b7d099355349250c37bb4b0b91e617e26c243ce9015c24957cf36ce0e58c429eae8067722c0c751cf4c9f358712a3dc34dcc39d671d7330f6f8d_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g9f7f424827c9e10a1982bc945121a2edd033b8be2fb5eef5d2983651fee80639a9f5c68ee902e4989f75e188d2ddd22f5bb95fe0ab396ada6787950c03f1a7df_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd0a35a11e25820ecab17840b0e3fa45a844f0bff94333e740e5e2236d23015e64f5a489ae649da650e400ac5b5ba9cc3282a2c4116548d52c05a8264bc782c0_1280.jpg",
+      "credit": "Pixabay / davidvalentine"
+    },
+    {
+      "url": "https://pixabay.com/get/g7029af19e707e7bab1760cfa98bf818866129dbfa4c059f9c6f723ac83e182ce6dd9b867b9f29c90a48c23b00afc9b2e8c0863e030eddb87d12238d75ead81ab_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g844a4014fd3643832615eff9ffc5e4c499957ef85a0993b6b90acdc1251b8fb8523ccf748d457bb514e548cb6166a92fb89c4439960e40c1ae72ea006070b6fc_1280.jpg",
+      "credit": "Pixabay / davidvalentine"
+    },
+    {
+      "url": "https://pixabay.com/get/g735c7480f1d96ff46f9a7d0851eff1a5c61ccfa2304b23832bf7085d1af297204f0b54f5ceabf885816937aff8bb5a041cbdf625e727e58fbd9bd18ee222252f_1280.jpg",
+      "credit": "Pixabay / Chuotanhls"
+    },
+    {
+      "url": "https://pixabay.com/get/g45d62e44fe70df748a1cdfd55e2c9e0fdcb02dc9a6c36d4178be3aed0a6f7739e235f128a7b4e805f81874d557c091cf71c16e9544b27f14bf95dfaad39ac3c5_1280.jpg",
+      "credit": "Pixabay / ErikaWittlieb"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%2038-year-old%20Israeli%20man%20standing%20hesitantly%20in%20front%20of%20a%20half-open%20refrigerator%20in%20his%20parents%27%20old-fashioned%20kitchen%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%2038-year-old%20Israeli%20man%20standing%20hesitantly%20in%20front%20of%20a%20half-open%20refrigerator%20in%20his%20parents%27%20old-fashioned%20kitchen%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%2038-year-old%20Israeli%20man%20standing%20hesitantly%20in%20front%20of%20a%20half-open%20refrigerator%20in%20his%20parents%27%20old-fashioned%20kitchen%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-44-v1.jpg",
+  "tg_message_ids": [
+    364,
+    365,
+    371
+  ],
+  "active_message_id": 364,
+  "kb": 3
 }

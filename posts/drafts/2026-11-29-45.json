@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-45",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:10:00+02:00",
   "story_url": "",
   "headline": "גבר בן 41 גילה שהוא האחרון בקבוצת הכדורגל של יום שלישי שעוד לא עבר ניתוח ברך",
@@ -13,5 +13,82 @@
     "knee injury soccer"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a group of Israeli men in their forties playing amateur football on a floodlit school court at night, several wearing knee braces, one man without a brace looking around uneasily, editorial news photo"
+  "ai_prompt": "a group of Israeli men in their forties playing amateur football on a floodlit school court at night, several wearing knee braces, one man without a brace looking around uneasily, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g50c7f191974d3a84e713c900360d970193abddd9908d1d665bd4fe8476bac33848bfc84b54dd9d5877949eb315ccedb754c3767e3cdf60d849833fac5fc19bb2_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga424f67e91405165bea3502b09811c7d0662621252fdf68ba7efa480d273f01feaa608c9155d215744c8b66b6e591de3937392faf5f531cab84d1ab58a62f0ba_1280.jpg",
+      "credit": "Pixabay / alevh_77"
+    },
+    {
+      "url": "https://pixabay.com/get/gff8ed24177915dd075ae28128db2406c8256e34085a75d64d879736ea39287a8f4a85199e30ba800888856f2bb9b088da413c3a77ed02d57a15f52846b1e839d_1280.jpg",
+      "credit": "Pixabay / shauking"
+    },
+    {
+      "url": "https://pixabay.com/get/g72ffe141b3ff6ad78cd167b7b1b8ec3104d7ddfca893766ebf3ca5a522b63b24689ae7a09d4ab0c1a11bdd62a34e5dd568c54aa6242c659247392a69bcba3438_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gfdcdba43ae60dfa25c2553ecdacbee439c2cf1f39f0f5220695b7ed4a72ebad4550321a04173ef33d56eb0310e51ff1f47a23f1a227a45f00c4aad9141b15bf3_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g0e7b449d408b2d743ea8fd124781d395164b37e3a9c8ff2ae10e1a6e35021a9a3db939acfd8aa9b32f32cb6ade556d17ce5fbdf0e73ef7c1c79f8b373d41950c_1280.jpg",
+      "credit": "Pixabay / Ben_Kerckx"
+    },
+    {
+      "url": "https://pixabay.com/get/g9ab4ddf8430a21f9c518421f7f49c9ba89881925b00faf616c8cc7ceb7e9cf32c50a58241b70ca567f4e7cda66e81eb807254d0629047d561e05eac768bc7ddc_1280.jpg",
+      "credit": "Pixabay / tookapic"
+    },
+    {
+      "url": "https://pixabay.com/get/g95416522b107b12f75273df5676b33f6c932447ad4df425c7f393d40253a721fd4d57e3ff8a2ecb4072add2b8940c0eb1e7b00805bee05b8d5714626196b70cb_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g8fab0cea5014acdfb3111c30300bce40170e7d78ada2a8a9f4ca8a31b08438979ba946ce0d62774dd4833fc94470023617fa575355fc3d20409c39e9fff81058_1280.jpg",
+      "credit": "Pixabay / planet_fox"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e4550111d7bad6818de97ce580370ab7207eb44807d2137dad17a6a8413d94f7e2cc619171bd7f67fbdb27fb172e51c9244960964f3271c3ce3c0f4c817b9d2_1280.jpg",
+      "credit": "Pixabay / derJani"
+    },
+    {
+      "url": "https://pixabay.com/get/gf580421a27e0796623e1978f9351214755c5d8487b7d31c7c1fa20c3d81cd7bada37cf0800de81c4270ddb9cb267ceb43059f1e4cefd609ec3dc857ff860b42e_1280.jpg",
+      "credit": "Pixabay / AnnRos"
+    },
+    {
+      "url": "https://pixabay.com/get/g71fbef4e8d397d1fea9cb7a739b48dbf19ddd8b26df5f9b51784a12d65e8f3c9fc07916b8efca3daef54f3939eb4445283d82da3254f353af9d0573042a4ef77_1280.jpg",
+      "credit": "Pixabay / planet_fox"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20group%20of%20Israeli%20men%20in%20their%20forties%20playing%20amateur%20football%20on%20a%20floodlit%20school%20court%20at%20night%2C%20several%20wearing%20knee%20braces%2C%20one%20man%20without%20a%20brace%20looking%20around%20uneasily%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20group%20of%20Israeli%20men%20in%20their%20forties%20playing%20amateur%20football%20on%20a%20floodlit%20school%20court%20at%20night%2C%20several%20wearing%20knee%20braces%2C%20one%20man%20without%20a%20brace%20looking%20around%20uneasily%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20group%20of%20Israeli%20men%20in%20their%20forties%20playing%20amateur%20football%20on%20a%20floodlit%20school%20court%20at%20night%2C%20several%20wearing%20knee%20braces%2C%20one%20man%20without%20a%20brace%20looking%20around%20uneasily%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-45-v1.jpg",
+  "tg_message_ids": [
+    372,
+    373,
+    379
+  ],
+  "active_message_id": 372,
+  "kb": 3
 }
