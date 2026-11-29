@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-59",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T22:00:00+02:00",
   "story_url": "",
   "headline": "ארכאולוגים: הקברים שנחשפו ליד יריחו היו שייכים לאליטה הירושלמית, שגם אז לא הצליחה למצוא דירה בעיר",
@@ -13,5 +13,82 @@
     "archaeologists working site"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "archaeologists working at an ancient Roman-era tomb excavation in the Judean desert near Jericho, editorial news photo"
+  "ai_prompt": "archaeologists working at an ancient Roman-era tomb excavation in the Judean desert near Jericho, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge1f1fbec313e55f0ffd0ebab95d68e69e42df5cb1fcf6f5746eda07bcbe729cd9b1eed300ce95f29173296ce786489e0670895c4278364ae916319364feceebb_1280.jpg",
+      "credit": "Pixabay / Galapagus45"
+    },
+    {
+      "url": "https://pixabay.com/get/gb0d709c771c7b12a62c312d3a9746101f3c6be1c48b888691981771e8d60131d8990076c8b4f46cbf51e5803ecfe8797d156ca91ac562811c5fbc55e5d491ea7_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/gde5bcf96b67505cb53e36bd221f90659e7363f6856a47bef421f734eff331ff3cd030d0def9fb0341d11cf4ee080be4b_1280.jpg",
+      "credit": "Pixabay / JamesDeMers"
+    },
+    {
+      "url": "https://pixabay.com/get/g5a2fd5f6c9ebdb255a02089e5913830bb54dba6d29b938c3d7dd465da6ce62aba63ead3cdfe15172e874fddacc944bff1bde44a617e383102dc569bacdb3592c_1280.jpg",
+      "credit": "Pixabay / NadineDoerle"
+    },
+    {
+      "url": "https://pixabay.com/get/g9321cb94cc94b76fcf0304525ee8c05d4ec15c28f5ccaa7f6d9d32afc14acaac66314c889c49083b5f0cf31c53b46c91bf9031254c82c593f15bc3324c51fd8c_1280.jpg",
+      "credit": "Pixabay / dimitrisvetsikas1969"
+    },
+    {
+      "url": "https://pixabay.com/get/g7033d5ccfd9f8d7a105067999b76465b62cb3da20ef56a1697291b84fe49c2d788ed91088a68f9745243596ee06cb70e8c700e5b061a4a1021a13d7bd17d439d_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g73ad6198d55598f6727adc05aafdc5edc5c0d0c87417d769f97d5cf66f5e47e59f223f53300e4b1009748c8cea2dafed7e97db56ab81e3c30131242ccd99a474_1280.jpg",
+      "credit": "Pixabay / TheDigitalArtist"
+    },
+    {
+      "url": "https://pixabay.com/get/g3b967ba9a9618443097dcc5796166e0c71ce3424bd01d0339f8b055282b8f7a1e259ed864cdada1b632487eefd46bf8b60996584ac780be3808fe9276be499a5_1280.jpg",
+      "credit": "Pixabay / dimitrisvetsikas1969"
+    },
+    {
+      "url": "https://pixabay.com/get/ge01415fa2c25be27547cb199ade51c93b99b9b3d20df03b831d5ecea694bf164528e52577b3f80ab18cd3041934cd97cfdb13d8a5259785a6bf485a59512f551_1280.jpg",
+      "credit": "Pixabay / Galapagus45"
+    },
+    {
+      "url": "https://pixabay.com/get/g0b5260497ddb7aa7814fa2b4b9f7f989d1e0d8296cb979dc976e02b9c55058b250eb48258fdd553e713a5d6721b97608e1a124d88cb5db3418cc049e72727543_1280.jpg",
+      "credit": "Pixabay / 8moments"
+    },
+    {
+      "url": "https://pixabay.com/get/gadf1b2f97d2687973ddda0ff4ba4e8560d04cf17d9052039550a39798c4a84ec2517d9e9967d8c58b150a863ffa96dddad1f010ffa06b1bd77005846852e5031_1280.jpg",
+      "credit": "Pixabay / dimitrisvetsikas1969"
+    },
+    {
+      "url": "https://pixabay.com/get/g47330e297221656c8c8b494b585509c663c4a671f4127382cd2da89c228e6110d9b7d2ab8c069d49396be877f86a8af118ccbb87fa4f229751f6bcdf39ffd5f9_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/archaeologists%20working%20at%20an%20ancient%20Roman-era%20tomb%20excavation%20in%20the%20Judean%20desert%20near%20Jericho%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/archaeologists%20working%20at%20an%20ancient%20Roman-era%20tomb%20excavation%20in%20the%20Judean%20desert%20near%20Jericho%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/archaeologists%20working%20at%20an%20ancient%20Roman-era%20tomb%20excavation%20in%20the%20Judean%20desert%20near%20Jericho%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Galapagus45",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-59-v1.jpg",
+  "tg_message_ids": [
+    591,
+    592,
+    598
+  ],
+  "active_message_id": 591,
+  "kb": 3
 }

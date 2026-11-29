@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-56",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T22:00:00+02:00",
   "story_url": "",
   "headline": "ספרד הלכה לבחירות ביום ראשון; ישראלים שצפו בשידור חי שאלו מתי מתחילים ה-28 יום",
@@ -13,5 +13,82 @@
     "election results tv screen"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an Israeli man in his living room at night watching foreign election results on TV with a confused expression, editorial news photo"
+  "ai_prompt": "an Israeli man in his living room at night watching foreign election results on TV with a confused expression, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g64976f62c1eb809defb51da98e0dcaed7b530b5f70f8a694c4412e0948c1e78ad79f1439b42e27ba4e8b4ed61d6cad2fffd29dd1b9b0778eba0989ec4cafdd1e_1280.jpg",
+      "credit": "Pixabay / Tho-Ge"
+    },
+    {
+      "url": "https://pixabay.com/get/gafead8ba610de1a3d6cbe3e086d6fa0027c91344fb64cefeada46f3846b3578a5d6a8c4f38439be906763631f61a64272059c56eba7c1468d146cdea5b378937_1280.jpg",
+      "credit": "Pixabay / wir_sind_klein"
+    },
+    {
+      "url": "https://pixabay.com/get/g54c7c1b5116b67530b990acbbd8e3e611ac86923d264191bee163016dad74d168fe4a03673ecb576abaaec56823074510bbed293a70d716da8eb4368dbd519df_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gb99e95e86a9d44a9d6dd91c6eca6eb686eef875571aa670a9c4d067c669ddf7b6b61660ab7ba55f9d2004b7c17d49444151adeb8f3ca7bff9c565f62309526f9_1280.jpg",
+      "credit": "Pixabay / Julius_Silver"
+    },
+    {
+      "url": "https://pixabay.com/get/g4fc88027abe3729a5cfff6f2c10ed5b31ddb44f1be9be2814b562aa8a435663e1763b6201f50602efd863fb2bbad1892902cc4309a942b06531688eed25ea966_1280.png",
+      "credit": "Pixabay / 8385"
+    },
+    {
+      "url": "https://pixabay.com/get/g6a3908fb70686884722ef9cd841e6b129a940f5744271961b9146853d7417f5ddaf1ed5884a69047d311cb604c1623dc8fade451ba2834fc4ac259e725ef5dd5_1280.jpg",
+      "credit": "Pixabay / fernandozhiminaicela"
+    },
+    {
+      "url": "https://pixabay.com/get/gee26f74086d673d34ac4cdb1e04485c1ab125ac1ae82ccc020914615ca2a4686dabb650c80a4fd93ed5ccb3cdf1e7d158e90082b61dbc68cfe752ffd488afd04_1280.jpg",
+      "credit": "Pixabay / webandi"
+    },
+    {
+      "url": "https://pixabay.com/get/g97fff1d08faa88676a15ee522dbe9bf1298745a97a5dcaf985a80e04e390583c5dcf76a927a55b42ffe8b0b32b08d475025e9f6b6a64b74a038a492071d5715b_1280.jpg",
+      "credit": "Pixabay / planet_fox"
+    },
+    {
+      "url": "https://pixabay.com/get/g345926f817c1b2c78ddac2488e88b71c4d0cd5dd311da5c7685cffaf7b2f22be905af9c16abf1c3b1cc38634ddccbe543016b1e5d8a05738efbe9cb41658da55_1280.jpg",
+      "credit": "Pixabay / mwewering"
+    },
+    {
+      "url": "https://pixabay.com/get/gea15c94363e4c9a8ba018c34924004c09923cd3ad5630416ec254e459393586f0485d48a5415b969cd96dfee063dccf0be4be8f749b1f8dbe8b8afa245efafb7_1280.jpg",
+      "credit": "Pixabay / papagnoc"
+    },
+    {
+      "url": "https://pixabay.com/get/gfa14d57882e1e0ae70c8289833c55c8eed8dc9c4c3f2e5227d53ec4c87b6b09280d9ec314d6c0b8f99f784c6da34f1e3fb53a3b66c350f00f7b48f29be15bc81_1280.png",
+      "credit": "Pixabay / 8385"
+    },
+    {
+      "url": "https://pixabay.com/get/g1ebd8380877be33aaba8b2913cfeb842fcfaadd2ec2f50f9b5b83616c677d4c2429f2b16d1b0598fb76b28c985f022bd1fec9da35172eb2fd752dbe11c373411_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%20living%20room%20at%20night%20watching%20foreign%20election%20results%20on%20TV%20with%20a%20confused%20expression%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%20living%20room%20at%20night%20watching%20foreign%20election%20results%20on%20TV%20with%20a%20confused%20expression%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%20living%20room%20at%20night%20watching%20foreign%20election%20results%20on%20TV%20with%20a%20confused%20expression%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Tho-Ge",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-56-v1.jpg",
+  "tg_message_ids": [
+    567,
+    568,
+    574
+  ],
+  "active_message_id": 567,
+  "kb": 3
 }

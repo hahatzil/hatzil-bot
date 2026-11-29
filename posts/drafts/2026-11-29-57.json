@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-57",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T22:00:00+02:00",
   "story_url": "",
   "headline": "שלושה שבועות אחרי שיעור הצבעה שיא, מצביע מרחובות עדיין שומר את הפתק \"למקרה שיצטרכו אותו שוב\"",
@@ -13,5 +13,82 @@
     "election ballot envelope"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a middle-aged Israeli man carefully placing a paper ballot slip into a kitchen drawer next to a passport, editorial news photo"
+  "ai_prompt": "a middle-aged Israeli man carefully placing a paper ballot slip into a kitchen drawer next to a passport, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8d3c0d0a81981baacd9b103ec8403c623bda9cbae75b3efb222eb05799413a1d45799bacce8e2a5f76b505a8066c3b9bdea5149c3e6dd2c68ee2fdda3ccd14ba_1280.jpg",
+      "credit": "Pixabay / planet_fox"
+    },
+    {
+      "url": "https://pixabay.com/get/gc54f70ae174d8c5815d743154177fd2622468024a95490f10500bdfc4e86eeb8fe5601099131b3b7d8bbf996aad1bc80e6e7b65153f8248c8017bf7d5601e651_1280.jpg",
+      "credit": "Pixabay / planet_fox"
+    },
+    {
+      "url": "https://pixabay.com/get/g602fdda3765f8177e052775ac2c13fffdad93a4fe30cb0430f8132dd00db08df767b45260030cf330d4ce2eebd7dc6f45366b74acfd791339128345f80919e5c_1280.jpg",
+      "credit": "Pixabay / webandi"
+    },
+    {
+      "url": "https://pixabay.com/get/g1b4e4fd43fad00dc547fc69e4469814a88526aa482fc34cec6b45cbb7c721c5b3ab3033ba06b98129e1aeb87cfc5e1e5661d92be2b4fbb121eb34e966d06a7a6_1280.jpg",
+      "credit": "Pixabay / andibreit"
+    },
+    {
+      "url": "https://pixabay.com/get/gaba4b9afe4f51e8b00e5ad840e85c351201b530902e80d8bad99dacd4a4257d1cee5255cb3763566c03cf56d58a6cbf572fcb610b1938329b180c525f267de7e_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/gee1841dda640bf078025debc7780131511155920cd593c7edfd04ee429f133932801e1590ea838cd535135dc9c4d9b025de7c9ec3e06946bb105f46244650f25_1280.jpg",
+      "credit": "Pixabay / webandi"
+    },
+    {
+      "url": "https://pixabay.com/get/g3508c276a86d4a2381846dab8d977a85fe6779c4fc75c7770f81f1789378748fee1946f1c95776d40a8670377e13109f206e88bec8f3aa1d8c7b411fd51e7a73_1280.jpg",
+      "credit": "Pixabay / blickpixel"
+    },
+    {
+      "url": "https://pixabay.com/get/g3b7c02e54525b3f72a1520a21a74aff34d26b48dc1bd8e855f42ced94ddb0483d71ef96c9ffd9d3152f5eff9a9686e68922cd165b34c5dc05eee4d9ec3c5a1c2_1280.jpg",
+      "credit": "Pixabay / Lebemaja"
+    },
+    {
+      "url": "https://pixabay.com/get/g84ccf52b401b49101b7761f493c159501ca59414a4e5e3d7deebdbfdd78513749d457af4607a0402a17fb85b4a43c09864d5a63dfde5809e9126a16835deb8e1_1280.jpg",
+      "credit": "Pixabay / webandi"
+    },
+    {
+      "url": "https://pixabay.com/get/g27752e807e66f1fd0b1e0b023d1a964b944481b8e52c9618fe1e8d48a1b90dbe16cb4101f3cac4c0164a2f312b64150f86033e0d8127335f5ce6bf8618180f14_1280.jpg",
+      "credit": "Pixabay / pics_kartub"
+    },
+    {
+      "url": "https://pixabay.com/get/gad6cf9aaa4d83e22c7511571a0d11fb48823b74bbe4f5d20bdf7aa21abacf903b971d2feb926a520eefc70f62b1e5ce1beb3b29edb91c35504306ed5c1ddef57_1280.jpg",
+      "credit": "Pixabay / zhivko"
+    },
+    {
+      "url": "https://pixabay.com/get/g9797c2a9d34576c09995d905b307a1f27c5fa3af4f6684c125655f452d5e999df3988b3eb90dd9b7a792f2fdb9c318f3789be787a482e76fad58bf55447395d1_1280.jpg",
+      "credit": "Pixabay / OrnaW"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20man%20carefully%20placing%20a%20paper%20ballot%20slip%20into%20a%20kitchen%20drawer%20next%20to%20a%20passport%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20man%20carefully%20placing%20a%20paper%20ballot%20slip%20into%20a%20kitchen%20drawer%20next%20to%20a%20passport%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20man%20carefully%20placing%20a%20paper%20ballot%20slip%20into%20a%20kitchen%20drawer%20next%20to%20a%20passport%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / planet_fox",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-57-v1.jpg",
+  "tg_message_ids": [
+    575,
+    576,
+    582
+  ],
+  "active_message_id": 575,
+  "kb": 3
 }

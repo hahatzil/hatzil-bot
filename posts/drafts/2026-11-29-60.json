@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-60",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T22:00:00+02:00",
   "story_url": "",
   "headline": "לקראת רוטציה אפשרית, לשכה ממשלתית בירושלים הזמינה מסגרת תמונה דיגיטלית לקיר",
@@ -13,5 +13,82 @@
     "office portrait wall"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a formal Israeli government office with an empty digital photo frame hanging on the wall above a desk with flags, editorial news photo, no people"
+  "ai_prompt": "a formal Israeli government office with an empty digital photo frame hanging on the wall above a desk with flags, editorial news photo, no people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g48e90d73a69f2296cab0c6f7ed54a26d76d796ec38336d21bd4f1fbfc4db1c06eac49beaa264c33313fcba71d94f3395c2183bce9df8ea7db179ff80a4be15aa_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g68dd5a5d5d284d0742c8d278022ce22f16f8491bcbba13c1871138bf8a3ecaa65390439b29701d773e6f50743fbf69f0eac64d3dabb53d85ed11e66dbbd86575_1280.jpg",
+      "credit": "Pixabay / zibik"
+    },
+    {
+      "url": "https://pixabay.com/get/g5405e2319c2ed3f8a01608ac92fbfa09c41f0670e2bacd312a88dfb168068f9bf52cfc9e21b1e00a4f409edf60d2af38d02db127e61635d8a150addf5fb70d4f_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g3039a3ea4a6c9bd907a6fb7d4df2bfdf2903681d153642b61282e6393a9d935789186cf83ab9801419cad9f007844c99cfbb20e564546b914f30908cfb7d9e0a_1280.jpg",
+      "credit": "Pixabay / LoboStudioHamburg"
+    },
+    {
+      "url": "https://pixabay.com/get/g5b40ec4f6598ab825c7379ed19c97b2dddaa7877bf4ca405218134360316af74b85957b824a85c439215a09200e2c367d1b08ef8bf62a11915751820675b728d_1280.jpg",
+      "credit": "Pixabay / atriumnovum"
+    },
+    {
+      "url": "https://pixabay.com/get/g5191d5f21e0b484c97c9dbe1756db51694988000e23ebe6772d91eec4d437dbfe594f54c435f1c796d375f7aa5f6c8ad2a6ea5c220bba2360584b13ec5a40c59_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g8e74c930836208b21c3b76d0732b36f3a75ec0a01ce73a45231d95788171b87da440a0b6c3450210bcfa6f8b8f284b1efde472cb30f7a2006db1d7b226106ba7_1280.jpg",
+      "credit": "Pixabay / cskkkk"
+    },
+    {
+      "url": "https://pixabay.com/get/g95aa96fe20a238c4e375529c90cf75f1c737d7d5420a3d2add805bd2c7e4c3c8a9255393cf5d156ae1d660ac6d5f3ec04b4a598dfca855af178118feb8c47e70_1280.jpg",
+      "credit": "Pixabay / ricardorv30"
+    },
+    {
+      "url": "https://pixabay.com/get/gf23126f7ca23f06f72c5a431fccbee0421b0ce10853056375b874505b64c7e195a4508dc4fd708a6139ac2d329dafcc0ae6f3ea80330207e484c9539277a6c07_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gf9ac279f50976b5637d0fb879080415e7aab275dc3d6c707a6a76adf25525a269dffac6b07e7874054456de875aaa256a7f847d52658a436c765a8702477caa4_1280.jpg",
+      "credit": "Pixabay / ricardorv30"
+    },
+    {
+      "url": "https://pixabay.com/get/g58f718ec616656c0c163f0c59bb7799f1de8ce3b21a43e2637e31909eab601fbda21aeca41275fb4bc3159fbb5722f56871ae3a4861671751b722768921e3d09_1280.png",
+      "credit": "Pixabay / MR1313"
+    },
+    {
+      "url": "https://pixabay.com/get/gec21737ff6e2922aa8212c391396b90bbbce258c0901a3a7bfd656adbf1d8035092b63b955609b5f47e4ba911e66b6cd5da9cfffdfeeae8c15a537e7fe46b295_1280.jpg",
+      "credit": "Pixabay / 6306752"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20formal%20Israeli%20government%20office%20with%20an%20empty%20digital%20photo%20frame%20hanging%20on%20the%20wall%20above%20a%20desk%20with%20flags%2C%20editorial%20news%20photo%2C%20no%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20formal%20Israeli%20government%20office%20with%20an%20empty%20digital%20photo%20frame%20hanging%20on%20the%20wall%20above%20a%20desk%20with%20flags%2C%20editorial%20news%20photo%2C%20no%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20formal%20Israeli%20government%20office%20with%20an%20empty%20digital%20photo%20frame%20hanging%20on%20the%20wall%20above%20a%20desk%20with%20flags%2C%20editorial%20news%20photo%2C%20no%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-60-v1.jpg",
+  "tg_message_ids": [
+    599,
+    600,
+    606
+  ],
+  "active_message_id": 599,
+  "kb": 3
 }

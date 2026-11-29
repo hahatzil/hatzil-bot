@@ -106,8 +106,8 @@
   "image_index": 0,
   "image_credit": "Pixabay / TheDigitalArtist",
   "ai_image": false,
-  "version": 4,
-  "media": "media/2026-11-29-55-v4.jpg",
+  "version": 5,
+  "media": "media/2026-11-29-55-v5.jpg",
   "tg_message_ids": [
     550,
     551,
@@ -117,9 +117,10 @@
     562,
     564,
     565,
-    566
+    566,
+    608
   ],
-  "active_message_id": 566,
+  "active_message_id": 608,
   "kb": 3,
   "characters": [
     "חזאי חובב בשנות ה-30",
@@ -129,6 +130,5 @@
   "characters_en": [
     "a slightly nerdy amateur weather forecaster in his early 30s with glasses, holding a phone, serious face",
     "his mother in her 60s, short hair, reading glasses on a chain, holding a phone and looking expectant"
-  ],
-  "rerender": true
+  ]
 }
