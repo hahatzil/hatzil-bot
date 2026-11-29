@@ -35,7 +35,7 @@ def render(headline, image_bytes, section, out_path, date="", theme="light"):
     return out_path
 
 
-def render_layout(d, image_bytes, out_path, cutout_png=None):
+def render_layout(d, image_bytes, out_path, cutout_png=None, people_png=None):
     """Collage / social-post layouts (template/hatzil_layouts.html)."""
     post = {"layout": d["layout"], "headline": d.get("headline", ""),
             "social": d.get("social"), "banners": d.get("banners")}
@@ -43,6 +43,8 @@ def render_layout(d, image_bytes, out_path, cutout_png=None):
         post["image"] = "data:image/jpeg;base64," + base64.b64encode(image_bytes).decode()
     if cutout_png:
         post["cutout"] = "data:image/png;base64," + base64.b64encode(cutout_png).decode()
+    if people_png:
+        post["people"] = "data:image/png;base64," + base64.b64encode(people_png).decode()
     with sync_playwright() as p:
         exe = _chrome()
         browser = p.chromium.launch(**({"executable_path": exe} if exe else {}))

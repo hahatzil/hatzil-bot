@@ -61,7 +61,9 @@ def make_version(d, new_image=None, reuse_source=False):
                 if png:
                     cpath.write_bytes(png)
             cut = cpath.read_bytes() if cpath.exists() else None
-        render.render_layout(d, img, config.ROOT / rel, cutout_png=cut)
+        ppath = people_path(d)
+        render.render_layout(d, img, config.ROOT / rel, cutout_png=cut,
+                             people_png=ppath.read_bytes() if ppath.exists() else None)
     else:
         render.render(d["headline"], img, d.get("section", ""), config.ROOT / rel, theme=post_theme(d))
     d["version"], d["media"] = v, rel
@@ -94,6 +96,48 @@ def send_slides(d):
         imgs = [(config.ROOT / s).read_bytes() for s in slides[:10]]
         telegram.send_album(imgs, [f"{i + 1}/{len(slides)}" for i in range(len(imgs))])
     send(d)
+
+
+def people_path(d):
+    return config.MEDIA / "src" / f"{d['id']}-people.png"
+
+
+def set_people(d, raw):
+    """The editor's image of the characters: keep its transparency, or cut the figures out."""
+    import io
+    from PIL import Image
+    im = Image.open(io.BytesIO(raw))
+    has_alpha = im.mode in ("RGBA", "LA") and im.getextrema()[-1][0] < 250
+    if not has_alpha:
+        from rembg import remove, new_session
+        im = remove(im.convert("RGB"), session=new_session("isnet-general-use"))
+    box = im.getbbox()
+    if box:
+        im = im.crop(box)
+    people_path(d).parent.mkdir(parents=True, exist_ok=True)
+    im.save(people_path(d), "PNG")
+
+
+def ask_people(d):
+    """Last message for a post with characters: ask the editor for an image of them, pasted together."""
+    who = " ו".join(d["characters"]) if isinstance(d["characters"], list) else str(d["characters"])
+    mid = telegram.send(f"👥 לפוסט הזה חסרות הדמויות: {who}.\n"
+                        "שלח כאן כתשובה תמונה שבה הן כבר מודבקות יחד (כאילו נלקחו מתמונות שונות). "
+                        "אשים אותה בתחתית, בלי להסתיר את הפוסט מהרשת ואת הכותרת.",
+                        reply_to=d.get("active_message_id"))["message_id"]
+    d.setdefault("tg_message_ids", []).append(mid)
+    d["people_asked"] = True
+
+
+def ask_missing_people():
+    for d in store.load_all():
+        if d.get("characters") and d.get("status") == "sent" and not d.get("people_asked") \
+                and not people_path(d).exists():
+            try:
+                ask_people(d)
+                store.save(d)
+            except Exception as e:
+                WARNINGS.append(f"ask people {d['id']}: {str(e)[:200]}")
 
 
 def gemini_prompt(d):
@@ -282,8 +326,14 @@ def on_message(msg):
     if d.get("slides") and not text.startswith("קפשן:"):
         telegram.send("בפוסט מעוצב אפשר לתקן רק את הטקסט שמתחת לפוסט (כתוב \"קפשן: ...\").", reply_to=old_mid)
         return
-    if msg.get("photo"):
-        ok = make_version(d, new_image=telegram.download_photo(msg["photo"][-1]["file_id"]))
+    doc = msg.get("document") or {}
+    file_id = (msg["photo"][-1]["file_id"] if msg.get("photo")
+               else doc.get("file_id") if doc.get("mime_type", "").startswith("image/") else None)
+    if file_id and d.get("characters"):
+        set_people(d, telegram.download_photo(file_id))
+        ok = make_version(d, reuse_source=True)
+    elif file_id:
+        ok = make_version(d, new_image=telegram.download_photo(file_id))
     elif text.startswith("קפשן:"):
         d["caption"] = text[len("קפשן:"):].strip()
         store.save(d)
@@ -380,6 +430,7 @@ if __name__ == "__main__":
         if config.TELEGRAM_CHAT_ID:
             process_new()
             refresh_keyboards()
+            ask_missing_people()
             if config.ig_enabled():
                 ig_health(status)
         write_status(**status, result="ok", offset=store.get_offset(), warnings=WARNINGS)
