@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-90",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:45:00+02:00",
   "story_url": "",
   "headline": "האוצר מבקש לבטל את הטבת המס בקרנות ההשתלמות; מיליוני ישראלים גילו שיש להם קרן השתלמות",
@@ -13,5 +13,82 @@
     "surprised man reading letter"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a surprised Israeli man in his 40s reading a savings statement at a kitchen table, editorial news photo"
+  "ai_prompt": "a surprised Israeli man in his 40s reading a savings statement at a kitchen table, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g799e391af184fad9edd827886699686913316e8db30fbbcc613fd6349b73a65eeb838f8c9a236ae81a89a544be67c2ed8b3a1e52092df007e66b1cf8420bce35_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g0d2c966f0b8ac674b63d05911107478ab8e25e34f8819ea441af82abcdffff99e5f05f66a301b5462551ca9fb1b61ee63bd0c682be8c5376b5721f0e4700eb23_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/g5eb732d1eb768af814f1403e2838319b64d19678eb9822701e970ed4943515b3403963322539fd7cad7cc55b5060724a97ece92e1ee00faadf98993eade166be_1280.jpg",
+      "credit": "Pixabay / kalhh"
+    },
+    {
+      "url": "https://pixabay.com/get/g6bc90736ee402853c5ad6d7abc924da8d533122fb606ba80f0d3583b1c55168776bf2b2a856054676ef33c6df15988c60aa276f5578c1df3a01770da09029699_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g3ff9f69b57d0598fd06ecb28ff3dcc124fb37c0b8b863ee3583f7be02e76acb88559eac3bce1e69925f3bee2bb2e41244aef9fad9ca828549a6fe79c898d34e2_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g76b37099514f35b083329d543fd52544a2a95eff741186483c2ff03963a4630bbafc1dfdcd2024e7a412b43d6b47c3a8635155e9a920764aa88be7f31c3c9bc9_1280.jpg",
+      "credit": "Pixabay / kalhh"
+    },
+    {
+      "url": "https://pixabay.com/get/g22df3f0880a0b313df445773bba83cdd905cae3d46c95c385e0cfd507a192ccb5035d5a941a3c17a3d053ba2f8f2d407376ee2d11151b934b2c1e22888dbf19d_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gec7688f35ba6fac878152497af67b50a72cdd96b637d20ce2bb1862de9fc7d44c7b7272862d92de1ae8f3317f5195823dc0a970cc53e3162053813d2dfbe1152_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8be2234f3b7919966b5356071b138fb2296a5eeeec331554e83ff002bdf732a2706ddd97bfb75ddf009452e282688c2405cbe5a0693e0433cf316e873ce0e66e_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/gc7982f7d86b77a0f68b824fdaae069f08ce90e2f5db6b7aeae3fd43cd8a276c73503b0a28b387525a7548ac7692976649d7376b08dc64c1900367423bd6abb44_1280.jpg",
+      "credit": "Pixabay / 51581"
+    },
+    {
+      "url": "https://pixabay.com/get/gc729c66353e4abaeceaaee0325f3deb0e3458950db2dad6485edb5f1119ba8ffd1cfffd94f198af2e399b734031c207fdfc010570b5d47477f46260409d26c57_1280.jpg",
+      "credit": "Pixabay / 1857643"
+    },
+    {
+      "url": "https://pixabay.com/get/g25debfac759ca4dbc5e5d3de137c90f0c14ac5eefc5d980ab7cb286c995157b1e3bd63623a245e2bc0ffe5d1596b30e6ac61cf382fcc17c5fce4ec2f2c0dfeec_1280.jpg",
+      "credit": "Pixabay / stempow"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20surprised%20Israeli%20man%20in%20his%2040s%20reading%20a%20savings%20statement%20at%20a%20kitchen%20table%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20surprised%20Israeli%20man%20in%20his%2040s%20reading%20a%20savings%20statement%20at%20a%20kitchen%20table%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20surprised%20Israeli%20man%20in%20his%2040s%20reading%20a%20savings%20statement%20at%20a%20kitchen%20table%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StartupStockPhotos",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-90-v1.jpg",
+  "tg_message_ids": [
+    814,
+    815,
+    821
+  ],
+  "active_message_id": 814,
+  "kb": 3
 }

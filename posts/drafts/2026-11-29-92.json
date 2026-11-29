@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-92",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:45:00+02:00",
   "story_url": "",
   "headline": "המטרו של תל אביב יוצא לבורסה; משקיעים יוכלו לראות תשואה הרבה לפני שיראו רכבת",
@@ -13,5 +13,82 @@
     "stock market screen"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a huge urban metro construction site with cranes and a deep pit in Tel Aviv, editorial news photo"
+  "ai_prompt": "a huge urban metro construction site with cranes and a deep pit in Tel Aviv, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb0083cb2e6053e5552c6725fde293b7365bbd71018b96b162886e0516177a5f098c4b9a9314d60e804a4f48598f971a4161508155f86abe5587eae935ba4f627_1280.jpg",
+      "credit": "Pixabay / Conquip"
+    },
+    {
+      "url": "https://pixabay.com/get/g20f10725fef42ace3d045610463f7a655887ff4ba1e585f98234a5651029d8c1f0db868350f9bfa9828aa60266af1f726a807221a50998becba8140d45ab2395_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/ge64ab02e357b59d5b96528844d6e3764f137f9f583cdcf46ce524a271faf3c6f03704d6368aeff9cf63bd918eb1dae199a08221ac8a969efb642c0594a8e3713_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gde0aaa38b5088930da5e2004419dfce537fd1c9d1fcd42b4aaaba65d5b11281e3b1994403330aab39ecac6b6a7e14a985ac67cb9232502deb90fde0e7979380f_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/gc488a76ac83a3b88b985af13ec661fcf3458136e854ff30cbdbc9c81bad9c5be528f2a0aa1a745eec68a4af0d823e9162e2b52d58f71fa9db8ee0faceefe3db3_1280.jpg",
+      "credit": "Pixabay / Pahan"
+    },
+    {
+      "url": "https://pixabay.com/get/ge39a59c7eb298666be4e0aef9fff16a91823692e6cf698775d4f56a6a6bb1222a4284caa1ff4d6d2d9957dd0e7af17957759e70bc0492b1f1fd41007fa339a6f_1280.jpg",
+      "credit": "Pixabay / 3844328"
+    },
+    {
+      "url": "https://pixabay.com/get/g84978c9a7ee02ac2d7fe0c04f2b5cdb9bafdb8e34e984f1e5e3564dcdcddd9a5f8f145745eeb11aae2b01d3b93503cc9372c335d1e4a6d0b5c33d34f02faf6c3_1280.jpg",
+      "credit": "Pixabay / dimitrisvetsikas1969"
+    },
+    {
+      "url": "https://pixabay.com/get/g3fdc6b3294a6d7913f705c7c6d0dcbbd1000d501fa3b9bb67f49caf72cde18042d579413c8fcc7196ecb1edc888d31f1ca481c8a4ead44003395416b11cbb7ca_1280.jpg",
+      "credit": "Pixabay / Eliens"
+    },
+    {
+      "url": "https://pixabay.com/get/g5af6d3fb989a6a01fb08ffd57a5106854c9b327145f117f7175b2451d1257d1997be2bc588f4be4626d5b97ec6167fa1541451150ba22dd76ab989fb4d5bfa96_1280.jpg",
+      "credit": "Pixabay / IqbalStock"
+    },
+    {
+      "url": "https://pixabay.com/get/g633377123eb12da9979c1d18800ec3c59baef503880f7aa8e3e7796c11bb0761cd1b5778568f2304116c3737ad7e6af37cb5e470e647e79299af945ce14b65ac_1280.jpg",
+      "credit": "Pixabay / Didgeman"
+    },
+    {
+      "url": "https://pixabay.com/get/g276357235787999372e4992f1817cd822601661ff656e858f7c896ab72c68e1968ffd26f0f9108c806c12f1764645568bb6758058ccdba7d9c2c5c32705233c4_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g0e9aa404d130cd1e459b9d1e4bb533d3dc8023f44722d583c68ae6441d9d8f809eafa45ab3635bc66bb44826463a0a893a50ee785d250f566c86a613c446f698_1280.jpg",
+      "credit": "Pixabay / PriismaDesign"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20huge%20urban%20metro%20construction%20site%20with%20cranes%20and%20a%20deep%20pit%20in%20Tel%20Aviv%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20huge%20urban%20metro%20construction%20site%20with%20cranes%20and%20a%20deep%20pit%20in%20Tel%20Aviv%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20huge%20urban%20metro%20construction%20site%20with%20cranes%20and%20a%20deep%20pit%20in%20Tel%20Aviv%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Conquip",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-92-v1.jpg",
+  "tg_message_ids": [
+    830,
+    831,
+    837
+  ],
+  "active_message_id": 830,
+  "kb": 3
 }

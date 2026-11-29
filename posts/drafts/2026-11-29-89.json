@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-89",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:35:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -38,5 +38,82 @@
     "lake kinneret",
     "family dinner table outdoors"
   ],
-  "ai_prompt": "a family dinner table on a balcony overlooking the Sea of Galilee at dusk, editorial news photo"
+  "ai_prompt": "a family dinner table on a balcony overlooking the Sea of Galilee at dusk, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g564915f6ff9dfe77ae8c8adf97a4c585afd4878d2c652877191837b0406becf7dbea025e03f50970e8504b58fa69ecaadcff2445bb56fea2584dfdfe2176e923_1280.jpg",
+      "credit": "Pixabay / dozemode"
+    },
+    {
+      "url": "https://pixabay.com/get/g17cdf81071b7a0c252f884c67f3a17c763433e496127c5397271317777d43c5878fc380df34e5d711c57fa865ed3029e6586e7c9f6f4fdb4c5518f1501a29f75_1280.jpg",
+      "credit": "Pixabay / diearle"
+    },
+    {
+      "url": "https://pixabay.com/get/gc37faa31a927aaa7e7d049aa7d98eb715cd0acb0877eebb0051fdc3d922fa4d8afa37969053ffc73be247604f8c768079941608dd9ff31d3c43338e193c43218_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/gb588073385b3a6a221d32ad22f06a88531989f3d94e5e59b4f0fcd953854d7c27cd1b7352f5dd8306a3124e8c80c0feb173015f8191552d3595eaf80b37aecd3_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/gbe2a169f15883d25057cd139e6eca74445f0cd8fd459e9238da64febf7337fc5b7b25703ec96ed0f0b990c9dd784f08cb31b8899871359e3c210d8108d87403c_1280.jpg",
+      "credit": "Pixabay / derevv"
+    },
+    {
+      "url": "https://pixabay.com/get/g0f8713e3934b923f078e0d1686f7144a3fee5099a16a81aeca39686d75e2c8c3b58d6d2757fc676632cd2831e571f1972652143d71247bc0b569151ab0cb5fc5_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f7876e75f91e787824b13ff0253b8ebb3f55f2393f6d437e071416d4a8dc4d23b793cd2b2695a5fa06bd3824322c7184fea4e85704e37f9b82243c4b3ff103c_1280.jpg",
+      "credit": "Pixabay / sarahbernier3140"
+    },
+    {
+      "url": "https://pixabay.com/get/g11ca672f306c8a62d7e8897c6fd8b7a55d440ab43110d7ffbce0d7521aed3a77dbf4f05719a0aa15866ab1798416a0d93dad8570253c76fd6cf734e51cde7807_1280.jpg",
+      "credit": "Pixabay / diearle"
+    },
+    {
+      "url": "https://pixabay.com/get/gecf8d95261fa22a0600fd28379ae26e3a95602a8147efa7d163280b05eb1ed7785ab35953defc5ff6884cc0a40de6e9e21afef35e933f331708333fb7b8a0559_1280.jpg",
+      "credit": "Pixabay / Max_Dormann"
+    },
+    {
+      "url": "https://pixabay.com/get/gf827c81c5ed3554319d25808ed81e5cc6d4afe48e3f354721dd41eecc1596befb52a73996e2ba09310477528f14c8201cd3e169258898fdecc2fe9cfaced442e_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g96eb5aed67b1cc0077f2f8d17e2c28ae7a13bf05a6ed60bb754278542fd3dc0439ca5ac51582dcae7bb9a0b868e95d581b5636e86b9be288cd8fe71b46ce78f5_1280.jpg",
+      "credit": "Pixabay / samirsmier"
+    },
+    {
+      "url": "https://pixabay.com/get/gbfea0274a34e43800119342d9f214c6c42d7a606314778065e54f7d83cbe3b2b79cd567d8cb446da5b6b4b81f82525478aaa7ca1a02707432bc940ea92a8731c_1280.jpg",
+      "credit": "Pixabay / mairaali1121"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20family%20dinner%20table%20on%20a%20balcony%20overlooking%20the%20Sea%20of%20Galilee%20at%20dusk%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20family%20dinner%20table%20on%20a%20balcony%20overlooking%20the%20Sea%20of%20Galilee%20at%20dusk%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20family%20dinner%20table%20on%20a%20balcony%20overlooking%20the%20Sea%20of%20Galilee%20at%20dusk%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / dozemode",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-89-v1.jpg",
+  "tg_message_ids": [
+    806,
+    807,
+    813
+  ],
+  "active_message_id": 806,
+  "kb": 3
 }

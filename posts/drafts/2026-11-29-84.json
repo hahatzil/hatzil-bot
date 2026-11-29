@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-84",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:35:00+02:00",
   "story_url": "",
   "headline": "המפכ\"ל, שהורחק מכנס האינטרפול, שוקל לבצע עבירה בינלאומית רק כדי להיות חלק מזה",
@@ -14,5 +14,82 @@
   ],
   "needs_ai_image": false,
   "ai_prompt": "a uniformed senior police officer looking out of an office window, pensive, editorial news photo, face not recognizable",
-  "editor_note": "עדיף צילום עיתונאי של המפכ\"ל מביט הצידה. אפשר לשלוח כתשובה לפוסט."
+  "editor_note": "עדיף צילום עיתונאי של המפכ\"ל מביט הצידה. אפשר לשלוח כתשובה לפוסט.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ga43fd7681278152c46039d2f3c9099071757bc008eab594faed734c1e6c8ec0e6ab95ea71d311ab0366cd4d519f8d2549f97c38ece125e2563b57cac8a50a7c7_1280.jpg",
+      "credit": "Pixabay / ladoojosue"
+    },
+    {
+      "url": "https://pixabay.com/get/g114c3fdac6899d17e08d9ff3ae5eccd4a707a36212d672c1507bb4416f9df7d43339bf1fb4917acdeb8cac22d2cba7b409e16e91d5d1b47c8555aa6e14edc8fb_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g8ff507b4941defdd036742924b3a52999efb8c82b5cc185d226f25378b763bdc5d600fd75d7093457fa827a637418d08fe1e8a868d1a8056105d9d280b7b7924_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gde67a4ed0d2896b2b8f1c9bcc31fdbed06413d838ad2838b2a21d7d47944e9ba5103f30cb1cbbda4f09bf1e99648864dd89eedd84c9ba9a3467c0d1aaf747b06_1280.jpg",
+      "credit": "Pixabay / Velentin"
+    },
+    {
+      "url": "https://pixabay.com/get/g8209a92c63c5f6a697c14230f36b681bb145c59784dccf092cec41fda196da0f87263832e3b2fd1b0f4d84b346b4ab96b985097e3e9b926480b79d31c29aebb5_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/gd5671269c85b65113fb6f2c5492bc16b80d09eed56b7039668172ce1c2d8f66062522faae665a1a16367329cbc0df219ef745187c6814497c862a7031f091ad7_1280.jpg",
+      "credit": "Pixabay / Shlomaster"
+    },
+    {
+      "url": "https://pixabay.com/get/g6ef95a068eac7c3e1e3ec2e811ad5353b84892f4d09aa59dcc0ffb64f2f13124cc1da6b25b5b414be14345c9e02c0a648ff369c4a7ff0a3ab79c1984ffca3155_1280.jpg",
+      "credit": "Pixabay / Chuotanhls"
+    },
+    {
+      "url": "https://pixabay.com/get/g40fcaeee40c85719aa402519ea4b3d606e88be5670fa7b2fc5cbc8ccaff6816928811600d247ac2e6edb39b6dfc98ba5bec2eba0f830dbb75bcd765bb13b72ba_1280.jpg",
+      "credit": "Pixabay / miguelrd68"
+    },
+    {
+      "url": "https://pixabay.com/get/gd7680857a1e8eb067e8188a2e39a02f793aa9aa43acf5d86daf8e667900086a540c17685a227d52973d22a68efc372c4a1a1a5ec12aa65083ba547e9f1ae8751_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gc22bffd5c80be0352fad85b07c5811a609f2ef534ad7fa7c751b5d58e60f8881f3f9245022e7508a4c04a31bdb9c8e90f31cbce34f65e6d86c75ab85c3baad96_1280.jpg",
+      "credit": "Pixabay / EdMv"
+    },
+    {
+      "url": "https://pixabay.com/get/gdffbe6146fb92e777ce2371fff2f0906f31a36dcaa1cf402a79a14fb4383c66925c8fca0f613e51b632d22f2fe2c56aaf2265796e7fba27a2f1763facce8dcd5_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gf534291b5a01dfc462c8182da4854851f3d486b7c732396e1f3d14c58e7c3f818aac185b1a388a9347b54ae97d3ca0ee166f6446e607284529e131086542e301_1280.jpg",
+      "credit": "Pixabay / _Mukula"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20uniformed%20senior%20police%20officer%20looking%20out%20of%20an%20office%20window%2C%20pensive%2C%20editorial%20news%20photo%2C%20face%20not%20recognizable%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20uniformed%20senior%20police%20officer%20looking%20out%20of%20an%20office%20window%2C%20pensive%2C%20editorial%20news%20photo%2C%20face%20not%20recognizable%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20uniformed%20senior%20police%20officer%20looking%20out%20of%20an%20office%20window%2C%20pensive%2C%20editorial%20news%20photo%2C%20face%20not%20recognizable%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ladoojosue",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-84-v1.jpg",
+  "tg_message_ids": [
+    769,
+    770,
+    776
+  ],
+  "active_message_id": 769,
+  "kb": 3
 }

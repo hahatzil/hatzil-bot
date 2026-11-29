@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-93",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:45:00+02:00",
   "story_url": "",
   "headline": "סמסונג חשפה רובוט דמוי אדם בגובה 1.76 מ' ובמשקל 75 ק\"ג; זה הגבר הראשון שהנתונים שלו באפליקציית היכרויות נכונים",
@@ -13,5 +13,82 @@
     "android robot face"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a sleek humanoid robot standing upright in a showroom, editorial tech news photo"
+  "ai_prompt": "a sleek humanoid robot standing upright in a showroom, editorial tech news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g6caad08813152ee0e7b5f08a8ff1f21e879253c249138a8dabebecbeb70cafc49206b68f55234505e9a487b1c3824b3105a63e4c1c5c1ef2922c4eb6c4f10fb3_1280.jpg",
+      "credit": "Pixabay / ColiN00B"
+    },
+    {
+      "url": "https://pixabay.com/get/g0acc7d950cd127b8b51df5d75f2a10a4ff022ab66a57864290ced5834912a1f6924e4a2be83ca6da43d2ae995250e4dcc38264e83b0202812b13107659895044_1280.png",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g81c24950ce316435eedb285dce0d9ef0065e7bd157d7c0436fc87f33f8887553af7261e65795f7ef6e1d196bae2792d52befd5c4c939489e9f23d7ca9fd3aefe_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gfeec0186b4f8ab0cc9aea6bbf6a271c9099eddfbaee2b7509eacd700ffba2215a05c0f9ddf06723dd29505e35cf11f46c7480587549ad49b45c9aa6f869ec543_1280.jpg",
+      "credit": "Pixabay / Mollyroselee"
+    },
+    {
+      "url": "https://pixabay.com/get/g9bb0b3574e0b796728fb61a88eecd74b06b0d5e4bb5589888d230e365ff2b984430adc9dd9b53d8de2b7260fdfd0b2cb8005e115e15160707e357b5fe29ca18b_1280.jpg",
+      "credit": "Pixabay / aixklusiv"
+    },
+    {
+      "url": "https://pixabay.com/get/g46002145babb0219c4a6366dcc9a7a27e7878d685417bd3d489efc96f7d462453c7e1dd862f2a50309d4756ab89f3eef66bdc5940141bee1d63d5f7017096e4b_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/g9aaa4391d9482add64933e9ca8b0775d405e2e2da55ecdf1423a4c0bdfc90ed4654ff860d8f82374c5da971159be59612166d6160a84e47801f1e6ef6f55e439_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g2a9c90c0c17c0b03219cf33c69c9d411575b0083f5ca9b30fac2243ce4e93d34ba415643cea4cc24be452510c399afa21048ab6edaddf9aba60709f14849e6d8_1280.jpg",
+      "credit": "Pixabay / aixklusiv"
+    },
+    {
+      "url": "https://pixabay.com/get/g98f149bf1a933265a392a5970251ec26b1c24fad1d48ca3f59f7a9102394d7ddc2711a0e57c9f9581e026caddfe568c149095b8ef042123802e0b66fb405bb73_1280.jpg",
+      "credit": "Pixabay / simisi1"
+    },
+    {
+      "url": "https://pixabay.com/get/g2942fce9ae8c31a91007d24fe71ad06d920df9b01a43912daacf3a63b7cc9d46ba2c0b74acc14ac1346610e05ac19589911dffdeed8936f0980c3077ac7ff8ce_1280.jpg",
+      "credit": "Pixabay / chathuraanuradha"
+    },
+    {
+      "url": "https://pixabay.com/get/g37e01cea603cea04150d63ffeed180f49adddc9a27cab0245b5c013640da35408d2fabcfdb8797085bae936606e265c7a8f702924a0edcc94da7688a33762eb5_1280.jpg",
+      "credit": "Pixabay / Stone_WLP"
+    },
+    {
+      "url": "https://pixabay.com/get/ga81707e816f708c48b7bd0c7fc6511b35a0123ced791870cab3f8bdb7aba860566d858fdd948c71f75e9b696a35733e393a9b40bae5b44491ec2062ba8e65edd_1280.jpg",
+      "credit": "Pixabay / KELLEPICS"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20sleek%20humanoid%20robot%20standing%20upright%20in%20a%20showroom%2C%20editorial%20tech%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20sleek%20humanoid%20robot%20standing%20upright%20in%20a%20showroom%2C%20editorial%20tech%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20sleek%20humanoid%20robot%20standing%20upright%20in%20a%20showroom%2C%20editorial%20tech%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ColiN00B",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-93-v1.jpg",
+  "tg_message_ids": [
+    838,
+    839,
+    845
+  ],
+  "active_message_id": 838,
+  "kb": 3
 }

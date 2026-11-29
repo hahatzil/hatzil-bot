@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-82",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:35:00+02:00",
   "story_url": "",
   "headline": "נתניהו הגיע לחתימה על הסכם הרוטציה עם עט שהדיו שלו נעלם אחרי 18 חודשים",
@@ -13,5 +13,82 @@
     "signing contract close up"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "close-up of a hand signing an official document with a fountain pen, formal desk, editorial news photo"
+  "ai_prompt": "close-up of a hand signing an official document with a fountain pen, formal desk, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8c97c74c26b2751af11bf3253ddc894deb521400414b8de11eb1803d0994235480bf1c5b276619c9f53a87325b22b22c2063f865a681e5bbf038336b538972de_1280.jpg",
+      "credit": "Pixabay / AymaneJed"
+    },
+    {
+      "url": "https://pixabay.com/get/gb8178308ad2b51d3961973b10ee286908ca45065f8ce5b7ca49ddc890966bf4649735eae75beec4f4957b00a3814c310fcbd9858989b706f3b6c5b6be818d7dc_1280.jpg",
+      "credit": "Pixabay / SamuelFJohanns"
+    },
+    {
+      "url": "https://pixabay.com/get/g6240ce3ec5435afca58b961e5eb00e4b9fd4aa688901d2093dd24d663713ae566277d4bf6a7ddb4937b278a1898b447fdd8937b534ccf1f857fc71552e0dcc9e_1280.jpg",
+      "credit": "Pixabay / andibreit"
+    },
+    {
+      "url": "https://pixabay.com/get/g53bb4b8eea86a12a683641f10e80ac1d2541b76669def957080e52444bcdffa25679f9fb8334597c352c0fec92938633c445d088c5f2e1f36a910f701302b14c_1280.jpg",
+      "credit": "Pixabay / Maximilianovich"
+    },
+    {
+      "url": "https://pixabay.com/get/gaaaf642e65c037cb4dccca8d413b7dbeb10bf377a55be43852f9ee3d202d988ec2f778b8d52d25787b286e66ec593bb569ffa9e7cc662ac4822a59a9a56c2e84_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/gebf58160c54966e3b8616f309c46519f2aa67f3c29476f9e6b708b260524fba3b12d49c54eaac11554d8a811062995cee5e1a1cdd6e0823da0c47bb7218e5add_1280.jpg",
+      "credit": "Pixabay / advogadoaguilar"
+    },
+    {
+      "url": "https://pixabay.com/get/g42326fc0858e610d8ac515157e98ca8e1405df2778dca28cecc7fbcd8dea4ac00303981d3087d8fbdf6afa8d296c2f21d7b25c88c9220b51f65a836aece98ac2_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g12b6cad7e9487e9c2ebe653799dd3df7dba2f9e2beedef3888f14600fcc6526c6ce925a7ac1de81297fe76a137b0c5dc47dbd30bc69874ae0f755f33c6156552_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g14aa7218ac2d1c4326a61483ef92e01ba30549615c0c9ff462434ab52cfce10a8adb9fe22b0ae21abdea9b606bc955345d51140ea648bc09a4d744dbeb30ce10_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g7fc3b42fdcd3054420c15378a024169957a869c607efa3ee1580f7d194056dbe1a9fc5ddf77a6f836fd4a0b2b3ef2768fa933febac2129491a8aeab8e83324ca_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g78150b49acb77956293f87d75ae635f279e1124852baecba7e82109fbd1015c31bc4944013a1cee8c89bb1a67f7e2bc42c3bfa4abb205c2d3955cd8b6d1dfda0_1280.jpg",
+      "credit": "Pixabay / Bru-nO"
+    },
+    {
+      "url": "https://pixabay.com/get/g13f9c55edc7c14e9a49c9bd81d87e66990bb35060219764e28d183e6cc84ed542c8b9e4989602fd78f23a56bf1256dcdf78af8d407c92d2e2f5c0df7d8b48980_1280.jpg",
+      "credit": "Pixabay / AbsolutVision"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20of%20a%20hand%20signing%20an%20official%20document%20with%20a%20fountain%20pen%2C%20formal%20desk%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20of%20a%20hand%20signing%20an%20official%20document%20with%20a%20fountain%20pen%2C%20formal%20desk%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20of%20a%20hand%20signing%20an%20official%20document%20with%20a%20fountain%20pen%2C%20formal%20desk%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / AymaneJed",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-82-v1.jpg",
+  "tg_message_ids": [
+    753,
+    754,
+    760
+  ],
+  "active_message_id": 753,
+  "kb": 3
 }

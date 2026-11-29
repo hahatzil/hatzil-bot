@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-88",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:35:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -37,5 +37,82 @@
     "flooded road town",
     "heavy rain street"
   ],
-  "ai_prompt": "a flooded suburban street in heavy rain, water up to the curbs, editorial news photo"
+  "ai_prompt": "a flooded suburban street in heavy rain, water up to the curbs, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc04f912d509ce7f189a918ae41e2fbeb40a09935f663814b958a0dd0d52dd3a394f503f6b6a49c17def860c223fdf1e8d25f8efd13177213d193def0b160d358_1280.jpg",
+      "credit": "Pixabay / BMeyendriesch"
+    },
+    {
+      "url": "https://pixabay.com/get/gfe3fb75941931b52a11fadfd5ff4947ce1c8fe3c35790f8e408fd5c8cc059f983fb20d36c4a3c721bdc58731986d688056522c46dddfe887219b9b1c9f7d6b10_1280.jpg",
+      "credit": "Pixabay / AllThingsCoastal"
+    },
+    {
+      "url": "https://pixabay.com/get/g957ec8bb03cd7a5ab5aa1d0ba2b039fa07642dfa5a361c9499d05e7cf14e40feca0d20faa913022165835e44725cc8833d3e73e8007e998a8ae390fd37257217_1280.jpg",
+      "credit": "Pixabay / adege"
+    },
+    {
+      "url": "https://pixabay.com/get/g4641f1ecf1998016d8bfbc472e35ad94bf2f83354be3eebc5fa1256bb14b2401d86662353797dac9208d42d3adc60ef3e3e4364ae08801526b7d52c001d7ff22_1280.jpg",
+      "credit": "Pixabay / AllThingsCoastal"
+    },
+    {
+      "url": "https://pixabay.com/get/g93b7261534876e6cc33b160e170d2413589c717be8e46dae10db65955299d64d9be29073bff1bee610cf19c4efb9a37c378b856635d88308a2cd07f3d99c0272_1280.jpg",
+      "credit": "Pixabay / j_lloa"
+    },
+    {
+      "url": "https://pixabay.com/get/gecd73cd10a860370e6039814ae24324764a0e900920450cd3823d7ac8e3ac641ab04248465c02c4910a2aeace82355d5eda5018057b2779ecdad049428588eba_1280.jpg",
+      "credit": "Pixabay / trongdat15"
+    },
+    {
+      "url": "https://pixabay.com/get/g2569ce58fa4247c5a22c13a1e171943d040f5f4d926233701762f7e9ac57cf9235ecdb75426fdd092a469f4f293950ab6a0f27302b72045e14b9d5422b5ab033_1280.jpg",
+      "credit": "Pixabay / j_lloa"
+    },
+    {
+      "url": "https://pixabay.com/get/g0295ac01f085b9fa34717625671f33f71034d0fbb26b655a2931be68ff03eeb7e27c0b41a577794c7b9f5ace8e31bf75_1280.jpg",
+      "credit": "Pixabay / jsptoa"
+    },
+    {
+      "url": "https://pixabay.com/get/g3525bb19b07b1f0db5c3f317df4a8fecb0b4d71813b7585e0b9e1f534cbc9575a01434aa7b57a62f0a2a90daf64330c6493eb356c9ee67dddecfa3d30d498018_1280.jpg",
+      "credit": "Pixabay / thepoorphotographer"
+    },
+    {
+      "url": "https://pixabay.com/get/g895e3364f189cc964e0feebad366ac3c4606c2201142206f07dc826f3b5777444e4de568b20d7e0ffcfd87f30e6a335d_1280.jpg",
+      "credit": "Pixabay / jsptoa"
+    },
+    {
+      "url": "https://pixabay.com/get/g52ec9f8ec646dc4d0ea9bec92c7ccc448e3ddaa81666e1f0bf6bef1c454ba34a10e8240c5f018fc6d77085a1d7753f6cd5dc5f8b650f0be30853572f59d856e2_1280.jpg",
+      "credit": "Pixabay / stefan_bernsmann"
+    },
+    {
+      "url": "https://pixabay.com/get/g46fd42ea784e1a74f69a04950245562697d0e1a38f4a6c7f5d4a30fc745dc45292d8a6a329e2b23764aa8c31ae87c2785eaa8cd4d098ac3e364f9366c704591d_1280.jpg",
+      "credit": "Pixabay / mxwegele"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20flooded%20suburban%20street%20in%20heavy%20rain%2C%20water%20up%20to%20the%20curbs%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20flooded%20suburban%20street%20in%20heavy%20rain%2C%20water%20up%20to%20the%20curbs%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20flooded%20suburban%20street%20in%20heavy%20rain%2C%20water%20up%20to%20the%20curbs%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / BMeyendriesch",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-88-v1.jpg",
+  "tg_message_ids": [
+    798,
+    799,
+    805
+  ],
+  "active_message_id": 798,
+  "kb": 3
 }

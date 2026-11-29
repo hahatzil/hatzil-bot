@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-91",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:45:00+02:00",
   "story_url": "",
   "headline": "למ\"ס: 58.5% ממורי המתמטיקה ביסודי לא עברו הכשרה מתאימה; רובם בטוחים שזה פחות מחצי",
@@ -13,5 +13,82 @@
     "teacher chalkboard confused"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a teacher standing in front of a chalkboard full of numbers, scratching head, Israeli elementary classroom, editorial news photo"
+  "ai_prompt": "a teacher standing in front of a chalkboard full of numbers, scratching head, Israeli elementary classroom, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g0fec09c4835c0811f9c8e15dc2ea0a24867a0548265e05ed4aedbe909c8d768c49b864734e1aaaefef253bc71b1784ea5dd99ac877fb29439ac22e936b60edc3_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gf72b2d11a9672a2fdae7f79d51f83342fed0c59562c4bcf257bace0965cac706013ee3257476b11a06d3a2aaa6242fdc7219a73d6e5c900ed483c17c62ef2751_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://pixabay.com/get/g3dd8b08e3afaf71d6bfcd8e75e9aca01f59d57e9e851bb883dca391ca3fcc2785d707ba048a0a5f6fe65cbd7ead03d2342745b9f23dac676fec9188e8cf263ee_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/ga026cb5f3342b013118d1c15eddd550e57cea43c3a07b69e0ed968a6c6988c3d85dac49f67a713696768575583d77b7deee48eef40c98216069ac2988a1083e9_1280.jpg",
+      "credit": "Pixabay / martaposemuckel"
+    },
+    {
+      "url": "https://pixabay.com/get/g6681e5d93f5a737db382f3958d00c461bc97468ecc57144619068440175a1ff2f8adc27f6c4690be6da20f9673980f8bcb169e2e19696f997f7e4baeeaf333a3_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gba9d96df58a7811e28555cc29fd3106e6f381337a4846da58ab32d8e9498656ba9b4a682050dd34317c67bebed59f3db47e3d11d3a66e4299bdd751832314957_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/ge2da0b83a1325e28df78dc414c3c3b89d72db84fc12027af82cd452ac9149d1dfd0ac693f46950cb7cc1605f01f86b1c78f3946be314af00156c8fc80760f253_1280.jpg",
+      "credit": "Pixabay / facethebook"
+    },
+    {
+      "url": "https://pixabay.com/get/gae2f60854bff8619bd5db6f3a15c20cb73decc66aeb601bade7cd5738d1074f65009eb48083fa3c504ece9cd204ecd00466a41528f81134f3c99b1779439f20f_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g44751625261cdd9d03947216d52da01eb085b72160a06eec41633173ae5ecb77b92b408e20eff6fabacc45a93a0e5ef7703fcc507808295d6d07203ef8696a72_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gd1b8f539ae71d2ae5673685e5a16aa9a506dbf0f0fe11635fd9603b3581ac14045d0c799bb4c258917b88599b4d041e8575ab0026c502f11abf2ef34b927b74f_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb4b73ce88cdaec71716c3cff6c117003c902d5a14add47b8b344a76be69c359cdbc390fffbecb68bec2a53cc71bfca477bd20e57c9e29850a2da0da18df6675_1280.jpg",
+      "credit": "Pixabay / TheDigitalArtist"
+    },
+    {
+      "url": "https://pixabay.com/get/gbca924a9cbc649d3a0c6cc7db5d0a7ca98ffffba213c99d366636d0d9e5bcef407ec0c694ac5ddcfaebc752a8de158096251adfedf67c705d291f3a9ea74f1b4_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20teacher%20standing%20in%20front%20of%20a%20chalkboard%20full%20of%20numbers%2C%20scratching%20head%2C%20Israeli%20elementary%20classroom%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20teacher%20standing%20in%20front%20of%20a%20chalkboard%20full%20of%20numbers%2C%20scratching%20head%2C%20Israeli%20elementary%20classroom%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20teacher%20standing%20in%20front%20of%20a%20chalkboard%20full%20of%20numbers%2C%20scratching%20head%2C%20Israeli%20elementary%20classroom%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / geralt",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-91-v1.jpg",
+  "tg_message_ids": [
+    822,
+    823,
+    829
+  ],
+  "active_message_id": 822,
+  "kb": 3
 }

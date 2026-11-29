@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-87",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:35:00+02:00",
   "story_url": "",
   "headline": "מבחן: האם אתה מוכן לממשלת אחדות?",
@@ -27,5 +27,19 @@
       "text": "רוב התשובות ג'? נתראה בבחירות השישיות.",
       "query": "ballot box"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-11-29-87-1.jpg",
+    "media/formats/2026-11-29-87-2.jpg",
+    "media/formats/2026-11-29-87-3.jpg",
+    "media/formats/2026-11-29-87-4.jpg",
+    "media/formats/2026-11-29-87-5.jpg"
+  ],
+  "media": "media/formats/2026-11-29-87-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    797
+  ],
+  "active_message_id": 797,
+  "kb": 3
 }

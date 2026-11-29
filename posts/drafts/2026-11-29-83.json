@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-83",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:35:00+02:00",
   "story_url": "",
   "headline": "נתניהו מוכן להיות שני ברוטציה, בתנאי שהספירה מתחילה מ-1996",
@@ -14,5 +14,82 @@
   ],
   "needs_ai_image": false,
   "ai_prompt": "a smiling politician at a podium raising one finger, Israeli flags in background, editorial news photo, face not recognizable",
-  "editor_note": "עדיף צילום עיתונאי של נתניהו מחייך. אפשר לשלוח כתשובה לפוסט."
+  "editor_note": "עדיף צילום עיתונאי של נתניהו מחייך. אפשר לשלוח כתשובה לפוסט.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g0122aa0d0f9fc77ea457c2eec87c39eb42bc542d8a34bacc166bd9d7f4dd3065022a73c149743b2e74438da855155ee54e23a1bb1f2e4c515d82568d2b7ae0ab_1280.jpg",
+      "credit": "Pixabay / MikeFZiethlow"
+    },
+    {
+      "url": "https://pixabay.com/get/g66953648de0fd49ab125228fbb65699ca45066b7af234984d38c604dc1e51c986cb8f0521d0ca12fe35b2ff99f1ee59e950653ff313c0f3fdb10df02e2451914_1280.jpg",
+      "credit": "Pixabay / MaliAroestiPhotography"
+    },
+    {
+      "url": "https://pixabay.com/get/g7752bc42e0b1833cfaa3b7c4ca9e64b374628c2281f97c2dd9150829e04cc30fcb11aa74abc5d9d94feb1f57a2f7096b80c60ac605e9d6cdca39cc0065289c11_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g21eef233dc0ec649bf93e7319dfb980df0f4cea2733dd5936bde1c4ebee74b900ed52d8b1c872a786a5e3dec123800bed481fd9d00e9a1f59e53138ca6fce161_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g529f40645e7acf8f9e8296dc6fe0885f6787580865aa6517bc2864ee53ed9fcbee01260adf6960c0169fbe3fe005cd0e_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g954e3ff8571304c5904e6db811447353c21531e109941fd1f264f283f3d6791ac7bb34f1dc070fddcb07759bb7627c19a1aabc02e94695529a990cb0a1f03aac_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://pixabay.com/get/gc76f021e137451c35be75cb4ac95d9abb49281b24f383045453622577f7e5a8353a7532c46ecfc31d31fcb28eef69ef367d03518952aa283264b0ce2b5901619_1280.jpg",
+      "credit": "Pixabay / 271277"
+    },
+    {
+      "url": "https://pixabay.com/get/g7e1cc99e430aaf0593612d2c409f9519666ec04980e834d3db287e855cd2deaf628dda3691cf64ffdc4fd19ea18f893afda5680c33d0b743717dbbe2a066c658_1280.jpg",
+      "credit": "Pixabay / Totoosart"
+    },
+    {
+      "url": "https://pixabay.com/get/g399bb0773f227213edc67b85032ebff38fcfa04cc528d197da1c81c2270c64fca60e5d424b0fd764544a425d9ec4f5df18b5aa86f759cf5141fa31a17998fda0_1280.jpg",
+      "credit": "Pixabay / robinsonk26"
+    },
+    {
+      "url": "https://pixabay.com/get/g58a81002a7cbf64db3a5153cd65e01047a21f858ab8ffcef068ce9effef89635e0e94b8a2004f863dfe1846e4ab406a64bd589a8c397090d64a39bd0ac2b0109_1280.jpg",
+      "credit": "Pixabay / DimitroSevastopol"
+    },
+    {
+      "url": "https://pixabay.com/get/gc9f5dab8d9ce9efe72f7a1cc8723d9b5ec358811f0cbe5afd25ec4a1cdfacbdda91cb41651ba33f6e1d795827be7bd898811347f474b8800df3c8209abb90674_1280.jpg",
+      "credit": "Pixabay / Saydung"
+    },
+    {
+      "url": "https://pixabay.com/get/g6980f89392d99ea87c26df5ae9cc82ea47627ae0bc596e891999e26785e52d946f0cfef732a67841a3ce383b6a5a619056aeb5af017eaa10bcd2694141b4fa98_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smiling%20politician%20at%20a%20podium%20raising%20one%20finger%2C%20Israeli%20flags%20in%20background%2C%20editorial%20news%20photo%2C%20face%20not%20recognizable%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smiling%20politician%20at%20a%20podium%20raising%20one%20finger%2C%20Israeli%20flags%20in%20background%2C%20editorial%20news%20photo%2C%20face%20not%20recognizable%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smiling%20politician%20at%20a%20podium%20raising%20one%20finger%2C%20Israeli%20flags%20in%20background%2C%20editorial%20news%20photo%2C%20face%20not%20recognizable%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / MikeFZiethlow",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-83-v1.jpg",
+  "tg_message_ids": [
+    761,
+    762,
+    768
+  ],
+  "active_message_id": 761,
+  "kb": 3
 }

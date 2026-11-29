@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-94",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:45:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -38,5 +38,82 @@
     "empty restaurant chairs",
     "closing sale shop window"
   ],
-  "ai_prompt": "an empty closed casual restaurant in a mall with chairs on the tables, editorial news photo"
+  "ai_prompt": "an empty closed casual restaurant in a mall with chairs on the tables, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd4f343ecb6688b749879102b63cadee92cc9f075baad7ae4d56d3614ca80e516903d74b43bd195bf8ddf14cc22c586f82b81fa930727ef6bd0bcf6bd713f9f0d_1280.jpg",
+      "credit": "Pixabay / nhattienle94"
+    },
+    {
+      "url": "https://pixabay.com/get/g325f228ec079a4426df1f55f1d11fbf44cf0445cce0ba723e2183883f44ac046b0afb820b036e88bc59adf975bd83ed794e7d46d90931bfea702a9831382be97_1280.jpg",
+      "credit": "Pixabay / tianya1223"
+    },
+    {
+      "url": "https://pixabay.com/get/ga0a3c42258e01369e1bc0ef219c42718fc0e51f0668a66c3f08fbcc058349a874304df9616cf9642b08f6eee98f4cdca9be1b22337790b32ba72f163d5cf6c5c_1280.jpg",
+      "credit": "Pixabay / Mylene2401"
+    },
+    {
+      "url": "https://pixabay.com/get/gcd8429eae80fd45affc7a55540f9e13764805b4862e1819fe9a714ebcf0cf8a3a18364d933d6bb47ff8957917e6ee547b44d522238faad0c9d09d070550821c0_1280.jpg",
+      "credit": "Pixabay / McDrok_the_RhythmDoc"
+    },
+    {
+      "url": "https://pixabay.com/get/g956d2864233b033490d44624beeb7e90a1a571fdc6724503c27c0bd75d578460fb664643f3337a9eaf6fa7b76d47232bc9e569a66cd2414b8c60e3855dfc282b_1280.jpg",
+      "credit": "Pixabay / mariya_m"
+    },
+    {
+      "url": "https://pixabay.com/get/gc204d8d319d32bf99377ae146f4c04af88c30cfaacfd7820e1b8691a95480793b0fe5cefaef383a682832b77c95d24baf766b4d77588f7570f2304fca3e8a0d1_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gf4610dc664493310389c98308a9fa9e7f5b0f78296696a374e5e4848c841abd2c5a8d78761a27924b339c5a37d70ed2a427053bd4f6ef179ad1f0c40250cc421_1280.jpg",
+      "credit": "Pixabay / multifacetedgirl"
+    },
+    {
+      "url": "https://pixabay.com/get/g7e3c5f20557ca51bdf203c4621254466c0a63aabcfc0bb524e83cd5174af2ff45f9906594ec7b107b0bc39480d481167c967daaf5d906b2b3fa7370e7638f407_1280.jpg",
+      "credit": "Pixabay / Cparks"
+    },
+    {
+      "url": "https://pixabay.com/get/gb0b274b6fa7995ed969c57480a767226c4c3cbc5fc68893d4bafe42b251e51b853ce891ee43f1afb3dca241e10311e95cd7bc5d8d4c8b725d6f07f9a68f5473b_1280.jpg",
+      "credit": "Pixabay / matthiasboeckel"
+    },
+    {
+      "url": "https://pixabay.com/get/g224cc6ba5cee7f6fecca77acb2b98206a77f52c4ea813b5d61473c27d7f8410339968c0a52eaad6a1e9ac711acbc48f447bdb3c78d1a2f56909a0322268c7889_1280.jpg",
+      "credit": "Pixabay / tianya1223"
+    },
+    {
+      "url": "https://pixabay.com/get/g2360206eca3415ec11a4c07c6f9f2263bcb0e5a74be654c5bf1cbd733f3c69e86fd42dd3dc72bec75d2fa38336610c2f919e54f17c0734a750716431ed9502ca_1280.jpg",
+      "credit": "Pixabay / cocoparisienne"
+    },
+    {
+      "url": "https://pixabay.com/get/g3183a2ed3bdb1ef47ba73972d074c478d7ca5a7ca2471c102926d8f0f3db43dc6ff166dc4657a8cdf4e635c585f1b3dd87c937deb2773d51f82da47984a1dd9e_1280.jpg",
+      "credit": "Pixabay / gonghuimin468"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20closed%20casual%20restaurant%20in%20a%20mall%20with%20chairs%20on%20the%20tables%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20closed%20casual%20restaurant%20in%20a%20mall%20with%20chairs%20on%20the%20tables%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20closed%20casual%20restaurant%20in%20a%20mall%20with%20chairs%20on%20the%20tables%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / nhattienle94",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-94-v1.jpg",
+  "tg_message_ids": [
+    846,
+    847,
+    853
+  ],
+  "active_message_id": 846,
+  "kb": 3
 }

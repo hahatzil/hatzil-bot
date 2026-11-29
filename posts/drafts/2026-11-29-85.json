@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-85",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:35:00+02:00",
   "story_url": "",
   "headline": "נתניהו ואייזנקוט נפגשו שעתיים בקריה; שעה וחצי מתוכן הוקדשו לשאלה מי יושב ליד החלון",
@@ -13,5 +13,82 @@
     "office chairs window"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an empty formal meeting room with two chairs and a large window, editorial news photo"
+  "ai_prompt": "an empty formal meeting room with two chairs and a large window, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd8dba157eb708bf124c56fcfc863555f37b447e4511ec729c57590259ec9452ccb9dfeb96f0849334123a599b745c3f11b1ff8b9ab607a00b0ebbb87664544ea_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g009e3c4b7e023950338824c5ea2a6d5b3bd31455c71d03fb6c10970093d4f77b58ba6c34de20f7187caa1deac86f4a9cdb1ddb98bf88e4a3bf8e5d867db66844_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g3d4f8d65f3e36fbb7cb8765d226f1e676323ebe4815aa82abf9e52c3f977a035a6c08d2460fdfa326c1e867b88c1ade9652f3bac543ad8b94f9cdac87b787faf_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g75e99e2a034115ac996a6efbcc0cd5012fee8014e42e770e6c07caff963a3c53250b4ea862c2384036e4e418a389f7878acb59135645c03d8f2cf84901797677_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g55dc8a93d5ce60ed16bbc1a0a3701f2c66d7c27e77bced9007c8d4dbf6ab622036e4682790daa52036932092330e3fa637c1e7e6f1788a61e8cd4d62900baa8a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2f751ee07f9f9661bdbaae22961a54e37d6be5cf309dd72d09deb38774cd996449d9d3d82e8b4c496145df672cc51edb4f7904b9f97be15a1baf4b1360989e4b_1280.jpg",
+      "credit": "Pixabay / MagicDesk"
+    },
+    {
+      "url": "https://pixabay.com/get/g39e1d545e0f54782577b90d7586433c5b1e879d10d6b90468489d7fc3384d4044b7f4dde1ad1d1a644ca8300166fdeed0fc35d3614598e32a090acfab6d9dc92_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g1e9607a2e94d1a000d95949103955db6ac1a6eae113460a88bf48a67149efd344806372881c0d1930b847321263a147ed0e675d8dbd5facdf03a1d80d842ca6c_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g21f3debc1e59f80591a58e2ac5f2f1b93ccbab31222d8b756360f450c8d6a35999d65332b3ca0cca72770a3d45dc0fcb16606c68f674592c9d0b7565e6ccb9c9_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd59ea4bfa16c2ad9326ab1c06965586c46d1792e3a91373667e41d50c3d9168b8d550acce44da2649f4f1f3e3bff316577537de5ed3cf852f82fa4a7663e56fb_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g399b92bff55d89f4576177ac428c57967b7c60f5e79f2d148cdfc21ad43b5539d11e2feb0bed9495e856dd52a0ba99471f86f39cb3573d02dbe107db305dc6b4_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g4ac0ce32d547d020d438475b55770e10a4c900db099bb352f34086cb8198c27a8d4927bb9f9f689aa4a5a09b99df8c13e5ad56ba8389e5d279323eac0f8285f1_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20formal%20meeting%20room%20with%20two%20chairs%20and%20a%20large%20window%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20formal%20meeting%20room%20with%20two%20chairs%20and%20a%20large%20window%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20formal%20meeting%20room%20with%20two%20chairs%20and%20a%20large%20window%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-85-v1.jpg",
+  "tg_message_ids": [
+    777,
+    778,
+    784
+  ],
+  "active_message_id": 777,
+  "kb": 3
 }

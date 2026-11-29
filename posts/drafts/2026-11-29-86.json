@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-86",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:35:00+02:00",
   "story_url": "",
   "headline": "5 סימנים שאתם בהסכם רוטציה רעיל",
@@ -31,5 +31,20 @@
       "text": "הוא אומר שהשתנה. הוא אמר את זה גם לאקסים.",
       "query": "woman skeptical face"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-11-29-86-1.jpg",
+    "media/formats/2026-11-29-86-2.jpg",
+    "media/formats/2026-11-29-86-3.jpg",
+    "media/formats/2026-11-29-86-4.jpg",
+    "media/formats/2026-11-29-86-5.jpg",
+    "media/formats/2026-11-29-86-6.jpg"
+  ],
+  "media": "media/formats/2026-11-29-86-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    791
+  ],
+  "active_message_id": 791,
+  "kb": 3
 }

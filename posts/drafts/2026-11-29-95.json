@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-95",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:45:00+02:00",
   "story_url": "",
   "headline": "אב שעצר \"רק לשנייה\" בהום סנטר בדרך לטיול משפחתי אותר כעבור שעתיים במחלקת האינסטלציה",
@@ -13,5 +13,82 @@
     "hardware store pipes"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a middle-aged man in a hardware store plumbing aisle holding two faucet parts, fascinated, editorial news photo"
+  "ai_prompt": "a middle-aged man in a hardware store plumbing aisle holding two faucet parts, fascinated, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g94351b977d16c4eeed8daad9b7e088ca1f2e89f6b1e361859ba67547e679ff7f9df0c8a529570164a3b16d731d354d95a5ea3d7905ce72ca82182b1f7993667f_1280.jpg",
+      "credit": "Pixabay / ElasticComputeFarm"
+    },
+    {
+      "url": "https://pixabay.com/get/gfe7a37c163af850e16de75078420b4de342b634907320707ce98f24e96268b89ded630b07061a8db47532a7c57848c123bbc7e78148c3098aa8aca3e857902db_1280.jpg",
+      "credit": "Pixabay / ElasticComputeFarm"
+    },
+    {
+      "url": "https://pixabay.com/get/g95d47d03b9fc8266978de858887616bfe2f8e4e0bcdb15a0d8b97a47bc5c9aeade54a76f75dc93f3dd5856de1b32975aa778a141d34750de42940fd9b31a2e7b_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g98a218d9102fa6ca0bb71da78c1e43021653753a94c4bc3dbb769f18dbf3d13f4a26694c2ab472546aced00f2681b4cb8cc76ddb899fc53c18ef53069154e8e7_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g26cb699024aebd0251ae99f135bf633c97dfce6e0e06ca3204b619006d3bd235a18ccf36b406a42aeac07b3ab79db9dc317de7296ca0003a705f3f00b6f33c24_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g079daedf8fc16d772e1d2947a2d197de802e3d55bb2c0cb8fc6323632e42986f7a47459dceb96f41a93b4c9afb5b9de689ac63225649a29917321d0541a6ec61_1280.jpg",
+      "credit": "Pixabay / marvinsikanyika"
+    },
+    {
+      "url": "https://pixabay.com/get/ga88d4174dc0e38a12c5af420b34d27a93f0b6a608d1c7501de8b77a281639c73f2b5f7dde62786d20ae7d8f6c6abf351af0416af4fae7627d69d0015a47884cc_1280.jpg",
+      "credit": "Pixabay / igorovsyannykov"
+    },
+    {
+      "url": "https://pixabay.com/get/g12962329b8b14880619d2a12d007b7a00c94312703bce7d07ce5c1e36fc867a160f769ce83263ff423a55a946e4bba3a36fd49591beb24a5a1359d8d2ff828f9_1280.jpg",
+      "credit": "Pixabay / igorovsyannykov"
+    },
+    {
+      "url": "https://pixabay.com/get/g0798ade172a25e3d5bd7e8a2bb211446250dfa7bff4ed643eefab4f7f02d4f5afc5eeda87b4941758cd02c563a604b00a0605010c4cb4ff92b7ab3d27a255ed0_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/gd8e292569bd7733652c0a6a7fca161e2065048f89968d925b7a8430b9dc0e64162453e1daa10eafe52fe815d36d3fed081fb7672bb5e75d0a54e1f9ee6f90032_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g0b153945abc301a100ba5aaa02e92c768fd95928a8620cc4478c2f4e846bd7c02b0c8319754f623957109c5a05e33da14e4b5b9ac7ae161915aaa262abff1d40_1280.jpg",
+      "credit": "Pixabay / DigestContent"
+    },
+    {
+      "url": "https://pixabay.com/get/g32239fcd4d7cf9d49c6b6299b185bd9ae4637d0bdda049c75b699370cbf8b67def024736381b185576362452236fe751e8e0fdddc7845209b8091916dd1be6d8_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20man%20in%20a%20hardware%20store%20plumbing%20aisle%20holding%20two%20faucet%20parts%2C%20fascinated%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20man%20in%20a%20hardware%20store%20plumbing%20aisle%20holding%20two%20faucet%20parts%2C%20fascinated%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20man%20in%20a%20hardware%20store%20plumbing%20aisle%20holding%20two%20faucet%20parts%2C%20fascinated%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ElasticComputeFarm",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-95-v1.jpg",
+  "tg_message_ids": [
+    854,
+    855,
+    861
+  ],
+  "active_message_id": 854,
+  "kb": 3
 }
