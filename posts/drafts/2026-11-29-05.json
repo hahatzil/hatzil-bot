@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T07:45:00+02:00",
   "story_url": "https://www.ynetnews.com/environment/article/sknsvm4mze",
   "headline": "לקראת חורף סוער במיוחד הודיעה עירייה במרכז הארץ כי מערכת הניקוז מוכנה, והציגה לתקשורת שני דליים חדשים",
@@ -13,5 +13,32 @@
     "man holding bucket"
   ],
   "needs_ai_image": true,
-  "ai_prompt": "a serious municipal official in a tie and reflective vest standing proudly at a podium on a flooded city street, presenting two plastic buckets, one blue and one red, to a few journalists holding umbrellas, grey rainy light, realistic press photo, no text"
+  "ai_prompt": "a serious municipal official in a tie and reflective vest standing proudly at a podium on a flooded city street, presenting two plastic buckets, one blue and one red, to a few journalists holding umbrellas, grey rainy light, realistic press photo, no text",
+  "candidates": [
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20serious%20municipal%20official%20in%20a%20tie%20and%20reflective%20vest%20standing%20proudly%20at%20a%20podium%20on%20a%20flooded%20city%20street%2C%20presenting%20two%20plastic%20buckets%2C%20one%20blue%20and%20one%20red%2C%20to%20a%20few%20journalists%20holding%20umbrellas%2C%20grey%20rainy%20light%2C%20realistic%20press%20photo%2C%20no%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20serious%20municipal%20official%20in%20a%20tie%20and%20reflective%20vest%20standing%20proudly%20at%20a%20podium%20on%20a%20flooded%20city%20street%2C%20presenting%20two%20plastic%20buckets%2C%20one%20blue%20and%20one%20red%2C%20to%20a%20few%20journalists%20holding%20umbrellas%2C%20grey%20rainy%20light%2C%20realistic%20press%20photo%2C%20no%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20serious%20municipal%20official%20in%20a%20tie%20and%20reflective%20vest%20standing%20proudly%20at%20a%20podium%20on%20a%20flooded%20city%20street%2C%20presenting%20two%20plastic%20buckets%2C%20one%20blue%20and%20one%20red%2C%20to%20a%20few%20journalists%20holding%20umbrellas%2C%20grey%20rainy%20light%2C%20realistic%20press%20photo%2C%20no%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "AI",
+  "ai_image": true,
+  "version": 1,
+  "media": "media/2026-11-29-05-v1.jpg",
+  "tg_message_ids": [
+    76,
+    77
+  ],
+  "active_message_id": 76
 }

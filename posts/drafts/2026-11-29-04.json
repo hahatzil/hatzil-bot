@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T07:45:00+02:00",
   "story_url": "https://www.ynetnews.com/article/sj0oltyizg",
   "headline": "בשל עבודות המטרו אושרה ההסטה ה-14 של קו אוטובוס עירוני בתל אביב; הקו עובר כעת דרך ירושלים",
@@ -13,5 +13,81 @@
     "bus window mountains"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "tired commuters on a city bus looking out the window in confusion at rolling hills and a highway instead of city streets, one woman checking her phone in disbelief, midday light, realistic press photo, no text"
+  "ai_prompt": "tired commuters on a city bus looking out the window in confusion at rolling hills and a highway instead of city streets, one woman checking her phone in disbelief, midday light, realistic press photo, no text",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb95c5cafe819a3124d67a7ee645bd9509d0f5a7b4166280fefb8e7d6274e44a27eaa89e6fa41269b84bc8f0ed1add946ccdd966dc8491332488796dd57134470_1280.jpg",
+      "credit": "Pixabay / Domihattenberger"
+    },
+    {
+      "url": "https://pixabay.com/get/ga6ad2b11fb7d007fc1380d52909e2359f3d3c515dcd2db7bdcbebfe55f77b00e4ec25b699aae68910c0b431fddb137437057dd784cf5c6dbe4307072a6548185_1280.jpg",
+      "credit": "Pixabay / 00luvicecream"
+    },
+    {
+      "url": "https://pixabay.com/get/gb7b87067cdec311e2237aef812d8745c2a0850c8a6bd00d85808f4352191d724d8d97625884c47c14ecdb8fd2975bcdf03b2d39e0870fc63769d94ea0f979824_1280.jpg",
+      "credit": "Pixabay / LuidmilaKot"
+    },
+    {
+      "url": "https://pixabay.com/get/g2a04ff59ab281e35feb795877881bdddd0fa3c6b7bddc245898608de214456411c9f1310289f339d47b5c9b4d1c1c9eb12b04b7719a635908538a23683a445aa_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g9ca7a567cde98013a9ef15fd347be697c877ee94c5e881d5fc6070e75454acd506471562ffab750b4677cddc7b72802fb9d3c4e959b0e3f32ec17f9383c2e323_1280.jpg",
+      "credit": "Pixabay / Bru-nO"
+    },
+    {
+      "url": "https://pixabay.com/get/g73690d78f4eb8e5dd3b1f7ac9fe92ff5ec1528d58dfab6114ddf07c412c8b427d8a58a6ecbfbd362fe2bfbab90fcc4ef42ab17d02d85f80abefdf2fb9fb8ff7d_1280.jpg",
+      "credit": "Pixabay / Domihattenberger"
+    },
+    {
+      "url": "https://pixabay.com/get/gc2e9f1258446ab519238fed60e089e8ed3c8dfaa37b22fdb76fdbad1bdab85ae7d224afd1ee859114efa1a64369825a9051740c81c538cb011145e7744850166_1280.jpg",
+      "credit": "Pixabay / Nyatto"
+    },
+    {
+      "url": "https://pixabay.com/get/g461a13bfb12518d848b03d067717397d727534efcd141e26f093280ba23c0976b51a8a25d5a8532b8120eae0869c39e4a4f150dc90dcb9df4627f517a358f699_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://pixabay.com/get/g946647fdbb6dd6bd02b7d62d9548a734a97eb66ad487972d61797fc488c64d22f27c13fc783c890c9d3a87f04bcc3b3978076653dab88a665b6bed403464d2ac_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g9d5614386d8275518eefafdee0a100539c62f76c874ba034ae6db318d640ba532390900b199a8df759e6a8487c096be8502ee25f4122e667f2cd97e8316e33c8_1280.jpg",
+      "credit": "Pixabay / AlisaDyson"
+    },
+    {
+      "url": "https://pixabay.com/get/g10e43102aed9f5b74c5706697e252674c7e58f6e8f6f8256aa21acf6683bcf9f5f62bdb3378d1385424fe05c091e3b9db3eeab343ad656df65a68f59d9843596_1280.jpg",
+      "credit": "Pixabay / Positive_Images"
+    },
+    {
+      "url": "https://pixabay.com/get/g11dcdb34299ecb7dbb636377e7867d3f520ecdc86603f4bdb6826eda24e699f1aeb6f42a0bceda2d396f23f621417cb88f1d062d3b540c6cb2113c5409336464_1280.jpg",
+      "credit": "Pixabay / AlisaDyson"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/tired%20commuters%20on%20a%20city%20bus%20looking%20out%20the%20window%20in%20confusion%20at%20rolling%20hills%20and%20a%20highway%20instead%20of%20city%20streets%2C%20one%20woman%20checking%20her%20phone%20in%20disbelief%2C%20midday%20light%2C%20realistic%20press%20photo%2C%20no%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/tired%20commuters%20on%20a%20city%20bus%20looking%20out%20the%20window%20in%20confusion%20at%20rolling%20hills%20and%20a%20highway%20instead%20of%20city%20streets%2C%20one%20woman%20checking%20her%20phone%20in%20disbelief%2C%20midday%20light%2C%20realistic%20press%20photo%2C%20no%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/tired%20commuters%20on%20a%20city%20bus%20looking%20out%20the%20window%20in%20confusion%20at%20rolling%20hills%20and%20a%20highway%20instead%20of%20city%20streets%2C%20one%20woman%20checking%20her%20phone%20in%20disbelief%2C%20midday%20light%2C%20realistic%20press%20photo%2C%20no%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Domihattenberger",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-04-v1.jpg",
+  "tg_message_ids": [
+    68,
+    69,
+    75
+  ],
+  "active_message_id": 68
 }

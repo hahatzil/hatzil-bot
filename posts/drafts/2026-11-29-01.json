@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T07:45:00+02:00",
   "story_url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
   "headline": "הצעת פשרה חדשה במשא ומתן הקואליציוני: ראשות הממשלה תתחלף כל 48 שעות, משרד האוצר כל שבוע",
@@ -13,5 +13,81 @@
     "businessmen handshake"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a long empty government conference table with two identical leather chairs at its head and a large hourglass in the middle, harsh fluorescent office lighting, realistic press photo, no text, no real people"
+  "ai_prompt": "a long empty government conference table with two identical leather chairs at its head and a large hourglass in the middle, harsh fluorescent office lighting, realistic press photo, no text, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g4ad259763f28a6f65173c817b5e63cb4810390855c1d06e0d6a4cdb7382b4574e23245059fa2d3192678b34de44096a9711a73187786bc47b602d8a4fdfb918a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga7dcd5be7a7ba026a09b607e1af9a37a762490dff6cfc2039f03dccbe84705607ab26825dad369d2b7fe74cb96436391480efea896b81b362c4d719a8e052f50_1280.jpg",
+      "credit": "Pixabay / MagicDesk"
+    },
+    {
+      "url": "https://pixabay.com/get/gdfd60a6b4f2d6cdae75b6643caacda8ee68764c6e122462c4b8ed30aa0a26caee45eed8f4d3c0a016aa45b3bf79561a8cbf0508a79306ad9e631bb04871aedee_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://pixabay.com/get/g1be5f63bb3abf548a8648bfc4012c216020311bc3b4543358779b2b95ba03675ebbc11449e9703dc69f16df693f208adb69c04e6d7c9fafe18d585f21c986bee_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gd60959421ea85e21d168233f50a1d112336706644676edebe11d832c0cdec3eb87862bbf9d7279a6a962dfa41aac6d2f84bd6f8d8ddcae8e77cc16d951af0740_1280.jpg",
+      "credit": "Pixabay / jhenning"
+    },
+    {
+      "url": "https://pixabay.com/get/gfe2d0954a94c472aae3f8948773fc6027d831053a4160b4a1427be25aa9fb823279f7ec88c6ada4312234716f1e2422b5cd9e1e6890b94ff6a57f678bab1a063_1280.jpg",
+      "credit": "Pixabay / Ralphs_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g49723ff8f04f6556a885862ce3e11ca52649fc4e1bdbc457b0eeef25d27858151f50eee93cee3351dd24f61094f730496c04fc8f3c17ece51650a1b14aa40c2e_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g36af944bec16ed2e8c7fc1540541022b4a543b70a000974cf8005f38df52744074cb2153ccb9e5025e355036e73243b32c14442d20696a84b3a164699fc9142a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gcd18d38050388ca682960e57567b83d866f3c2472193c5d90089c17156aacb4634c673508e6432e696fbfafd106dadaf2e44d8f49d3a62932a74f4352563acc3_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gd9a3f19ec36552debaf12c9f846435a5d6568005bc843746aafa9f8dcbb2fa6a97dc731343c2f900441af7bac621a6576573d6b26d81d0b611db1a5af34c87df_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g7cdca22b1c040e3f95e8b8edaff62b4637eac2d72a34660e2a92492af216c8b53e6d687c4ea4e11cf70f0aeffe0b34f601141b49cd9650849b982493e9a54101_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5317b506e29e4922cfe81f4988d064150282208359184efd4ba42fa5a9e7264687f4033cb441be0ee2c0cf33b35df836e1890432ed2bf773c76fb9af77fdb467_1280.jpg",
+      "credit": "Pixabay / kiquebg"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20long%20empty%20government%20conference%20table%20with%20two%20identical%20leather%20chairs%20at%20its%20head%20and%20a%20large%20hourglass%20in%20the%20middle%2C%20harsh%20fluorescent%20office%20lighting%2C%20realistic%20press%20photo%2C%20no%20text%2C%20no%20real%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20long%20empty%20government%20conference%20table%20with%20two%20identical%20leather%20chairs%20at%20its%20head%20and%20a%20large%20hourglass%20in%20the%20middle%2C%20harsh%20fluorescent%20office%20lighting%2C%20realistic%20press%20photo%2C%20no%20text%2C%20no%20real%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20long%20empty%20government%20conference%20table%20with%20two%20identical%20leather%20chairs%20at%20its%20head%20and%20a%20large%20hourglass%20in%20the%20middle%2C%20harsh%20fluorescent%20office%20lighting%2C%20realistic%20press%20photo%2C%20no%20text%2C%20no%20real%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-01-v1.jpg",
+  "tg_message_ids": [
+    44,
+    45,
+    51
+  ],
+  "active_message_id": 44
 }

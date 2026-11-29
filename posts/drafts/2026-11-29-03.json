@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T07:45:00+02:00",
   "story_url": "https://www.maariv.co.il/economy/consumerism/article-1389962",
   "headline": "מחקר: הישראלי הממוצע חסך השנה 2,300 שקל בבלאק פריידי על מוצרים שלא היה קונה בכלל",
@@ -13,5 +13,81 @@
     "online shopping packages"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a puzzled man in his forties sitting on a living room sofa surrounded by stacks of opened delivery boxes, holding a small white smart diffuser and staring at it, evening lamp light, realistic press photo, no text"
+  "ai_prompt": "a puzzled man in his forties sitting on a living room sofa surrounded by stacks of opened delivery boxes, holding a small white smart diffuser and staring at it, evening lamp light, realistic press photo, no text",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gccdc6d28e8efb53c0843ac2775f1b70f87864eba65174967facba6dbe093f40c26ee01c495088a6cda6fedff7502d1f02798c834fa249cf0948726785d238ed1_1280.jpg",
+      "credit": "Pixabay / Georg_Wietschorke"
+    },
+    {
+      "url": "https://pixabay.com/get/g9fef3eb9a91bfdc5360530d37bf197dfe1f49a9c849cbe008c3a31099f3e441035507fe25d838d95717e23f1947d8b173bf927246b3476a8b98e46df53ec6bfe_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g1d17126590e0a8fa3ec2e5b4751d797acc85c36f42431c53cc5375af7603238a47498b23a66bcdbf8e0f3191dbe5cd6f814a48d99a66cab78f0cddde256f789c_1280.jpg",
+      "credit": "Pixabay / Preis_King"
+    },
+    {
+      "url": "https://pixabay.com/get/gf075f7881988036a806f796d9eed54d481312dcb0fdced4605aa72af459cfbab1d5669663aecc427f941307685f770a485bc2a71f2f1333874c6bb5575f1352e_1280.jpg",
+      "credit": "Pixabay / qimono"
+    },
+    {
+      "url": "https://pixabay.com/get/g992adc027c1c0076109333642e493a38294e610d61790620b2ff0330f9ef010037f65f77fabbfb95a0f52a82602b900fa49a653eb87c4493c21f53aaabff7591_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/g53960fb2d18725a115f7425f55c290686f94e5c3fda9e77d2b9680e6c3164373457364c881d58affdb6a318854322fe1657cde4e1216fa4682a16ad2159bb1fb_1280.jpg",
+      "credit": "Pixabay / Mediamodifier"
+    },
+    {
+      "url": "https://pixabay.com/get/ga33c30cc3af4806974e0def4a2c7a82f0924ede95fa29fb87240e1da9c5ff055600cc7f503c3df2004283679079f2708d578ba3d64389be0bba9151b5ee83507_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gec7be076039572e3feff1128063acc180aeae1b418cbf5f8d2fc2bc113e43458c382c8f6fb09910f9b8bd5d95db55070_1280.jpg",
+      "credit": "Pixabay / ikinitip"
+    },
+    {
+      "url": "https://pixabay.com/get/ga55cd01845313ea0214cc9ae0f47bd21146563f83f5caf4419cb24cd9b83c8357f566ef199cefb345cff3e9410bdf1b6a99f157dca44d46a9aedab0befbb7314_1280.png",
+      "credit": "Pixabay / nehasharma01"
+    },
+    {
+      "url": "https://pixabay.com/get/gc0e5ca9548abdfdb723828f6c1c0450cd8f6f5a7ec8a4255bcfabd764898379adcc2c3f3d80d32f5d6ec6feb70121204a22fe85830ecf652c0a387df99e25423_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://pixabay.com/get/g853f4d3526ac834393f4602811e751c8e8b42cb2e76d366c48ab9912658499c3854e710178770489eb2587dd2335979a48714b5f02fd0c4ec1d9ff9995684341_1280.jpg",
+      "credit": "Pixabay / freephotocc"
+    },
+    {
+      "url": "https://pixabay.com/get/g99b76e38d03cd28f240d5b24a62ac431edeaec11b2c1730c1e90113cbb351e2857e8f3289ca6846cab51742472ca36e60f5aa9741f5acee0b658818ae147a929_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20puzzled%20man%20in%20his%20forties%20sitting%20on%20a%20living%20room%20sofa%20surrounded%20by%20stacks%20of%20opened%20delivery%20boxes%2C%20holding%20a%20small%20white%20smart%20diffuser%20and%20staring%20at%20it%2C%20evening%20lamp%20light%2C%20realistic%20press%20photo%2C%20no%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20puzzled%20man%20in%20his%20forties%20sitting%20on%20a%20living%20room%20sofa%20surrounded%20by%20stacks%20of%20opened%20delivery%20boxes%2C%20holding%20a%20small%20white%20smart%20diffuser%20and%20staring%20at%20it%2C%20evening%20lamp%20light%2C%20realistic%20press%20photo%2C%20no%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20puzzled%20man%20in%20his%20forties%20sitting%20on%20a%20living%20room%20sofa%20surrounded%20by%20stacks%20of%20opened%20delivery%20boxes%2C%20holding%20a%20small%20white%20smart%20diffuser%20and%20staring%20at%20it%2C%20evening%20lamp%20light%2C%20realistic%20press%20photo%2C%20no%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Georg_Wietschorke",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-03-v1.jpg",
+  "tg_message_ids": [
+    60,
+    61,
+    67
+  ],
+  "active_message_id": 60
 }

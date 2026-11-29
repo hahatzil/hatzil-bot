@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T07:45:00+02:00",
   "story_url": "https://www.ynetnews.com/real-estate/article/hjfiwsoymg",
   "headline": "יזם נדל\"ן הציע לרוכשי דירות הנחה של 400 אלף שקל, בתנאי שלעולם לא יגידו את המילה \"הנחה\"",
@@ -13,5 +13,81 @@
     "new apartment keys"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a real estate salesman in a suit holding a finger to his lips while handing a young couple a contract in an unfinished apartment with bare concrete walls, daylight from an empty window frame, realistic press photo, no text"
+  "ai_prompt": "a real estate salesman in a suit holding a finger to his lips while handing a young couple a contract in an unfinished apartment with bare concrete walls, daylight from an empty window frame, realistic press photo, no text",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g5a0deb6ee6a65a882607d204ce54a4c962df57b1f9bc0ea1c251ec2cbb9d42a8ce468b480e52eb7a45ae83e8f53f277ed50bc6a5067348ad3cbc0810a9f77fa1_1280.jpg",
+      "credit": "Pixabay / 366308"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb59f70f9a7c7f94242a3cc8cb03c5994a2570c9c672d9fa04f5e50cba8ae85a69fa76bdb10164d8229d5b6b2a0b1af8810226f11129f5adc8725c469237b841_1280.jpg",
+      "credit": "Pixabay / AymaneJed"
+    },
+    {
+      "url": "https://pixabay.com/get/gd5fc1349db4af13d27113d3368a9d75fdde021fb908d2b02fd938ffe7d561ccd3a69f175550531a143d42f4d48ef556d7d3a6f208dedc5d899e2cae08089077e_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g20ebc1a6e049e99e85009cf312da37664b8ea16338602f1c6b364f807ea98d661675f723c844d49fec7c39b4992149b8eb10d6bc770326906bc9c629536e1f0b_1280.jpg",
+      "credit": "Pixabay / justamonster"
+    },
+    {
+      "url": "https://pixabay.com/get/g5460c33df4a6f111adbf2cdd835458f29405c64553230fce9e7cf090532039631c9c8078d2a1fcd1cf6d8fab6d57a92a25e19b5547f4f11600b1fed2161dd964_1280.jpg",
+      "credit": "Pixabay / Maximilianovich"
+    },
+    {
+      "url": "https://pixabay.com/get/ga25442f7c31881296c8903fd4af91009026b3669b452770ca5f7f5768ee5a643923cf3c6c6935d13ff882f707ff3cb13c40cba08280ad441bc6999269e390ea4_1280.jpg",
+      "credit": "Pixabay / muhammadabubakar123"
+    },
+    {
+      "url": "https://pixabay.com/get/g53a6e315afb72e70c27a8a5d3a0c57510d836dc29c8d2038d4c83a7fb3780c457b5f9f1370eab0ade9ede7afeabc2b6af95c9e32f987d1bc63df389f3c4c1fcc_1280.jpg",
+      "credit": "Pixabay / kafemik"
+    },
+    {
+      "url": "https://pixabay.com/get/gee5895ffd5ba6f1c5833a5182df6faf5b61044887e733c63b3a1665a940352a500f4f885dc3d8ea1ed47df433081ae24770165766c382e6d1ad06330e4eac65f_1280.jpg",
+      "credit": "Pixabay / epicioci"
+    },
+    {
+      "url": "https://pixabay.com/get/g714612a803115838fb82d45ba396b24726a36c332ee3d30725025d0234eeb9ca0ce4c798b5ad0e2d55740c92b1314b257d8e9f9504d21befb94b308627f3854a_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g7235d4e8fabf52d53d4b7604760da4b3ffa47509fb506bf30edb5cbbca21911f3abce7c85d06169e0c459a6c300ca4f40da960c15a21cff33df8cd257ccf8805_1280.jpg",
+      "credit": "Pixabay / ThomasWolter"
+    },
+    {
+      "url": "https://pixabay.com/get/g3ba142b4cbdfdff054dd1556c86a4d1d3c25e9c3af4598bd576add1f88444e1def55fc43a4920b5c590dd94163d6cad0b4d0b2d534509aabe7d919a037ccf7e9_1280.jpg",
+      "credit": "Pixabay / Edar"
+    },
+    {
+      "url": "https://pixabay.com/get/g1dfaf38e5d4423bcb84a21e60e32bca1f682c2819cd0f1779261afe4ff0c4cda2644cf37af32dc5d9082d63e3a15912fa9b9f6b8db4d5e8c12638930bb7c04e1_1280.jpg",
+      "credit": "Pixabay / wiggijo"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20real%20estate%20salesman%20in%20a%20suit%20holding%20a%20finger%20to%20his%20lips%20while%20handing%20a%20young%20couple%20a%20contract%20in%20an%20unfinished%20apartment%20with%20bare%20concrete%20walls%2C%20daylight%20from%20an%20empty%20window%20frame%2C%20realistic%20press%20photo%2C%20no%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20real%20estate%20salesman%20in%20a%20suit%20holding%20a%20finger%20to%20his%20lips%20while%20handing%20a%20young%20couple%20a%20contract%20in%20an%20unfinished%20apartment%20with%20bare%20concrete%20walls%2C%20daylight%20from%20an%20empty%20window%20frame%2C%20realistic%20press%20photo%2C%20no%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20real%20estate%20salesman%20in%20a%20suit%20holding%20a%20finger%20to%20his%20lips%20while%20handing%20a%20young%20couple%20a%20contract%20in%20an%20unfinished%20apartment%20with%20bare%20concrete%20walls%2C%20daylight%20from%20an%20empty%20window%20frame%2C%20realistic%20press%20photo%2C%20no%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 366308",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-02-v1.jpg",
+  "tg_message_ids": [
+    52,
+    53,
+    59
+  ],
+  "active_message_id": 52
 }

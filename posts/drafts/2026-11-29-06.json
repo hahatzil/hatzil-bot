@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T07:45:00+02:00",
   "story_url": "",
   "headline": "דיון בקבוצת הוואטסאפ של הורי כיתה ג' על מתנת סוף שנה למורה הגיע ל-412 הודעות; הוחלט על שובר ב-40 שקל",
@@ -13,5 +13,81 @@
     "woman kitchen smartphone"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an exhausted mother sitting at her kitchen table late at night, lit only by her smartphone screen, rubbing her forehead as the phone buzzes with endless messages, dim warm light, realistic press photo, no readable text"
+  "ai_prompt": "an exhausted mother sitting at her kitchen table late at night, lit only by her smartphone screen, rubbing her forehead as the phone buzzes with endless messages, dim warm light, realistic press photo, no readable text",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g669ff0e04e9a2ef4093d3956deaa66c72c9537de1687a7853678526e567a0d3fd23f1f6376be0f264c11e572a3b933ee25f07177f23ff69be1e15d149f427fed_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/gbae9384fcfaacbd1f0d46c123f7807ecd9ad233ab231447a55b88a07ef547b0a8bed6478d7ee4a170e3140299e89369aece914ea921b037ecd5a4eba8b96fe36_1280.jpg",
+      "credit": "Pixabay / arttoart97"
+    },
+    {
+      "url": "https://pixabay.com/get/g5bba5470973742b068588dd1024772ec1a3ad78e4cfa3acafdd2e065be389f3f7249f7a85ab3aa87ca93a9d5c245c9640681d2258aa81cd05c197c4135279e29_1280.jpg",
+      "credit": "Pixabay / erwinbosman"
+    },
+    {
+      "url": "https://pixabay.com/get/g9e88d95ca1ad623991fb39993da5208ece2715aa2a6febf6d7a895f17f4166e9912cce18c5f251ecf32ae1b704fb0923c35e1f745f4ca1d880f614bb62c0abe2_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g975088a7cf25264ba40a8e652c22fdc7238ca6beb07c6754a19c834e2c17fb29db430d28bb42dec0410fc563c15be8ade204843f9f53f7520e4cf931339b79aa_1280.jpg",
+      "credit": "Pixabay / tonynovikov"
+    },
+    {
+      "url": "https://pixabay.com/get/g186ec2f50e82ee6994f93fe29b21e1a32b78bf7df1c036e905b4ecdd861004cba850e3dfaa02b7890e2192fa9010e3be936a90051fa4660200fc29fb9576a5c8_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g8d4242830a66466e15168e58ebe381cbeeeb2cb2d1b97199b44b9db0a244a0177210be16a9e8d91531656f58203a7a5e70f70a3f1c99fb1f4f1bf2281c3a60e4_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/geb57f2bd6a79fea378337886ef054adb3079b0b081e4ec3186472ef39bb2c5f06ce7ca0f32f817401c455c51dda4489bd347aeafa69d0546da61dd3e09b669b6_1280.jpg",
+      "credit": "Pixabay / tranmautritam"
+    },
+    {
+      "url": "https://pixabay.com/get/g5399fe087f994513e3f53180894f96944b9a54435e519c453306c626d5f40be38964960a146952a7b8f92ffad858c890ec50393be3f4ebcae6bbcc974e78cd59_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e4dd979cb1ca37f7c6e5bcaa836605a56a9d65307505aa0d979bf4ac235d668f9f0bfe335f04ece3a5b451df0a160780a412286a585b04dadd568b3ad845fd7_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/gd7770c19925aa194fb5f438d2686a3bb919014ef058d931b713fa44c635dda2731fdb79330028e1ca4d2bbfe93877ab64d616a1761dd871ff098ca0dbea313df_1280.jpg",
+      "credit": "Pixabay / PatrickLFC93"
+    },
+    {
+      "url": "https://pixabay.com/get/g23ab762862a8c06953b8ac177d4a0a62a0ab509c67f4c612ee226b941604d0e67841bfb5cc24187386680fc7c2d976ca676ee63b43df17f3d315183274add8c8_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20mother%20sitting%20at%20her%20kitchen%20table%20late%20at%20night%2C%20lit%20only%20by%20her%20smartphone%20screen%2C%20rubbing%20her%20forehead%20as%20the%20phone%20buzzes%20with%20endless%20messages%2C%20dim%20warm%20light%2C%20realistic%20press%20photo%2C%20no%20readable%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20mother%20sitting%20at%20her%20kitchen%20table%20late%20at%20night%2C%20lit%20only%20by%20her%20smartphone%20screen%2C%20rubbing%20her%20forehead%20as%20the%20phone%20buzzes%20with%20endless%20messages%2C%20dim%20warm%20light%2C%20realistic%20press%20photo%2C%20no%20readable%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20mother%20sitting%20at%20her%20kitchen%20table%20late%20at%20night%2C%20lit%20only%20by%20her%20smartphone%20screen%2C%20rubbing%20her%20forehead%20as%20the%20phone%20buzzes%20with%20endless%20messages%2C%20dim%20warm%20light%2C%20realistic%20press%20photo%2C%20no%20readable%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Peggy_Marco",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-06-v1.jpg",
+  "tg_message_ids": [
+    78,
+    79,
+    85
+  ],
+  "active_message_id": 78
 }
