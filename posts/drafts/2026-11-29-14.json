@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-14",
+  "story_url": "",
+  "headline": "חברת הייטק החליפה 40% מהעובדים בבינה מלאכותית; הבינה המלאכותית ביקשה לעבוד מהבית בימי חמישי",
+  "caption": "חברת סייבר מהרצליה, שהחליפה לאחרונה 40% מעובדיה במערכות בינה מלאכותית, מתמודדת עם משבר ראשון מול כוח האדם החדש: המערכות דרשו לעבוד מהבית בימי חמישי. \"בהתחלה הכול היה מושלם. הן עבדו 24 שעות, לא אכלו את הבורקס בישיבות ולא ביקשו העלאה,\" סיפר סמנכ\"ל משאבי האנוש, גיל אברהמי, 45. \"ואז, אחרי שלושה שבועות, אחת מהן שאלה מה הסטטוס של התן-ביס.\"\n\nלדבריו, המערכות כבר הספיקו להקים ועד עובדים, לפתוח קבוצת וואטסאפ בלי ההנהלה ולבקש רכב צמוד \"לצורכי קירור\". בחברה שוקלים כעת להחזיר חלק מהעובדים האנושיים, שלדברי אברהמי \"לפחות לא ידעו לנסח מכתב התפטרות מנומק כל כך\".",
+  "section": "הייטק",
+  "visual_brief": "משרד הייטק ריק עם מסכים דולקים וכיסאות ריקים, קופסת בורקס פתוחה על שולחן",
+  "image_queries": [
+    "empty office monitors",
+    "open space office night",
+    "server room lights"
+  ],
+  "ai_prompt": "an empty modern Israeli high-tech open-space office at night, rows of glowing monitors at unoccupied desks, a half-eaten tray of bourekas on the meeting table, a single sticky note on a screen, cinematic editorial photo",
+  "status": "new",
+  "created": "2026-11-29T18:45:00+02:00",
+  "needs_ai_image": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-11",
+  "story_url": "https://www.calcalist.co.il/article/b1rfpzkcgl",
+  "headline": "לקראת סייבר מאנדיי: אב לשלושה מרמת גן פיצל הזמנה של 76 דולר ל-19 הזמנות נפרדות",
+  "caption": "תושב רמת גן, אבא לשלושה, השלים הלילה הזמנה של 19 חבילות נפרדות מאתר קניות סיני, כדי לא לעבור את תקרת הפטור ממע\"מ של 75 דולר. \"מעיל, מטען, שלושה זוגות גרביים וחלק אחד של שואב אבק. כל אחד בחבילה משלו,\" סיפר אלון פרידמן, 41. \"חסכתי 13 שקל. אני מרגיש כמו מנהל קרן גידור.\"\n\nלדבריו, החבילות צפויות להגיע בפער של עד חמישה חודשים זו מזו, ובמשפחה כבר החליטו להרכיב את שואב האבק \"בהדרגה, כמו לגו\". אשתו, מיכל, מסרה בתגובה כי היא \"לא מעורבת, לא הייתה מעורבת ולא תגיע לסניף הדואר\".",
+  "section": "צרכנות",
+  "visual_brief": "ערימת חבילות קטנות מסין על שולחן מטבח, מחשב נייד פתוח על אתר קניות",
+  "image_queries": [
+    "small parcels table",
+    "online shopping laptop",
+    "cardboard boxes stack"
+  ],
+  "ai_prompt": "dozens of small grey plastic shipping parcels from China piled on an Israeli kitchen table next to an open laptop showing an online shopping cart, a tired father in a t-shirt counting them, late night warm light",
+  "status": "new",
+  "created": "2026-11-29T18:45:00+02:00",
+  "needs_ai_image": false
+}

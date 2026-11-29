@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-13",
+  "story_url": "",
+  "headline": "בית קפה בפלורנטין הציג תפריט חדש: אספרסו 14 שקל, שקע חשמל 38",
+  "caption": "בית קפה בפלורנטין הציג תפריט חדש: אספרסו 14 שקל, שקע חשמל 38",
+  "section": "תרבות",
+  "visual_brief": "שולחן בבית קפה עם לפטופ מחובר לשקע, כוס אספרסו קטנה, לוח גיר עם מחירים",
+  "image_queries": [
+    "laptop cafe table",
+    "coffee shop chalkboard menu",
+    "power outlet cafe"
+  ],
+  "ai_prompt": "a hipster café in south Tel Aviv with a chalkboard menu on the wall, a laptop on a wooden table plugged into a wall socket with a small handwritten price tag hanging from the socket, tiny espresso cup, natural window light",
+  "status": "new",
+  "created": "2026-11-29T18:45:00+02:00",
+  "needs_ai_image": false
+}

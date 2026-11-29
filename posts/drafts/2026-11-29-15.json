@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-15",
+  "story_url": "",
+  "headline": "נהג באיילון איתת לפני שעבר נתיב; עוברי אורח הזעיקו את המשטרה",
+  "caption": "נהג שנסע באיילון צפון הפעיל אתמול את האיתות לפני מעבר נתיב, ונהגים שהיו בסביבה הזעיקו את המשטרה מחשש ל\"התנהגות חריגה\". \"ראיתי את האור המהבהב ופשוט קפאתי,\" סיפרה עדת ראייה, דנה כרמי, 33, מבת ים. \"שלושים שנה אני נוהגת פה. לא ידעתי שזה בכלל מחובר למשהו.\"\n\nבמשטרה מסרו כי הנהג נבדק ונמצא כשיר, אך הוא נשאל מדוע מצא לנכון \"להודיע לכולם מה הוא עומד לעשות\". לדברי גורם במשטרה, הנהג הסביר שקרא על האיתות בספר תאוריה ישן, \"ולכן הוא שוחרר בתנאים מגבילים: אסור לו להשתמש בו עד סוף החודש\".",
+  "section": "תחבורה",
+  "visual_brief": "פקק תנועה באיילון, אורות איתות כתומים של מכונית בודדת",
+  "image_queries": [
+    "highway traffic jam",
+    "car turn signal",
+    "traffic lights night"
+  ],
+  "ai_prompt": "heavy traffic on the Ayalon highway in Tel Aviv at dusk, one car in the middle lane with its orange turn signal blinking while surrounding drivers lean out of windows staring at it in shock, a police car arriving, editorial news photo",
+  "status": "new",
+  "created": "2026-11-29T18:45:00+02:00",
+  "needs_ai_image": false
+}
