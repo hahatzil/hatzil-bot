@@ -106,17 +106,18 @@
   "image_index": 0,
   "image_credit": "Pixabay / TheDigitalArtist",
   "ai_image": false,
-  "version": 1,
-  "media": "media/2026-11-29-55-v1.jpg",
+  "version": 2,
+  "media": "media/2026-11-29-55-v2.jpg",
   "tg_message_ids": [
     550,
     551,
     557,
     560,
     561,
-    562
+    562,
+    564
   ],
-  "active_message_id": 550,
+  "active_message_id": 564,
   "kb": 3,
   "characters": [
     "חזאי חובב בשנות ה-30",
