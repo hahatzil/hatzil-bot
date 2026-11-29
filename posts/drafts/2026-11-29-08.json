@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-08",
-  "status": "sent",
+  "status": "published",
   "created": "2026-11-29T18:30:00+02:00",
   "story_url": "https://www.idi.org.il/articles/66747",
   "headline": "חודש אחרי הבחירות: המפלגות סיכמו על 41 משרדי ממשלה, וכעת מחפשות להם 41 נושאים",
@@ -90,5 +90,6 @@
     97,
     103
   ],
-  "active_message_id": 96
+  "active_message_id": 96,
+  "ig_post_id": "17970984636209039"
 }
