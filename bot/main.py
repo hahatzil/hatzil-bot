@@ -99,7 +99,7 @@ def send_alternatives(d, max_stock=5, max_ai=0):
     d.setdefault("tg_message_ids", []).append(mid)
 
 
-KEYBOARD_VERSION = 2
+KEYBOARD_VERSION = 3
 
 
 def refresh_keyboards():
@@ -185,6 +185,12 @@ def on_callback(cb):
         d["status"] = "rejected"
         telegram.clear_buttons(old_mid)
         telegram.answer(cb["id"], "נגנז")
+    elif action == "thm":
+        d["theme"] = "light" if post_theme(d) == "dark" else "dark"
+        telegram.answer(cb["id"], "מחליף צבע…")
+        if make_version(d, reuse_source=True):
+            telegram.clear_buttons(old_mid)
+            send(d)
     elif action in ("edh", "edc"):
         field = "headline" if action == "edh" else "caption"
         title = ("✏️ שלח כאן את הכותרת החדשה (נגיעה בטקסט מעתיקה אותו):" if field == "headline"

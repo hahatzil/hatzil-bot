@@ -21,6 +21,7 @@ def buttons(draft_id):
     ], [
         {"text": "✏️ תקן כותרת", "callback_data": f"edh:{draft_id}"},
         {"text": "📝 תקן טקסט", "callback_data": f"edc:{draft_id}"},
+        {"text": "🎨 החלף צבע", "callback_data": f"thm:{draft_id}"},
     ]]}
 
 
