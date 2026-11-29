@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-08",
+  "status": "new",
+  "created": "2026-11-29T18:30:00+02:00",
+  "story_url": "https://www.idi.org.il/articles/66747",
+  "headline": "חודש אחרי הבחירות: המפלגות סיכמו על 41 משרדי ממשלה, וכעת מחפשות להם 41 נושאים",
+  "caption": "בטענה ש\"מדינה מורכבת ראויה לממשלה מורכבת\", הודיעו ביום ראשון נציגי המפלגות במשא ומתן הקואליציוני כי הושגה הסכמה עקרונית על הקמת 41 משרדי ממשלה, ומעתה יתמקדו הצדדים בשאלה מה כל אחד מהם יעשה. \"יש לנו כבר את השרים, את הנהגים ואת השלטים על הדלתות,\" אמר גורם המעורב במגעים. \"עכשיו נשאר רק החלק הטכני: להמציא לכל משרד תחום.\"\n\nלדבריו, בין ההצעות שעלו בדיונים: המשרד לתיאום כותרות, המשרד לשיתוף פעולה עם המשרד לשיתוף פעולה, והמשרד לענייני יום רביעי. מקורות במגעים ציינו כי אחד הצדדים עדיין מתעקש על תיק נוסף, \"לא משנה איזה, העיקר שיגיע עם רכב.\"",
+  "section": "פוליטיקה",
+  "theme": "light",
+  "visual_brief": "שולחן ישיבות ארוך עם עשרות שלטי שמות ריקים וכיסאות עור",
+  "image_queries": [
+    "empty conference table",
+    "meeting room chairs",
+    "government meeting"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a very long polished conference table in an official government meeting room with dozens of black leather chairs and blank name plates, Israeli flag in the corner, formal press-photo lighting"
+}

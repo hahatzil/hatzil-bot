@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-09",
+  "status": "new",
+  "created": "2026-11-29T18:30:00+02:00",
+  "story_url": "https://www.maariv.co.il/news/politics/article-1388811",
+  "headline": "הלמ\"ס: האינפלציה ירדה ל-1.1%; הציבור מתבקש להתחיל להרגיש את זה עד סוף החודש",
+  "caption": "הלמ\"ס: האינפלציה ירדה ל-1.1%; הציבור מתבקש להתחיל להרגיש את זה עד סוף החודש",
+  "section": "כלכלה",
+  "theme": "dark",
+  "visual_brief": "אישה עומדת מול מדף בסופר ובוהה במחיר",
+  "image_queries": [
+    "supermarket shopper shelf",
+    "woman grocery prices",
+    "shopping cart aisle"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a middle-aged Israeli woman standing in a supermarket aisle staring in disbelief at a price tag on a block of cottage cheese, shopping cart beside her, candid documentary photo"
+}
