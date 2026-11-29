@@ -18,6 +18,9 @@ def buttons(draft_id):
         {"text": "✅ פרסם", "callback_data": f"pub:{draft_id}"},
         {"text": "🔄 תמונה אחרת", "callback_data": f"img:{draft_id}"},
         {"text": "❌ גנוז", "callback_data": f"rej:{draft_id}"},
+    ], [
+        {"text": "✏️ תקן כותרת", "callback_data": f"edh:{draft_id}"},
+        {"text": "📝 תקן טקסט", "callback_data": f"edc:{draft_id}"},
     ]]}
 
 
@@ -111,3 +114,24 @@ def send_code(title, code, reply_to=None):
     if reply_to:
         data["reply_to_message_id"] = reply_to
     return _post("sendMessage", data=data)["message_id"]
+
+
+def ask_edit(title, current, reply_to=None):
+    """Prompt with the current text (tap to copy) and a forced reply box. Returns message id."""
+    import html
+    data = {"chat_id": TELEGRAM_CHAT_ID, "parse_mode": "HTML",
+            "text": f"{html.escape(title)}\n\n<code>{html.escape(current)}</code>",
+            "reply_markup": json.dumps({"force_reply": True, "input_field_placeholder": "הטקסט החדש"})}
+    if reply_to:
+        data["reply_to_message_id"] = reply_to
+    return _post("sendMessage", data=data)["message_id"]
+
+
+def set_buttons(message_id, draft_id):
+    try:
+        _post("editMessageReplyMarkup", data={"chat_id": TELEGRAM_CHAT_ID, "message_id": message_id,
+                                              "reply_markup": json.dumps(buttons(draft_id))})
+        return True
+    except Exception as e:
+        print("set buttons error:", e)
+        return False

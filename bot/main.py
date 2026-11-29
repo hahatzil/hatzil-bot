@@ -99,6 +99,19 @@ def send_alternatives(d, max_stock=5, max_ai=0):
     d.setdefault("tg_message_ids", []).append(mid)
 
 
+KEYBOARD_VERSION = 2
+
+
+def refresh_keyboards():
+    """Give already-sent posts the current set of buttons (once per keyboard version)."""
+    for d in store.load_all():
+        if d.get("status") in ("sent", "needs_image") and d.get("active_message_id") \
+                and d.get("kb") != KEYBOARD_VERSION:
+            telegram.set_buttons(d["active_message_id"], d["id"])
+            d["kb"] = KEYBOARD_VERSION
+            store.save(d)
+
+
 def process_new():
     sent = 0
     for d in store.load_all():
@@ -114,6 +127,7 @@ def process_new():
                 continue
             send(d)
             d["status"] = "sent"
+            d["kb"] = KEYBOARD_VERSION
             store.save(d)
             try:
                 if d.get("ai_prompt"):
@@ -171,6 +185,14 @@ def on_callback(cb):
         d["status"] = "rejected"
         telegram.clear_buttons(old_mid)
         telegram.answer(cb["id"], "נגנז")
+    elif action in ("edh", "edc"):
+        field = "headline" if action == "edh" else "caption"
+        title = ("✏️ שלח כאן את הכותרת החדשה (נגיעה בטקסט מעתיקה אותו):" if field == "headline"
+                 else "📝 שלח כאן את הטקסט החדש שמתחת לפוסט (נגיעה בטקסט מעתיקה אותו):")
+        mid = telegram.ask_edit(title, d.get(field, ""), reply_to=old_mid)
+        d.setdefault("tg_message_ids", []).append(mid)
+        d.setdefault("edit_prompts", {})[str(mid)] = field
+        telegram.answer(cb["id"], "שלח את הטקסט החדש כתשובה")
     elif action == "pick":
         d["image_index"] = int(arg)
         telegram.answer(cb["id"], "מרנדר עם התמונה שבחרת…")
@@ -206,6 +228,12 @@ def on_message(msg):
         return
     old_mid = d.get("active_message_id")
     text = (msg.get("text") or "").strip()
+    field = d.get("edit_prompts", {}).get(str(reply["message_id"]))
+    if field == "caption" and text:
+        d["caption"] = text
+        store.save(d)
+        telegram.send("הטקסט עודכן ✔ זה מה שיעלה לאינסטגרם מתחת לפוסט.", reply_to=old_mid)
+        return
     if msg.get("photo"):
         ok = make_version(d, new_image=telegram.download_photo(msg["photo"][-1]["file_id"]))
     elif text.startswith("קפשן:"):
@@ -303,6 +331,7 @@ if __name__ == "__main__":
         poll()
         if config.TELEGRAM_CHAT_ID:
             process_new()
+            refresh_keyboards()
             if config.ig_enabled():
                 ig_health(status)
         write_status(**status, result="ok", offset=store.get_offset(), warnings=WARNINGS)
