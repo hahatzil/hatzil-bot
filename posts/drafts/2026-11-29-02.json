@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-02",
+  "status": "new",
+  "created": "2026-11-29T07:45:00+02:00",
+  "story_url": "https://www.ynetnews.com/real-estate/article/hjfiwsoymg",
+  "headline": "יזם נדל\"ן הציע לרוכשי דירות הנחה של 400 אלף שקל, בתנאי שלעולם לא יגידו את המילה \"הנחה\"",
+  "caption": "לפי החוזה, מחיר הדירה \"נשאר יציב\" וההפרש יינתן לקונים כ\"מטבח מתנה\" בשווי 400 אלף שקל. המטבח כולל כיור אחד וצ'ק.",
+  "section": "נדל\"ן",
+  "visual_brief": "איש מכירות בחליפה לוחש לזוג צעיר באתר בנייה, אצבע על השפתיים",
+  "image_queries": [
+    "salesman whispering secret",
+    "couple signing contract",
+    "new apartment keys"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a real estate salesman in a suit holding a finger to his lips while handing a young couple a contract in an unfinished apartment with bare concrete walls, daylight from an empty window frame, realistic press photo, no text"
+}

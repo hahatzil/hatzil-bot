@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-01",
+  "status": "new",
+  "created": "2026-11-29T07:45:00+02:00",
+  "story_url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
+  "headline": "הצעת פשרה חדשה במשא ומתן הקואליציוני: ראשות הממשלה תתחלף כל 48 שעות, משרד האוצר כל שבוע",
+  "caption": "בכיר באחד הצדדים הסביר כי המנגנון \"מבטיח יציבות\". \"במקרה הגרוע, אם הממשלה תיפול, זה יקרה רק ליום וחצי.\"",
+  "section": "פוליטיקה",
+  "visual_brief": "שולחן ישיבות ארוך עם כיסא מנהל ריק ושעון חול גדול במרכז",
+  "image_queries": [
+    "hourglass meeting table",
+    "empty office chair",
+    "businessmen handshake"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a long empty government conference table with two identical leather chairs at its head and a large hourglass in the middle, harsh fluorescent office lighting, realistic press photo, no text, no real people"
+}

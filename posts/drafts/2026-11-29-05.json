@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-05",
+  "status": "new",
+  "created": "2026-11-29T07:45:00+02:00",
+  "story_url": "https://www.ynetnews.com/environment/article/sknsvm4mze",
+  "headline": "לקראת חורף סוער במיוחד הודיעה עירייה במרכז הארץ כי מערכת הניקוז מוכנה, והציגה לתקשורת שני דליים חדשים",
+  "caption": "\"הדלי הכחול מיועד לצפון העיר, האדום לדרום,\" הסביר מהנדס העירייה. \"אם יהיה עומס, ראש העירייה התחייב להגיע אישית עם סמרטוט.\"",
+  "section": "מזג אוויר",
+  "visual_brief": "פקיד עירייה בעניבה עומד ברחוב מוצף ומציג בגאווה שני דליים פלסטיק",
+  "image_queries": [
+    "flooded street rain",
+    "plastic buckets",
+    "man holding bucket"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "a serious municipal official in a tie and reflective vest standing proudly at a podium on a flooded city street, presenting two plastic buckets, one blue and one red, to a few journalists holding umbrellas, grey rainy light, realistic press photo, no text"
+}

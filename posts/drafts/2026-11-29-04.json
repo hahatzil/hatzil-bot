@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-04",
+  "status": "new",
+  "created": "2026-11-29T07:45:00+02:00",
+  "story_url": "https://www.ynetnews.com/article/sj0oltyizg",
+  "headline": "בשל עבודות המטרו אושרה ההסטה ה-14 של קו אוטובוס עירוני בתל אביב; הקו עובר כעת דרך ירושלים",
+  "caption": "\"זה זמני, עד סיום העבודות,\" מסר דובר חברת התחבורה. \"כלומר בערך עד שהנהג ייצא לפנסיה, או הילדים שלו.\"",
+  "section": "תחבורה",
+  "visual_brief": "נוסעים מבולבלים באוטובוס מביטים מהחלון על נוף הרים, או שלט הסטה עם חצים לכל הכיוונים",
+  "image_queries": [
+    "confused bus passengers",
+    "detour sign road",
+    "bus window mountains"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "tired commuters on a city bus looking out the window in confusion at rolling hills and a highway instead of city streets, one woman checking her phone in disbelief, midday light, realistic press photo, no text"
+}

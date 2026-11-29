@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-03",
+  "status": "new",
+  "created": "2026-11-29T07:45:00+02:00",
+  "story_url": "https://www.maariv.co.il/economy/consumerism/article-1389962",
+  "headline": "מחקר: הישראלי הממוצע חסך השנה 2,300 שקל בבלאק פריידי על מוצרים שלא היה קונה בכלל",
+  "caption": "\"בלי המבצע הייתי מוציא אפס שקל על מפזר ריח חכם,\" אמר תושב חולון בן 41. \"ככה יצאתי עם שלושה, ואחד מהם מדבר.\"",
+  "section": "צרכנות",
+  "visual_brief": "גבר בסלון מוקף בקופסאות משלוח פתוחות, מחזיק גאדג'ט קטן ומביט בו בבלבול",
+  "image_queries": [
+    "man many boxes",
+    "confused man gadget",
+    "online shopping packages"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a puzzled man in his forties sitting on a living room sofa surrounded by stacks of opened delivery boxes, holding a small white smart diffuser and staring at it, evening lamp light, realistic press photo, no text"
+}
