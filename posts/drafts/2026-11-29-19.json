@@ -11,7 +11,7 @@
     "family dinner food spread"
   ],
   "ai_prompt": "an overloaded Israeli Friday night dinner table covered edge to edge with dozens of small salad bowls, three whole roasted chickens, challah, rice and kubbeh, not a single empty space, warm home lighting, top-down documentary photo",
-  "status": "sent",
+  "status": "published",
   "created": "2026-11-29T19:00:00+02:00",
   "needs_ai_image": false,
   "candidates": [
@@ -91,5 +91,6 @@
     215
   ],
   "active_message_id": 215,
-  "kb": 3
+  "kb": 3,
+  "ig_post_id": "18118906787603599"
 }
