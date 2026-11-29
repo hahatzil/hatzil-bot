@@ -96,6 +96,30 @@ def send_slides(d):
     send(d)
 
 
+def build_carousel(d):
+    """Carousel written as text: each slide gets its own photo and the regular card design.
+    Fills d["slides"] so it goes out like a pre-designed carousel."""
+    out = []
+    for i, sl in enumerate(d["carousel"][:10], 1):
+        rel = f"media/formats/{d['id']}-{i}.jpg"
+        if not (config.ROOT / rel).exists():
+            q = sl.get("query")
+            cands = images.build_candidates({"image_queries": [q] if q else [], "ai_prompt": sl.get("ai_prompt", ""),
+                                             "needs_ai_image": not q})
+            img = None
+            for c in cands:
+                img = images.download(c["url"])
+                if img:
+                    break
+            if img is None:
+                raise RuntimeError(f"no image for slide {i}")
+            (config.ROOT / rel).parent.mkdir(parents=True, exist_ok=True)
+            render.render(sl["text"], img, d.get("section", "") if i == 1 else f"{i}/{len(d['carousel'])}",
+                          config.ROOT / rel, theme=post_theme(d))
+        out.append(rel)
+    d["slides"] = out
+
+
 def people_path(d):
     return config.MEDIA / "src" / f"{d['id']}-people.png"
 
@@ -276,6 +300,8 @@ def process_new():
         if d.get("status", "new") != "new":
             continue
         try:
+            if d.get("carousel") and not d.get("slides"):
+                build_carousel(d)
             if d.get("slides"):
                 send_slides(d)
                 d["status"] = "sent"
