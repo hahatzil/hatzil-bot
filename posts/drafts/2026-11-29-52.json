@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-52",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:35:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -14,5 +14,82 @@
     "rain storm street"
   ],
   "cutout_prompt": "an inflatable pink flamingo pool float",
-  "ai_prompt": "a flooded city street in Israel during heavy rain, cars driving through deep water, gray sky, editorial news photo"
+  "ai_prompt": "a flooded city street in Israel during heavy rain, cars driving through deep water, gray sky, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g4f105635fee648a5bc57eeae0f42562273cfb4f03d5e1499386bae7b3b1c219667f77f0a5154ee9528735f08e399fcc96e661dd17b7dc1d344d5143af29db107_1280.jpg",
+      "credit": "Pixabay / BMeyendriesch"
+    },
+    {
+      "url": "https://pixabay.com/get/g049e9f5366800b95c960f5081ed6364d775eedf464a49d4bd356f96edcaf72a515aa1bc696631542db84d44eb7efe0b2e6b1db96488ef98ad2358b89c4a912b5_1280.jpg",
+      "credit": "Pixabay / adege"
+    },
+    {
+      "url": "https://pixabay.com/get/g85b5407cec5581fd2d8fcc72ffa4984e84f5c63d9773df2287f2bec533cbe84e2887fa215127b3b3dbed23b4ab359d0a38115fdbfd247cc2fa3606154f901d77_1280.jpg",
+      "credit": "Pixabay / TheDigitalArtist"
+    },
+    {
+      "url": "https://pixabay.com/get/gb5458366b3313d0699df0c057b0d6ac5c994b160300e981c365cba9454ae979e51ffecd13d95e4c27d71a2a3d8bb9c051d490e5a34ba16d5712e03a853c35e0f_1280.jpg",
+      "credit": "Pixabay / j_lloa"
+    },
+    {
+      "url": "https://pixabay.com/get/gc0699ffe0e14ed939a647752d8b0a1fdb363dcd6da5306c7b8230c7b6ca8bfa0de9e770372763b5068eac514427b0f05_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd1bac031a45332257127ee503737237bcc8964235c64de9f1431b52081e5abad6f56cae336759752f1602229f47f05a9e2a37c8025f9007772f8dce1db655c9_1280.jpg",
+      "credit": "Pixabay / xusenru"
+    },
+    {
+      "url": "https://pixabay.com/get/g1c2c8773e14414a7f6397fb8404f80a4d9040a48639543bc5dc2ff4536e58760c9117a48039b178e505b4185c9ec3e74_1280.jpg",
+      "credit": "Pixabay / jsptoa"
+    },
+    {
+      "url": "https://pixabay.com/get/g665da1dae908f25e5b6b10034987516e33a81cb242b29a7eae986d2d5fd998b87176f775d25d76431576c12b623e4d5fe53318195463a4f4c167f609e194a873_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/g51bc451ad70623945ad25ba0ea989c668de44a85afae93881d1077ead24e8fab2cbded07e7a8f6e01a8dccf36573de98_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g74ea6b531a323da1a34916656bf43de6c8e3e32241a82f3ae15a259ad5e7556477d69a4011ef70208132bfb972448f8bab2816acd08ea8c6c5587765a3a83180_1280.jpg",
+      "credit": "Pixabay / AllThingsCoastal"
+    },
+    {
+      "url": "https://pixabay.com/get/g5335dc657b99e01a04f894dfc46f4d08b386a20e97bfc4909b9594d232deb44568d37341d0e8d447c80d336d491509fc101b81a51df46d87c9fbcd9539812d69_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/ged9abce3d21a77bc4899dbf79fd20e1c5099c94a27a46ce9811ec8cdb0c03f4134893f9d71766a98e0b114f08fec52f011d3a33396ea3463d3f8d50eaafc4c5b_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20flooded%20city%20street%20in%20Israel%20during%20heavy%20rain%2C%20cars%20driving%20through%20deep%20water%2C%20gray%20sky%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20flooded%20city%20street%20in%20Israel%20during%20heavy%20rain%2C%20cars%20driving%20through%20deep%20water%2C%20gray%20sky%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20flooded%20city%20street%20in%20Israel%20during%20heavy%20rain%2C%20cars%20driving%20through%20deep%20water%2C%20gray%20sky%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / BMeyendriesch",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-52-v1.jpg",
+  "tg_message_ids": [
+    526,
+    527,
+    533
+  ],
+  "active_message_id": 526,
+  "kb": 3
 }

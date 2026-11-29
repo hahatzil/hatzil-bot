@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-51",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:35:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -14,5 +14,82 @@
     "mediterranean promenade palm trees"
   ],
   "cutout_prompt": "an old wooden snow sled with red runners",
-  "ai_prompt": "a sunny Mediterranean beach promenade in Israel with palm trees and blue sky, editorial news photo"
+  "ai_prompt": "a sunny Mediterranean beach promenade in Israel with palm trees and blue sky, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc16508aac33d955058ca955f748ce02d9a41ff22515274e38346d0bb6f51d74dd09824edbdd28b44c77b68c4ee32030daddb5ae3875d0ea6d8e6d77096569681_1280.jpg",
+      "credit": "Pixabay / ELG21"
+    },
+    {
+      "url": "https://pixabay.com/get/g521b01c8eaccc2b02916c9b3a1a676230abb092ec30addacfa981242d52c3faf88309baba8fc5cf6bad65860b6c7e84eec9f353b2c59754457751d12ce5b6e0b_1280.jpg",
+      "credit": "Pixabay / Hans"
+    },
+    {
+      "url": "https://pixabay.com/get/ge15f8bc6b506b038ccbef31636f4810fbfa8c2bd8e61739f280038066590659411e51f92358c0aa1c8fa1e947f32aa8c814d46aa85994aca57545600966730e3_1280.jpg",
+      "credit": "Pixabay / lecreusois"
+    },
+    {
+      "url": "https://pixabay.com/get/g8947b90945d5e9e1718ad75026f84511c1de9e9ec164c6c22260e52eef53f5f21b6a167a618b3e9db2fc2266128961f75e349974d860ee9394c7dec19ed23c20_1280.jpg",
+      "credit": "Pixabay / Michelle-Maria"
+    },
+    {
+      "url": "https://pixabay.com/get/g5040e4e86226c4da408b29c6adfc4e86e172153050d5beb2532a089b837fd117431fcb28d05e87025b0f7b1770dca8a1bda8db0df64317365abd21f61cf24528_1280.jpg",
+      "credit": "Pixabay / socialneuron"
+    },
+    {
+      "url": "https://pixabay.com/get/g2866c0f3208ffc7e4fb5b4dc307b19f8e25c0ab315be13fca5240f60e2dfc02b3f1329a25033bafa40a8ea05a23114716db1e53b9874739993f61e7f32ba7c48_1280.jpg",
+      "credit": "Pixabay / casischatz"
+    },
+    {
+      "url": "https://pixabay.com/get/g683602a60e94d9c5cd5e9adbc3cb220ad1818a68a5114e1670a25c7a523716f355bd53ea950d2065f6fc2f93150b937a9a79cc24d516a84cb51ddb8d2a2d7d6d_1280.jpg",
+      "credit": "Pixabay / 27707"
+    },
+    {
+      "url": "https://pixabay.com/get/ga12a13965cdb4f08b496b09264e1ec11d2b0fba944010996edd0b1c5083ec9d3788e397ab7aabb5222b9c532f4774c00cbeb8f5d651365af9777cf1db31cb3a5_1280.jpg",
+      "credit": "Pixabay / jplenio"
+    },
+    {
+      "url": "https://pixabay.com/get/g1526b342c224fd77f4683da1e3f0829cb0af2b510e53cc204d9ea371207824303d404c989b3d687c2937dbcf38dd233cfab009768d7f117b83f767d9d346c0e0_1280.jpg",
+      "credit": "Pixabay / dimitrisvetsikas1969"
+    },
+    {
+      "url": "https://pixabay.com/get/g24de5320bd8f9b194e50355a964c7705ffd72ce3a3a0e08ad82b06d3c6cef8ea95f5f69356e12a370f810c691ea04a4ae31fab30b07049904e9b700b76fd0bc8_1280.jpg",
+      "credit": "Pixabay / Walkerssk"
+    },
+    {
+      "url": "https://pixabay.com/get/ga6bea2f1391606e9a191746967cb8f6ee9f9c32682286b03ab5fdc5d8dfd90a16b0c376666aa11a1b44465636371549ecc66492bfe201b35666c75b153779fc3_1280.jpg",
+      "credit": "Pixabay / jatocreate"
+    },
+    {
+      "url": "https://pixabay.com/get/g07e72762dcbcce52ec90cbd7e390ee6c64ac88eef625ce7db660b09b4e13019bf6e2edabaade15bc5b1e310bcf94491e_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20sunny%20Mediterranean%20beach%20promenade%20in%20Israel%20with%20palm%20trees%20and%20blue%20sky%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20sunny%20Mediterranean%20beach%20promenade%20in%20Israel%20with%20palm%20trees%20and%20blue%20sky%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20sunny%20Mediterranean%20beach%20promenade%20in%20Israel%20with%20palm%20trees%20and%20blue%20sky%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ELG21",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-51-v1.jpg",
+  "tg_message_ids": [
+    518,
+    519,
+    525
+  ],
+  "active_message_id": 518,
+  "kb": 3
 }

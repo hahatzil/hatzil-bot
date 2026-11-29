@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-53",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:35:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -14,5 +14,82 @@
     "meeting room empty chairs"
   ],
   "cutout_prompt": "a black leather executive office chair with a large white kitchen timer on the seat",
-  "ai_prompt": "an empty formal government meeting room with a long table and flags, editorial news photo, no people"
+  "ai_prompt": "an empty formal government meeting room with a long table and flags, editorial news photo, no people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7bb2f2d81ba50eaeefdbc6268a1f7b9d6975b0f79e08340f477c7c2003617ec36811bede35ef5aa8cf5030126cad3c4d24309819c5733ff6bc0771b8a7ff809b_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gbf69c4a568fd6a4e0bfa8bd6e6c13f951aae65fbcb550241292699b9c0b94cab4bac15c16375315a2ec265f29e5f19c7d40eec21e71c48fe0d1370fc8da1fe36_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g3f65f570ed9f70a4ddf7ca37b2aabcb2557526b33ee13a49f4ee0a0e2c6243e173ffcf63b028418617dd066a3969bf381a82a17524d192808c755f1746957176_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g36b98d1f03ef02e3f8393b1a3bab5c4a998e9af39a9e07fd0311dc819ac46fd57b9a86e78b83241b837c394df674b6dc515b4ab692d8ad96fe5bbec9a871d592_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gfdd234cbabb20884855f425f5e8736e35f5c9de3c3a2b99af2bfb517b67b4fa80f387f8816665e7115a3db25e1725ae3d03cf79df8b4397aefa2aee87e6d1ede_1280.jpg",
+      "credit": "Pixabay / kdg2020"
+    },
+    {
+      "url": "https://pixabay.com/get/gaa12e6e9383ba1447a41739529ad86bc0dba533ffd0e25c0871fdb434dd513494de09a7ac27912f25057fe9b76d594e60088966211aad28d3d2ceafae104007a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd053e01d999641f813ef6711c9b04ca0a9f2677aac9b6e59d7e4c3d2723b9e8b702f3cb1b14e96ae3801bd41617174adcbcf7b65c71b379cf9864a12874f98d8_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g668bf191e4b1f1b61fc4d207f8b71bc65650151288a2c34ea98187768edddee7ec066f8042993cd521fd8730b0188cd1f0719fa0dd5922885e26587588a0ef1b_1280.jpg",
+      "credit": "Pixabay / LoboStudioHamburg"
+    },
+    {
+      "url": "https://pixabay.com/get/ge3837b72b57bdb5b7578e7396f185dba5adc5701729abc0362d169f769cf1c5c7842673b84dad8d19abc2a1ac4f51f218af72ee43e5de2f463c2ee0cc49396aa_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd24aa7be9ffc8af24d8ab64bc17149380d5efc84bbc3895ee68ca5ae4b7ffc53aef8c7f91eb5c3e6bfb0dcf9c8ee55780a6954f37e47996a9d6fd5683c15195b_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g7136c8ad00bc34064528166e0bb3d13c94240a3e082466e6f80619b0b865b3fe461fb76d4f8b10379591b06468274cf879c168e0ba92dba1d536aa3cdf65e57e_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g3e2e14d9c974eff50f32b6368e0b4500e1d6191586b527d93519a0062a7c42dd5f3f59bbea3d79ff7996dccc649eb0bdf5e92baf6da73b60032d4c27f9f40ee4_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20formal%20government%20meeting%20room%20with%20a%20long%20table%20and%20flags%2C%20editorial%20news%20photo%2C%20no%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20formal%20government%20meeting%20room%20with%20a%20long%20table%20and%20flags%2C%20editorial%20news%20photo%2C%20no%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20formal%20government%20meeting%20room%20with%20a%20long%20table%20and%20flags%2C%20editorial%20news%20photo%2C%20no%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-53-v1.jpg",
+  "tg_message_ids": [
+    534,
+    535,
+    541
+  ],
+  "active_message_id": 534,
+  "kb": 3
 }

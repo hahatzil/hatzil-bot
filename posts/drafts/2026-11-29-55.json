@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-55",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:35:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -37,5 +37,82 @@
     "storm clouds over buildings",
     "thunderstorm sky city"
   ],
-  "ai_prompt": "dramatic dark storm clouds over an Israeli city skyline, editorial news photo"
+  "ai_prompt": "dramatic dark storm clouds over an Israeli city skyline, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf3ea31c9cf412e951a1aca2ec1b4f67c08a82a59e3faae4992f2b267a654a0262fcccf97f857fac0b1b0b73596e8285ddf5038afbae4e2b5cca8449923fd5e90_1280.jpg",
+      "credit": "Pixabay / TheDigitalArtist"
+    },
+    {
+      "url": "https://pixabay.com/get/gbae5fa24424c3b9e0471002e5edbafcbc81d71fcca869e584ff10251f79320c9fe31ab112b00f179a9136ba7842367c608ab1fbeb738450e7b3ae73e11700fa6_1280.jpg",
+      "credit": "Pixabay / Felix-Mittermeier"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb72b1ac8d48da44ba62031679622c0b5f49176529ac551995d44a5ec398e332b7039573aa541af625c3ba0d2984790df0fc5bc9fff6f9411a3c462ce07ec62d_1280.jpg",
+      "credit": "Pixabay / anurajsl"
+    },
+    {
+      "url": "https://pixabay.com/get/g8d4254f897fdda78691b4613cd7b3889504850fa8be93faf869cc6960331c7a22e98608d8bdf1d07a44d79829758c77936ea007d4a81f29761c9a5895870d188_1280.jpg",
+      "credit": "Pixabay / TheOtherKev"
+    },
+    {
+      "url": "https://pixabay.com/get/ge4768c26d19bed31de254902e93d5f4bb2b2e65aab03cd1a36bcb991d4b686aca30a953aab3e1b34efb510181c471c65054d30677a8119ba47e6eabdd9cf3003_1280.jpg",
+      "credit": "Pixabay / ELG21"
+    },
+    {
+      "url": "https://pixabay.com/get/ga44fe8d37b5d86c63a5be87f2eb0b6eaa632f3484bf9d623a602bc30fab130e7859f604fd818c9508ff97dd89a0ae24024e160b63266ff4d0c6cf5931edfcc14_1280.jpg",
+      "credit": "Pixabay / jdblack"
+    },
+    {
+      "url": "https://pixabay.com/get/gbb1f0c811ab463e47534efe9cacd2c4018393e8e1281f8a1e1052ff3451efadea619a84f356c5288edd1d5d017e6f958913e7376e48677fa9504385a9adcb669_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/gb4ad3721d50ff2b84d7930dcf184243d6e3399d9bc81f98c7262657ef0a42bc134a4a5bb0f94a4b61c460173bdd1ddd917a59a1c7ce402f07bc096bb93d78f53_1280.jpg",
+      "credit": "Pixabay / TheDigitalArtist"
+    },
+    {
+      "url": "https://pixabay.com/get/gf0e43a6edd134ae4218f94041b06d0f3890ec78c987ce1a016e15976d9f20fe8941955c369a2f3958984ff7ae1d6ee6ceb47f4dcb1918783f77efd177ae07f51_1280.jpg",
+      "credit": "Pixabay / naturepic"
+    },
+    {
+      "url": "https://pixabay.com/get/g6c62a182619786943f9cf140bc0bc8204cfacceb763155f72f4d3de2fc068005fc26f53f0615480bf270fb3a5e7739e1a348d0e56ad40e67212aeb8fe9d2b0fb_1280.jpg",
+      "credit": "Pixabay / anurajsl"
+    },
+    {
+      "url": "https://pixabay.com/get/g4af249f86881bbfff7fb843dba3ad867cd07655f67665c80c79de7765e5e9640b557c52aa9efb2633b8c7fa6346db3ea8f65926c8a0ab9a6915715de66a43230_1280.jpg",
+      "credit": "Pixabay / Felix-Mittermeier"
+    },
+    {
+      "url": "https://pixabay.com/get/g52870180be59adccd1d222a3708df3a1fec51155e6520aac1b56dedfeb15f5a75f640f91f27691fa35f0143c87f3ec9826ffd9ccf54a865b4c0b3eb551731678_1280.jpg",
+      "credit": "Pixabay / ractapopulous"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/dramatic%20dark%20storm%20clouds%20over%20an%20Israeli%20city%20skyline%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/dramatic%20dark%20storm%20clouds%20over%20an%20Israeli%20city%20skyline%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/dramatic%20dark%20storm%20clouds%20over%20an%20Israeli%20city%20skyline%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / TheDigitalArtist",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-55-v1.jpg",
+  "tg_message_ids": [
+    550,
+    551,
+    557
+  ],
+  "active_message_id": 550,
+  "kb": 3
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-54",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:35:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -38,5 +38,82 @@
     "kids pizza dinner",
     "kitchen table evening"
   ],
-  "ai_prompt": "a messy family kitchen table in the evening with an empty pizza box and plates, warm light, editorial news photo"
+  "ai_prompt": "a messy family kitchen table in the evening with an empty pizza box and plates, warm light, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g03168b69d7559fcc99dbd11a398ec1919e9485400996c481483a52a5ad5bcd8f9bed127fdcee5f1357eeb081f5d5ae49560aa470790f5e6ffd3e563003c66cd1_1280.jpg",
+      "credit": "Pixabay / inoehren"
+    },
+    {
+      "url": "https://pixabay.com/get/g638f556c2983bc21e98ce9760de8f1ef083d23141cb1c75f5a8af232c404f2132990fe6b3663361ed85ac3aab61e2b6d1db57951462e6f9aa6cb7f56049f7fc1_1280.jpg",
+      "credit": "Pixabay / igorovsyannykov"
+    },
+    {
+      "url": "https://pixabay.com/get/g7eb0ec8a63a95d2f021a37cb0809f2c36bc22359ba183c68e8e6f6997eb326067cafffcfb14075dc9ef00471ea96e4b93cb37786715d968c34852e7f1605fcf3_1280.jpg",
+      "credit": "Pixabay / Michelle-Maria"
+    },
+    {
+      "url": "https://pixabay.com/get/ga736aa15ec5eb355bf753a29c112c3f59ce910f7688228835cce41d7e8c7022525e3ced9b27b85544ee927c581687cdd84517269ccc9fd96bc4da84b11393d40_1280.jpg",
+      "credit": "Pixabay / FernandoZ"
+    },
+    {
+      "url": "https://pixabay.com/get/g4f85a24c359340718a5ec0b0ded4fdf3ff5a31942b7d82bd9c0eef51dbde5a1bde4606295da8db2a3f65c2141821ec824b9dd7a98159ebe8238d3f86bb15560b_1280.jpg",
+      "credit": "Pixabay / zuzi99"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd90a7aed07e91decbdeedb2fe32a9ee561c246290ea368b6fde0bc3dd8446521c0523a67f047254d447a93bfb4fe65824f7434294230300e1e5498de13f9853_1280.jpg",
+      "credit": "Pixabay / JingSun"
+    },
+    {
+      "url": "https://pixabay.com/get/g09e74c1b50c7be3c6f2c2018de0151fcbc1e84b18d7d91b1251fe7f89b5794ccc0d0261c7d48943256cf491f74517a1ba903a2e3e44347a7c5a7915338e5285c_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/ge28be1e9c5aa51ab9ca7670add3e1fa164b2c234cb7057093eb426f69f8ca7a1e772b89f22c602d3d5d9d6f6da88d9fce9efccd5b634c1591ae696e2112a2f99_1280.jpg",
+      "credit": "Pixabay / px_steven_be"
+    },
+    {
+      "url": "https://pixabay.com/get/gfde8abd9014f2cdcdd8ae22b6c4877cdf71fcce942eeb87c52e6d0b0dbc6e4b9217867d826ca20e7e3200d8960e4ed8db54401daf3671e646761119a3a492961_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g589ac38a3532f9f71de96efd81ec286cd3b5c35dcffc3af7b1999058e523968d395e18cf78a00abdaafede9daa9c73ffacc5a754b3148fd2b22bb7372d6c0cbc_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/gf0fb2e34aa00b48ffbc1e0986c8460a42224c24d1f2995936e816d22ec049934da0c9281884d18d3d6314c5763599639d3a94d43dd973ffe68e6a529be3b538b_1280.jpg",
+      "credit": "Pixabay / MatteoPhotoPro2020"
+    },
+    {
+      "url": "https://pixabay.com/get/g6b2a1744cac3623117d80310671b3a8ded8574a9ea6d0f373572ea67e2557509d24bab61781784a76926ce15a4ed35eb2647e55b4787755c3f811b0b053c1a87_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20messy%20family%20kitchen%20table%20in%20the%20evening%20with%20an%20empty%20pizza%20box%20and%20plates%2C%20warm%20light%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20messy%20family%20kitchen%20table%20in%20the%20evening%20with%20an%20empty%20pizza%20box%20and%20plates%2C%20warm%20light%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20messy%20family%20kitchen%20table%20in%20the%20evening%20with%20an%20empty%20pizza%20box%20and%20plates%2C%20warm%20light%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / inoehren",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-54-v1.jpg",
+  "tg_message_ids": [
+    542,
+    543,
+    549
+  ],
+  "active_message_id": 542,
+  "kb": 3
 }
