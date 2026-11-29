@@ -47,7 +47,7 @@ body.social #card{display:block;position:absolute;top:110px;left:90px;right:90px
 .reply{border-top:1px solid #e6e9ec;margin-top:18px;padding-top:22px}
 .reply .av{width:72px;height:72px;flex-basis:72px;font-size:32px}
 .reply .txt{font-size:34px;margin:10px 0 0 0;padding-right:92px}
-body.social #banners{position:absolute;right:56px;left:56px;bottom:150px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+body.social #banners{position:absolute;right:56px;left:56px;bottom:136px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .ban{white-space:nowrap;background:var(--red);color:#fff;font:700 58px/1.15 'Heebo';padding:8px 26px 12px;box-shadow:0 6px 16px rgba(0,0,0,.35)}
 body.social #foot{position:absolute;bottom:46px;right:56px}
 body.social #foot .logo{height:64px}
@@ -105,29 +105,23 @@ body.social #band,body.social #cutout{display:none}
     if(P.layout==="collage") while(h.scrollHeight>330 && size>48){size-=2;h.style.fontSize=size+'px';}
     if(P.layout==="social"){const c=$('card'),b=$('banners');let t=38;
       while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-30 && t>26){t-=2;c.querySelectorAll('.txt').forEach(e=>e.style.fontSize=t+'px');}
-      // characters: own column on the left, below the post card; headline banners get the rest, no overlap
+      // characters: bottom-left below the post card. The son stands behind, the second figure in front and lower.
+      // The red lines keep the author's breaks and sit over their bodies, below their faces.
+      const fitBanners=()=>{let f=60;const ok=()=>[...b.children].every(x=>x.scrollWidth<=b.clientWidth+1);
+        [...b.children].forEach(x=>x.style.fontSize=f+'px');
+        while(!ok() && f>44){f-=2;[...b.children].forEach(x=>x.style.fontSize=f+'px');}};
+      fitBanners();
       const zone=$('people');
       if(zone.classList.contains('on')){
-        c.style.top='60px'; c.style.padding='32px 38px 20px';  // tighter card leaves room for the characters
+        c.style.top='60px'; c.style.padding='32px 38px 20px';
         let t2=Math.min(t,34); c.querySelectorAll('.txt').forEach(e=>e.style.fontSize=t2+'px');
-        const avail=1350-c.getBoundingClientRect().bottom-16, maxW=460, im=[...zone.querySelectorAll('img')];
-        const lay=(H)=>{ // back figure tall on the left, front figure lower and overlapping, like a tabloid collage
-          let x=0; const hs=[H, H*0.8];
-          im.forEach((e,i)=>{const h=hs[i]||H*0.8, w=h*e.naturalWidth/e.naturalHeight;
-            e.style.height=h+'px'; e.style.width=w+'px'; e.style.left=x+'px'; e.style.zIndex=i+1; x+= i===0 ? w*0.62 : w;});
-          return Math.max(...im.map(e=>e.offsetLeft+e.offsetWidth));};
-        let H=avail, W=lay(H); if(W>maxW){H=H*maxW/W; W=lay(H);}
-        zone.style.width=W+'px'; zone.style.height=avail+'px';
-        b.style.left=(W+24)+'px'; b.style.alignItems='flex-start';
-        // keep the headline big: re-break the words into as many red lines as the column needs
-        const words=lines.join(' ').split(/\s+/), colW=b.clientWidth;
-        const build=(f)=>{b.innerHTML='';let cur=[];
-          const mk=t=>{const e=document.createElement('div');e.className='ban';e.style.fontSize=f+'px';e.textContent=t;b.appendChild(e);return e;};
-          words.forEach(w=>{const e=mk([...cur,w].join(' '));
-            if(e.scrollWidth>colW+1 && cur.length){e.textContent=cur.join(' ');cur=[w];} else {b.removeChild(e);cur.push(w);}});
-          if(cur.length) mk(cur.join(' '));
-          return b.getBoundingClientRect().top>c.getBoundingClientRect().bottom+20;};
-        let f=60; while(!build(f) && f>44) f-=2;
+        const top=c.getBoundingClientRect().bottom+14, avail=1350-top, im=[...zone.querySelectorAll('img')];
+        zone.style.width='640px'; zone.style.height=avail+'px';
+        // faces (top ~40% of a waist-up figure) must end above the red lines
+        const bTop=b.getBoundingClientRect().top, need=(1350-(bTop-12))/0.6;
+        im.forEach((e,i)=>{const h=i===0?avail:Math.min(avail*0.9,Math.max(avail*0.72,need)), w=h*e.naturalWidth/e.naturalHeight;
+          e.style.height=h+'px'; e.style.width=w+'px'; e.style.zIndex=i+1;
+          e.style.left=(i===0?0:Math.max(0,im[0].offsetWidth*0.5))+'px';});
       }
     }
     document.body.dataset.ready='1';

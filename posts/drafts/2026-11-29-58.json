@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-58",
+  "status": "new",
+  "created": "2026-11-29T22:00:00+02:00",
+  "story_url": "",
+  "headline": "לקראת הסערה ביום רביעי, 40% מעובדי ההייטק הודיעו מראש על עבודה מהבית, כולל אלה שעובדים מהבית ממילא",
+  "caption": "התחזית צופה עד 100 מ\"מ גשם בין שלישי לרביעי, ובחברות רבות כבר התקבלו הודעות \"בגלל מזג האוויר\". \"אני עובד מהבית מאז 2020, אבל רציתי שיידעו שגם הפעם זה מוצדק\", הסביר עידו פרידמן, 34, מפתח מרמת גן. לדבריו, הוא שוקל להודיע גם על יום חמישי, \"בגלל השלג בחרמון\".",
+  "section": "הייטק",
+  "visual_brief": "remote work rain window laptop",
+  "image_queries": [
+    "working from home rain",
+    "laptop rain window",
+    "home office rainy day"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a young Israeli tech worker in a hoodie working on a laptop at home next to a rainy window, cozy blanket, editorial news photo"
+}

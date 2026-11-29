@@ -8,8 +8,8 @@
   "section": "מזג אוויר",
   "headline": "חזאי חובב פרסם אזהרה מפני הסערה; אמא שלו ביקשה חלב",
   "banners": [
-    "חזאי חובב פרסם אזהרה מפני הסערה",
-    "אמא שלו ביקשה חלב"
+    "חזאי חובב פרסם אזהרה מפני הסערה.",
+    "אמא שלו ביקשה ממנו חלב."
   ],
   "social": {
     "name": "אבי, תחזית בגובה העיניים",
@@ -129,5 +129,6 @@
   "characters_en": [
     "a slightly nerdy amateur weather forecaster in his early 30s with glasses, holding a phone, serious face",
     "his mother in her 60s, short hair, reading glasses on a chain, holding a phone and looking expectant"
-  ]
+  ],
+  "rerender": true
 }

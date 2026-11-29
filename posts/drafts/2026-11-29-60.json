@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-60",
+  "status": "new",
+  "created": "2026-11-29T22:00:00+02:00",
+  "story_url": "",
+  "headline": "לקראת רוטציה אפשרית, לשכה ממשלתית בירושלים הזמינה מסגרת תמונה דיגיטלית לקיר",
+  "caption": "המסגרת, שעלותה 1,290 שקל, מחליפה תמונה אוטומטית אחת לפרק זמן שייקבע בהמשך. \"ביקשנו מהספק שתהיה אפשרות לעשות את זה גם באמצע הקדנציה\", אמר גורם בלשכה. לדבריו, הוויכוח היחיד שנותר הוא איזו תמונה תוצג ראשונה, ומתי.",
+  "section": "פוליטיקה",
+  "visual_brief": "digital photo frame office wall",
+  "image_queries": [
+    "government office wall frame",
+    "digital photo frame",
+    "office portrait wall"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a formal Israeli government office with an empty digital photo frame hanging on the wall above a desk with flags, editorial news photo, no people"
+}

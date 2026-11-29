@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-57",
+  "status": "new",
+  "created": "2026-11-29T22:00:00+02:00",
+  "story_url": "",
+  "headline": "שלושה שבועות אחרי שיעור הצבעה שיא, מצביע מרחובות עדיין שומר את הפתק \"למקרה שיצטרכו אותו שוב\"",
+  "caption": "שיעור ההצבעה בבחירות עמד על 77.7%, ודני אוחיון, 52, הקפיד לקחת עוד פתק אחד הביתה. מאז הוא מונח במגירה ליד הדרכון. \"אני לא אומר שיהיו בחירות\", הבהיר. \"אני רק אומר שהקלפי בבית הספר עדיין עומדת שם\".",
+  "section": "פוליטיקה",
+  "visual_brief": "ballot slip drawer",
+  "image_queries": [
+    "ballot paper",
+    "voting slip hand",
+    "election ballot envelope"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a middle-aged Israeli man carefully placing a paper ballot slip into a kitchen drawer next to a passport, editorial news photo"
+}
