@@ -12,21 +12,9 @@
     "error": ""
   },
   "result": "ok",
-  "offset": 591262424,
+  "offset": 591262427,
   "warnings": [
-    "telegram updates: none",
-    "alternatives 2026-11-29-82: 5/5 images downloaded",
-    "alternatives 2026-11-29-83: 5/5 images downloaded",
-    "alternatives 2026-11-29-84: 5/5 images downloaded",
-    "alternatives 2026-11-29-85: 5/5 images downloaded",
-    "alternatives 2026-11-29-88: 5/5 images downloaded",
-    "alternatives 2026-11-29-89: 5/5 images downloaded",
-    "alternatives 2026-11-29-90: 5/5 images downloaded",
-    "alternatives 2026-11-29-91: 5/5 images downloaded",
-    "alternatives 2026-11-29-92: 5/5 images downloaded",
-    "alternatives 2026-11-29-93: 5/5 images downloaded",
-    "alternatives 2026-11-29-94: 5/5 images downloaded",
-    "alternatives 2026-11-29-95: 5/5 images downloaded"
+    "telegram updates: reply, reply"
   ],
-  "time": "2026-11-29T21:32:06.745558Z"
+  "time": "2026-11-29T21:48:04.278925Z"
 }
