@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-26",
+  "story_url": "https://www.ice.co.il/auto/news/article/1138268",
+  "headline": "רכבת ישראל: החל מהיום שלוש רכבות בשעה בקו ירושלים–תל אביב; כולן יגיעו באותו זמן",
+  "caption": "רכבת ישראל הגדילה היום (ראשון) את התדירות בקו המהיר מירושלים לתל אביב לשלוש רכבות בשעה, ובחברה מבטיחים כי מעתה הנוסעים ייהנו מ\"שלוש הזדמנויות שונות לחכות על הרציף\". \"זה שינוי דרמטי,\" אמר גורם בחברה. \"פעם רכבת אחת איחרה, היום שלוש רכבות יאחרו ביחד, בתיאום מלא. זו בדיוק היעילות שהנוסעים ביקשו.\"\n\nהשינוי מגיע יום אחרי סוף שבוע של עבודות תשתית, שבמהלכו נסגרו תחנות ופוצלו קווים ברחבי המרכז. גורם בחברה ציין כי ההודעה על התדירות החדשה תופיע בלוחות האלקטרוניים בתחנות \"ברגע שהם יחזרו לעבוד\", והמליץ לנוסעים להתעדכן באפליקציה, \"שמראה בדיוק את אותו הדבר, רק עם פרסומת\".",
+  "section": "תחבורה",
+  "visual_brief": "רציף רכבת עמוס נוסעים מחכים, לוח אלקטרוני כבוי",
+  "image_queries": [
+    "train platform waiting",
+    "railway station board",
+    "commuters platform"
+  ],
+  "ai_prompt": "a crowded Israel Railways platform at Jerusalem Yitzhak Navon station during rush hour, dozens of commuters with backpacks staring at a blank departure board, no train in sight, fluorescent underground lighting, documentary news photo",
+  "status": "new",
+  "created": "2026-11-29T19:30:00+02:00",
+  "needs_ai_image": false
+}

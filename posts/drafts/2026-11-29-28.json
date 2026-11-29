@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-28",
+  "story_url": "https://www.calcalist.co.il/article/hjs3ivv0ge",
+  "headline": "הלמ\"ס: מחירי הדירות בתל אביב ירדו ב-0.8%; זוג צעיר חישב שבקצב הזה יקנה דירה ב-2391",
+  "caption": "זוג צעיר מגבעתיים שקרא את נתוני הלשכה המרכזית לסטטיסטיקה על ירידה של 0.8% במחירי הדירות במחוז תל אביב, ישב עם מחשבון וגיליון אקסל, וגילה שבקצב הנוכחי יוכל לרכוש דירת שלושה חדרים בעיר בשנת 2391. \"בהתחלה שמחנו. כתוב 'ירידה', וזו מילה שלא שמענו הרבה,\" סיפרה שירן כהן, 31. \"ואז ראינו שמחיר דירה ממוצעת במחוז עדיין עומד על 3.5 מיליון שקל, והתחלנו לחשב.\"\n\nלדבריה, החישוב כולל את ההנחה שהמחירים ימשיכו לרדת באותו קצב, שהשכר שלהם לא ישתנה, ושהם יחיו כ-400 שנה. \"זה לא תרחיש מושלם, אבל זה לראשונה תרחיש,\" אמר בן זוגה, אורי, 33. השניים כבר החלו לחסוך להון העצמי, ולדבריהם יש להם \"בערך 0.0003% מהסכום, ועוד מכונת קפה שאפשר למכור\".",
+  "section": "נדל\"ן",
+  "visual_brief": "מחשבון וגיליון אקסל על שולחן, כוס קפה, מודעת דירה ברקע",
+  "image_queries": [
+    "calculator spreadsheet desk",
+    "apartment keys calculator",
+    "young couple laptop bills"
+  ],
+  "ai_prompt": "a young Israeli couple in their early thirties sitting at a small kitchen table late at night with a calculator, a laptop showing a huge Excel spreadsheet and a real-estate listing for 3.5 million shekels, both staring at the screen in silence, warm lamp light, photorealistic",
+  "status": "new",
+  "created": "2026-11-29T19:30:00+02:00",
+  "needs_ai_image": false
+}
