@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-31",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T20:40:00+02:00",
   "story_url": "",
   "format": "אינפוגרפיקה",
@@ -11,5 +11,11 @@
     "media/formats/2026-11-29-31-1.jpg"
   ],
   "image_credit": "עיצוב",
-  "editor_note": "פורמט חדש: אינפוגרפיקה (גרף עוגה)."
+  "editor_note": "פורמט חדש: אינפוגרפיקה (גרף עוגה).",
+  "media": "media/formats/2026-11-29-31-1.jpg",
+  "tg_message_ids": [
+    298
+  ],
+  "active_message_id": 298,
+  "kb": 3
 }

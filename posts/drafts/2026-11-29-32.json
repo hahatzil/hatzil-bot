@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-32",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T20:40:00+02:00",
   "story_url": "",
   "format": "הבהרה",
@@ -11,5 +11,11 @@
     "media/formats/2026-11-29-32-1.jpg"
   ],
   "image_credit": "עיצוב",
-  "editor_note": "פורמט חדש: הבהרה."
+  "editor_note": "פורמט חדש: הבהרה.",
+  "media": "media/formats/2026-11-29-32-1.jpg",
+  "tg_message_ids": [
+    299
+  ],
+  "active_message_id": 299,
+  "kb": 3
 }

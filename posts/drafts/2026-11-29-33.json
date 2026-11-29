@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-33",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T20:40:00+02:00",
   "story_url": "",
   "format": "טור דעה",
@@ -11,5 +11,11 @@
     "media/formats/2026-11-29-33-1.jpg"
   ],
   "image_credit": "עיצוב",
-  "editor_note": "פורמט חדש: טור דעה קבוע. התמונה של הכותב זמנית."
+  "editor_note": "פורמט חדש: טור דעה קבוע. התמונה של הכותב זמנית.",
+  "media": "media/formats/2026-11-29-33-1.jpg",
+  "tg_message_ids": [
+    300
+  ],
+  "active_message_id": 300,
+  "kb": 3
 }
