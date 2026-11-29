@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-81",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:15:00+02:00",
   "story_url": "",
   "headline": "בנט הזהיר את אייזנקוט מפני שותף שלא מכבד רוטציה; בלפיד ביקשו לא להגיב",
@@ -13,5 +13,82 @@
     "keys desk"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "two office chairs facing each other across an empty desk with a set of keys, editorial news photo"
+  "ai_prompt": "two office chairs facing each other across an empty desk with a set of keys, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gdd16717b2d97fa410df3a7266c5f7ca8ca7624b4e94ba1126cda0b09cbeef5d941900a45c7a54f51e029f02e04da01d0810139e23184eac0e2e0410cb0fdb65b_1280.jpg",
+      "credit": "Pixabay / ALEXNEWWORLD"
+    },
+    {
+      "url": "https://pixabay.com/get/g0a59a1f5574f950735ab6a3796fb5372918b72df29793f2cc57ce09029e7a0eb63d24b87ef800cbea9a9196b85e278762d884c007446b07882459a7c71d89d2b_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://pixabay.com/get/gb40aa4199547bce9dada223c15ddadef2e9c3ae6ad3ee9c367712415cd74ecc3e9ff67a02774bbe183528f8e5526d568bc5b650f608475dee0fec3dee58bf345_1280.jpg",
+      "credit": "Pixabay / Cheerfully_lost"
+    },
+    {
+      "url": "https://pixabay.com/get/g041c78dfa8f62f7ad33070eb101b6c7ab24be564bf34e7c6926126a86e8d157462a81c00bab729c5f294131bed0d6e8ca4dabfdd966b4ef1154ee136b84faa83_1280.jpg",
+      "credit": "Pixabay / 425147"
+    },
+    {
+      "url": "https://pixabay.com/get/g8607c0f1a17f9eb648b345e87f37da32f4d351578035830ead0a4364d29dcfd1c2f460af54edff59d9212d30458b5da29b8c9dd3c458fe5f9305532058e3f0b8_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g4c09c7d12a5c49a6c5b8865fc9075a7137364c5fa1d7dd94ba9ab145a36fa2394f5c0e15ef797b4606137016bac2f11c0be984adba329583469a20d38a5459a8_1280.jpg",
+      "credit": "Pixabay / sa_ba_sabrina"
+    },
+    {
+      "url": "https://pixabay.com/get/gef7eacae0aa7dd6f7eeb928e066a8ca94689d6bd04e76b299cf387c24d993ef29d771c35c22e060ee93554f20db99396a8e8003ab95fd6903ebd86e00f2e9928_1280.jpg",
+      "credit": "Pixabay / affzm"
+    },
+    {
+      "url": "https://pixabay.com/get/gf489c75e4296eb3e9fc43ede912cbe27ede894aa744ba2215a6f1dbb5c95f04f39f1d94af73d737e05cb0550ca6f0e80f4fec3dce05e82fd73158fc12021e601_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g4ab35dbd7b34fa22ebf16ff3fdcf5489edeb91b5a980a7c9e8898acf1deccd42a395514a05072b8954be94ea19793172d49d79204ac210df705013a75ba91284_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g4e5d8e05855a0292bac530800f74e9b6c795e8c436eb4dc210ac509c5cf41204d392cffaebd63bfbb9d5a4509f5a04e0becad263a367758beb89e3c48ea5775d_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g46ff6143eff1b9acdee321862bb11b92e8e06b3a61b8e2de8e6eb9bb7e1c133d68da0e7d3cb38afcb0cf9fff7412801380fb3cb17ce94b0ca44e01f7f23364db_1280.jpg",
+      "credit": "Pixabay / kiquebg"
+    },
+    {
+      "url": "https://pixabay.com/get/g16a126241af91dc1c131c6fbe47b97a87749c184c6035f8c694932ed3adc5bf8f5411e260d6b5e315d3032e45c687b4e1ccf7436fc59799f0dc5db7ce5a22100_1280.jpg",
+      "credit": "Pixabay / hudsoncrafted"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20office%20chairs%20facing%20each%20other%20across%20an%20empty%20desk%20with%20a%20set%20of%20keys%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20office%20chairs%20facing%20each%20other%20across%20an%20empty%20desk%20with%20a%20set%20of%20keys%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20office%20chairs%20facing%20each%20other%20across%20an%20empty%20desk%20with%20a%20set%20of%20keys%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ALEXNEWWORLD",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-81-v1.jpg",
+  "tg_message_ids": [
+    744,
+    745,
+    751
+  ],
+  "active_message_id": 744,
+  "kb": 3
 }

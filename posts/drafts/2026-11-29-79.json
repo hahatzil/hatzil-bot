@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-79",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:15:00+02:00",
   "story_url": "",
   "headline": "צוות נתניהו ייפגש עם היועמ\"שית בבית הנשיא כדי לדון בסיום המשפט; לראשונה מזה שש שנים נתניהו ממהר להגיע לדיון",
@@ -13,5 +13,82 @@
     "clock meeting room"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a formal empty meeting room with a wall clock in an official Jerusalem residence, editorial news photo"
+  "ai_prompt": "a formal empty meeting room with a wall clock in an official Jerusalem residence, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gbd5aa502f5f4b994169b6700946efdb795bc91c2f56fc969956191e26a25b459dfc9f875a31b74b96a1da401c95a3891c45ee5a35275543921679bca7519082b_1280.jpg",
+      "credit": "Pixabay / DenisDoukhan"
+    },
+    {
+      "url": "https://pixabay.com/get/g02dee8e69d37e06814b33fade259937706a015fdaea4386c8490069f9ac2aad282ff15f44d2301f3c7f286364be61db357828db06e0e355f6722743be230be04_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://pixabay.com/get/g43d81fcb2127e2f37934c89ed1a186a0cf003381e08e1423d86ede216c09666b53ec4fa7c759cece2a70c2b761e33bf22751c05f515be146f6ae25d1f90674bd_1280.jpg",
+      "credit": "Pixabay / jraffin"
+    },
+    {
+      "url": "https://pixabay.com/get/g21a745bd9d4a4653687568cc0ddbdc1f80d0c1536450a65d9665f2d55ab16006a9a605959e6b6d9885dad375cd300ec0288e80109c6dc3e9625af05015417013_1280.jpg",
+      "credit": "Pixabay / LVER"
+    },
+    {
+      "url": "https://pixabay.com/get/gd9d54d849cfdb1f0d1341a49fbabd38270f1cdf0da56af0a2483dd750c83178bd101f7cbcb66915168ee23010d3c2533db7e448db24a80b01d997ffd046bcfff_1280.jpg",
+      "credit": "Pixabay / moerschy"
+    },
+    {
+      "url": "https://pixabay.com/get/gddcaf635f2f92cfb901860d2ab61bc1bd93f815f67f21e5905bf180b27b598658a6b7d34c691ef28472f01106be961a4265271944e1b6881f5403663d3449b65_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g61959e05cb9ccac44bdf6ff4b161482f7edfe2220b4ec7b502e397fab9041cd505c76c9eec2bb996c356ad7c104639cbd80784b5756fb64ec0445565e3d6ece7_1280.jpg",
+      "credit": "Pixabay / Felix-Mittermeier"
+    },
+    {
+      "url": "https://pixabay.com/get/g14cb6161fee22397c491c69790c227718db47ef86baf02ba938b5ed1432bb66fc5c564df76784aeb30596535193e48bd_1280.jpg",
+      "credit": "Pixabay / Greyerbaby"
+    },
+    {
+      "url": "https://pixabay.com/get/g67ac5036736c8ac1d79dbe6602e2215617ce5e01bf9d3cc520a262734ad6791184caa711711a4b29f20bf3a62c3b77ea6e995e2495cc6a07b65051eaacb4bfab_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gf364b55d54a7428c845f6818a55fd2fa9b4b815104c4f8c4db041ffe887846fd268b2a9c2cd644b081549752febcba95e26a5dafc3bd37492d829c3a537823b0_1280.jpg",
+      "credit": "Pixabay / MarcusFriedrich"
+    },
+    {
+      "url": "https://pixabay.com/get/g8b823cba5f4666fa398df7981fbf0adff5ca983e45e3ef536bd3c367b1640e7818625beb34e8d8d92ebd9e9789de85460460e4dcc36f5b9fc13bffc6f72043ed_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/gba10a76785f3ace56dcd4cb9b40f1d2d2d9819c9125eb6bb3a7fb19abbcbcb9c425b79cae46322ecb58d2ddd6f8ba9f9a6b64007dc94530ebfda1baacafe61fc_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20formal%20empty%20meeting%20room%20with%20a%20wall%20clock%20in%20an%20official%20Jerusalem%20residence%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20formal%20empty%20meeting%20room%20with%20a%20wall%20clock%20in%20an%20official%20Jerusalem%20residence%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20formal%20empty%20meeting%20room%20with%20a%20wall%20clock%20in%20an%20official%20Jerusalem%20residence%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / DenisDoukhan",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-79-v1.jpg",
+  "tg_message_ids": [
+    728,
+    729,
+    735
+  ],
+  "active_message_id": 728,
+  "kb": 3
 }

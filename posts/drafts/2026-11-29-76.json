@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-76",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:15:00+02:00",
   "story_url": "",
   "headline": "חמישה פעוטות ברחו מגן ברמלה דרך שער החירום. מה נמצא בחקירה:",
@@ -24,5 +24,18 @@
       "query": "child holding stone"
     }
   ],
-  "editor_note": "רמלה עם סוף חדש."
+  "editor_note": "רמלה עם סוף חדש.",
+  "slides": [
+    "media/formats/2026-11-29-76-1.jpg",
+    "media/formats/2026-11-29-76-2.jpg",
+    "media/formats/2026-11-29-76-3.jpg",
+    "media/formats/2026-11-29-76-4.jpg"
+  ],
+  "media": "media/formats/2026-11-29-76-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    711
+  ],
+  "active_message_id": 711,
+  "kb": 3
 }

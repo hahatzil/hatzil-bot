@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-80",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:15:00+02:00",
   "story_url": "",
   "headline": "ליברמן, גולן ולפיד מתנגדים לממשלת אחדות; זו הפעם הראשונה ששלושתם מסכימים על משהו",
@@ -13,5 +13,82 @@
     "podium flags"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "three separate empty press podiums with microphones in a row, editorial news photo"
+  "ai_prompt": "three separate empty press podiums with microphones in a row, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g5557ef8a594b833555e284fd5ac4a16c0e8b14d375006c8462ac634c0b84f72d5b25a96cb3f10e4c05f11dc7d2f0d0e23e360fd502d08f1182b4d88fde797022_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g564724f333fca966bc17721c3c083efc9e1ce2608a092cca9ccae9f2fff7a3a0a5b61c0b903fef6dd9cbe9f3e8322187b5ec4eb57218d092e01cc440905ebbab_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g6852b7bd52ea8272909d771fdc6684efb2686c61aa669dc87fc595a5d6363fbba58826237bdfc6564f1f8567e389b64501a0acd3ca1fdaf90f8dc6d651f05758_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gd540b582ee2269b522a65b63b2ad1677a283393fe51adc296114b21291f005b5240f6d6d9e4ae97ce395d63af32ceb0a0a7d37e2e4b69fdde3c5e30262e72ed8_1280.jpg",
+      "credit": "Pixabay / Nickbar"
+    },
+    {
+      "url": "https://pixabay.com/get/gd0e4fa4cfa11f3a9a0e1df1d18b99200779be9920ac4afdf27e7fba3976610ec1c63c46216e5132a3aad6f902fc7541fb2f5a875fb0b45423536a329d1c4f084_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g7fc983a6f19b2febbe00067abd3d13426e7b3a335d39475373d37ceb8c26b7f0a4854fbb1949bcf7cc18630e8041cdd6129143799fedab3aad53f56081c884f8_1280.jpg",
+      "credit": "Pixabay / ohioduidefense"
+    },
+    {
+      "url": "https://pixabay.com/get/g4c4f6495344eaf84c37fe91b9e6cac9afb07e4596fed0f26ee79a7108f6903611f7333626d9ad820452ad49cbe6f601bae601805a0bc82b692619ec26c3b7a56_1280.jpg",
+      "credit": "Pixabay / lograstudio"
+    },
+    {
+      "url": "https://pixabay.com/get/geae565cfd4859978ad011c1182580640fda83ba06c2e6f4bfb8edd0a3e8967afdfe3b31881697885401cc6bfa39d61006d769e7605573724b4d6b1b54f7e9f3f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5638e39ebe7bdf1b06a2a7bf5696070d0a61280298ac623b79d8a64faf70c19603089436664f6502c4a50e63c6cb681357a3602c143811470d762a5859fee98a_1280.jpg",
+      "credit": "Pixabay / gregroose"
+    },
+    {
+      "url": "https://pixabay.com/get/g4935a15a2976d6cba88526a4524e59c8edb6f64ce53a272144715afa5d2d76cfd1594ba5972b5d6b65a64d6636a47bfe9e1a8e81e37e06b8ae7ba03cf3c6dcb8_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gff07d6340d9e14f6ea169dcad9e920a6e1235eccc410354fab8dd97b6c04b36814c32be11df4d034bfdf0831fe1da8e9f179cce7dc3957ab41ff41c36645cee6_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g411d38d7036406b0cce29a4da62c1a6d08077031c3d487ccc3284b4ee4a640bbece3e4a6e44d4db8a34e9996db766d3ca12bfe18279ce9b4f87defb58aaadd07_1280.jpg",
+      "credit": "Pixabay / robinsonk26"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/three%20separate%20empty%20press%20podiums%20with%20microphones%20in%20a%20row%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/three%20separate%20empty%20press%20podiums%20with%20microphones%20in%20a%20row%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/three%20separate%20empty%20press%20podiums%20with%20microphones%20in%20a%20row%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ClickerHappy",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-80-v1.jpg",
+  "tg_message_ids": [
+    736,
+    737,
+    743
+  ],
+  "active_message_id": 736,
+  "kb": 3
 }

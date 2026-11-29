@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-77",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:15:00+02:00",
   "story_url": "",
   "headline": "הליכוד הבהיר שלא יוותר על החרדים בממשלת אחדות; החרדים הבהירו שלא יוותרו על הפטור",
@@ -13,5 +13,82 @@
     "coalition meeting table"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Israeli parliament building in Jerusalem on a grey winter day, editorial news photo"
+  "ai_prompt": "Israeli parliament building in Jerusalem on a grey winter day, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g660e1714a2162d80b7146f079e9ec1502df8af2587fb1479e32009d36f5203054e922a18be8c048de20775dddf2fca5a11e24f94f0184901f5e39db71c3766e1_1280.jpg",
+      "credit": "Pixabay / Shlomaster"
+    },
+    {
+      "url": "https://pixabay.com/get/g05e4f763034d59285fa7f0cd40135cfcf28917a61187d42ea603afc0275cbcd1a01236782a632b2b5c0a3340f75d46fdcc20e6cb2f5b7fae2114a9e1283bde42_1280.jpg",
+      "credit": "Pixabay / MarreKrisu"
+    },
+    {
+      "url": "https://pixabay.com/get/gbc8d188d55c83eaeb851ea076c722fd77698c1be2380aab1c2772aab674b8b5296b819b50cf8514e2f37d7231cce5841ec83f458819bd6c4fbe7ad8a3042649b_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/ge0bdbcf0fadbdb04cf9a7b0f4d02d87ad4c01f079ddec735a4a3acbcfbc42e17495940b9d61464582c68b4a835992d2e79fd57083ed8264d5d292b6ef6779bb3_1280.jpg",
+      "credit": "Pixabay / Couleur"
+    },
+    {
+      "url": "https://pixabay.com/get/gf6517730b4e0d35f836b89c25b5275786b9de60afd691d43e7061b50f6bb685533840e64e16e140b9d62cf197f5a6583f47c3f5d55027121168a975b5ec7a1e9_1280.jpg",
+      "credit": "Pixabay / Eu_eugen"
+    },
+    {
+      "url": "https://pixabay.com/get/g22d285c29b1abde6e9b91b777d124fcfaad6d0831ab6ade262536d9aa82c88b5a618f93de14a491af6cb8d4c3c85d2910e022335ec31a4e960837d04c8a2baca_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g1c615f7cfaab06b4ae3301c8856c797a3913135dd7ad690108fb8f9849260708d00657eb37226639ead3cd583399488f687d335b76d1ca9eb3e64616b13509ff_1280.jpg",
+      "credit": "Pixabay / Pix-Off"
+    },
+    {
+      "url": "https://pixabay.com/get/g4dc2909bfdd813f897e113e07c3252b30f4de704a4a7a60eb901f436f06f8ac7e1cc56cc60f8213c43c066bc6fc9488b_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/g6ebed5ee29014ac1618bdb5db1da993dc246206bf387fd524ac4f972fdacdbd0f33405e3e576edca1ea905ae19f272fdebfbf1c7581f4db2146e7a49be5e7c5a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd430383e7c20a354cd9d3cc8a491471d9d5e03b9ca623ece2cc0c8627a6fbb994af35afd376e05d89bd10639dcb7796ee1ea1abb49ad98239891ac48243b1f0_1280.jpg",
+      "credit": "Pixabay / svetlanabar"
+    },
+    {
+      "url": "https://pixabay.com/get/gea23568fbd800a64081ce4a650bd516cdc87cf7ba764db1638b895aefe48df47e11e0add3f75c0383b4865c1ababcf84652e1d3fca06a38fffccef9e60985b00_1280.jpg",
+      "credit": "Pixabay / TobiasGolla"
+    },
+    {
+      "url": "https://pixabay.com/get/g2a9c320c999cc9bc757693afb1bcdb5e54f612596387d18dc4f97699e3a42d2090fadd8a196b693c3996e9cd99b3e8a400f56e97a1d67874a7db448818e74ba7_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Israeli%20parliament%20building%20in%20Jerusalem%20on%20a%20grey%20winter%20day%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Israeli%20parliament%20building%20in%20Jerusalem%20on%20a%20grey%20winter%20day%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Israeli%20parliament%20building%20in%20Jerusalem%20on%20a%20grey%20winter%20day%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Shlomaster",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-77-v1.jpg",
+  "tg_message_ids": [
+    712,
+    713,
+    719
+  ],
+  "active_message_id": 712,
+  "kb": 3
 }

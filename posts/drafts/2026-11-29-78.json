@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-78",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:15:00+02:00",
   "story_url": "",
   "headline": "בן גביר ונתניהו סיכמו שהמפכ\"ל לא ייצג את ישראל באינטרפול; במקומו ייסע מישהו שבן גביר סומך עליו יותר",
@@ -13,5 +13,82 @@
     "passport boarding pass"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an empty airplane window seat with a boarding pass on it, editorial photo"
+  "ai_prompt": "an empty airplane window seat with a boarding pass on it, editorial photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g6ec98b6f29aaa3f4a6e78dc257a117ebdef76c386e98399328fc3cce8373619e68c1792fca3d8f9e36aeac66e300a655c40f08f1fdd112f1128e27715ff52d7e_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/gb7fcbf97b3e2226fc09bf8970d91f9e3413aa6ca91aaf58c33e00da7cf20b2f539cb4e35f3014fb6bf02caa69c1417d21e2376ffc49b820cc7509abdcea31f4c_1280.jpg",
+      "credit": "Pixabay / fudowakira0"
+    },
+    {
+      "url": "https://pixabay.com/get/g9ba22a770d62cbb6a14d89a1a946aa6515c7d4964a80058159798abf147ce1b8b10cc97752a046a7d4790d7b492d12fdfcd747042d6bef5468e7734aab9741af_1280.jpg",
+      "credit": "Pixabay / JoshuaWoroniecki"
+    },
+    {
+      "url": "https://pixabay.com/get/g701aad6341a309655b7890989d2ff8af5e1065f4d677b5c2b1b40a45aa85287685814bdc0f2def2ad874e9ceb8e50399eef4fcf39e49ed6447a8ac053b4bc1ec_1280.jpg",
+      "credit": "Pixabay / viarami"
+    },
+    {
+      "url": "https://pixabay.com/get/g8bb9126ef046f0db1642b1313e958404991f85b8aec9fd3d089d5c0e1d93326cb475ee0049490a3f42007c633ec7258a59ba4ce0cfebe86d9d6f6bf53ebe5679_1280.jpg",
+      "credit": "Pixabay / nikolayhg"
+    },
+    {
+      "url": "https://pixabay.com/get/g301722db95a191e47da1ee01f0619b1dd5e78c5107aebda6a74ab9ba03f4ae052f50027befde30bd94728b7119411e9c8201647168505bce407d5debe084e895_1280.jpg",
+      "credit": "Pixabay / 621hjmit"
+    },
+    {
+      "url": "https://pixabay.com/get/g366728278dd0cad68f9300dfe8df82a0d72611bf3b1b9d87f223e90fb2bc34669f8d33553c51e96e0166c145bed29554aa3a830bcd50ff23d514ed9fb4bec42f_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g874633ddc4902a132a6829291a03975f42b65fd93139f781b5e9e4ce44a36a366d8334f2ed67a1514b191910a845d8b540daddb50d91ee04c7f4a9e44ae20f9a_1280.jpg",
+      "credit": "Pixabay / RonaldCandonga"
+    },
+    {
+      "url": "https://pixabay.com/get/g762f9ee514e69b038492b3ac317b5ad178df32081112117da0f2530329ce60e1cafc081a1fda9d7af435275a3581d7ef02baf5c4f1a928db69a153772782c1d6_1280.jpg",
+      "credit": "Pixabay / Getkeel123"
+    },
+    {
+      "url": "https://pixabay.com/get/g9d64aa1e6b157c77d7c5387d7c099b2ab3cc4cc98fc698a232e4502f2005b839f1819821bfd659045a5f1dca9e7a7923b8def1ebac921fa3ee801e800211be85_1280.jpg",
+      "credit": "Pixabay / Mampu"
+    },
+    {
+      "url": "https://pixabay.com/get/g2a087225858a8fa374f0b3f8a557651efc82b94d148673868a7c721c8c70b233217bf32c7d1108ee56d2bedb2a80919a1d4e5179b91587a7e5464a64b7936d64_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://pixabay.com/get/gd6c8bef54357ce1c9843587b3a32214abeb57ebe6069f31171aeae2afb3bbaa4d9fc9ca879e98b8012dd93deeb5ace75_1280.jpg",
+      "credit": "Pixabay / LoboStudioHamburg"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20airplane%20window%20seat%20with%20a%20boarding%20pass%20on%20it%2C%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20airplane%20window%20seat%20with%20a%20boarding%20pass%20on%20it%2C%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20airplane%20window%20seat%20with%20a%20boarding%20pass%20on%20it%2C%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ClickerHappy",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-78-v1.jpg",
+  "tg_message_ids": [
+    720,
+    721,
+    727
+  ],
+  "active_message_id": 720,
+  "kb": 3
 }
