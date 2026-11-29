@@ -79,16 +79,17 @@
       "ai": true
     }
   ],
-  "image_index": 0,
-  "image_credit": "Pixabay / Galapagus45",
+  "image_index": 4,
+  "image_credit": "Pixabay / dimitrisvetsikas1969",
   "ai_image": false,
-  "version": 1,
-  "media": "media/2026-11-29-59-v1.jpg",
+  "version": 2,
+  "media": "media/2026-11-29-59-v2.jpg",
   "tg_message_ids": [
     591,
     592,
-    598
+    598,
+    611
   ],
-  "active_message_id": 591,
+  "active_message_id": 611,
   "kb": 3
 }
