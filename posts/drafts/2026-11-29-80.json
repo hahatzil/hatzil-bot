@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-80",
+  "status": "new",
+  "created": "2026-11-29T23:15:00+02:00",
+  "story_url": "",
+  "headline": "ליברמן, גולן ולפיד מתנגדים לממשלת אחדות; זו הפעם הראשונה ששלושתם מסכימים על משהו",
+  "caption": "שלושת ראשי המפלגות הודיעו כל אחד בנפרד שלא יצטרפו לממשלה עם נתניהו. לפי גורם באופוזיציה, ניסיון לתאם הודעה משותפת נכשל \"על הנוסח\".",
+  "section": "פוליטיקה",
+  "visual_brief": "three microphones podium",
+  "image_queries": [
+    "three microphones podium",
+    "press conference empty",
+    "podium flags"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "three separate empty press podiums with microphones in a row, editorial news photo"
+}

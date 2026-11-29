@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-78",
+  "status": "new",
+  "created": "2026-11-29T23:15:00+02:00",
+  "story_url": "",
+  "headline": "בן גביר ונתניהו סיכמו שהמפכ\"ל לא ייצג את ישראל באינטרפול; במקומו ייסע מישהו שבן גביר סומך עליו יותר",
+  "caption": "לפי ההודעה, נציגים אחרים מהמשטרה ידברו בשם ישראל בכנס בהונג קונג. בלשכת השר סירבו לפרט מי, אבל ביקשו לבדוק אם יש בטיסה מקום ליד החלון.",
+  "section": "משטרה",
+  "visual_brief": "airport window plane",
+  "image_queries": [
+    "airport window plane",
+    "police conference hall",
+    "passport boarding pass"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an empty airplane window seat with a boarding pass on it, editorial photo"
+}

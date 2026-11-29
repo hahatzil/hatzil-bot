@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-79",
+  "status": "new",
+  "created": "2026-11-29T23:15:00+02:00",
+  "story_url": "",
+  "headline": "צוות נתניהו ייפגש עם היועמ\"שית בבית הנשיא כדי לדון בסיום המשפט; לראשונה מזה שש שנים נתניהו ממהר להגיע לדיון",
+  "caption": "הפגישה צפויה להתקיים בבית הנשיא בירושלים. גורמים בבית המשפט המחוזי ציינו כי לא זכור להם מקרה שבו הצד הזה ביקש להקדים מועד.",
+  "section": "פוליטיקה",
+  "visual_brief": "courthouse jerusalem",
+  "image_queries": [
+    "courthouse jerusalem",
+    "presidents residence",
+    "clock meeting room"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a formal empty meeting room with a wall clock in an official Jerusalem residence, editorial news photo"
+}
