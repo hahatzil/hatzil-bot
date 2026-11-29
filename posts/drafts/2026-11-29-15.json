@@ -11,7 +11,7 @@
     "traffic lights night"
   ],
   "ai_prompt": "heavy traffic on the Ayalon highway in Tel Aviv at dusk, one car in the middle lane with its orange turn signal blinking while surrounding drivers lean out of windows staring at it in shock, a police car arriving, editorial news photo",
-  "status": "sent",
+  "status": "published",
   "created": "2026-11-29T18:45:00+02:00",
   "needs_ai_image": false,
   "candidates": [
@@ -95,5 +95,6 @@
   "kb": 2,
   "edit_prompts": {
     "167": "headline"
-  }
+  },
+  "ig_post_id": "17991633044878661"
 }
