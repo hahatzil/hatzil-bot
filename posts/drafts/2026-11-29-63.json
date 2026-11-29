@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-63",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T22:40:00+02:00",
   "story_url": "",
   "headline": "הפגישה בין נתניהו לאייזנקוט עברה ממלון דן אכדיה לקריה. מה קרה בינתיים במלון:",
@@ -27,5 +27,19 @@
       "text": "החשבון על הביטול נשלח לשני הצדדים. כל צד מחכה שהשני ישלם ראשון.",
       "query": "restaurant bill table"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-11-29-63-1.jpg",
+    "media/formats/2026-11-29-63-2.jpg",
+    "media/formats/2026-11-29-63-3.jpg",
+    "media/formats/2026-11-29-63-4.jpg",
+    "media/formats/2026-11-29-63-5.jpg"
+  ],
+  "media": "media/formats/2026-11-29-63-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    632
+  ],
+  "active_message_id": 632,
+  "kb": 3
 }

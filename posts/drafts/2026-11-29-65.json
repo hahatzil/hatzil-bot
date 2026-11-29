@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-65",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T22:40:00+02:00",
   "story_url": "",
   "headline": "ביש\"ר ביקשו מחברי הכנסת לא לטוס לחו\"ל עד יום שני. מה עושה חבר כנסת שנשאר בארץ:",
@@ -27,5 +27,19 @@
       "text": "שואל אם החרמון נחשב חו\"ל",
       "query": "snow mountain ski"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-11-29-65-1.jpg",
+    "media/formats/2026-11-29-65-2.jpg",
+    "media/formats/2026-11-29-65-3.jpg",
+    "media/formats/2026-11-29-65-4.jpg",
+    "media/formats/2026-11-29-65-5.jpg"
+  ],
+  "media": "media/formats/2026-11-29-65-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    644
+  ],
+  "active_message_id": 644,
+  "kb": 3
 }

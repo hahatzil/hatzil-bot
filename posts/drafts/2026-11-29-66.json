@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-66",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T22:40:00+02:00",
   "story_url": "",
   "headline": "בקרני שומרון ירדו 48 מ\"מ בשעה ואדם שחה ברחוב. ההיערכות של המועצה לסערה של רביעי:",
@@ -27,5 +27,19 @@
       "text": "דמי כניסה לתושבי חוץ",
       "query": "ticket booth"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-11-29-66-1.jpg",
+    "media/formats/2026-11-29-66-2.jpg",
+    "media/formats/2026-11-29-66-3.jpg",
+    "media/formats/2026-11-29-66-4.jpg",
+    "media/formats/2026-11-29-66-5.jpg"
+  ],
+  "media": "media/formats/2026-11-29-66-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    650
+  ],
+  "active_message_id": 650,
+  "kb": 3
 }
