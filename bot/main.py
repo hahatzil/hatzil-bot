@@ -118,6 +118,18 @@ def set_people(d, raw):
     im.save(people_path(d), "PNG")
 
 
+def people_prompt(d):
+    """Image prompt for the characters: separate people, visibly cut from different photos."""
+    chars = d.get("characters_en") or d["characters"]
+    chars = chars if isinstance(chars, list) else [chars]
+    who = "; ".join(f"person {i + 1}: {c}" for i, c in enumerate(chars))
+    return (f"A collage of {len(chars)} separate photorealistic people standing side by side, each one clearly cut out "
+            f"from a different photo, with slightly different lighting, color and sharpness, like a cheap tabloid news "
+            f"collage. {who}. Waist-up, natural candid expressions, Israeli setting and clothing. "
+            "Plain solid white background behind them, no shadows on the background, no text, no logos, "
+            "not famous people. Portrait orientation.")
+
+
 def ask_people(d):
     """Last message for a post with characters: ask the editor for an image of them, pasted together."""
     who = " ו".join(d["characters"]) if isinstance(d["characters"], list) else str(d["characters"])
@@ -126,6 +138,9 @@ def ask_people(d):
                         "אשים אותה בתחתית, בלי להסתיר את הפוסט מהרשת ואת הכותרת.",
                         reply_to=d.get("active_message_id"))["message_id"]
     d.setdefault("tg_message_ids", []).append(mid)
+    pmid = telegram.send_code("🎨 פרומפט לתמונת הדמויות (נגיעה מעתיקה, להדביק ב-Gemini):",
+                              people_prompt(d), reply_to=mid)
+    d["tg_message_ids"].append(pmid)
     d["people_asked"] = True
 
 
