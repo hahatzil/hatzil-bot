@@ -11,7 +11,7 @@
     "sticky notes calendar"
   ],
   "ai_prompt": "a home office in an Israeli apartment turned into a parents' war room for Hanukkah vacation: a huge whiteboard covered in color-coded shift schedules, a map with pins, walkie-talkies, a menorah and a box of sufganiyot on the desk, two exhausted parents with headsets, editorial photo",
-  "status": "sent",
+  "status": "published",
   "created": "2026-11-29T19:30:00+02:00",
   "needs_ai_image": false,
   "candidates": [
@@ -91,5 +91,6 @@
     295
   ],
   "active_message_id": 295,
-  "kb": 3
+  "kb": 3,
+  "ig_post_id": "18359852692301867"
 }
