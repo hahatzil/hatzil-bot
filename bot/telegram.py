@@ -13,7 +13,13 @@ def _post(method, **kw):
     return data["result"]
 
 
-def buttons(draft_id):
+def buttons(draft_id, simple=False):
+    if simple:  # pre-designed posts: no image swap / headline / colour
+        return {"inline_keyboard": [[
+            {"text": "✅ פרסם", "callback_data": f"pub:{draft_id}"},
+            {"text": "❌ גנוז", "callback_data": f"rej:{draft_id}"},
+            {"text": "📝 תקן טקסט", "callback_data": f"edc:{draft_id}"},
+        ]]}
     return {"inline_keyboard": [[
         {"text": "✅ פרסם", "callback_data": f"pub:{draft_id}"},
         {"text": "🔄 תמונה אחרת", "callback_data": f"img:{draft_id}"},
@@ -25,12 +31,12 @@ def buttons(draft_id):
     ]]}
 
 
-def send_post(path, caption_text, draft_id):
+def send_post(path, caption_text, draft_id, simple=False):
     with open(path, "rb") as f:
         res = _post("sendPhoto",
                     data={"chat_id": TELEGRAM_CHAT_ID,
                           "caption": caption_text[:1024],
-                          "reply_markup": json.dumps(buttons(draft_id))},
+                          "reply_markup": json.dumps(buttons(draft_id, simple))},
                     files={"photo": f})
     return res["message_id"]
 
@@ -128,10 +134,10 @@ def ask_edit(title, current, reply_to=None):
     return _post("sendMessage", data=data)["message_id"]
 
 
-def set_buttons(message_id, draft_id):
+def set_buttons(message_id, draft_id, simple=False):
     try:
         _post("editMessageReplyMarkup", data={"chat_id": TELEGRAM_CHAT_ID, "message_id": message_id,
-                                              "reply_markup": json.dumps(buttons(draft_id))})
+                                              "reply_markup": json.dumps(buttons(draft_id, simple))})
         return True
     except Exception as e:
         print("set buttons error:", e)

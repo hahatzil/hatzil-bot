@@ -4,6 +4,38 @@ import requests
 from .config import GRAPH, IG_USER_ID, IG_TOKEN
 
 
+def _wait(container):
+    for _ in range(20):  # wait until Instagram finished fetching the media
+        s = requests.get(f"{GRAPH}/{container}",
+                         params={"fields": "status_code", "access_token": IG_TOKEN}, timeout=30).json()
+        if s.get("status_code") == "FINISHED":
+            return
+        if s.get("status_code") == "ERROR":
+            raise RuntimeError(f"container error: {s}")
+        time.sleep(3)
+
+
+def _create(params):
+    r = requests.post(f"{GRAPH}/{IG_USER_ID}/media", data={**params, "access_token": IG_TOKEN}, timeout=60)
+    data = r.json()
+    if "id" not in data:
+        raise RuntimeError(f"container: {data}")
+    _wait(data["id"])
+    return data["id"]
+
+
+def publish_carousel(image_urls, caption):
+    """Carousel of 2-10 images: one child container per image, then a CAROUSEL container."""
+    children = [_create({"image_url": u, "is_carousel_item": "true"}) for u in image_urls[:10]]
+    container = _create({"media_type": "CAROUSEL", "children": ",".join(children), "caption": caption})
+    r = requests.post(f"{GRAPH}/{IG_USER_ID}/media_publish",
+                      data={"creation_id": container, "access_token": IG_TOKEN}, timeout=60)
+    data = r.json()
+    if "id" not in data:
+        raise RuntimeError(f"publish: {data}")
+    return data["id"]
+
+
 def publish(image_url, caption, ai_generated=False):
     params = {"image_url": image_url, "caption": caption, "access_token": IG_TOKEN}
     if ai_generated:

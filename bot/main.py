@@ -62,13 +62,27 @@ def tg_caption(d):
     if d.get("story_url"):
         parts.append(f"מקור: {d['story_url']}")
     parts.append(f"תמונה: {d.get('image_credit', '?')}")
+    if d.get("editor_note"):  # shown only in Telegram, never published
+        parts.append(f"🗒 {d['editor_note']}")
     return "\n\n".join(p for p in parts if p)
 
 
 def send(d):
-    mid = telegram.send_post(config.ROOT / d["media"], tg_caption(d), d["id"])
+    mid = telegram.send_post(config.ROOT / d["media"], tg_caption(d), d["id"], simple=bool(d.get("slides")))
     d.setdefault("tg_message_ids", []).append(mid)
     d["active_message_id"] = mid
+
+
+def send_slides(d):
+    """Pre-designed post (one image or a carousel): no image search or template render.
+    A carousel goes out as an album first, then the cover with the approval buttons."""
+    slides = d["slides"]
+    d["media"] = slides[0]
+    d.setdefault("image_credit", "עיצוב")
+    if len(slides) > 1:
+        imgs = [(config.ROOT / s).read_bytes() for s in slides[:10]]
+        telegram.send_album(imgs, [f"{i + 1}/{len(slides)}" for i in range(len(imgs))])
+    send(d)
 
 
 def gemini_prompt(d):
@@ -107,7 +121,7 @@ def refresh_keyboards():
     for d in store.load_all():
         if d.get("status") in ("sent", "needs_image") and d.get("active_message_id") \
                 and d.get("kb") != KEYBOARD_VERSION:
-            telegram.set_buttons(d["active_message_id"], d["id"])
+            telegram.set_buttons(d["active_message_id"], d["id"], simple=bool(d.get("slides")))
             d["kb"] = KEYBOARD_VERSION
             store.save(d)
 
@@ -118,6 +132,13 @@ def process_new():
         if d.get("status", "new") != "new":
             continue
         try:
+            if d.get("slides"):
+                send_slides(d)
+                d["status"] = "sent"
+                d["kb"] = KEYBOARD_VERSION
+                store.save(d)
+                sent += 1
+                continue
             d["candidates"] = images.build_candidates(d)
             d["image_index"] = 0
             if not make_version(d):
@@ -155,12 +176,16 @@ def publish(d, callback_id):
         d["status"] = "approved_manual"
         telegram.answer(callback_id, "מוכן לפרסום ידני")
         return
-    url = config.raw_url(d["media"])
-    if requests.head(url, timeout=20).status_code != 200:
+    slides = d.get("slides") or [d["media"]]
+    urls = [config.raw_url(s) for s in slides]
+    if any(requests.head(u, timeout=20).status_code != 200 for u in urls):
         telegram.answer(callback_id, "התמונה עדיין עולה לגיטהאב. נסה שוב בעוד כמה דקות.")
         return
     try:
-        post_id = instagram.publish(url, caption, ai_generated=d.get("ai_image", False))
+        if len(urls) > 1:
+            post_id = instagram.publish_carousel(urls, caption)
+        else:
+            post_id = instagram.publish(urls[0], caption, ai_generated=d.get("ai_image", False))
         d["status"], d["ig_post_id"] = "published", post_id
         telegram.answer(callback_id, "פורסם")
         telegram.send("פורסם באינסטגרם ✅", reply_to=d.get("active_message_id"))
@@ -177,6 +202,9 @@ def on_callback(cb):
         telegram.answer(cb["id"], "הטיוטה כבר טופלה")
         return
     old_mid = d.get("active_message_id")
+    if d.get("slides") and action in ("thm", "edh", "pick", "img", "ai"):
+        telegram.answer(cb["id"], "בפוסט מעוצב אפשר רק לפרסם, לגנוז או לתקן את הטקסט")
+        return
     if action == "pub":
         publish(d, cb["id"])
         if d["status"] in ("published", "approved_manual"):
@@ -239,6 +267,9 @@ def on_message(msg):
         d["caption"] = text
         store.save(d)
         telegram.send("הטקסט עודכן ✔ זה מה שיעלה לאינסטגרם מתחת לפוסט.", reply_to=old_mid)
+        return
+    if d.get("slides") and not text.startswith("קפשן:"):
+        telegram.send("בפוסט מעוצב אפשר לתקן רק את הטקסט שמתחת לפוסט (כתוב \"קפשן: ...\").", reply_to=old_mid)
         return
     if msg.get("photo"):
         ok = make_version(d, new_image=telegram.download_photo(msg["photo"][-1]["file_id"]))
