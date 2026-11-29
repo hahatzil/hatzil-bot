@@ -111,12 +111,14 @@
   "tg_message_ids": [
     550,
     551,
-    557
+    557,
+    560
   ],
   "active_message_id": 550,
   "kb": 3,
   "characters": [
     "חזאי חובב בשנות ה-30",
     "אמא שלו"
-  ]
+  ],
+  "people_asked": true
 }

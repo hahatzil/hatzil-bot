@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-54",
-  "status": "sent",
+  "status": "published",
   "created": "2026-11-29T21:35:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -119,5 +119,6 @@
   "characters": [
     "אבא בשנות ה-40",
     "בת בגיל העשרה"
-  ]
+  ],
+  "ig_post_id": "18647134348014092"
 }
