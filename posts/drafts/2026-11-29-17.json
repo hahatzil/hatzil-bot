@@ -80,15 +80,16 @@
     }
   ],
   "image_index": 0,
-  "image_credit": "Pixabay / Tik_Pitak",
+  "image_credit": "user",
   "ai_image": false,
-  "version": 1,
-  "media": "media/2026-11-29-17-v1.jpg",
+  "version": 2,
+  "media": "media/2026-11-29-17-v2.jpg",
   "tg_message_ids": [
     178,
     179,
-    185
+    185,
+    213
   ],
-  "active_message_id": 178,
+  "active_message_id": 213,
   "kb": 3
 }

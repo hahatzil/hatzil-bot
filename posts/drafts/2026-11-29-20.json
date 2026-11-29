@@ -11,7 +11,7 @@
     "phone on hold"
   ],
   "ai_prompt": "a crowded Israeli government office waiting room at 6am with people sitting on folding chairs they brought, a ticket number display showing 3, tired faces lit by fluorescent light, photorealistic documentary photo",
-  "status": "sent",
+  "status": "published",
   "created": "2026-11-29T19:00:00+02:00",
   "needs_ai_image": false,
   "candidates": [
@@ -90,5 +90,6 @@
     209
   ],
   "active_message_id": 202,
-  "kb": 3
+  "kb": 3,
+  "ig_post_id": "18017949596993161"
 }
