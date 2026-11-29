@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-50",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:25:00+02:00",
   "story_url": "",
   "headline": "המשפחה מודאגת: סבתא אמרה שהשנה היא לא עושה לביבות",
@@ -13,5 +13,82 @@
     "family worried kitchen"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an Israeli grandmother standing calmly in her kitchen next to an empty frying pan while family members peer in worriedly from the doorway, editorial news photo"
+  "ai_prompt": "an Israeli grandmother standing calmly in her kitchen next to an empty frying pan while family members peer in worriedly from the doorway, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g3c867daec9809655cc2de06ca47d8c8b10cd84ff38c5fa5e253a22ecd565d5dc7553177893bc55b1fc68871daf2b86be4c53bc7a4de31a475c42af3edec3d955_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gb61bafea8c679479092254e05cb44971d87d5d4f5191ec6bc45b50f81819d915c0ae208fdf32b5d7ed7ad0fdcfcc683975f9090ac263b6fc34b15b2988db582a_1280.jpg",
+      "credit": "Pixabay / manfredrichter"
+    },
+    {
+      "url": "https://pixabay.com/get/g9f97fe1d5d558879ff2c632e77bcfa74f4586e5a8e7aa9002da5fab77f926e64248b346bd6d893cfc5d062c1147924d66393d0c3a4d4bdd6a5dd78c8f22d7ee4_1280.jpg",
+      "credit": "Pixabay / vdnhieu"
+    },
+    {
+      "url": "https://pixabay.com/get/g469857b97b6a6cc9c52cb9f51d781965d7a6bb8d8862f19f1a1e468bc3cb7f125ee20a28869c104f752ab2449b1c12141b8d28b5ab2b2da40961a345e129664b_1280.jpg",
+      "credit": "Pixabay / Silberfuchs"
+    },
+    {
+      "url": "https://pixabay.com/get/g0a2eb4d343fbdb12e6e69a88822b1b49c11a9c62025c071940869f63d82c05e8e4aab8d743c4d537df6f59b675298ae3481ed742e656b508f0d58a516d91797a_1280.jpg",
+      "credit": "Pixabay / matthiasboeckel"
+    },
+    {
+      "url": "https://pixabay.com/get/g25143923e88fa5b06dd4f6c8c339b3440915aed6ddd2b7c565c76b68938ea62ca785dac2453ec64414a77656c090e0e86510ee61530a41d2f54f852e1efd67d7_1280.jpg",
+      "credit": "Pixabay / Bessi"
+    },
+    {
+      "url": "https://pixabay.com/get/g6bcb6145aa2cc297c5947cfa4fab23efb488ffba16809daaf2ff608d4a16dc498d81dd580dd2ff1301331a3a12c680adefdf08a6cf2233246c21ff198b802b75_1280.jpg",
+      "credit": "Pixabay / fotoblend"
+    },
+    {
+      "url": "https://pixabay.com/get/g8c79909ee19d5ec6d5e481fe42cd680d637cf61d9f1c704d8b99ca68a855fb3ca8e4a326a7e46155ec501c7f4dd0dccc088b2edbfbe217bd7744d1ac34bed458_1280.jpg",
+      "credit": "Pixabay / HolgersFotografie"
+    },
+    {
+      "url": "https://pixabay.com/get/ge2f8bff27957af7b0a669dd54c82258a7088f93be14331ae987dbc551db549485a5293671bb24463c20958a53bd576fed86e7ad53cd80a06728a9f99d1d6d255_1280.jpg",
+      "credit": "Pixabay / Bessi"
+    },
+    {
+      "url": "https://pixabay.com/get/gbe8fa1acff1f168e69f6ba349231d30b78375ec87ed308662afb98c51be3960dee2d5c3ac64d4300e9b5f790b8ff9b5769f872cbac9ec530e8b6e404bb137796_1280.png",
+      "credit": "Pixabay / josephvm"
+    },
+    {
+      "url": "https://pixabay.com/get/ga5fe73f28204ebbc2f62a90f78208f8c28bb51d79a563cce4f978f4469447b76fb891e45d58cca2d4df49500e6304529e14c3fc8588966b4d0f27ba42bec15ed_1280.jpg",
+      "credit": "Pixabay / webandi"
+    },
+    {
+      "url": "https://pixabay.com/get/g7e6d326e21b6e2cf6ca281adee33582ba3c149e2b37ba79275c07c57e749e68c327de503a6143865e1a23b5e60d8694cc65a579d4121c980826268420d7d2548_1280.jpg",
+      "credit": "Pixabay / Bessi"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20grandmother%20standing%20calmly%20in%20her%20kitchen%20next%20to%20an%20empty%20frying%20pan%20while%20family%20members%20peer%20in%20worriedly%20from%20the%20doorway%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20grandmother%20standing%20calmly%20in%20her%20kitchen%20next%20to%20an%20empty%20frying%20pan%20while%20family%20members%20peer%20in%20worriedly%20from%20the%20doorway%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20grandmother%20standing%20calmly%20in%20her%20kitchen%20next%20to%20an%20empty%20frying%20pan%20while%20family%20members%20peer%20in%20worriedly%20from%20the%20doorway%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-50-v1.jpg",
+  "tg_message_ids": [
+    465,
+    466,
+    472
+  ],
+  "active_message_id": 465,
+  "kb": 3
 }

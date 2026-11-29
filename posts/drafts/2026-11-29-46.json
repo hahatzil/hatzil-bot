@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-46",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:25:00+02:00",
   "story_url": "",
   "headline": "לקראת הסערה, אבא עלה לגג \"רק להציץ על המרזב\" ומנהל משם את המשפחה כבר שעתיים",
@@ -13,5 +13,82 @@
     "older man flashlight roof"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an older Israeli man standing on the flat roof of an apartment building at dusk with a flashlight, pointing at a rain gutter, dark storm clouds approaching, editorial news photo"
+  "ai_prompt": "an older Israeli man standing on the flat roof of an apartment building at dusk with a flashlight, pointing at a rain gutter, dark storm clouds approaching, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ga190e7239cee4b0ad3fa50dd4aa9f0099bc16998c7c651434e3e70e67c1c0ea0530e70064e13652dcbf1993a84518dea8f118dcdbfdcbc74191d8ff173b3f98e_1280.jpg",
+      "credit": "Pixabay / bjoern-hiekel"
+    },
+    {
+      "url": "https://pixabay.com/get/gd77d60348a371267192c8cb337f2856fe269fd38523e9c6fa6a859cc29357fb3d184ceec48a64df8c38abfedd20792b59ce520bd8a56241beb06312f24bd6f29_1280.jpg",
+      "credit": "Pixabay / Boboshow"
+    },
+    {
+      "url": "https://pixabay.com/get/gb02897514488034959da2736690152b051d9429256660e14e77aceff875ba7919e35194710c6dc709cac970bff21031e4181a60d0b78a6d28e736fc22fec12d3_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g6219e0ab64d8416bd1b51e2538b13539264e5060fec1d3a2265e482f1967589a801bd0874dd749bd5d354d7bdd150edafea79cb8548177859cf892b0c44d2dce_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gec7acdaad0009b782763a52ab0598697952814e799ce15ac8e37df5b164f11a320a49f6a4f96d3bf8bdd7f08f370623ae4f5000e540bb2a948fbd6a80b617e88_1280.jpg",
+      "credit": "Pixabay / elvina1332"
+    },
+    {
+      "url": "https://pixabay.com/get/g4fe360ac5a350e50edb0aa0eb22c9fd7764ca5f562c059f890f820bd1256557f70ed3798276a898486d12e1578b086e7e2b9260603720bc086f09657b1a83080_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/gb7064b89ce9d5827820798747fa2bd2c9210fbdabef1396e9e2f010252b666fa32fcc6b170af130286ade1c9492ec9508727c83965277dba8ddf25143147eeef_1280.jpg",
+      "credit": "Pixabay / 123switch"
+    },
+    {
+      "url": "https://pixabay.com/get/g7949088510b9d2fadae2d2d8611859891be70561d57c5dc5306290c79b5d08166b5b67744332b00d6d6a44828bf9a4a1e8f83da38da5f80ff6d52a5816d5874c_1280.jpg",
+      "credit": "Pixabay / nck_gsl"
+    },
+    {
+      "url": "https://pixabay.com/get/g2d54acddb18fcfb3c6430d3184cdf650d787ff5928f3debaa2cd0b010b143c680cc510e871d84227c1fac6d79b4bade8800466dae9ebeef8264faa47f3b5b46d_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/gec13b6f225fe65a8dcfc560ef573cd3ce4c7b6e53d8ee34a78f27eb57ed0a226f3763fdb726b1ec36556e1a17f3373ae5876daf7e9b74d75b73007be7df4df48_1280.jpg",
+      "credit": "Pixabay / Couleur"
+    },
+    {
+      "url": "https://pixabay.com/get/g8e744c0be9d6a76e121c44a1b23b0ac30538cfd01e62fc715d7a9e16abffc9b68b4cc3796096f9205e031ee2949e200c90992aae228e37cc85589365dc3853cc_1280.jpg",
+      "credit": "Pixabay / shantanukashyap"
+    },
+    {
+      "url": "https://pixabay.com/get/ga1a7c48daa4ea5892c8f80389551e16503315d51e9767b8d14759291a8b97798833f0dcc890490ec132a3dc7516697c1cdaa4d2d450c388118cd263c94fb0c3d_1280.jpg",
+      "credit": "Pixabay / Felix-Mittermeier"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20older%20Israeli%20man%20standing%20on%20the%20flat%20roof%20of%20an%20apartment%20building%20at%20dusk%20with%20a%20flashlight%2C%20pointing%20at%20a%20rain%20gutter%2C%20dark%20storm%20clouds%20approaching%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20older%20Israeli%20man%20standing%20on%20the%20flat%20roof%20of%20an%20apartment%20building%20at%20dusk%20with%20a%20flashlight%2C%20pointing%20at%20a%20rain%20gutter%2C%20dark%20storm%20clouds%20approaching%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20older%20Israeli%20man%20standing%20on%20the%20flat%20roof%20of%20an%20apartment%20building%20at%20dusk%20with%20a%20flashlight%2C%20pointing%20at%20a%20rain%20gutter%2C%20dark%20storm%20clouds%20approaching%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / bjoern-hiekel",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-46-v1.jpg",
+  "tg_message_ids": [
+    433,
+    434,
+    440
+  ],
+  "active_message_id": 433,
+  "kb": 3
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-48",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:25:00+02:00",
   "story_url": "",
   "headline": "ילד בן 9 שאל בארוחת שישי מי ראש הממשלה, ואף אחד ליד השולחן לא ידע מה לענות",
@@ -13,5 +13,82 @@
     "friday dinner kid"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a 9-year-old boy at a Friday night dinner table asking a question while the adults around him freeze mid-bite and glance at each other, editorial news photo"
+  "ai_prompt": "a 9-year-old boy at a Friday night dinner table asking a question while the adults around him freeze mid-bite and glance at each other, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc4a17c7c553709ce1bb2379cd87bb73c54ca0feda080538b7e59600abca093598169fb18b1e8f8952be1ddb9edc9338025b678216cee2704cf48f9d3a0b9b4bb_1280.jpg",
+      "credit": "Pixabay / Jupilu"
+    },
+    {
+      "url": "https://pixabay.com/get/g6b9cd1429584ee9fb88f494fcce5ecf89de39c1194c7ec424f5b7b04a614142e99cb1995b09cc284765dbde90e8a301dc326f3964537909d0c9fa47367571d6a_1280.jpg",
+      "credit": "Pixabay / TheDigitalChronicles"
+    },
+    {
+      "url": "https://pixabay.com/get/gff462d1f978a56e0db3190ce24eb3f92e9e5e01fb43df03ca8010b4f96341d0cc8bcee013eef9996feb02314111c4afef1362c513a1efd2b2c64db6a85ab89f6_1280.jpg",
+      "credit": "Pixabay / jclk8888"
+    },
+    {
+      "url": "https://pixabay.com/get/g7b549e69fd13c18bc6d8622ec6cb61a91db5a4fa8144654237906a5ad59f8e7081eeed8ece89844c78bfa2f0e6a6e04ab4761985ed07d3d2e65a9d6559910710_1280.jpg",
+      "credit": "Pixabay / Jupilu"
+    },
+    {
+      "url": "https://pixabay.com/get/g86bd15925fa09ba99747ef87379b529517f121ccc54357790de0fdb63e48fedea4019b05041da845c62772fbffe5abf25c1b389b93b1fe685fb9d6173a4dba83_1280.jpg",
+      "credit": "Pixabay / TheDigitalChronicles"
+    },
+    {
+      "url": "https://pixabay.com/get/g5f6b6d948844d536f2192d068b609b8397bfa87e4a75a05a89233e2a73902fb8fec0a8d7e764c0f49daf4168f5c169cb1f04cb211b4ed91dc96b228460ed9694_1280.jpg",
+      "credit": "Pixabay / Greyerbaby"
+    },
+    {
+      "url": "https://pixabay.com/get/g328c14a9f986ef2ca13ab428a742a880f691fca3709e834fc510df2660ed3bd40c8ddd6956ace11766a50a33f4f52ea291526236688ab01e2fe92870edb57fb1_1280.jpg",
+      "credit": "Pixabay / smpratt90"
+    },
+    {
+      "url": "https://pixabay.com/get/g05f919df76d7db9f87b035481236f51a4311ab56f1dff1f09bb29cddab53f9122817a7a1e73cc2fe4d3c5d7a8465eb5572554cf94caf4e84c5f1643d924cb1ae_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd37c1d38bf397e9b43c845224378bcaf61d61903a24495dae04a02704401d3bb7dfa4d8e3d7c45778abc2c91c1cf7d243457458d6a0c8daa71e147d72446f813_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g98b7ec1ce641b1b7f22676d1d2a40bf74578f96331bddb3bbf645a72087e14f539324653e5e764a81ad04bcad5289d9f8dca2f90df574a639604a85d7f1c1ed6_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/gc8dcdfaacfa29cf5037612b0d0b3b066b4a946caf066c71f0816c2a670bcfe91886c56a2e23bb51b1a147276cd702235c9c8fc5782e3cd6c6bd8081f309de227_1280.jpg",
+      "credit": "Pixabay / yugifrias"
+    },
+    {
+      "url": "https://pixabay.com/get/gc4deaae6b4846daef457fa94768581e389f5283461360416b24f445e76266db9f57e1c076397bb2df24a3dffae46467e0830826318ec48fb6837a77af323ecd9_1280.jpg",
+      "credit": "Pixabay / Shlomaster"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%209-year-old%20boy%20at%20a%20Friday%20night%20dinner%20table%20asking%20a%20question%20while%20the%20adults%20around%20him%20freeze%20mid-bite%20and%20glance%20at%20each%20other%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%209-year-old%20boy%20at%20a%20Friday%20night%20dinner%20table%20asking%20a%20question%20while%20the%20adults%20around%20him%20freeze%20mid-bite%20and%20glance%20at%20each%20other%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%209-year-old%20boy%20at%20a%20Friday%20night%20dinner%20table%20asking%20a%20question%20while%20the%20adults%20around%20him%20freeze%20mid-bite%20and%20glance%20at%20each%20other%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Jupilu",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-48-v1.jpg",
+  "tg_message_ids": [
+    449,
+    450,
+    456
+  ],
+  "active_message_id": 449,
+  "kb": 3
 }

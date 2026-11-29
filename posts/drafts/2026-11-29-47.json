@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-47",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:25:00+02:00",
   "story_url": "",
   "headline": "משפחה מרעננה כבר קנתה מגפי שלג לחרמון, לשלושה ילדים ולכלב",
@@ -13,5 +13,82 @@
     "family winter gear"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a row of brand new children's snow boots and one tiny pair of dog boots lined up by the front door of an Israeli apartment, winter coats hanging above, editorial news photo"
+  "ai_prompt": "a row of brand new children's snow boots and one tiny pair of dog boots lined up by the front door of an Israeli apartment, winter coats hanging above, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g333d99ab6a00c07023ebdfb74dec29041b99ca62ed52c921caae48be8f13ee84578fd7346ab69bdfa6fcf0eeafca0bf7c02056e9e91e788eb90d74c60628ccef_1280.jpg",
+      "credit": "Pixabay / Jupilu"
+    },
+    {
+      "url": "https://pixabay.com/get/g9c2e4e1ca500a447c3b4d05c083d93e001d7c248dc0ac4b6182b049910decab321d95622995c57c4914f879701c99cc7ac8e467cf23aaab235b9e99d7214aef2_1280.jpg",
+      "credit": "Pixabay / 5688709"
+    },
+    {
+      "url": "https://pixabay.com/get/g5760f724484f0573f2846862a683eb0802c6c9bea0813d74fb60969478093fa92f3456cb58c7ffe93a24173c93ee7e53d8582cea8e0ac226cac998e4abe1dc9b_1280.jpg",
+      "credit": "Pixabay / freddebackman"
+    },
+    {
+      "url": "https://pixabay.com/get/g59b6637b00a51160eff70934f9948dbf1d527ebfa0ccb9169fcd9449649916c3ec3b0e3669e07dd8e971fbaf5b51573c583a1749e9dc97a2ab44a9bbbe13595d_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g54660eb67e2ef335e73b4b5259d000b14fbebf8b7a42c2ffbc6fedd22db122437293a75f43a83776ec1d9fe52f515d2859efb5744e4e2ac2f7ac8e0642b96ec3_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g766c711fc1827ca8536d6da11146647dc14a6d4211c2aefc18738309b07515c474673342bfa05345f7afbe0432571e6fe4bb41e6ba4665c1800c48d43b245448_1280.jpg",
+      "credit": "Pixabay / tookapic"
+    },
+    {
+      "url": "https://pixabay.com/get/gf935e310f436b1d7acb690ccd20b522aa4fc3d6d60bbb95dde8c87c4d40a68146a4474537dea55fc90e1185b8c4e0b9f35ebee9ff936d05e7278153cc80732e6_1280.jpg",
+      "credit": "Pixabay / ottawagraphics"
+    },
+    {
+      "url": "https://pixabay.com/get/gc92a2976ad6be59d294589e2d83ff152f0b6447d3e1777c14ef4321d3952d131c1165dfdd7e7b06560cab46e9edbc277358f10b667331f4b0885d848d5291af7_1280.jpg",
+      "credit": "Pixabay / OnzeCreativitijd"
+    },
+    {
+      "url": "https://pixabay.com/get/g9475807cb9d6abf087f6299e4317a0eb0ecbe07707fb44e8a51fa2efbd1d5aedbcb5a14df7e6efc4a74a1457e036f24423231e2b9eafb60ca000c1088b4615d9_1280.jpg",
+      "credit": "Pixabay / Sponchia"
+    },
+    {
+      "url": "https://pixabay.com/get/g2e7543ce28d204753de9635ab1c217477339293982bdd8c2c26beaa6cb4989cd71b03f607beb5168ef17ecfb0941a26e1619972f8fd998461cc7243dde6b8bce_1280.jpg",
+      "credit": "Pixabay / OlcayErtem"
+    },
+    {
+      "url": "https://pixabay.com/get/g0315e34efc348023fc918a0019ec7f4794115acf5d84339dc26ba2a156dcfb955c36cba16870e88a99044b6a5a2a15036510c8ffc2f7ea96f5b99f9c5fa28461_1280.jpg",
+      "credit": "Pixabay / AnnieSpratt"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a655515ecf9c9b8c7c6f773d1664d27619065d38a912d4a2242cc4bc15a03dfd481c1f3d96ff5396b8b6723b4b1aaa60d16f02d099b5ac7656af60c18c219e3_1280.jpg",
+      "credit": "Pixabay / Irina_Amsterdam"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20row%20of%20brand%20new%20children%27s%20snow%20boots%20and%20one%20tiny%20pair%20of%20dog%20boots%20lined%20up%20by%20the%20front%20door%20of%20an%20Israeli%20apartment%2C%20winter%20coats%20hanging%20above%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20row%20of%20brand%20new%20children%27s%20snow%20boots%20and%20one%20tiny%20pair%20of%20dog%20boots%20lined%20up%20by%20the%20front%20door%20of%20an%20Israeli%20apartment%2C%20winter%20coats%20hanging%20above%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20row%20of%20brand%20new%20children%27s%20snow%20boots%20and%20one%20tiny%20pair%20of%20dog%20boots%20lined%20up%20by%20the%20front%20door%20of%20an%20Israeli%20apartment%2C%20winter%20coats%20hanging%20above%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Jupilu",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-47-v1.jpg",
+  "tg_message_ids": [
+    441,
+    442,
+    448
+  ],
+  "active_message_id": 441,
+  "kb": 3
 }

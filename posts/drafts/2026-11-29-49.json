@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-49",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T21:25:00+02:00",
   "story_url": "",
   "headline": "זוג שלא הצליח להחליט איזו סדרה לראות הודיע על התקדמות משמעותית וסיכם על רוטציה",
@@ -13,5 +13,82 @@
     "two people couch tv"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a young Israeli couple on a sofa in front of a TV, each holding a remote control and facing each other in a serious negotiation pose, editorial news photo"
+  "ai_prompt": "a young Israeli couple on a sofa in front of a TV, each holding a remote control and facing each other in a serious negotiation pose, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gefeac259c944e7629aed23ab429bdebf6e213cc6c26885bcf80e0776327c6f006af0cbca9c59d7ce3770c1baebc74c6ee7e544fab7626781d414ee34d8ad6097_1280.jpg",
+      "credit": "Pixabay / yousafbhutta"
+    },
+    {
+      "url": "https://pixabay.com/get/g35d30ae5dedacfa95474bb06ccf644b768bfc4a9939feaa525134c1b52d77ee91674384d22bcfcc13e59153b8ca50ee7468982da348abd6affe5632fd3c6a60c_1280.jpg",
+      "credit": "Pixabay / lukasbieri"
+    },
+    {
+      "url": "https://pixabay.com/get/gd90f908f231d635565a208ac7d5930b9e605147aee36704456e23ce98c76fbfc476110d3c5263f5023e0fb9bcbc4b79e0e246c6bafeb52b16336b7bcfa1cd955_1280.jpg",
+      "credit": "Pixabay / mokhaladmusavi"
+    },
+    {
+      "url": "https://pixabay.com/get/gfc2ed8886d6985147201df28951d8065852954ffbd2298d38d0e84b83572c9a3364eab59fc6402f0dadbe4558a08eb442023410a2214a0f2e8bfa21cdd30f6c4_1280.jpg",
+      "credit": "Pixabay / SAAD_KURT"
+    },
+    {
+      "url": "https://pixabay.com/get/ga60e32eca4ba9fce5ee8e6c72eb0e5498bf483a14b81c80492c9307e5315b35674cfd6db8aa1f2af8c7781c63b7c3dcd4aaf036a8af2257a384df1c26e5be722_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g6c0ecfc92eaf19892e509de84b22294a6a8a968487a0e419a1ead49bf7a72610ef2d3edc0bbd4cb563793823faec6608de7220e6611ca0a340531108de6e0878_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g655ff33806a89b0b098a4d632152a986dc8f1a7aa23a06d13957a1cbc40dc32b0db16d7922778f42359cbf40b5198edb415ef6a2b63b5b3f865edfdd6512b21d_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g4327fafed77fa4738b992d4785e89a0ee8f14352d63b1dc691821ff4f15011f0640dee7d32f26d2b5b08ee91f3e7ea3da8342d8df1f87c8da575d5806ec0e85a_1280.jpg",
+      "credit": "Pixabay / alexman89"
+    },
+    {
+      "url": "https://pixabay.com/get/g23da755157582d9b9079a33b4b723fb239b2c140dac9b04f166e21ba3def3e6c3b501c67fc7f2ee712d11ef33c8fcc2b3539c5cc39fe2e4d1d63cccd336b27bb_1280.jpg",
+      "credit": "Pixabay / 5688709"
+    },
+    {
+      "url": "https://pixabay.com/get/g34ec56839f3cfa53ddc7ff595cf8f9df4cd117c3645bcffccfc4ee29261f22757301cba645a5e74de907d1bcdba1e33270994af689ac1dec19d1a148d4418ade_1280.jpg",
+      "credit": "Pixabay / Leuchtturm81"
+    },
+    {
+      "url": "https://pixabay.com/get/gad74992e03e24f7f4573074a715fa4b022697142fef60481df34c444310b5cece3a06d794f296031273abbd185c199519f12665538033691a80580ea5ee770bf_1280.jpg",
+      "credit": "Pixabay / bt_real"
+    },
+    {
+      "url": "https://pixabay.com/get/g12970f71d740734b39cea10f4c639565c834d58ba1e30f9296508547a1895c0210c1aa3d950fd8493ef01c3ca679645beff27b88f4b3f25ebd36ddce5d473a9e_1280.jpg",
+      "credit": "Pixabay / yousafbhutta"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20on%20a%20sofa%20in%20front%20of%20a%20TV%2C%20each%20holding%20a%20remote%20control%20and%20facing%20each%20other%20in%20a%20serious%20negotiation%20pose%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20on%20a%20sofa%20in%20front%20of%20a%20TV%2C%20each%20holding%20a%20remote%20control%20and%20facing%20each%20other%20in%20a%20serious%20negotiation%20pose%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20on%20a%20sofa%20in%20front%20of%20a%20TV%2C%20each%20holding%20a%20remote%20control%20and%20facing%20each%20other%20in%20a%20serious%20negotiation%20pose%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / yousafbhutta",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-49-v1.jpg",
+  "tg_message_ids": [
+    457,
+    458,
+    464
+  ],
+  "active_message_id": 457,
+  "kb": 3
 }
