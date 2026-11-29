@@ -33,7 +33,8 @@ def publish(image_url, caption, ai_generated=False):
 
 def check_token():
     """Returns (ok, message). Used to warn the editor before the token stops working."""
-    r = requests.get(f"{GRAPH}/me", params={"fields": "id,username", "access_token": IG_TOKEN}, timeout=30).json()
+    # Ask about the Instagram account itself; "/me" means different things for different token types.
+    r = requests.get(f"{GRAPH}/{IG_USER_ID}", params={"fields": "id,username", "access_token": IG_TOKEN}, timeout=30).json()
     if "error" in r:
         return False, r["error"].get("message", "unknown error")
     return True, r.get("username", "")

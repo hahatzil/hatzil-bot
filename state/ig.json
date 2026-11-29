@@ -1,6 +1,0 @@
-{
-  "checked": "2026-11-29",
-  "ok": false,
-  "account": "",
-  "error": "(#12) cannot_access_user_username_field is deprecated for versions v2.0 and higherusername field is deprecated for versions v2.0 and higher"
-}
