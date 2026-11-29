@@ -112,7 +112,9 @@
     550,
     551,
     557,
-    560
+    560,
+    561,
+    562
   ],
   "active_message_id": 550,
   "kb": 3,
@@ -120,7 +122,7 @@
     "חזאי חובב בשנות ה-30",
     "אמא שלו"
   ],
-  "people_asked": false,
+  "people_asked": true,
   "characters_en": [
     "a slightly nerdy amateur weather forecaster in his early 30s with glasses, holding a phone, serious face",
     "his mother in her 60s, short hair, reading glasses on a chain, holding a phone and looking expectant"
