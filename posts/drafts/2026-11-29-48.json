@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-48",
+  "status": "new",
+  "created": "2026-11-29T21:25:00+02:00",
+  "story_url": "",
+  "headline": "ילד בן 9 שאל בארוחת שישי מי ראש הממשלה, ואף אחד ליד השולחן לא ידע מה לענות",
+  "caption": "השאלה נשאלה בתמימות בין המרק לעוף, ושלושה מבוגרים התחילו לענות בו זמנית ועצרו באמצע. \"אמרתי לו שזה מסובך\", סיפרה האם, ענבל שגיא, 39, מפתח תקווה. \"הוא שאל אם זה כמו כשאבא ואני מחליטים לאן לנסוע בחופש, ואמרתי שכן, רק עם יותר צדדים\". הילד ביקש לדעת מתי זה ייגמר, והאם הבטיחה לבדוק בעוד תשעה ימים.",
+  "section": "פוליטיקה",
+  "visual_brief": "ילד שואל שאלה בארוחת שישי, מבוגרים מסתכלים זה על זה",
+  "image_queries": [
+    "family dinner child question",
+    "adults looking at each other dinner",
+    "friday dinner kid"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a 9-year-old boy at a Friday night dinner table asking a question while the adults around him freeze mid-bite and glance at each other, editorial news photo"
+}

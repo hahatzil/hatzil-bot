@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-50",
+  "status": "new",
+  "created": "2026-11-29T21:25:00+02:00",
+  "story_url": "",
+  "headline": "המשפחה מודאגת: סבתא אמרה שהשנה היא לא עושה לביבות",
+  "caption": "ההודעה נמסרה ביום שישי בטון רגוע, חמישה ימים לפני חנוכה, ובני המשפחה עדיין מנסים לפענח את משמעותה. \"היא אמרה שהיא 'קצת עייפה מהשמן'. אף אחד לא יודע מה זה אומר\", אמר הנכד, איתי רוזן, 30, מבאר שבע. מאז ההודעה, שלושה מבני המשפחה התקשרו אליה לשאול אם היא בטוחה, והיא הכינה לכל אחד מהם מגש \"רק כדי שיהיה\".",
+  "section": "משפחה",
+  "visual_brief": "סבתא במטבח ליד מחבת, משפחה מאחוריה מסתכלת בדאגה",
+  "image_queries": [
+    "grandmother kitchen frying pan",
+    "potato pancakes latkes",
+    "family worried kitchen"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli grandmother standing calmly in her kitchen next to an empty frying pan while family members peer in worriedly from the doorway, editorial news photo"
+}
