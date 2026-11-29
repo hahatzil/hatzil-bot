@@ -3,7 +3,7 @@
   "caption": "חמישה פעוטות בני 3–4 יצאו מגן ברמלה דרך שער חירום והוחזרו בידי עוברי אורח. העירייה הורתה לסגור את הגן.",
   "section": "חינוך",
   "id": "2026-11-29-70",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:10:00+02:00",
   "story_url": "",
   "slides": [
@@ -12,5 +12,12 @@
     "media/formats/2026-11-29-69-3.jpg",
     "media/formats/2026-11-29-69-5.jpg"
   ],
-  "editor_note": "רמלה בלי השקופית של \"שלום לך גן\"."
+  "editor_note": "רמלה בלי השקופית של \"שלום לך גן\".",
+  "media": "media/formats/2026-11-29-69-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    675
+  ],
+  "active_message_id": 675,
+  "kb": 3
 }

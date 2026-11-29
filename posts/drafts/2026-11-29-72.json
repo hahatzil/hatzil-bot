@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-72",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:10:00+02:00",
   "story_url": "",
   "headline": "בן גביר חושש שיישאר מחוץ לממשלת אחדות. הסימנים שזה כבר קורה:",
@@ -27,5 +27,19 @@
       "text": "המפכ\"ל התחיל לארוז מחדש את המזוודה",
       "query": "packed suitcase"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-11-29-72-1.jpg",
+    "media/formats/2026-11-29-72-2.jpg",
+    "media/formats/2026-11-29-72-3.jpg",
+    "media/formats/2026-11-29-72-4.jpg",
+    "media/formats/2026-11-29-72-5.jpg"
+  ],
+  "media": "media/formats/2026-11-29-72-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    687
+  ],
+  "active_message_id": 687,
+  "kb": 3
 }

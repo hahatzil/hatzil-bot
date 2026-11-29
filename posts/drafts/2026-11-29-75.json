@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-75",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:10:00+02:00",
   "story_url": "",
   "headline": "ליברמן נפגש עם אייזנקוט לפני הפגישה עם נתניהו. מה כנראה היה שם:",
@@ -27,5 +27,19 @@
       "text": "אייזנקוט יצא באיחור. נתניהו כבר הספיק להעביר את הפגישה לקריה.",
       "query": "man walking hurry"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-11-29-75-1.jpg",
+    "media/formats/2026-11-29-75-2.jpg",
+    "media/formats/2026-11-29-75-3.jpg",
+    "media/formats/2026-11-29-75-4.jpg",
+    "media/formats/2026-11-29-75-5.jpg"
+  ],
+  "media": "media/formats/2026-11-29-75-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    705
+  ],
+  "active_message_id": 705,
+  "kb": 3
 }

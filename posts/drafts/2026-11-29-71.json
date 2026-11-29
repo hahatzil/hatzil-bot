@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-71",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:10:00+02:00",
   "story_url": "",
   "headline": "שוטר בבאר שבע העלה ליצן רמזורים לניידת והוריד אותו בשכונה אחרת. מה עוד ידוע:",
@@ -27,5 +27,19 @@
       "text": "השוטר יקבל תפקיד חדש: ייצוג המשטרה בכנס האינטרפול",
       "query": "airport departure gate"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-11-29-71-1.jpg",
+    "media/formats/2026-11-29-71-2.jpg",
+    "media/formats/2026-11-29-71-3.jpg",
+    "media/formats/2026-11-29-71-4.jpg",
+    "media/formats/2026-11-29-71-5.jpg"
+  ],
+  "media": "media/formats/2026-11-29-71-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    681
+  ],
+  "active_message_id": 681,
+  "kb": 3
 }

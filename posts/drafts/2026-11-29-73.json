@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-73",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T23:10:00+02:00",
   "story_url": "",
   "headline": "אייזנקוט אמור להיות ראשון ברוטציה. מה הוא יכול ללמוד מבנט, שהיה ראשון לפניו:",
@@ -27,5 +27,19 @@
       "text": "ושהשותף הכי מסוכן לרוטציה הוא אתה",
       "query": "mirror reflection"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-11-29-73-1.jpg",
+    "media/formats/2026-11-29-73-2.jpg",
+    "media/formats/2026-11-29-73-3.jpg",
+    "media/formats/2026-11-29-73-4.jpg",
+    "media/formats/2026-11-29-73-5.jpg"
+  ],
+  "media": "media/formats/2026-11-29-73-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    693
+  ],
+  "active_message_id": 693,
+  "kb": 3
 }
