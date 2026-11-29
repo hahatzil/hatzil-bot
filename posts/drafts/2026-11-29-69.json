@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-69",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T22:50:00+02:00",
   "story_url": "",
   "headline": "חמישה פעוטות ברחו מגן ברמלה דרך שער החירום. מה נמצא בחקירה:",
@@ -27,5 +27,19 @@
       "text": "העירייה סגרה את הגן. מבחינתם, המשימה הושלמה.",
       "query": "closed gate padlock"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-11-29-69-1.jpg",
+    "media/formats/2026-11-29-69-2.jpg",
+    "media/formats/2026-11-29-69-3.jpg",
+    "media/formats/2026-11-29-69-4.jpg",
+    "media/formats/2026-11-29-69-5.jpg"
+  ],
+  "media": "media/formats/2026-11-29-69-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    669
+  ],
+  "active_message_id": 669,
+  "kb": 3
 }

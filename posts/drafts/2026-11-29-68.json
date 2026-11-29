@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-68",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T22:50:00+02:00",
   "story_url": "",
   "headline": "אייזנקוט שוקל רוטציה עם נתניהו, ופנה לייעוץ אצל המומחה היחיד בישראל לתחום",
@@ -27,5 +27,19 @@
       "text": "התאריך: נובמבר 2021. הוא עדיין מחכה.",
       "query": "old calendar wall"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-11-29-68-1.jpg",
+    "media/formats/2026-11-29-68-2.jpg",
+    "media/formats/2026-11-29-68-3.jpg",
+    "media/formats/2026-11-29-68-4.jpg",
+    "media/formats/2026-11-29-68-5.jpg"
+  ],
+  "media": "media/formats/2026-11-29-68-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    663
+  ],
+  "active_message_id": 663,
+  "kb": 3
 }
