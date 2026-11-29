@@ -1,0 +1,42 @@
+{
+  "id": "2026-11-29-54",
+  "status": "new",
+  "created": "2026-11-29T21:35:00+02:00",
+  "story_url": "",
+  "needs_ai_image": false,
+  "layout": "social",
+  "section": "משפחה",
+  "headline": "הילדים למדו מהחדשות: משא ומתן על ארוחת ערב הסתיים ברוטציה",
+  "banners": [
+    "הילדים למדו מהחדשות:",
+    "משא ומתן על ארוחת ערב",
+    "הסתיים ברוטציה"
+  ],
+  "social": {
+    "name": "יוסי לוינסון",
+    "handle": "@yossi_l",
+    "text": "ביקשתי מהילדים להחליט מה אוכלים הערב. אחרי שעתיים הם הודיעו על \"התקדמות משמעותית\" והציעו רוטציה בין פיצה לשניצל, שתתחיל בעוד 3–4 חודשים",
+    "time": "20:41 · 29.11.26",
+    "views": "48K",
+    "stats": [
+      "212",
+      "1.4K",
+      "9.8K",
+      "640"
+    ],
+    "color": "#2f6f9f",
+    "reply": {
+      "name": "נועה",
+      "handle": "@noa_levinson",
+      "text": "אבא תמחק את זה",
+      "color": "#b04a7a"
+    }
+  },
+  "caption": "אב מפתח תקווה סיפר ברשת כי ניסה להעביר לילדיו את ההחלטה על ארוחת הערב, וקיבל הצעת פשרה שלדבריו \"נשמעה מוכרת\". לפי ההצעה, הצד שיתחיל לאכול ראשון יוכרע בהמשך. בינתיים המשפחה אכלה קורנפלקס.",
+  "image_queries": [
+    "family dinner table kitchen",
+    "kids pizza dinner",
+    "kitchen table evening"
+  ],
+  "ai_prompt": "a messy family kitchen table in the evening with an empty pizza box and plates, warm light, editorial news photo"
+}

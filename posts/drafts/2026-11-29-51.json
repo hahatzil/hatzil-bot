@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-51",
+  "status": "new",
+  "created": "2026-11-29T21:35:00+02:00",
+  "story_url": "",
+  "needs_ai_image": false,
+  "layout": "collage",
+  "section": "מזג אוויר",
+  "headline": "לקראת השלג בחרמון: תושב בת ים הוציא מזחלת מהמחסן \"ליתר ביטחון\"",
+  "caption": "השירות המטאורולוגי צופה כ-10 ס\"מ שלג בחלק העליון של החרמון עד יום חמישי, ושמעון דהן, 58, מבת ים, לא מתכוון להיתפס לא מוכן. המזחלת נקנתה ב-1992 ולא נעשה בה שימוש מאז. \"עוד לא החלטתי אם לנסוע\", אמר, \"אבל אם השלג יגיע עד לטיילת, אני ראשון\".",
+  "image_queries": [
+    "beach promenade sunny",
+    "bat yam beach",
+    "mediterranean promenade palm trees"
+  ],
+  "cutout_prompt": "an old wooden snow sled with red runners",
+  "ai_prompt": "a sunny Mediterranean beach promenade in Israel with palm trees and blue sky, editorial news photo"
+}

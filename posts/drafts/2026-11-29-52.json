@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-52",
+  "status": "new",
+  "created": "2026-11-29T21:35:00+02:00",
+  "story_url": "",
+  "needs_ai_image": false,
+  "layout": "collage",
+  "section": "מזג אוויר",
+  "headline": "לקראת 100 מ\"מ גשם: תושב רמת גן קנה גלגל ים בצורת פלמינגו \"כדי להגיע לעבודה ביום רביעי\"",
+  "caption": "הגלגל נרכש ב-79.90 שקל, אחרי שהתחזית הזהירה מהצפות בערי מישור החוף והשפלה. \"בחורף שעבר עמדתי 40 דקות מתחת לגשר בז'בוטינסקי\", הסביר גיל אברהם, 36. \"השנה אני לא מחכה לעירייה\". לדבריו, הוא כבר תיאם עם הבוס שאם יאחר, זה \"בגלל הזרם\".",
+  "image_queries": [
+    "flooded street rain city",
+    "heavy rain flooded road",
+    "rain storm street"
+  ],
+  "cutout_prompt": "an inflatable pink flamingo pool float",
+  "ai_prompt": "a flooded city street in Israel during heavy rain, cars driving through deep water, gray sky, editorial news photo"
+}

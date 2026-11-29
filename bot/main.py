@@ -52,7 +52,18 @@ def make_version(d, new_image=None, reuse_source=False):
     src.write_bytes(img)
     v = d.get("version", 0) + 1
     rel = f"media/{d['id']}-v{v}.jpg"
-    render.render(d["headline"], img, d.get("section", ""), config.ROOT / rel, theme=post_theme(d))
+    if d.get("layout") in ("collage", "social"):
+        cut = None
+        if d["layout"] == "collage" and d.get("cutout_prompt"):
+            cpath = config.MEDIA / "src" / f"{d['id']}-cutout.png"
+            if not cpath.exists():
+                png = images.make_cutout(d["cutout_prompt"])
+                if png:
+                    cpath.write_bytes(png)
+            cut = cpath.read_bytes() if cpath.exists() else None
+        render.render_layout(d, img, config.ROOT / rel, cutout_png=cut)
+    else:
+        render.render(d["headline"], img, d.get("section", ""), config.ROOT / rel, theme=post_theme(d))
     d["version"], d["media"] = v, rel
     return True
 

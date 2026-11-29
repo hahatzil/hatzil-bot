@@ -1,0 +1,41 @@
+{
+  "id": "2026-11-29-55",
+  "status": "new",
+  "created": "2026-11-29T21:35:00+02:00",
+  "story_url": "",
+  "needs_ai_image": false,
+  "layout": "social",
+  "section": "מזג אוויר",
+  "headline": "חזאי חובב פרסם אזהרה מפני הסערה; אמא שלו ביקשה חלב",
+  "banners": [
+    "חזאי חובב פרסם אזהרה מפני הסערה",
+    "אמא שלו ביקשה חלב"
+  ],
+  "social": {
+    "name": "אבי, תחזית בגובה העיניים",
+    "handle": "@avi_meteo",
+    "text": "עדכון חשוב: עד 100 מ\"מ גשם ביום רביעי.\nאני ממליץ לא לצאת מהבית, לא לתלות כביסה ולא להיענות לשום בקשה לקפוץ לסופר.",
+    "time": "18:05 · 29.11.26",
+    "views": "3,214",
+    "stats": [
+      "41",
+      "88",
+      "530",
+      "27"
+    ],
+    "color": "#3d7d4a",
+    "reply": {
+      "name": "אמא",
+      "handle": "@ima_shel_avi",
+      "text": "אבי תביא חלב",
+      "color": "#a3503a"
+    }
+  },
+  "caption": "אבי גרינברג, 34, מנהל כבר שש שנים עמוד תחזית עם 3,200 עוקבים, ובהם אמו. לדבריו, האזהרה נכתבה \"בצורה הכי ברורה שאפשר\". הוא יצא לסופר תשע דקות אחרי הפרסום.",
+  "image_queries": [
+    "dark storm clouds city",
+    "storm clouds over buildings",
+    "thunderstorm sky city"
+  ],
+  "ai_prompt": "dramatic dark storm clouds over an Israeli city skyline, editorial news photo"
+}

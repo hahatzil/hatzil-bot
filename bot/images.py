@@ -81,3 +81,22 @@ def download(url, tries=3):
             print("image fetch error:", e)
         time.sleep(16)  # Pollinations anonymous tier: 1 request / 15s
     return None
+
+
+def make_cutout(prompt, seed=1):
+    """AI image of a single object on white, with the background removed. Returns PNG bytes or None."""
+    import io
+    url = pollinations_url(prompt + ", single object isolated on a plain white background, "
+                           "full object in frame, realistic studio photo, no text", seed)
+    raw = download(url)
+    if raw is None:
+        return None
+    from rembg import remove, new_session  # heavy import, only for collage posts
+    from PIL import Image
+    out = remove(Image.open(io.BytesIO(raw)), session=new_session("isnet-general-use"))
+    box = out.getbbox()
+    if box:
+        out = out.crop(box)
+    buf = io.BytesIO()
+    out.save(buf, "PNG")
+    return buf.getvalue()

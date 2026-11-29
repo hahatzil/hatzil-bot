@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-53",
+  "status": "new",
+  "created": "2026-11-29T21:35:00+02:00",
+  "story_url": "",
+  "needs_ai_image": false,
+  "layout": "collage",
+  "section": "פוליטיקה",
+  "headline": "לקראת הסכם רוטציה אפשרי: ספק ריהוט משרדי בירושלים דיווח על ביקוש לכיסא עם טיימר",
+  "caption": "לדברי בעל החנות, בשבוע האחרון התקבלו 14 פניות לכיסא מנהלים \"שמצלצל כשנגמר הזמן\". \"שאלתי אם זה לבית או למשרד, ואמרו לי שזה תלוי מי מתחיל\", סיפר. הכיסא הראשון כבר נמכר, ושני הצדדים טוענים שהוא שלהם.",
+  "image_queries": [
+    "empty office conference room",
+    "government office corridor",
+    "meeting room empty chairs"
+  ],
+  "cutout_prompt": "a black leather executive office chair with a large white kitchen timer on the seat",
+  "ai_prompt": "an empty formal government meeting room with a long table and flags, editorial news photo, no people"
+}
