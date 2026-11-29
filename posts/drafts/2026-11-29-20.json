@@ -11,7 +11,84 @@
     "phone on hold"
   ],
   "ai_prompt": "a crowded Israeli government office waiting room at 6am with people sitting on folding chairs they brought, a ticket number display showing 3, tired faces lit by fluorescent light, photorealistic documentary photo",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:00:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gdc508897f5d8f6e26af94776fc055f91944bccaf10251b9dfcfa302062a44d84a9db4bb3f1e8a9e5ab6204da488c3c28d494d30f5d3d0f2e81190feddd7ea2ee_1280.jpg",
+      "credit": "Pixabay / oh0725"
+    },
+    {
+      "url": "https://pixabay.com/get/g25d43bc32d542a4471b35a761422b56373c431e8861e437d9f7545c6706b1440ebf8c0c32cba39a9bde18ddd2fdf474c45a67cff4aac3b0e7522e9ead3588bd1_1280.jpg",
+      "credit": "Pixabay / Icsilviu"
+    },
+    {
+      "url": "https://pixabay.com/get/g4846a2081bbcf21296a01337a2a953ef1a58b9086366ba0dbb80c5a750b028c7afe15d0620233aa2929a0a6576fd7f05bb2e3b3d919df482201f1b3f0538f033_1280.jpg",
+      "credit": "Pixabay / RobinHiggins"
+    },
+    {
+      "url": "https://pixabay.com/get/g076c1e67108ab477406cbc13ddc1314c79a2bb98726c0725040e4bb21252de91de44f774ff418151e1d8ff245253c8674023ee7bd98ba08c0c7b5adbb20d7cd9_1280.jpg",
+      "credit": "Pixabay / jhenning"
+    },
+    {
+      "url": "https://pixabay.com/get/gebca05f5fb667529a3d1ca6e1e6acc023b6dc65e2e72ecb959c7af58569472c12a6fcec59645d95ed9dffd869423f9576a1b2fb158422a2368796f12f0d1b215_1280.jpg",
+      "credit": "Pixabay / igorovsyannykov"
+    },
+    {
+      "url": "https://pixabay.com/get/gf2532d692dc616372a1e3a139563ed44a1e28d69de371c9b2ee0f84cd042454f96491a28b4821151dbaa36a73e8b8f593ca27f3ca76d1a32d215ebe5f1c601cc_1280.jpg",
+      "credit": "Pixabay / Arulonline"
+    },
+    {
+      "url": "https://pixabay.com/get/g3529ea3291d4e163c482699068e7657b9a565307961d3e8c0e8e47ab62dc6a1ac987e31e67516fd0c0a352389c34582f4795823052f5b472ebdf711cde164b1f_1280.jpg",
+      "credit": "Pixabay / OliverKepka"
+    },
+    {
+      "url": "https://pixabay.com/get/g39caeb55f226f6fb285dd4f2a1190af8178b1e580c12d279b072441084ff57d63b48b8cb841ec0f1cb7cf512b0dbce411318219b73d652c8d7166d3dfb92c720_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g326d8c5135bf80c7d92c0e42336d9e98721e5aee13306b96dc0f8e8086761065541e583d95602d75f02c6be885c622364055ca61cbb4dff7ec1f24406c0c022e_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/ge7eeddeba25713e3a6a8ee4fa532394085e04589b36eb5e14b918aa6992cede6bc5b9db005da64db786ef1e5110ea97774db2c18ec05ed82f808765a8cdb0da2_1280.jpg",
+      "credit": "Pixabay / Mollyroselee"
+    },
+    {
+      "url": "https://pixabay.com/get/gd095c95c5431353d376b91e671d275a9baf5e1e2d65fd417803ead50407f21b39b060b14faaed4f79910efb1151a5880a76c1384be5017b223905b926d013291_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/ge9a2baf89983556ac9ef077b213728c2ecc56fff84bcb3f2318428ba24d61022fb833e720cecc634fc6a4212307710b62676d6129e162c625a0b9b7e525d1bd0_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20Israeli%20government%20office%20waiting%20room%20at%206am%20with%20people%20sitting%20on%20folding%20chairs%20they%20brought%2C%20a%20ticket%20number%20display%20showing%203%2C%20tired%20faces%20lit%20by%20fluorescent%20light%2C%20photorealistic%20documentary%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20Israeli%20government%20office%20waiting%20room%20at%206am%20with%20people%20sitting%20on%20folding%20chairs%20they%20brought%2C%20a%20ticket%20number%20display%20showing%203%2C%20tired%20faces%20lit%20by%20fluorescent%20light%2C%20photorealistic%20documentary%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20Israeli%20government%20office%20waiting%20room%20at%206am%20with%20people%20sitting%20on%20folding%20chairs%20they%20brought%2C%20a%20ticket%20number%20display%20showing%203%2C%20tired%20faces%20lit%20by%20fluorescent%20light%2C%20photorealistic%20documentary%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / oh0725",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-20-v1.jpg",
+  "tg_message_ids": [
+    202,
+    203,
+    209
+  ],
+  "active_message_id": 202,
+  "kb": 3
 }

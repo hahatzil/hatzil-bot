@@ -11,7 +11,84 @@
     "bakery display case"
   ],
   "ai_prompt": "a luxury Tel Aviv patisserie display, one gourmet Hanukkah sufganiyah cut in half revealing a smaller whole sufganiyah inside it, dusted with powdered sugar on a marble plate, a tiny elegant price card reading 46, soft studio light, editorial food photography",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:00:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge87619f85b96d84f9d17ee0727f04224f73d43dfd6a3767624ea668357f752aa27df5c2d1f689d47cb8a3280446418a87382e7e46bd77928e48038852b596915_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gb80eedd1ddaef4ca257241b98fb0a280de57c69bd8bdf65d9da89b0b5c445f1a578fdae8ce16608561393bf688462b9e2e01092a54607a2f0ce3f002d91c0aa7_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/g647c19743c8e8b4b21f27b502cbe789d5f12ec670b680567e695a2b2bca6a281bb3fd2981373430c47742b5bdb31d5f76c92b0fefe37c99acfe9da57a03d5295_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/gc3b1de91af7ee65aea6d04796161b4efbfe8c2ce4279e7e046172aa663e1d97c56baa39ef30c17ad0fd13e00970fa19ffe8ca49fc5436b429662ac52956a5aa0_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g32d39b6a3e47a47aa6ae9b6882a35889dd9b7cd180c3b64a063a178c4d78a1ec27eab349941d26e9ec968abe01467708c9d616626d156755092c6bdf929574d4_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g4f0fac7286f6f8e9e0a50d246022f37956fac62a2bce05f1aaaff31c0b65fe32bbadd1b25b88986da1894f6aadca799ae092a4b8b1d5d2d5c10d6261824c8383_1280.jpg",
+      "credit": "Pixabay / 1739502"
+    },
+    {
+      "url": "https://pixabay.com/get/g1baee8af1b0b1b02d1df1ae66aa892afc93b2803a087f9b28a8ce584195d2cece44c147e478fdd3fd8e3837b1ba256998335d82a0e374fc266202365a967b6c9_1280.jpg",
+      "credit": "Pixabay / RitaE"
+    },
+    {
+      "url": "https://pixabay.com/get/g8999e1af44091a2b1b8ed618fc0e095b2dacef23f696729f996b89a4f76cc9d509233b9d0dc8fba91de0866b18ed1c75433eb7165268bad4d45ed0ec4c1729ec_1280.jpg",
+      "credit": "Pixabay / WikimediaImages"
+    },
+    {
+      "url": "https://pixabay.com/get/g6e8065cae30faaacec93a02402c057ad0e14e49bd37eca3fb0e5e41ee51b61b87346ea317ae94dd108c5f30d43afd8d0e0ff956ceb8ec9a946539c610d5dd3ac_1280.jpg",
+      "credit": "Pixabay / Michelle-Maria"
+    },
+    {
+      "url": "https://pixabay.com/get/g5cf24f40b46ba8f0f068560a0cbd368e9c56fcfc894bc5e423c849c0b37057f7b6a369b6adc4cddfb3450ed223251039523628a4304b8b6e29c3ef0ba7e59395_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g9417574f898610a4e032a14d321168447c8fa7a74d8ae7935813e8d57eb7a7512fed47c3efa6a68fef7a0c2cf910f9a40eb1b8dffe38fd7d79a2e43d4128e9f4_1280.jpg",
+      "credit": "Pixabay / WikimediaImages"
+    },
+    {
+      "url": "https://pixabay.com/get/g80ca2350dab5e2c42b280f500dffdfe8c7ab4c3d6b6ac2a0c71ba8863e6300c7180e91084a9f25583f5d6e3d3ab97d5853b1ede7dec7a8e3102fad2eaa9cd599_1280.jpg",
+      "credit": "Pixabay / Alexandra_Koch"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20luxury%20Tel%20Aviv%20patisserie%20display%2C%20one%20gourmet%20Hanukkah%20sufganiyah%20cut%20in%20half%20revealing%20a%20smaller%20whole%20sufganiyah%20inside%20it%2C%20dusted%20with%20powdered%20sugar%20on%20a%20marble%20plate%2C%20a%20tiny%20elegant%20price%20card%20reading%2046%2C%20soft%20studio%20light%2C%20editorial%20food%20photography%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20luxury%20Tel%20Aviv%20patisserie%20display%2C%20one%20gourmet%20Hanukkah%20sufganiyah%20cut%20in%20half%20revealing%20a%20smaller%20whole%20sufganiyah%20inside%20it%2C%20dusted%20with%20powdered%20sugar%20on%20a%20marble%20plate%2C%20a%20tiny%20elegant%20price%20card%20reading%2046%2C%20soft%20studio%20light%2C%20editorial%20food%20photography%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20luxury%20Tel%20Aviv%20patisserie%20display%2C%20one%20gourmet%20Hanukkah%20sufganiyah%20cut%20in%20half%20revealing%20a%20smaller%20whole%20sufganiyah%20inside%20it%2C%20dusted%20with%20powdered%20sugar%20on%20a%20marble%20plate%2C%20a%20tiny%20elegant%20price%20card%20reading%2046%2C%20soft%20studio%20light%2C%20editorial%20food%20photography%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-16-v1.jpg",
+  "tg_message_ids": [
+    170,
+    171,
+    177
+  ],
+  "active_message_id": 170,
+  "kb": 3
 }

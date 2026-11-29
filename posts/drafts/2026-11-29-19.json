@@ -11,7 +11,84 @@
     "family dinner food spread"
   ],
   "ai_prompt": "an overloaded Israeli Friday night dinner table covered edge to edge with dozens of small salad bowls, three whole roasted chickens, challah, rice and kubbeh, not a single empty space, warm home lighting, top-down documentary photo",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:00:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf26e9a720ce1c62ec983a9cb35ad6ff912465cdfc3f09d3a5b0b12e8242b9b5c7df9caa23536a48cf3cb4faa349637ee2db50cde51f126172dff716a6760cb31_1280.jpg",
+      "credit": "Pixabay / Dorigo"
+    },
+    {
+      "url": "https://pixabay.com/get/gcf87aa15c0fd200c877b6c1a5634f6a0f52b23240c56a56eb57f0671e6fb9130fa7f906c0cd245c3698fad61e44626d80fe0f83fd62c4bcc3a6495690ff12d27_1280.jpg",
+      "credit": "Pixabay / jcvelis"
+    },
+    {
+      "url": "https://pixabay.com/get/gfea2de7a4637a9f5563d1f241e1f058d60c03fdddee8ab44e55a21d87cfdaa16e93fe839ffa4654f9231aee32502bdba_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g172a9dba67aae2f307210651ddafd4a5cfb65f31fc0da414bc3ac899eb74046a2336de998243acd9b43640dd665a57721984bbafa6867b5df73fc3d19c1e7f18_1280.jpg",
+      "credit": "Pixabay / karriezhu"
+    },
+    {
+      "url": "https://pixabay.com/get/g221990b2ca1c4ed89d7c64c1b8c957fd215b4cb38a71fd691914766b52a6a541f00d35ca7d78be4c1b6a56444c601e5fa86eb2a025d20dda91a30167474b8e84_1280.jpg",
+      "credit": "Pixabay / jcvelis"
+    },
+    {
+      "url": "https://pixabay.com/get/g60669ed9e56f764295d93f4b42da84f1e527fa0df4fe5b9d310a2e436e36ddeef65f14af1699eb6aafd943ad8d1795d6107e3b1e3768fd58940bb6638df9ebb7_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/g7e321bacd437f96a9f3e0cd201491664e7c187e0bcf9bf2f200575f874f2f3b76e94f01f4f216b9f0c9f034b54305c464397556ad86581ea9ad539a5631c52cd_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/gc06f78cb07186902581d947e4e6da108edbee5e5aa752e5eee360225bbeb8594ccd459a7178bb19e6be28e3af390e07488921b12013253a02037b16495ced25f_1280.jpg",
+      "credit": "Pixabay / luckyhand2010"
+    },
+    {
+      "url": "https://pixabay.com/get/g99c3c7f52b5bb3d1d1f207dc15d96f8b3cdf5363038fd433b3c142af4ce82bbbc8a9804e62d22395959ad7d7d6a68c6e8822449271875083d58454d977609f34_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/gec998a9570b583eb7a87662f7bbabf65dfcf565851802c793a0286280397d52d035b7173418338fe0018c1b1da19392c3a8d9bc808511c36e4916e6ae1fdf45e_1280.jpg",
+      "credit": "Pixabay / kaboompics"
+    },
+    {
+      "url": "https://pixabay.com/get/g0dc01fc2a2377ade53f111e55ab930c3c6f6022d7ab8d1d23f19d0e088c03cb059a8695b520a46313b15a63ec4a9327a9800df63eb5651046eec2bcdf1d3ec68_1280.jpg",
+      "credit": "Pixabay / aanova"
+    },
+    {
+      "url": "https://pixabay.com/get/gb67a30220b9333a68c282c9ae56bcb408fc255b78617dce4cdc96bfa17027bd62bb6b7a8ae139e1849a51601a81877839c67feb082f55bb8fde9917738eebede_1280.jpg",
+      "credit": "Pixabay / estelheitz"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20overloaded%20Israeli%20Friday%20night%20dinner%20table%20covered%20edge%20to%20edge%20with%20dozens%20of%20small%20salad%20bowls%2C%20three%20whole%20roasted%20chickens%2C%20challah%2C%20rice%20and%20kubbeh%2C%20not%20a%20single%20empty%20space%2C%20warm%20home%20lighting%2C%20top-down%20documentary%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20overloaded%20Israeli%20Friday%20night%20dinner%20table%20covered%20edge%20to%20edge%20with%20dozens%20of%20small%20salad%20bowls%2C%20three%20whole%20roasted%20chickens%2C%20challah%2C%20rice%20and%20kubbeh%2C%20not%20a%20single%20empty%20space%2C%20warm%20home%20lighting%2C%20top-down%20documentary%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20overloaded%20Israeli%20Friday%20night%20dinner%20table%20covered%20edge%20to%20edge%20with%20dozens%20of%20small%20salad%20bowls%2C%20three%20whole%20roasted%20chickens%2C%20challah%2C%20rice%20and%20kubbeh%2C%20not%20a%20single%20empty%20space%2C%20warm%20home%20lighting%2C%20top-down%20documentary%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Dorigo",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-19-v1.jpg",
+  "tg_message_ids": [
+    194,
+    195,
+    201
+  ],
+  "active_message_id": 194,
+  "kb": 3
 }

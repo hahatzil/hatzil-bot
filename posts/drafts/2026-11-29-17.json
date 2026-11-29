@@ -11,7 +11,84 @@
     "backpacker street asia"
   ],
   "ai_prompt": "a young Israeli backpacker with a big backpack hiding behind a snack shelf inside a brightly lit Bangkok convenience store at night, peeking nervously out the glass door toward a group of tourists on the busy street, candid travel photo",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:00:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g2f0ccbccc8675a61b1e0d8ae63c9b522671b41be8ffe1ced106932d190f252860c9659ac6db0a1595967919a033f2084743f34cf88f70cc7fd6dc1c4997f415d_1280.jpg",
+      "credit": "Pixabay / Tik_Pitak"
+    },
+    {
+      "url": "https://pixabay.com/get/g8381c35853fabce3e365b3bf6309c5d4054746038bf56ceae70ab74062dc39f0b0a1b140e230ff84a9039fb25840260b20b6a918dd6e510e8ade502f4ce748f9_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g39df53c31cc89f8792b1f69b93e3e286495ca4649293697502957c18e1c907ff931c4b5931b624a9ead1475a0c8b5f9f52e0e313412b5af17290c9b954d97374_1280.jpg",
+      "credit": "Pixabay / ptksgc"
+    },
+    {
+      "url": "https://pixabay.com/get/g26368e24dd1910c117577f91abefc7ef44e8e797522f369a3590759d1a538cb015b859f57e635bda85619d2605da31060026fef99b2a0b8ea931d15a43214ea3_1280.jpg",
+      "credit": "Pixabay / CokeLifeCreative"
+    },
+    {
+      "url": "https://pixabay.com/get/g9ac88db9c882dfe93d7f157bdbebb9362c31afa9737edfe2e42029e48baf83278ea561b9ec38ad12c9d4e63f158a4f0866f82c936418a38fe498fba4e5da2a48_1280.jpg",
+      "credit": "Pixabay / ignartonosbg"
+    },
+    {
+      "url": "https://pixabay.com/get/g7ef96a73ebcc264b38a018516aacae3bb2f62db4cbef9adc7e2311ebdc1200336bedc876d6ea83fc3299af41d279167e8400b3963dbd64bd3a80d71e4e8c8fd5_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g409317dba814fab6861abe464b983621bc0beb9f966dc6050518eef3fa31073ae31e774216e167292c1910f1155012f2e662f55ec31d3f6f6383b3e175204907_1280.jpg",
+      "credit": "Pixabay / tathanhtuan"
+    },
+    {
+      "url": "https://pixabay.com/get/g07b05299960e79aa3567896b11210a64aa0d9a546d1a17076bcfa50052395006b127c935a59d35d3f9a3e15adb6fdce92ec839e3e1c94009ff45868885ff6c85_1280.jpg",
+      "credit": "Pixabay / LeBonVieuxMax"
+    },
+    {
+      "url": "https://pixabay.com/get/gdf74350430c8e634392b4deddbde72f2ddd1206856229edb87d23995f44a17b96e35159d489e778840be74ed4fe10c57ffa85e52589c49a7899d39c96beea784_1280.jpg",
+      "credit": "Pixabay / MahmurMarganti"
+    },
+    {
+      "url": "https://pixabay.com/get/g81f73fa652cdab58f0c11349e4639799fb614f6116eaf22a1c7450a88a83115e686caca5dbc7ad5f6ffa700e0eb9dea853f7729d68497058a5e97029f246887e_1280.jpg",
+      "credit": "Pixabay / owen_photograph"
+    },
+    {
+      "url": "https://pixabay.com/get/gf0dd98cf082d3a427328a1e15deef0a11585e595018431962167471276399d1381714284e12f5bcdaaa8622b2c5b70652d3578571208eef546dd606eed4a5f66_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g0bd1ec236e9e113998cd9ec10a112167ceea02e53e26ee4c15b7e774e0a1710c8194f6d3ab87223ee9672034721dbc6234989bd96a02f8812d85fec944db63db_1280.jpg",
+      "credit": "Pixabay / dungtran_Dustin"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20backpacker%20with%20a%20big%20backpack%20hiding%20behind%20a%20snack%20shelf%20inside%20a%20brightly%20lit%20Bangkok%20convenience%20store%20at%20night%2C%20peeking%20nervously%20out%20the%20glass%20door%20toward%20a%20group%20of%20tourists%20on%20the%20busy%20street%2C%20candid%20travel%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20backpacker%20with%20a%20big%20backpack%20hiding%20behind%20a%20snack%20shelf%20inside%20a%20brightly%20lit%20Bangkok%20convenience%20store%20at%20night%2C%20peeking%20nervously%20out%20the%20glass%20door%20toward%20a%20group%20of%20tourists%20on%20the%20busy%20street%2C%20candid%20travel%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20backpacker%20with%20a%20big%20backpack%20hiding%20behind%20a%20snack%20shelf%20inside%20a%20brightly%20lit%20Bangkok%20convenience%20store%20at%20night%2C%20peeking%20nervously%20out%20the%20glass%20door%20toward%20a%20group%20of%20tourists%20on%20the%20busy%20street%2C%20candid%20travel%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Tik_Pitak",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-17-v1.jpg",
+  "tg_message_ids": [
+    178,
+    179,
+    185
+  ],
+  "active_message_id": 178,
+  "kb": 3
 }

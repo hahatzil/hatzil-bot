@@ -11,7 +11,84 @@
     "city street parking"
   ],
   "ai_prompt": "a narrow residential street in Givatayim packed bumper-to-bumper with parked cars on both sides and one single empty parking spot glowing in a beam of sunlight, a woman in her car staring at it suspiciously, editorial photo",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:00:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g3198113d6c32e76412103442b533f1e86833b10953b73ca9f1a0e56e7d80b250ed2c6e85d76aafb19a9248b90bad7a47bc27d6e61b22eb77df89287898a8e484_1280.jpg",
+      "credit": "Pixabay / AhmadArdity"
+    },
+    {
+      "url": "https://pixabay.com/get/g2c62108da1202612a155c0ebabccf638b5592a9b2ef409508768c950f8da0d72a935173a5a53f9e86bb778d147007037a41b50eb18d024944220d13b7b9dd7e6_1280.jpg",
+      "credit": "Pixabay / TheMoodcreator"
+    },
+    {
+      "url": "https://pixabay.com/get/gfe7c4e8456ca5d9d698ba43b07e3c3099e80c3c1bbc70de8df60785d2d16b9704e0d7e3f0a7d93d1070beef0ff3cb572750ae8fe7fb11927777af89294869a5c_1280.jpg",
+      "credit": "Pixabay / Dusan_Cvetanovic"
+    },
+    {
+      "url": "https://pixabay.com/get/g3e183ec1d67a994795190e79a74248de61c4981712204e2b64586d17b589cdcfd756ddeddc7329a0d63c04d06218b9dbaa5d17d1f07f9f80677a3d3ee53d456b_1280.jpg",
+      "credit": "Pixabay / IgorSaveliev"
+    },
+    {
+      "url": "https://pixabay.com/get/g73147a39f6fab114ff8bb93b5b7908023b17f8a83667bf0a9a44ca5ce97978a554e79c9a8f1cb16866e71b4639b9a6fccdf5bb59a79673abadcb670ee58a7dcf_1280.jpg",
+      "credit": "Pixabay / GuentherDillingen"
+    },
+    {
+      "url": "https://pixabay.com/get/g914efc9799fe348c03c25ea1f35d0c5f8cb880d78185d18c2e0d029124f141afbf53a4615835dffac07d3628953b379ba40f746fc4d99e19197ef501975550ca_1280.jpg",
+      "credit": "Pixabay / REIGNCONCEPT"
+    },
+    {
+      "url": "https://pixabay.com/get/g0ede2b7f9954dbfe8f8d7788f6dd4ef687152141108e53d5f8d95e1d449ccd5864b5d433f059a1e25b7c8c81eeeeff0301631a65a61590b3a8b2860c16fc31b6_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g90e0f8250ea1a15416cdcd77ec4c81de12a390ef20c5a3b8f3add1f697a53029befc28e5d413f4375d4bd17810ac060d961247636041bede2e28f2cda4f1201d_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g179dfa017a374e64386bd0576dec4134f45cf655a31cebd1a0fe7a1eccc1f18031206a671c18585ecce7e0e97ae6c991893ae0c08d091cc3eef2c26864978d90_1280.jpg",
+      "credit": "Pixabay / Katya_Ershova"
+    },
+    {
+      "url": "https://pixabay.com/get/g8f5fd90ead0faca48b3091025e6970127db3ea92f9b7c021bd4bfb5fda855b0ae9df15814404104f0210a31074299815ca5768b73a518bf225534a953a9afcac_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g507c1dbb09649149f3f0bd38529f622d8ad0d95a08ce2ee2a84d071f9f59f34beb4eb469600ec6953ca22f23bda06940e04f608f5f6a3b2d67e15a25a9ed4117_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb1eeacacf1721c41447fce4946d2365dfb1fa159adcbc1febf6ba3df371f87ca8528696bd83affd529a0f8315e1edd543bc04c33b3421417762569cd659e00e_1280.jpg",
+      "credit": "Pixabay / leonqueen1"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20narrow%20residential%20street%20in%20Givatayim%20packed%20bumper-to-bumper%20with%20parked%20cars%20on%20both%20sides%20and%20one%20single%20empty%20parking%20spot%20glowing%20in%20a%20beam%20of%20sunlight%2C%20a%20woman%20in%20her%20car%20staring%20at%20it%20suspiciously%2C%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20narrow%20residential%20street%20in%20Givatayim%20packed%20bumper-to-bumper%20with%20parked%20cars%20on%20both%20sides%20and%20one%20single%20empty%20parking%20spot%20glowing%20in%20a%20beam%20of%20sunlight%2C%20a%20woman%20in%20her%20car%20staring%20at%20it%20suspiciously%2C%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20narrow%20residential%20street%20in%20Givatayim%20packed%20bumper-to-bumper%20with%20parked%20cars%20on%20both%20sides%20and%20one%20single%20empty%20parking%20spot%20glowing%20in%20a%20beam%20of%20sunlight%2C%20a%20woman%20in%20her%20car%20staring%20at%20it%20suspiciously%2C%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / AhmadArdity",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-18-v1.jpg",
+  "tg_message_ids": [
+    186,
+    187,
+    193
+  ],
+  "active_message_id": 186,
+  "kb": 3
 }
