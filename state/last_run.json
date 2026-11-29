@@ -7,13 +7,6 @@
   "bot": "hatzil_editor_bot",
   "result": "ok",
   "offset": 591262391,
-  "warnings": [
-    "alternatives 2026-11-29-01: 5/5 images downloaded",
-    "alternatives 2026-11-29-02: 5/5 images downloaded",
-    "alternatives 2026-11-29-03: 5/5 images downloaded",
-    "alternatives 2026-11-29-04: 5/5 images downloaded",
-    "alternatives 2026-11-29-05: 0/0 images downloaded",
-    "alternatives 2026-11-29-06: 5/5 images downloaded"
-  ],
-  "time": "2026-11-29T05:40:39.312266Z"
+  "warnings": [],
+  "time": "2026-11-29T05:43:14.818146Z"
 }
