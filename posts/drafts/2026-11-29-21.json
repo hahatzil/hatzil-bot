@@ -11,7 +11,84 @@
     "phone earbuds bed"
   ],
   "ai_prompt": "a brand-new hardcover book lying unopened on an Israeli bedside nightstand with a mug of tea on top of it leaving a ring, next to it a smartphone with earbuds playing a podcast, soft evening lamp light, photorealistic",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:15:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g03300f72ef47bc7043791dd2002b7ff98cf969b140ca7781e21adcc7dc4a25171c20bddc510cbde3b91f5bf151780793caa10fe5b7356ac7b3cb76d60cdc7490_1280.jpg",
+      "credit": "Pixabay / mirkostoedter"
+    },
+    {
+      "url": "https://pixabay.com/get/g22f4c27ffc600448bbd35c5c9754fd73a6fde765c49547dcd84d3372d42a19b7fa13a7f3cc9ad507dbebf765dd990c0e2a8647e6812c1bafe512b51812657a35_1280.jpg",
+      "credit": "Pixabay / mirkostoedter"
+    },
+    {
+      "url": "https://pixabay.com/get/g08703e2d43997b51d4ae605231f9976be0085b2515f90882d85c344910e5d94d98c38ae07fad9fb9a6243fe114f9c8d1505b5ff5d14f519130e3727364b5ce8b_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gd8459bfecc23cd03d754ce641222d20b8a03509bf0e418d3140719ffd36e4885af97de93a2b8a155716eece8ff065b2da5173aad524b3d8c09118e18aa7df246_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g0f7f86ec4f696a1f41d7cecb240c6eba43e67496102af01965488fce53b684de73444470ed7f805dc2bea4136ed27dcb91e6b57e60526543f1c835cca395d634_1280.jpg",
+      "credit": "Pixabay / Hermann"
+    },
+    {
+      "url": "https://pixabay.com/get/g1889f302bee603a8269fa1199a59f5e76e16b39e77bc43c58ab90fb2d68cb76b308c26becfb0d155f86849a242b4e3738b55b3892dfa44e878f76d35d5c42fd4_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g0822266d7528bbd3fa860fcf84f3031aa22230c7a5f392823e329e6b2f6623be460830cc6a8cf6693ffaec18cd0065c4d6e35fad2a57595a2fe96dd3b869bc77_1280.jpg",
+      "credit": "Pixabay / mirkostoedter"
+    },
+    {
+      "url": "https://pixabay.com/get/g7fdd2ccadb4c25097e383aebaff44a35dcfbf60fc832cab10c0be233a90d0d12867750d0b42a57c7da83073339bac44135775468795098e7c209ceab6557e7a8_1280.jpg",
+      "credit": "Pixabay / Veronika_Andrews"
+    },
+    {
+      "url": "https://pixabay.com/get/gf1523473d8110cd2d36cd38f3c90bb9215007f1987545ce00ae9418a5e3c13451b9e291561517b392a0d9ae83061b0848b45825c041e1ac57316d8f1c1d0c27c_1280.jpg",
+      "credit": "Pixabay / Mahavir-Shah"
+    },
+    {
+      "url": "https://pixabay.com/get/gfaa330e433430a7dc99cddfa8c6b582766bad478b669570ea2c028d2092e2c82a28c3c8395345b28ea54301176a419d2f4ace98a44cba898a67862381ff2f472_1280.jpg",
+      "credit": "Pixabay / ThoughtCatalog"
+    },
+    {
+      "url": "https://pixabay.com/get/gaf828d8b7c945433e8b77435d0ba09eca90019a8dda665ddd8cabdd8969096033a64e644784af93f5380c838d0425015a8af51a374cc6ab79a431b4e8acd36b6_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g08ca25459a2eb63112cc8d8791176f864303cd415e1c946f5735875461b96b36f913db633db18acbecdedc132da268e7fbdeb6479d581e142d6ed5bc396110bd_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20brand-new%20hardcover%20book%20lying%20unopened%20on%20an%20Israeli%20bedside%20nightstand%20with%20a%20mug%20of%20tea%20on%20top%20of%20it%20leaving%20a%20ring%2C%20next%20to%20it%20a%20smartphone%20with%20earbuds%20playing%20a%20podcast%2C%20soft%20evening%20lamp%20light%2C%20photorealistic%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20brand-new%20hardcover%20book%20lying%20unopened%20on%20an%20Israeli%20bedside%20nightstand%20with%20a%20mug%20of%20tea%20on%20top%20of%20it%20leaving%20a%20ring%2C%20next%20to%20it%20a%20smartphone%20with%20earbuds%20playing%20a%20podcast%2C%20soft%20evening%20lamp%20light%2C%20photorealistic%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20brand-new%20hardcover%20book%20lying%20unopened%20on%20an%20Israeli%20bedside%20nightstand%20with%20a%20mug%20of%20tea%20on%20top%20of%20it%20leaving%20a%20ring%2C%20next%20to%20it%20a%20smartphone%20with%20earbuds%20playing%20a%20podcast%2C%20soft%20evening%20lamp%20light%2C%20photorealistic%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / mirkostoedter",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-21-v1.jpg",
+  "tg_message_ids": [
+    218,
+    219,
+    225
+  ],
+  "active_message_id": 218,
+  "kb": 3
 }

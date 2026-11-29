@@ -11,7 +11,84 @@
     "tiny room mattress"
   ],
   "ai_prompt": "a very narrow old Tel Aviv apartment hallway with peeling paint and one small window at the end, a single mattress squeezed along the wall with a plant on the windowsill, harsh daylight, real-estate listing photo style",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:15:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g2c2deb2ef6e2effad0639574f38cce0fda56b7191d3acfc4f13fa53bc93b917ed78b0706036285f52d322ccef20e8a0cc86aed54e49f00a8b3edd6bebf85dbb6_1280.jpg",
+      "credit": "Pixabay / ptra"
+    },
+    {
+      "url": "https://pixabay.com/get/g9986f4be68aa3cc38166d18643b77a52d15aee324ec5f657f4d3b314260b55292bf33b712223852521f9be96254ba29383c602ebd458f03080f54fdd25c3b234_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/gfbdcb4dfc259bb05c2d19130b5417bbccf46bcf0b8b23cdb88709639fb749b758935eb856a89df006c12d3deb8779f78be2f8fafe08ee42cf57d354a3091ca93_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g87870358dafcadc66570f9e297fa237d07c75d7a8aa4d76f4e31d30e5c3f7eebb3af27772dd72921122543dcf61a6682faf1e45dc21c2af71d251c4cc8736512_1280.jpg",
+      "credit": "Pixabay / AchiR"
+    },
+    {
+      "url": "https://pixabay.com/get/g0000f98a62c0a2356f6660ad4c10700349957993cdae0efc53b79afaf8d54b8806b329fd0e4d8b63f7d8e0a7a8fb5870b8fbe99eece762749795230619da1085_1280.jpg",
+      "credit": "Pixabay / jacek_osinski"
+    },
+    {
+      "url": "https://pixabay.com/get/g09d504bf993907d8bda55b0b763b893c16a6f4b7df7fcaa187d5bcc9ee2e4dd98c6d523ce894d94ebd9adb4f593b44ae15db62f3a5acdce3ae7fad19b705e03a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g139d55d4d4cdbb9c60f180c351b4d365697befddcfd202c0cf405e9b4de789453d0736fe2cb8bcd8512ec2b87149c514b2336ba5451e1ed9010f632a644ed8e3_1280.jpg",
+      "credit": "Pixabay / okanzimitoglu"
+    },
+    {
+      "url": "https://pixabay.com/get/gf6b5343af4f4f13d27d3067c30d10bcdc0936c6cc38428556fd9f030bd8011efeb0009e7dafc2ce881fe22f1a1222b9018bb817f2ce7447b45b8a1cd3ea33382_1280.jpg",
+      "credit": "Pixabay / karishea"
+    },
+    {
+      "url": "https://pixabay.com/get/g75b2946b2f94b571c72fd09e2d84702362321a33f0e43391b171f3de4bd4d9b1bdf7c7586698c01c96ddd6479d3f7ea6ca632d84f07fca43698e603ed746dce7_1280.jpg",
+      "credit": "Pixabay / Jupilu"
+    },
+    {
+      "url": "https://pixabay.com/get/g5946cb433b34d66812da0f43604421756e42aeb1a78773fef34073e0fe9995c1ed6dcee0ee096763ba96b06123f378eb06dc5bfbcd1d44d45e6255408e341acb_1280.jpg",
+      "credit": "Pixabay / 23555986"
+    },
+    {
+      "url": "https://pixabay.com/get/ga59a17aef6403d8afc049af320c2f822136cea1d8edad4878b5eaaf3e235d9bb467f64bc9b5b6c7cded128d96a68b05b3ef4d7d9277c4c86e32122bb5c0d366c_1280.jpg",
+      "credit": "Pixabay / cocoparisienne"
+    },
+    {
+      "url": "https://pixabay.com/get/g95ed4dab768167f054c4ec57c3773808f40915ea99f9eb88c785046668a2b77f7c52b60a27ef5a88ec00a2b18519f6ebabf3359aa1903821a056c65bbe2f256a_1280.jpg",
+      "credit": "Pixabay / mihail_stavrev78"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20very%20narrow%20old%20Tel%20Aviv%20apartment%20hallway%20with%20peeling%20paint%20and%20one%20small%20window%20at%20the%20end%2C%20a%20single%20mattress%20squeezed%20along%20the%20wall%20with%20a%20plant%20on%20the%20windowsill%2C%20harsh%20daylight%2C%20real-estate%20listing%20photo%20style%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20very%20narrow%20old%20Tel%20Aviv%20apartment%20hallway%20with%20peeling%20paint%20and%20one%20small%20window%20at%20the%20end%2C%20a%20single%20mattress%20squeezed%20along%20the%20wall%20with%20a%20plant%20on%20the%20windowsill%2C%20harsh%20daylight%2C%20real-estate%20listing%20photo%20style%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20very%20narrow%20old%20Tel%20Aviv%20apartment%20hallway%20with%20peeling%20paint%20and%20one%20small%20window%20at%20the%20end%2C%20a%20single%20mattress%20squeezed%20along%20the%20wall%20with%20a%20plant%20on%20the%20windowsill%2C%20harsh%20daylight%2C%20real-estate%20listing%20photo%20style%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ptra",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-23-v1.jpg",
+  "tg_message_ids": [
+    234,
+    235,
+    241
+  ],
+  "active_message_id": 234,
+  "kb": 3
 }

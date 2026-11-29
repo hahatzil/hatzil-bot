@@ -11,7 +11,84 @@
     "mailboxes lobby"
   ],
   "ai_prompt": "the lobby of an old 1970s Ramat Gan apartment building with metal mailboxes and a handwritten angry sign on the wall, an empty baby stroller parked next to the elevator, a group of elderly neighbors in folding chairs holding a tense meeting around it, documentary photo",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:15:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gaa948f17486c459a782a96c3fd993d83e8931aa4f5636b0279928dad5555499aa43cb6cf2f9a998ec0a22f32c143edb8bbc5d6243e11e53e05767519a14f7307_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g7b155977f6974e909fbf10239b9ec838f8da2c6b97f497726ef59c4c892978ea9e2239278ad92105f0f17f3e4aac298b4a95512fc2d0ebe49e9ed2ad7b59bf21_1280.jpg",
+      "credit": "Pixabay / moisemarian"
+    },
+    {
+      "url": "https://pixabay.com/get/g8f34563a33d6414dfff4902f654a5dbdf447969bc4a5303dc090321aff0081923d8bd2f92a9d59fb14729201c6a7d7f76b593e1bb3806542475ca5a96b298300_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/gc9c5074af2d4aaebf0e1fd4f18239519cddb58ad741563f86429eef270152b78f2d914ab2afa6f00bf88e9c7b34a71d026640ca030bdf5606fec5ab2ee6b01ed_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/g9f456682330d0df8a540082ec1abf9b315ef7428607d6277fd0ba00e607de863e684d050af5013c50daef81c833330f1a184d188cb9f8b324b50befca20ce6bd_1280.jpg",
+      "credit": "Pixabay / umutizgi"
+    },
+    {
+      "url": "https://pixabay.com/get/g245e7b17ea973799be7b55874aa64ee779eb006c5a398bd1ad6f46530aa9c6fb070eb4464b2c590e709a6d9326d1e2a2b5c73582739340a53c2a2f48467e84d3_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/g52a378bbf639c1c36a62d86e54b99d6e1c04bc08b00d944550f78e993a679739161c21f47ebccc2e1265a21f17d96527fad2695fa180f0846b223242b4082d94_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/ge926e4cc36fba2a993897f3ef37b0c5d695cb39abe963b18d49c934178a1236af535f1a57dfd2d3f33763ef6a1ed59bae186ef13f41d7c92c80ac8fed1595013_1280.jpg",
+      "credit": "Pixabay / MabelAmber"
+    },
+    {
+      "url": "https://pixabay.com/get/g392f40f625314b899d55d58f6c5507508f30cf823a1a50725b0f32446ca644c221400040ae863b18e286a2a2a5480d8d75d3342ddb3d188d8d15d312bb24cb36_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/g04cd524e73e83eb239a7bbceb8bdeee0f2fb0d49838ade771c62a17eceef3b03e4cd0b048cf8175d4ea6b9fe62547c6999388aa958ca88ae9c7219ad2da2296b_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/gbaa51c90638937994595f0dd9b260b471187fcb5ff8d06d0a2fc828114cc90a7169a92e33ef61edb389a48a9fdef933416737cb31d6aab6cd31e07ad411d4ecb_1280.jpg",
+      "credit": "Pixabay / Mylene2401"
+    },
+    {
+      "url": "https://pixabay.com/get/g9f1b8d962b19e89bbad5a496db94a04dc5d249cc79e4fb47d06d4584e9fdc606493b068d5aa57cba13d56c13efeb9873b599562dea86b426eb1bebc15c29b00e_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20lobby%20of%20an%20old%201970s%20Ramat%20Gan%20apartment%20building%20with%20metal%20mailboxes%20and%20a%20handwritten%20angry%20sign%20on%20the%20wall%2C%20an%20empty%20baby%20stroller%20parked%20next%20to%20the%20elevator%2C%20a%20group%20of%20elderly%20neighbors%20in%20folding%20chairs%20holding%20a%20tense%20meeting%20around%20it%2C%20documentary%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20lobby%20of%20an%20old%201970s%20Ramat%20Gan%20apartment%20building%20with%20metal%20mailboxes%20and%20a%20handwritten%20angry%20sign%20on%20the%20wall%2C%20an%20empty%20baby%20stroller%20parked%20next%20to%20the%20elevator%2C%20a%20group%20of%20elderly%20neighbors%20in%20folding%20chairs%20holding%20a%20tense%20meeting%20around%20it%2C%20documentary%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20lobby%20of%20an%20old%201970s%20Ramat%20Gan%20apartment%20building%20with%20metal%20mailboxes%20and%20a%20handwritten%20angry%20sign%20on%20the%20wall%2C%20an%20empty%20baby%20stroller%20parked%20next%20to%20the%20elevator%2C%20a%20group%20of%20elderly%20neighbors%20in%20folding%20chairs%20holding%20a%20tense%20meeting%20around%20it%2C%20documentary%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-24-v1.jpg",
+  "tg_message_ids": [
+    242,
+    243,
+    249
+  ],
+  "active_message_id": 242,
+  "kb": 3
 }

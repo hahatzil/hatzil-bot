@@ -11,7 +11,84 @@
     "grocery scanner"
   ],
   "ai_prompt": "a self-checkout machine in an Israeli supermarket flashing a red error screen, a single bag of Bamba on the bagging scale, a frustrated customer and a confused supermarket employee both staring at it, fluorescent store lighting, candid photo",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:15:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc0cf21376227856afacc5d496e16aeab28cae3c95c53d7b2c1d1fb76a740bb9d903b0362786743653ff49d796f2ce84e7286bcc3225803370d459141912ecb6d_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g61d75d23c4eab9e94ead6349191f9bbcdf6b88610e122d05e0fb714eaf29e9f95a89682c0028845340a3018e87d12095e5a86c0360bd7652e5469dcf1cbfd06a_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/gc5535096f892e87a8d6f4078258d480502bf07be709fa47cb5ae86bb6c6d470540da5c35caddd79d178db3554fccc6ac9c4ad218376a7bebed23b2c3cf14558e_1280.jpg",
+      "credit": "Pixabay / ElasticComputeFarm"
+    },
+    {
+      "url": "https://pixabay.com/get/g470167712fc9f674bca2a3a37f97478ab386f14e080406fa9aa0c93e2564e78b885501fef5d0cad7cda5464f5163d48873a44114ac9ca122fcb1bb9607969941_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g3d7a16380e93f88a736ebe38c738d4cbd6351ea2719c5a506178b7482c4c2836574b3fa0f7348ca2499974fb20c33ae99c10242255f826436d4701671fabe263_1280.jpg",
+      "credit": "Pixabay / ccipeggy"
+    },
+    {
+      "url": "https://pixabay.com/get/g9b3fff62b95f2cf2be37c44b1e08a77b068c5b68c59ae80607f0e17ead5740437251829af47ff2a9dce5d6deac0840d516d20fd925b411f11fac8b741d706810_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g289dd568765ca62f98c490c4f3adf324e6ae28b4892dab5ec475c0c4e02155093d7fe62bb3d9a940a58554ec5c2f3837b70dd6d80ba240084000dc198e4e8d20_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/gd4430b2dca16cfd384281368c86caaeb06c218df0fe115ae5273b1b2bcadbc7e26493739f95fbc442cc3a70f2106f83c1aaad4762ee0ec95c13566ab1ba1db66_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g5dc847604a16805eab9ec61db0c1bc5e7e9b66ac07688ad3d746b6954feb29fc8a397c93858a96d31fb5fe899bb818d7e4fb7eeb785737b6f27d7e84899f6f81_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gf009190cee200dd94a3f9d61ce500569dcf3a155030da7ce5b94bc620ce0aa150d3be1d03093810dfc6932219fa91b4151f71c3e6287c68b71dcffeca32fd112_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/gd0e6c21d8990dd06f1f94ee63dcf23433da52ec4edd9b447231938ee9723f4b88ba43b5bb0e006405d06d5b63a8bf19b08e3df951fcdc8fadf5c8c3766a3f58a_1280.jpg",
+      "credit": "Pixabay / Feygrace"
+    },
+    {
+      "url": "https://pixabay.com/get/g0963c1555bce7dbbdb48d469b807bc7bfcdc0fa6ac8e101735bc2695bf859cd2fd92ddc146e7266ce7c547f96b83e897c07c0136ca9c0ae50cec0e5ceb188b35_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20self-checkout%20machine%20in%20an%20Israeli%20supermarket%20flashing%20a%20red%20error%20screen%2C%20a%20single%20bag%20of%20Bamba%20on%20the%20bagging%20scale%2C%20a%20frustrated%20customer%20and%20a%20confused%20supermarket%20employee%20both%20staring%20at%20it%2C%20fluorescent%20store%20lighting%2C%20candid%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20self-checkout%20machine%20in%20an%20Israeli%20supermarket%20flashing%20a%20red%20error%20screen%2C%20a%20single%20bag%20of%20Bamba%20on%20the%20bagging%20scale%2C%20a%20frustrated%20customer%20and%20a%20confused%20supermarket%20employee%20both%20staring%20at%20it%2C%20fluorescent%20store%20lighting%2C%20candid%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20self-checkout%20machine%20in%20an%20Israeli%20supermarket%20flashing%20a%20red%20error%20screen%2C%20a%20single%20bag%20of%20Bamba%20on%20the%20bagging%20scale%2C%20a%20frustrated%20customer%20and%20a%20confused%20supermarket%20employee%20both%20staring%20at%20it%2C%20fluorescent%20store%20lighting%2C%20candid%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-25-v1.jpg",
+  "tg_message_ids": [
+    250,
+    251,
+    257
+  ],
+  "active_message_id": 250,
+  "kb": 3
 }

@@ -11,7 +11,84 @@
     "country road car"
   ],
   "ai_prompt": "a small silver city car driving on a muddy dirt path between citrus orchards in the Sharon region of Israel, phone navigation app glowing on the dashboard mount, a farmer on a tractor staring at it, editorial photo",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:15:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gcc3417240f849d4c23cebd905040f2ac8aefab8031998dd62426fc85b70939e23e58ab504566894ebcc69c23b1e53e3a2e2d9ed805598b05c8b1d955ca7b7179_1280.jpg",
+      "credit": "Pixabay / Pix-Off"
+    },
+    {
+      "url": "https://pixabay.com/get/gd4329dc9f850b2429f8fbc26373b9fb87827457a2dde088ad6a28182ca98e26652d94a64de321fa2a9da74dc66a6eb1d3d0a708816b43c7775045f0e7c995578_1280.jpg",
+      "credit": "Pixabay / moinzon"
+    },
+    {
+      "url": "https://pixabay.com/get/g3ca32b3aba3da439e2ab0bba453622c911ecad3dda0f8cea315989a2d477fb5d80c8447aa49ad8f6bf0f560ba422b130bc70ee8f3117e04b0997f7b87e7fbc27_1280.jpg",
+      "credit": "Pixabay / MarleneBitzer"
+    },
+    {
+      "url": "https://pixabay.com/get/g262275dd4d690006ead8885f1fe3a1242ebfd87018ff568c27ba5706adb27b60e256871788829614dee082c628339b12ce9df956ce1e92a049f8b63e10619a22_1280.jpg",
+      "credit": "Pixabay / WALIDAHMAD"
+    },
+    {
+      "url": "https://pixabay.com/get/gb0213d4e13c2c3dfa48ae86c0200e34508051774f9bb80beeeb6f76a912284535e5447df4c40c9b08be89d60cec90d3555f633f69558d814f9e816e656049e7b_1280.jpg",
+      "credit": "Pixabay / DariuszSankowski"
+    },
+    {
+      "url": "https://pixabay.com/get/gc4d813eef43a7ebfa42fe7f26bc5912222ce20de6df55244e7ae893804b6450929a77c5bd022a5216d77affc116de1e5786b279696c674bd99cbea205d6315ce_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/g8755766306c46fe2f3998c40b9d212c631a599422eacd520221628c0691bca9689b71c2840136330e7770d091b53651fe5ad0fb97b2a7583bcd02be7b663be40_1280.jpg",
+      "credit": "Pixabay / Noel_Bauza"
+    },
+    {
+      "url": "https://pixabay.com/get/g2a25c48af4d169a2b61b620abd8e80b933265964719025cb22f411599d7f699591dff6bc2a93dce2c473901e5214229c1559cbb54c26886248e9d3d8d1c0569f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gf6c98996769062ab4dcf9328818ff118751682a7d789ecaa8e979d6edf546a98252c092545b7f90aa658736ca7c61ec4357e9ad6aa5a15d73d85d23e88e4d4d5_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/gac317f636531b79a1bd3b186eead7f2fbe609e2669b83833d3067c3d4610fb6a44241c8c6a1f521a0122da0a5fd682eb64329da6bce288a76e31c4dd86984bf1_1280.jpg",
+      "credit": "Pixabay / army007st"
+    },
+    {
+      "url": "https://pixabay.com/get/g709cb082048e2b91ec8d03c53661114cdd5a02c9cf6a7592c8702c8d326ce5e9b220595ae98f5ff48f11420e803ab87c218ff62a71d1b1ae57cf912f9f69017c_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g205b890f3fa1739d9be1dd41c6fd099b088ca5b7ebe2859e21387528889928310ea50579e08401f9458601546b51678e5cee0a78983f81a63e34593f0d9d5645_1280.jpg",
+      "credit": "Pixabay / Francois1294"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20small%20silver%20city%20car%20driving%20on%20a%20muddy%20dirt%20path%20between%20citrus%20orchards%20in%20the%20Sharon%20region%20of%20Israel%2C%20phone%20navigation%20app%20glowing%20on%20the%20dashboard%20mount%2C%20a%20farmer%20on%20a%20tractor%20staring%20at%20it%2C%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20small%20silver%20city%20car%20driving%20on%20a%20muddy%20dirt%20path%20between%20citrus%20orchards%20in%20the%20Sharon%20region%20of%20Israel%2C%20phone%20navigation%20app%20glowing%20on%20the%20dashboard%20mount%2C%20a%20farmer%20on%20a%20tractor%20staring%20at%20it%2C%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20small%20silver%20city%20car%20driving%20on%20a%20muddy%20dirt%20path%20between%20citrus%20orchards%20in%20the%20Sharon%20region%20of%20Israel%2C%20phone%20navigation%20app%20glowing%20on%20the%20dashboard%20mount%2C%20a%20farmer%20on%20a%20tractor%20staring%20at%20it%2C%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pix-Off",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-22-v1.jpg",
+  "tg_message_ids": [
+    226,
+    227,
+    233
+  ],
+  "active_message_id": 226,
+  "kb": 3
 }
