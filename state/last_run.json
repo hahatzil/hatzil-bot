@@ -13,6 +13,11 @@
   },
   "result": "ok",
   "offset": 591262391,
-  "warnings": [],
-  "time": "2026-11-29T16:02:21.207957Z"
+  "warnings": [
+    "alternatives 2026-11-29-07: 5/5 images downloaded",
+    "alternatives 2026-11-29-08: 5/5 images downloaded",
+    "alternatives 2026-11-29-09: 5/5 images downloaded",
+    "alternatives 2026-11-29-10: 5/5 images downloaded"
+  ],
+  "time": "2026-11-29T16:18:32.784400Z"
 }

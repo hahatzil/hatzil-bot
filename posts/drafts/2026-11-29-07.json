@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T18:30:00+02:00",
   "story_url": "https://www.cwc.co.il/%D7%9E%D7%AA%D7%99-%D7%91%D7%9C%D7%90%D7%A7-%D7%A4%D7%A8%D7%99%D7%99%D7%93%D7%99-2026/",
   "headline": "דואר ישראל: החבילות מבלאק פריידיי צפויות להגיע בדיוק בזמן לבלאק פריידיי הבא",
@@ -14,5 +14,81 @@
     "postal worker counter"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a huge mountain of cardboard parcels piled to the ceiling inside a small Israeli post office branch, one tired clerk sitting behind the counter drinking coffee, fluorescent light"
+  "ai_prompt": "a huge mountain of cardboard parcels piled to the ceiling inside a small Israeli post office branch, one tired clerk sitting behind the counter drinking coffee, fluorescent light",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge6a748b8e0405a8995f711c2b24af48595f249b4755331753714936bf8579dc4397cc6bf7c4451df57b0148cc2895c13bace7715d144db4ee53f0f171a5519d0_1280.jpg",
+      "credit": "Pixabay / phily_shotz"
+    },
+    {
+      "url": "https://pixabay.com/get/gff0221338619e33bcbaba02b4344d8f300f20df6f0ed8ae3e720315144f364efe0cf189827a7c6bdb1d0d48a353783f610027a70fac41d32d8aa568eaf2464c0_1280.png",
+      "credit": "Pixabay / harshahars"
+    },
+    {
+      "url": "https://pixabay.com/get/g397023be9a837fcbafe413726c35e5266da5a0b76772d9548fe0e24ef5e50b78c5a06c017f3287784add070967cabba5a7a9305c3c86bae4bcfb2c2fe2e4e07f_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g4485b24507013732097ee729d436b5e1885a9b9a385a359984654ff0f85f5545cd81da53c09949cbb2c345599d4cc26462d341f587f839601939aad3447d74b2_1280.jpg",
+      "credit": "Pixabay / luxstorm"
+    },
+    {
+      "url": "https://pixabay.com/get/g7507d01b2abb97891e65e48a6e4db4fecb9f53028be1c2516a985387075983d776ebf68a833eeecd05f61cec55faf41fd7530cd9871fd5f9b8e65e859ffc5fcb_1280.jpg",
+      "credit": "Pixabay / 2857440"
+    },
+    {
+      "url": "https://pixabay.com/get/g51f234cda98bdacf3d78e4ea0eb62e178ff9f1b32368fdbb86159243a02e58d2ebcf43e476ada8feab7228620a8248843ed18ed01bf61011de2bdff97973418e_1280.jpg",
+      "credit": "Pixabay / anaterate"
+    },
+    {
+      "url": "https://pixabay.com/get/g51b9b05aa5f0d05ceb883565a8ad9c4eef10b10cda464b157b2c5ae0077ef2f50fd89a3f72b5352eb5a8bfc43453c8f085c72ac6344110ddd0cddaa590d3b420_1280.jpg",
+      "credit": "Pixabay / luxstorm"
+    },
+    {
+      "url": "https://pixabay.com/get/g2ef79dd892637bd7e5845dc6741d12af4c4d6769973bf122dd190091c3df437f40ceda3e9a01be286dacc3175368706e36f1ece0cab6a526d55662497cb5f6f6_1280.jpg",
+      "credit": "Pixabay / FrancisRomeo"
+    },
+    {
+      "url": "https://pixabay.com/get/gf6ae65cddb1c43d9fab3dc89fb456218ca79484c325ca674cfa24a9155e7dc22fb384496dcf3bd819debaf17fd76c09a235f965398d9882da82a204dbb69b032_1280.jpg",
+      "credit": "Pixabay / StefanHoffmann"
+    },
+    {
+      "url": "https://pixabay.com/get/g899f3a73a35f2337c151e884384b591a19f4105e5cdb1fd9246e0694f2b78a70389797be8104abfd7b2b33d33ecad8179a37beb15a9a92d017824a3416c3169c_1280.jpg",
+      "credit": "Pixabay / luxstorm"
+    },
+    {
+      "url": "https://pixabay.com/get/g74392da0b62b9996c8717c84ec3582cffffab572e72ca05746a8d5884b42ff32cff41721750726b71613358388992d1ac58343b453d898fb41403ce2dc886679_1280.jpg",
+      "credit": "Pixabay / falco"
+    },
+    {
+      "url": "https://pixabay.com/get/g07c0d813f02aef3fa7cff701cef74a96be3ec906eb6a69d8b1848d5cae1f2db8e5610d6acdf76c464c272161502bf559cfee1883ce806f1b8d8465e6f6997da5_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20huge%20mountain%20of%20cardboard%20parcels%20piled%20to%20the%20ceiling%20inside%20a%20small%20Israeli%20post%20office%20branch%2C%20one%20tired%20clerk%20sitting%20behind%20the%20counter%20drinking%20coffee%2C%20fluorescent%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20huge%20mountain%20of%20cardboard%20parcels%20piled%20to%20the%20ceiling%20inside%20a%20small%20Israeli%20post%20office%20branch%2C%20one%20tired%20clerk%20sitting%20behind%20the%20counter%20drinking%20coffee%2C%20fluorescent%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20huge%20mountain%20of%20cardboard%20parcels%20piled%20to%20the%20ceiling%20inside%20a%20small%20Israeli%20post%20office%20branch%2C%20one%20tired%20clerk%20sitting%20behind%20the%20counter%20drinking%20coffee%2C%20fluorescent%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / phily_shotz",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-07-v1.jpg",
+  "tg_message_ids": [
+    88,
+    89,
+    95
+  ],
+  "active_message_id": 88
 }

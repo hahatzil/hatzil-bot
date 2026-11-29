@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T18:30:00+02:00",
   "story_url": "https://www.idi.org.il/articles/66747",
   "headline": "חודש אחרי הבחירות: המפלגות סיכמו על 41 משרדי ממשלה, וכעת מחפשות להם 41 נושאים",
@@ -14,5 +14,81 @@
     "government meeting"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a very long polished conference table in an official government meeting room with dozens of black leather chairs and blank name plates, Israeli flag in the corner, formal press-photo lighting"
+  "ai_prompt": "a very long polished conference table in an official government meeting room with dozens of black leather chairs and blank name plates, Israeli flag in the corner, formal press-photo lighting",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g376b1322124a7a501cc30ba3921000f8b47b3dca4efca9deb6bcb0e04ac66bd4a1aba5be71d8259bddb0793fd0c2f68417f54df471fd01e63c4f5165be0ae0d9_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd838bd40b7eb33f162812536b2336406846b3d24fc835cddf8f03c8dea305f878135baff490cf6bf4a8279595f872ad9296298319c34b2ba702fc627c62a2eb_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g008d0d251f0c6f509dfc5dc0073a8ea8990bc7d295f094dc3b8758389cbe93e204e145ebae98ceffd223f2f136fe952f6276a8fd4462aba74af645b4c3c22fa4_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g485e15b7e4f7d6213c97bf159ba49505b9e07c9a51087ccd67ec6668fcd9f9433d2c4cde5b1583ccd271c69d6c19a54d1d5cf6629bfb16733392adb3a4b04259_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g6adba75f246f7f342b4d7a3268c5a183c5b738960f260ee2c0aafaeea8f4260a234ef36bee5681b64ff9e66138f27ec6a75460e6511fa6755e5985cdba05e727_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g78a05ff33289d147a9c17e195bcd565c0a8b8334421e37c4f0759035c6a0f1cef43505713ff6c689de041675dbbda5b4_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/g83ac87361451691e6442187b3b4911bf8f1121cd1582a07be1ad1b1bff569664b4ca77d60f28d0ac08ba86fb78b110706a21411ade46744feffbd1c32d167419_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc467c5195ce44602adac4f62238626fc99febd19a14560ce120f1e2bdd39cb0bcd92a7577d8e34e271a5f5ef8e8fefb8ea7e72bacc893a5cc3a6328899bd5564_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g9693609edff0ca1137921af9d7a39ea218104fd5a2ab4c867a352b4deb6d96f9765bfdfaa3a1c360d627b1ecfa0759f4_1280.jpg",
+      "credit": "Pixabay / WikiImages"
+    },
+    {
+      "url": "https://pixabay.com/get/g06ee338dbe53afd15cd1dda542bfbd0357467db0c9672911004fbc95beef7a6678469fbc91b4b0f7d36e129d2cb4d2189f324aa2f15235d01d6dbbcb1e71e2d5_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2e134ddebd5d0631e80d8f869734d6912624e4b9710b0485b2a7fe4baba2538d3bdd77fbb2baf995eaf6bfa73060ebe9dd32dc9f6ee65e94d8b87160bce4607a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g44d1645d2b75a2134c4f45c5c72e7f00493059089db9aeb1a3e88fef09472e427b57a83b929798a074c826bbfb031c6cbc4a717fd5bfe7023012f87188afb770_1280.jpg",
+      "credit": "Pixabay / Mariakray"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20very%20long%20polished%20conference%20table%20in%20an%20official%20government%20meeting%20room%20with%20dozens%20of%20black%20leather%20chairs%20and%20blank%20name%20plates%2C%20Israeli%20flag%20in%20the%20corner%2C%20formal%20press-photo%20lighting%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20very%20long%20polished%20conference%20table%20in%20an%20official%20government%20meeting%20room%20with%20dozens%20of%20black%20leather%20chairs%20and%20blank%20name%20plates%2C%20Israeli%20flag%20in%20the%20corner%2C%20formal%20press-photo%20lighting%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20very%20long%20polished%20conference%20table%20in%20an%20official%20government%20meeting%20room%20with%20dozens%20of%20black%20leather%20chairs%20and%20blank%20name%20plates%2C%20Israeli%20flag%20in%20the%20corner%2C%20formal%20press-photo%20lighting%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-08-v1.jpg",
+  "tg_message_ids": [
+    96,
+    97,
+    103
+  ],
+  "active_message_id": 96
 }

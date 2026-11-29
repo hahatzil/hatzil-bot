@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T18:30:00+02:00",
   "story_url": "https://www.maariv.co.il/news/politics/article-1388811",
   "headline": "הלמ\"ס: האינפלציה ירדה ל-1.1%; הציבור מתבקש להתחיל להרגיש את זה עד סוף החודש",
@@ -14,5 +14,81 @@
     "shopping cart aisle"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a middle-aged Israeli woman standing in a supermarket aisle staring in disbelief at a price tag on a block of cottage cheese, shopping cart beside her, candid documentary photo"
+  "ai_prompt": "a middle-aged Israeli woman standing in a supermarket aisle staring in disbelief at a price tag on a block of cottage cheese, shopping cart beside her, candid documentary photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g43ed50c5cc9228a2e6aeeb1ee0b6a0ad673c276ebe9cb227df2cc297c7c04f652548f356ef51fac022b3e2d20396b4b2a1fac33925bdb384e9eb8c70f9fc7bbc_1280.jpg",
+      "credit": "Pixabay / kc0uvb"
+    },
+    {
+      "url": "https://pixabay.com/get/g7efb47df00cf98ea1f246fe002cd46f4860d79cf2507333178bf0fb6b50df82fdf083f4eecdbfa5c3c72bce421a514f63588237a90558570ce540a3634bdbbc8_1280.jpg",
+      "credit": "Pixabay / IgorSuassuna"
+    },
+    {
+      "url": "https://pixabay.com/get/g954c6ce424b38dbdc7db0af6e8740a694101b72a0263ad7d692b79d354a7ab8ff98d3beb7137a1a39ee5333cad8ab737d9cd080dc1081d838b534ae8c5d06927_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a865bd094667e85979d3e8cb7eabb37ca580ab04963db9a0e07bf722fe54c66a1c71bff0a93d6cd866b30422ac71cc082c1be113ce9c95f4835ab4379d768b7_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/gb9e419db2609f65069e9f784d329c5677730d898a1cd2ec0c92f094444d5dba485512e62be60c527268bbfba27089b92f6aaf4e3405ecf791bf067777ea07bf0_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g73700904918a61023e7eaea91e97330070dc96405941808511ca9a2883d973c2e32a4a3c2ef026dd9f41c324fe611986678701953964a25703989bffb9960fba_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g5d49f22bf1bac3629ac7e2bedfd2b0ac13a3491faed0697b67ddc4db249ca25d1dd185be2ec3e1a09a935e0f6bf6a25718bb0ca6cb7ab632c3349ab8e1ead213_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g4044da29c4f5e84b340f0593984ff67eff40c2540b064bef9b31bee250ea31350bbee43545a4f2f80b6ad764a571efcb13692f942dc2c9cff79c53e212f48ccd_1280.jpg",
+      "credit": "Pixabay / Antonio_Cansino"
+    },
+    {
+      "url": "https://pixabay.com/get/g70f7e19c628af7f65327a8bac94a3233bb68a0ed6c206dfb059a58c18d335231fcc121b7e55c569b4bea65f907b087857dce1d54d0e7eca182bff8452fa89c37_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g8b1d99235f7fe8f7b70bb848bdc61e78dde7b004b017cf0b89264eb1eee5c8d2e58651a355afadb9a7b78f10f661837a8a28aa830e747b5ba5053390063e03b9_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g6cc386f7b3ff9ace576e6828adc9b70a77fc615da1035f4a4dd7a927d130ca3dbc2add016a00077ee79fdd9ba81c0a40251664450c1e3d439806dbe110c67c0e_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/gfe02b9e9a9c5e7aa14daca623d7244c6380d6a495b423ea2ed7a9f25968e4cd512746c4e638df1da7c0f4d599274330fb85671d43175957b347f508669e258de_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20woman%20standing%20in%20a%20supermarket%20aisle%20staring%20in%20disbelief%20at%20a%20price%20tag%20on%20a%20block%20of%20cottage%20cheese%2C%20shopping%20cart%20beside%20her%2C%20candid%20documentary%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20woman%20standing%20in%20a%20supermarket%20aisle%20staring%20in%20disbelief%20at%20a%20price%20tag%20on%20a%20block%20of%20cottage%20cheese%2C%20shopping%20cart%20beside%20her%2C%20candid%20documentary%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20woman%20standing%20in%20a%20supermarket%20aisle%20staring%20in%20disbelief%20at%20a%20price%20tag%20on%20a%20block%20of%20cottage%20cheese%2C%20shopping%20cart%20beside%20her%2C%20candid%20documentary%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / kc0uvb",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-09-v1.jpg",
+  "tg_message_ids": [
+    104,
+    105,
+    111
+  ],
+  "active_message_id": 104
 }

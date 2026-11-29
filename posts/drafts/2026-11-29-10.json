@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-10",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T18:30:00+02:00",
   "story_url": "",
   "headline": "עירייה במרכז הארץ: לאחר בדיקה מעמיקה, ההצפות בעיר נגרמו כתוצאה מגשם",
@@ -14,5 +14,81 @@
     "street flooding umbrella"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a flooded street in an Israeli city after heavy rain, water up to the car wheels, a man in a suit holding an umbrella standing on a bench, gray sky, editorial news photo"
+  "ai_prompt": "a flooded street in an Israeli city after heavy rain, water up to the car wheels, a man in a suit holding an umbrella standing on a bench, gray sky, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ga6a14447a2d0e587861f77cfab5730dadaad531400a6aefd5ef0d5816c81a1b28c4ae24c50325dbab5fb61d0ccfc1fa9efde8d94939bea45054b8f718f96255e_1280.jpg",
+      "credit": "Pixabay / trilemedia"
+    },
+    {
+      "url": "https://pixabay.com/get/g90da3f2d6516218ac46da9fbe3b8c24ba294ac0adf089e74f9df5f80f2dcdc45321e789301cd042a9fa6619df5781b6a291ed962d2ae12048caa0d7c07b96520_1280.jpg",
+      "credit": "Pixabay / j_lloa"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e7e6dc6048aba8882d3c1fe0e4ec01f1ee5b3239e3ba1de02f3d1f5efba6c89da4b6e9c6e62a5527bf8a574d8f38e4d706224449496bbec59736cbd59ea2446_1280.jpg",
+      "credit": "Pixabay / Imran512"
+    },
+    {
+      "url": "https://pixabay.com/get/g68592816a0dedff1b076dff97de2de7a1f6cbe529bb8712083ef03dc4aff9c59f4f9b6af7f99caefc1269f7975c47f60e0f863e84a831d8d38b3e46499a20619_1280.jpg",
+      "credit": "Pixabay / trilemedia"
+    },
+    {
+      "url": "https://pixabay.com/get/gce4bcf49d6421b176f8491fe51758301ab6f4bb1007947e350f405f3e6ce23a7d816b8bda268b3cc91534a0600855c49_1280.jpg",
+      "credit": "Pixabay / jsptoa"
+    },
+    {
+      "url": "https://pixabay.com/get/ga088557edc5e5c5ee1c5e1483f7c97e026b58c66cb3e11b39fa458e429bd2501fa3406602c08ddf8f866f2b38d84ddb8feaa6e5c374f50872e85dbfb02ec0305_1280.jpg",
+      "credit": "Pixabay / 79RON"
+    },
+    {
+      "url": "https://pixabay.com/get/g651a9a9d52590f9e7677522b14d76e666ba3ced4e011cb01f2e8499dbb042196dc60f17433e448204759e453322f310c99aaa656fa46609cd4d3bb8985bc0c56_1280.jpg",
+      "credit": "Pixabay / 3935302"
+    },
+    {
+      "url": "https://pixabay.com/get/g844df36f0d8750b4983b78d34890e08ea744b8acfed3598c2fb526c8f79a8e6b1d377b3529350495950f5d031a9182686baac6aee41b3bf65c230744bbc829f1_1280.jpg",
+      "credit": "Pixabay / AllThingsCoastal"
+    },
+    {
+      "url": "https://pixabay.com/get/g3cb310942d72c7dbbe727dde7387f4225b5fe0b26aac3ca0f601537ee9a87ea1a88506d93cca5466273f78bf857510d62efe53f60f820e873651c2b285ba950d_1280.jpg",
+      "credit": "Pixabay / thepoorphotographer"
+    },
+    {
+      "url": "https://pixabay.com/get/g89e4e715dc6f4aac0aa08b68ea1d7896e0795ebb247398ea2d19b74db6fb91ff7c1db3a24e84593c9d336993803829f3ae4c16a07961deabe1aa0f752d76d11e_1280.jpg",
+      "credit": "Pixabay / BMeyendriesch"
+    },
+    {
+      "url": "https://pixabay.com/get/g71ebe0da1bcdafa9a4db94d36f081f0a46f7c93da63cb37e625085f0c53e0709263e55bacea86a5a4517a2bb94f9e10ed72aae0bc3d2be96b836eb6960cc6e4b_1280.jpg",
+      "credit": "Pixabay / stefan_bernsmann"
+    },
+    {
+      "url": "https://pixabay.com/get/g4a869e2ba88db53af038173021f4f18f9b9101498fbc6a53ecb26fbe48cb69e6ac61fa9557fb293e4999668f3ab74af652c77d727d03f642512dd7062f1f0a8c_1280.jpg",
+      "credit": "Pixabay / MasashiWakui"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20flooded%20street%20in%20an%20Israeli%20city%20after%20heavy%20rain%2C%20water%20up%20to%20the%20car%20wheels%2C%20a%20man%20in%20a%20suit%20holding%20an%20umbrella%20standing%20on%20a%20bench%2C%20gray%20sky%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20flooded%20street%20in%20an%20Israeli%20city%20after%20heavy%20rain%2C%20water%20up%20to%20the%20car%20wheels%2C%20a%20man%20in%20a%20suit%20holding%20an%20umbrella%20standing%20on%20a%20bench%2C%20gray%20sky%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20flooded%20street%20in%20an%20Israeli%20city%20after%20heavy%20rain%2C%20water%20up%20to%20the%20car%20wheels%2C%20a%20man%20in%20a%20suit%20holding%20an%20umbrella%20standing%20on%20a%20bench%2C%20gray%20sky%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / trilemedia",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-10-v1.jpg",
+  "tg_message_ids": [
+    112,
+    113,
+    119
+  ],
+  "active_message_id": 112
 }
