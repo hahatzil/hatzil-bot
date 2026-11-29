@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-22",
+  "story_url": "",
+  "headline": "נהג מנתניה שעקב אחרי אפליקציית הניווט הגיע לעבודה דקה מוקדם יותר, דרך שלוש ערים ושני מושבים",
+  "caption": "נהג מנתניה שנסע השבוע לעבודתו בהרצליה בהנחיית אפליקציית ניווט, הגיע ליעדו דקה לפני הזמן המשוער, לאחר שעבר בדרך בכפר יונה, בטייבה, ברעננה ובשני מושבים שאת שמם לא הצליח לזכור. \"היא אמרה לי 'נמצא מסלול מהיר יותר', ומי אני שאתווכח,\" סיפר אבי דהן, 52. \"בשלב מסוים נסעתי בשביל עפר בין פרדסים, ושאלתי את עצמי אם זה עדיין חוקי. אבל חסכתי דקה.\"\n\nלדבריו, במהלך המסלול עבר 19 כיכרות, ארבעה פסי האטה ומחסום של רפת, ואף עצר לשאול חקלאי מקומי לדרך, \"שאמר לי שאני הנהג השלישי היום\". דהן הוסיף כי בדרך חזרה הציעה לו האפליקציה מסלול שחוסך שתי דקות, \"אבל הוא עבר דרך ירדן, אז ויתרתי\".",
+  "section": "תחבורה",
+  "visual_brief": "מכונית עירונית על שביל עפר בין פרדסים, מסך ניווט על הדשבורד",
+  "image_queries": [
+    "car dirt road orchard",
+    "gps navigation dashboard",
+    "country road car"
+  ],
+  "ai_prompt": "a small silver city car driving on a muddy dirt path between citrus orchards in the Sharon region of Israel, phone navigation app glowing on the dashboard mount, a farmer on a tractor staring at it, editorial photo",
+  "status": "new",
+  "created": "2026-11-29T19:15:00+02:00",
+  "needs_ai_image": false
+}

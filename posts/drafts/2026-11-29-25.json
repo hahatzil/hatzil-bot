@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-25",
+  "story_url": "",
+  "headline": "קופה בשירות עצמי בסופר הזעיקה נציג; הנציג הזעיק קופה בשירות עצמי",
+  "caption": "לקוח בסניף של רשת שיווק במרכז נתקע השבוע במשך 25 דקות מול קופה בשירות עצמי, לאחר שהמערכת זיהתה \"פריט לא צפוי באזור האריזה\" והזעיקה נציג, שבתורו לא הצליח לשחרר את המערכת והזעיק קופה בשירות עצמי אחרת. \"שמתי על המשקל שקית במבה, והיא פשוט התחילה לצעוק עליי,\" סיפר שי נחום, 30. \"בשלב מסוים הקופה, הנציג ואני כבר עמדנו שלושתנו וחיכינו שמישהו יבוא לעזור.\"\n\nלדבריו, הסיטואציה נפתרה רק כשמנהלת הסניף הגיעה, הוציאה את התקע מהשקע והחזירה אותו. ברשת מסרו כי הקופות בשירות עצמי \"נועדו לחסוך ללקוחות זמן\", וכי הם בוחנים כעת להציב ליד כל קופה כזו נציג קבוע, \"כדי שהלקוחות יוכלו לשלם לו\".",
+  "section": "צרכנות",
+  "visual_brief": "קופה בשירות עצמי עם מסך אדום מהבהב, שקית במבה על המשקל",
+  "image_queries": [
+    "self checkout machine",
+    "supermarket checkout screen",
+    "grocery scanner"
+  ],
+  "ai_prompt": "a self-checkout machine in an Israeli supermarket flashing a red error screen, a single bag of Bamba on the bagging scale, a frustrated customer and a confused supermarket employee both staring at it, fluorescent store lighting, candid photo",
+  "status": "new",
+  "created": "2026-11-29T19:15:00+02:00",
+  "needs_ai_image": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-21",
+  "story_url": "https://radical.org.il/product/why-read/",
+  "headline": "ישראלי שקנה את \"למה לקרוא\" מחפש פודקאסט שיסביר לו למה לקרוא את \"למה לקרוא\"",
+  "caption": "תושב תל אביב שרכש לאחרונה את \"למה לקרוא\", ספר העיון שכולם מדברים עליו בחודשים האחרונים, מחפש מאז פודקאסט, סרטון או לפחות פוסט בלינקדאין שיסביר לו למה כדאי לקרוא אותו. \"ראיתי אותו בכל הסטוריז, אז קניתי. זה היה החלק הקל,\" סיפר רועי גבאי, 36. \"אבל 205 עמודים זה הרבה. אני צריך שמישהו ישכנע אותי שזה שווה את זה, רצוי בפחות מדקה.\"\n\nלדבריו, הספר מונח כבר שלושה שבועות על השידה ליד המיטה, בין \"קיצור תולדות האנושות\" לשני ספרי בישול, ומשמש בעיקר כבסיס לכוס תה. גבאי הוסיף כי הוא כבר הספיק להמליץ על הספר לשישה חברים, \"ושניים מהם אפילו קנו. אני מקווה שאחד מהם יקרא ויספר לי מה כתוב בו\".",
+  "section": "תרבות",
+  "visual_brief": "ספר סגור על שידה ליד מיטה, עליו כוס תה, לידו טלפון עם אוזניות",
+  "image_queries": [
+    "book nightstand tea",
+    "unread books stack",
+    "phone earbuds bed"
+  ],
+  "ai_prompt": "a brand-new hardcover book lying unopened on an Israeli bedside nightstand with a mug of tea on top of it leaving a ring, next to it a smartphone with earbuds playing a podcast, soft evening lamp light, photorealistic",
+  "status": "new",
+  "created": "2026-11-29T19:15:00+02:00",
+  "needs_ai_image": false
+}

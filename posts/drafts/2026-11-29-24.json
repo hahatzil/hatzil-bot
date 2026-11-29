@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-24",
+  "story_url": "",
+  "headline": "ועד הבית בבניין ברמת גן כינס ישיבת חירום בעקבות עגלת תינוק בלובי; הישיבה נמשכה ארבע שעות",
+  "caption": "ועד הבית של בניין בן 16 דירות ברמת גן כינס השבוע ישיבת חירום, לאחר שעגלת תינוק נצפתה חונה בלובי במשך יותר מ-40 דקות. \"זה התחיל מעגלה, אבל כולנו ידענו שזה לא באמת על העגלה,\" אמרה יושבת ראש הוועד, חנה ברקוביץ, 71. \"היום עגלה, מחר אופניים, ובעוד שנה מישהו מגדל פה תרנגולות.\"\n\nבמהלך הישיבה, שנמשכה ארבע שעות, הועלו לדיון גם הדלת של הגג, הריח מהדירה בקומה השלישית ושאלת המזגן של משפחת לוי, שלדברי הדיירים \"מטפטף בכוונה\". בסופה הוחלט להקים ועדת משנה לענייני עגלות, לתלות שלט מנוסח בחריפות ולהעלות את דמי ועד הבית ב-15 שקל, \"לטובת העניין\".",
+  "section": "מקומי",
+  "visual_brief": "לובי בניין ישן עם תיבות דואר, עגלת תינוק ריקה חונה ליד המעלית",
+  "image_queries": [
+    "apartment building lobby",
+    "baby stroller hallway",
+    "mailboxes lobby"
+  ],
+  "ai_prompt": "the lobby of an old 1970s Ramat Gan apartment building with metal mailboxes and a handwritten angry sign on the wall, an empty baby stroller parked next to the elevator, a group of elderly neighbors in folding chairs holding a tense meeting around it, documentary photo",
+  "status": "new",
+  "created": "2026-11-29T19:15:00+02:00",
+  "needs_ai_image": false
+}

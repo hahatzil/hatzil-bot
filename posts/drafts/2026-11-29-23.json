@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-23",
+  "story_url": "",
+  "headline": "דירת שני חדרים בפלורנטין הושכרה ב-7,800 שקל; המתווך: \"החדר השני הוא מסדרון עם חלון\"",
+  "caption": "דירת שני חדרים בפלורנטין הושכרה ב-7,800 שקל; המתווך: \"החדר השני הוא מסדרון עם חלון\"",
+  "section": "נדל\"ן",
+  "visual_brief": "מסדרון צר ובסופו חלון קטן, מזרן על הרצפה",
+  "image_queries": [
+    "narrow hallway window",
+    "small apartment corridor",
+    "tiny room mattress"
+  ],
+  "ai_prompt": "a very narrow old Tel Aviv apartment hallway with peeling paint and one small window at the end, a single mattress squeezed along the wall with a plant on the windowsill, harsh daylight, real-estate listing photo style",
+  "status": "new",
+  "created": "2026-11-29T19:15:00+02:00",
+  "needs_ai_image": false
+}
