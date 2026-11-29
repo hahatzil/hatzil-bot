@@ -11,7 +11,84 @@
     "long queue fast food"
   ],
   "ai_prompt": "a hand holding a black-colored ice cream cone with crunchy black candies melting down the fingers in a mall parking lot, a long line of people outside a fast food restaurant blurred in the background, late afternoon light, candid photo, no logos",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:30:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g22ce76cf0baeef4f859b9645a4967806fdebe3739ae45ac8aa8cac2b79645251799e2e97cb3f1b901311bfb532f6c2ef21409b39abad659a17842bae7afec181_1280.png",
+      "credit": "Pixabay / classdoodle"
+    },
+    {
+      "url": "https://pixabay.com/get/g67b47849396648e8fb93187b99893ae2aed4ce1ef141bb3937b2e328058a960f8bb46e27dd28a93be7cca4495e50d2d4ec15bbffa399317a7aa41d65c9ccf5c6_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g40eee58a9ac1d15c0a63a08ff79c12ac7568d52942a8214f48532dc9041d30270f24681039f4b81c3978185eaaaf9e726e586b04488653170c0525f76f3d02eb_1280.jpg",
+      "credit": "Pixabay / Antonio_Cansino"
+    },
+    {
+      "url": "https://pixabay.com/get/gdbf28e847e93ec824afc3ce98df03a5c56454eb692c549719a17ab2e2302edd1be16089b0d2e8c8113a25f694564c9591fcf3f6b4c315c6e957db72429a692a1_1280.jpg",
+      "credit": "Pixabay / Purspective"
+    },
+    {
+      "url": "https://pixabay.com/get/gae6677743cd15ccecd50038491522ef959642d4b4cf3acf434fb3159f1531182ca01213e4770b8573dc88a13348a0b01d761373b196b427c6d8c284faea52e3e_1280.jpg",
+      "credit": "Pixabay / Couleur"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f11fd9cc8d535d6bc39b0f9c2d48eaed72f3fb3932a32a03988a5b245fccaf64659f56d305ce2b93c8c5b5e8668e86815d92e141c0829bf9925ad5a16972a3a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gaccc9e09ef7dd1c622bb2d354cb59ae441f89a8106a9099723ede9f783c2f6808d631838c511934ea43ccc5519d34fcac9fcdbcec7744a480987bac242b46132_1280.jpg",
+      "credit": "Pixabay / moritz320"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd9c55159b60f687757300789c4baca75b052843c008de1e014fd4964d397595e948ce06fe7af74447f572df7b8e991ec970744205c15428bd37ad52cd327a3e_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g60a7c550a0db462ddd0e99a15d27d83cf8ce5e7386324320607c7c555ed7087220cc129f1625f2eea06681ed6a0640fbcb51f8b43fffa8cbbed7c94b4c591fde_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gcef41508f128bf64c4895d4826d81e684bfe6d4393acb5a215f1e21fdd50d2746b439ac98a7758ab3bd399db1ad88e2ed2960a5ee199ddcbeff0bab5103446ec_1280.png",
+      "credit": "Pixabay / teddycolors"
+    },
+    {
+      "url": "https://pixabay.com/get/gd72af69f41c37b5fab63caff54eba7fb7cd5fe76c276df67873cac4f533b39d7ea060c06c87f92d4bf38ec4598c665c5887b38e044e99f5cc631c1e72e378773_1280.png",
+      "credit": "Pixabay / Ralphs_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g79b6597b86cb6dd39ab169b0dc42671c3c0871b660c5a39259eac9d62974ef6d4a44464f70c3a7c8bf930736d3dcb116083115446b8fb81d0288497649e1901f_1280.jpg",
+      "credit": "Pixabay / Sponchia"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20hand%20holding%20a%20black-colored%20ice%20cream%20cone%20with%20crunchy%20black%20candies%20melting%20down%20the%20fingers%20in%20a%20mall%20parking%20lot%2C%20a%20long%20line%20of%20people%20outside%20a%20fast%20food%20restaurant%20blurred%20in%20the%20background%2C%20late%20afternoon%20light%2C%20candid%20photo%2C%20no%20logos%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20hand%20holding%20a%20black-colored%20ice%20cream%20cone%20with%20crunchy%20black%20candies%20melting%20down%20the%20fingers%20in%20a%20mall%20parking%20lot%2C%20a%20long%20line%20of%20people%20outside%20a%20fast%20food%20restaurant%20blurred%20in%20the%20background%2C%20late%20afternoon%20light%2C%20candid%20photo%2C%20no%20logos%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20hand%20holding%20a%20black-colored%20ice%20cream%20cone%20with%20crunchy%20black%20candies%20melting%20down%20the%20fingers%20in%20a%20mall%20parking%20lot%2C%20a%20long%20line%20of%20people%20outside%20a%20fast%20food%20restaurant%20blurred%20in%20the%20background%2C%20late%20afternoon%20light%2C%20candid%20photo%2C%20no%20logos%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / classdoodle",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-27-v1.jpg",
+  "tg_message_ids": [
+    269,
+    270,
+    276
+  ],
+  "active_message_id": 269,
+  "kb": 3
 }

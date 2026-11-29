@@ -11,7 +11,84 @@
     "commuters platform"
   ],
   "ai_prompt": "a crowded Israel Railways platform at Jerusalem Yitzhak Navon station during rush hour, dozens of commuters with backpacks staring at a blank departure board, no train in sight, fluorescent underground lighting, documentary news photo",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:30:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g046733db8e4e70bf3af193041882e27c60b71b4044a3a74f3d1cf81f1509cb02e7a08cfa3ed40965fb21d9957641e71384b97cd2237130ba9515891c321833bb_1280.jpg",
+      "credit": "Pixabay / Fang_Y_M"
+    },
+    {
+      "url": "https://pixabay.com/get/g38e679c86e75f3bf32d69dfdc8c145891d288330fc122d4d4591a5471d243b7a93c96104b9a29b8c34acc945f9f74916d676832efb028744837907f6696fd51a_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g73ea02c73c362f62aec02894e86b757551f5d458bae16dd5853c538b3a5108fb24ce433d576994d6c79c795eb0580b530de8ed02d8b0ff041686c1fadb309634_1280.jpg",
+      "credit": "Pixabay / jothamsutharson"
+    },
+    {
+      "url": "https://pixabay.com/get/ge5bc472c86cb635b56777962fb01e9842efb0a99335840dfa65e923584a12213a0a04df089fc329f7645d77780e53e7e984b3bf1960aee05b622e66c9af0c438_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g040b0d4e953db5ddffc1df80377550f8ef1017869b6cf3eac3cffffd0cf46ec3f9f0b97ae14cfaecf8e141323b88164da52250cb5267f2d9670a46fddfade386_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g9e764f001512f9daf8dc23217495ac6dab73c0685467fc31c2c438ddba266f96dc45a44219c15ec14529676b9eda4239e4dda8fdb331d7ba0f719c021232e323_1280.jpg",
+      "credit": "Pixabay / Shutterbug26"
+    },
+    {
+      "url": "https://pixabay.com/get/g80f3267acb210ad30cd4f691ad7dd58de8001c80d1c78a5266b60129f8c5f90fbc8861e6bd1d943965bedd928077c99ee928d6b9fc1b6731837c5bdff35c4d37_1280.jpg",
+      "credit": "Pixabay / 3935302"
+    },
+    {
+      "url": "https://pixabay.com/get/g67054b1681a20a60a989e70b8b3d6fc4be5837e40a624540611de57b99c23c992fc269ea6dd2277354362a675958dce1805a964a85afdd67247af7631c3b3c21_1280.jpg",
+      "credit": "Pixabay / analogicus"
+    },
+    {
+      "url": "https://pixabay.com/get/g0a3e6383f4025ecd1de2c4a4f296d72f20de9cf57c5c5dfcabaade3eb1d195dc91d9b8053aea166812a9f497e3a8609f27678477845e655c44d82e3f93afaff0_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/gf5f8e626bb6a4db0607378d8a3847a1b8d1f7de2cac1fea916759699066b43fde1b93690061b14a59f126a3be69fd0c22b33518f559596857519fae695efde4b_1280.jpg",
+      "credit": "Pixabay / Michael_Kastelic"
+    },
+    {
+      "url": "https://pixabay.com/get/g50738211739e0b8fd364ad1810d0f6a02a02cce92c01fa2f40a087c0d8f6ba2a2ddf0895b6122dd0d1b0fa82b707d157d95bdc7f341c58aabe698c504fffe906_1280.jpg",
+      "credit": "Pixabay / jprohaszka"
+    },
+    {
+      "url": "https://pixabay.com/get/gef73aced14520d99c838b149d8d5b21ac667dafb992795452f69632009699d3380120ecdfda08340f9fc67f51dce8462300e8a7e34b55867362e815ddb57744b_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20Israel%20Railways%20platform%20at%20Jerusalem%20Yitzhak%20Navon%20station%20during%20rush%20hour%2C%20dozens%20of%20commuters%20with%20backpacks%20staring%20at%20a%20blank%20departure%20board%2C%20no%20train%20in%20sight%2C%20fluorescent%20underground%20lighting%2C%20documentary%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20Israel%20Railways%20platform%20at%20Jerusalem%20Yitzhak%20Navon%20station%20during%20rush%20hour%2C%20dozens%20of%20commuters%20with%20backpacks%20staring%20at%20a%20blank%20departure%20board%2C%20no%20train%20in%20sight%2C%20fluorescent%20underground%20lighting%2C%20documentary%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20Israel%20Railways%20platform%20at%20Jerusalem%20Yitzhak%20Navon%20station%20during%20rush%20hour%2C%20dozens%20of%20commuters%20with%20backpacks%20staring%20at%20a%20blank%20departure%20board%2C%20no%20train%20in%20sight%2C%20fluorescent%20underground%20lighting%2C%20documentary%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Fang_Y_M",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-26-v1.jpg",
+  "tg_message_ids": [
+    261,
+    262,
+    268
+  ],
+  "active_message_id": 261,
+  "kb": 3
 }

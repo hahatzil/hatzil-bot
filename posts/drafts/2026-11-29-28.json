@@ -11,7 +11,84 @@
     "young couple laptop bills"
   ],
   "ai_prompt": "a young Israeli couple in their early thirties sitting at a small kitchen table late at night with a calculator, a laptop showing a huge Excel spreadsheet and a real-estate listing for 3.5 million shekels, both staring at the screen in silence, warm lamp light, photorealistic",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:30:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb17865e93d026d3c4006b5fe4db0f041a2f9ba8e2d3583000157c594886a68c2e3dc19ae665df47d118fa0de0255efc071734257decb996bc3f03fdb169ef6ed_1280.jpg",
+      "credit": "Pixabay / niklaspatzig"
+    },
+    {
+      "url": "https://pixabay.com/get/gefce68b7e0f12e8b791a65f8592594f90c863c3d154f656f1ba9bd6e15e1dd77e9cd3dd29c7aca50a67b58c1f8a8a8c0228117e4f5ed2afed90299b55d9eafc3_1280.jpg",
+      "credit": "Pixabay / Mohamed_hassan"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f8b7e597d2e400474c8787fc2c0cf02422ea3e8a0f542edc9ecad538d47684a2efaa3a508cdf03250d97db05c7cc23eaf5a952367d199d85fdbdbf6869ddb42_1280.jpg",
+      "credit": "Pixabay / OmarMedinaFilms"
+    },
+    {
+      "url": "https://pixabay.com/get/g0cf28cfccfed31473a73bdececd679ba9711772fe2cb480102d24b808bfd0aa81d495e96f6c2fc90c2b7d449c7f499d628906481e491143b161e42b006dd2f68_1280.jpg",
+      "credit": "Pixabay / Altnet"
+    },
+    {
+      "url": "https://pixabay.com/get/g8f78c1bf082fc9eb27f7b752a400dbda16f30e11107ed8b1468ac71f9d8bd4630f346abf736bee065afd4c683e47c2047ef2a95c6c5151ba806bbbfdd49b0466_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g9563a3a3a607db2a6f0dccee4f73da9bfeb6a5216b4ee76b552c961cdf1f863678e8b9cd572a13a2a478606c1fe0d1a766e5fcd0580fd1dd3c0e93f82d5d3115_1280.jpg",
+      "credit": "Pixabay / stokpic"
+    },
+    {
+      "url": "https://pixabay.com/get/g2446de82f421a2e38e8427a23838a9fab0e8abd3ab3469f2731dc01c6ab1e2662292cacbdecf226a4cd4fdb0266cabd10bf510ea0721eb2fe79bea8863f67e0e_1280.jpg",
+      "credit": "Pixabay / Rodolfo_Sanchez"
+    },
+    {
+      "url": "https://pixabay.com/get/g09fb48c7e757009b713d3a92016c5d92470176550cb7e2c764958878391a295047e52f852e0bc1abaa3f14619b3db001eb8742f95ba6187c12ed71fff2ed8823_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g819ba7683d07e4c8781de0f07bd670db426ac7d9a62f2f1130f0b669f0794fab7c0d664366b8171f26a96a20380f8a5e9d34b4b0bfa25cdfa1b9dee9854dfe1d_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g906e4fc02d65ac7d5164d7146e0069c5be0812dd81a0c2b76e31d9be0e5f97be79083af1b2d8d4e526a7664394b9c3c5d67f39f6f94545b1607e1086041eaca1_1280.jpg",
+      "credit": "Pixabay / ProPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g1cd997272c2e3575bca4bc5f485333a8de893a4e22ae332615d3d402abfd2b6205bf9f499e1abb776c035de9e018b069441f408fd5e6ae1debfdbc224e702f86_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g549d029481c9eef384e18491f99b263a7464a9e1d58661dc5eacdfa01359c2ed7bf9362ccedef323ea839d05c8e00a18c8523a4c5032812867b637f201b20432_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20in%20their%20early%20thirties%20sitting%20at%20a%20small%20kitchen%20table%20late%20at%20night%20with%20a%20calculator%2C%20a%20laptop%20showing%20a%20huge%20Excel%20spreadsheet%20and%20a%20real-estate%20listing%20for%203.5%20million%20shekels%2C%20both%20staring%20at%20the%20screen%20in%20silence%2C%20warm%20lamp%20light%2C%20photorealistic%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20in%20their%20early%20thirties%20sitting%20at%20a%20small%20kitchen%20table%20late%20at%20night%20with%20a%20calculator%2C%20a%20laptop%20showing%20a%20huge%20Excel%20spreadsheet%20and%20a%20real-estate%20listing%20for%203.5%20million%20shekels%2C%20both%20staring%20at%20the%20screen%20in%20silence%2C%20warm%20lamp%20light%2C%20photorealistic%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20in%20their%20early%20thirties%20sitting%20at%20a%20small%20kitchen%20table%20late%20at%20night%20with%20a%20calculator%2C%20a%20laptop%20showing%20a%20huge%20Excel%20spreadsheet%20and%20a%20real-estate%20listing%20for%203.5%20million%20shekels%2C%20both%20staring%20at%20the%20screen%20in%20silence%2C%20warm%20lamp%20light%2C%20photorealistic%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / niklaspatzig",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-28-v1.jpg",
+  "tg_message_ids": [
+    277,
+    278,
+    284
+  ],
+  "active_message_id": 277,
+  "kb": 3
 }

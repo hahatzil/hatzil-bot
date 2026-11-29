@@ -11,7 +11,84 @@
     "sticky notes calendar"
   ],
   "ai_prompt": "a home office in an Israeli apartment turned into a parents' war room for Hanukkah vacation: a huge whiteboard covered in color-coded shift schedules, a map with pins, walkie-talkies, a menorah and a box of sufganiyot on the desk, two exhausted parents with headsets, editorial photo",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T19:30:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb57a478bfaa2ba632e6cc1702d6e1cbe31715bea8e53368d8d81beed271cd93b2ed419576b2ca874ad2d36fffbbb64b2448f6e01eff00b2152f3ea4b1c433080_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gd20ea6f6d3daa68cef6787e28aa2e60f991cc9163140c9b50b264dd3352a1cec52fdd19c774f1dda180e7c093583d20877abe621902f422e65c43513687c0c82_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/ge6d84ef9ff8f4393aa041771387c6b8bf7a87768473c43c48afa5870878972860183a73c1bad9005abcbbde8916103ae9f3acac8d553841afd02db8cfe884e6b_1280.jpg",
+      "credit": "Pixabay / webandi"
+    },
+    {
+      "url": "https://pixabay.com/get/g493fde53136bffda94c9f802e5f9e65128171160e0650265a61fd6a5933e3735214328b8d395ab81a656aeccb9c36b0c68972dd60eb038960a0521e7c83938d9_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gedfbfc3e2c3dc535b4e863fb17100c5002646d5235692108393ea56eada7b3d43406972d8b96a8f2b6e6434db1bf370870292988242fdce1f58a9bc26c9f0fa9_1280.jpg",
+      "credit": "Pixabay / EvgeniT"
+    },
+    {
+      "url": "https://pixabay.com/get/ga39adcb3a64c27664fb6af924ac8db05381a896cf1839028160b098b94e013e48dc2506999cbf7cb561a5158a5568903a7faef02bb77f87df525e3ea54ef017e_1280.jpg",
+      "credit": "Pixabay / Silberfuchs"
+    },
+    {
+      "url": "https://pixabay.com/get/g8fd3c6a77ed4937ffb47d95803f3c09f6545ac9f994f8fedf83a5329eece5e46dc05339a7c326916a3e79baae2658405ab388970aa74a5f4ea1cb29c1f96a00e_1280.jpg",
+      "credit": "Pixabay / TheDigitalArtist"
+    },
+    {
+      "url": "https://pixabay.com/get/g4177dc158fac781b7a94acf779b880036391f04b05e2920fe2e331917a2de14d4cce14cd7e506c4d916bfce5dd3225448ffbd6d0acbd6ae503aba5f173976b04_1280.jpg",
+      "credit": "Pixabay / EvgeniT"
+    },
+    {
+      "url": "https://pixabay.com/get/gb35837d2b6305f4ea0ac9ccf9f9689b744b97d39843232cf22fc2e94297035147c9d2c55a6b75f9db19250793803bc6dfd64c1d36560bb80798e4bd13246cbfb_1280.jpg",
+      "credit": "Pixabay / Bellahu123"
+    },
+    {
+      "url": "https://pixabay.com/get/gb222000144c4f496dae973667101b913ae924677aef75bc206081136f72359fba580e9acbd30c4d22174dc786cdfd03c2a187cb07e7890b8cea508b11296ab14_1280.jpg",
+      "credit": "Pixabay / TheDigitalArtist"
+    },
+    {
+      "url": "https://pixabay.com/get/ge290ba2a59c35c871aea3d657000e08374c9589842638ced5730c1a1a66153983463a99e694b41bcd5bb9f9858031412222359e571a73d4c2740b92f170de7bb_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/g3559ffa776dff513f6268c1e728e6a14f73f989908fa528db7082d1ba93a793e135153fb16ce668abe960ca1de35b4eaa992cd80cb8f04f2c353e0ebf4af5179_1280.jpg",
+      "credit": "Pixabay / Miroslavik"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20home%20office%20in%20an%20Israeli%20apartment%20turned%20into%20a%20parents%27%20war%20room%20for%20Hanukkah%20vacation%3A%20a%20huge%20whiteboard%20covered%20in%20color-coded%20shift%20schedules%2C%20a%20map%20with%20pins%2C%20walkie-talkies%2C%20a%20menorah%20and%20a%20box%20of%20sufganiyot%20on%20the%20desk%2C%20two%20exhausted%20parents%20with%20headsets%2C%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20home%20office%20in%20an%20Israeli%20apartment%20turned%20into%20a%20parents%27%20war%20room%20for%20Hanukkah%20vacation%3A%20a%20huge%20whiteboard%20covered%20in%20color-coded%20shift%20schedules%2C%20a%20map%20with%20pins%2C%20walkie-talkies%2C%20a%20menorah%20and%20a%20box%20of%20sufganiyot%20on%20the%20desk%2C%20two%20exhausted%20parents%20with%20headsets%2C%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20home%20office%20in%20an%20Israeli%20apartment%20turned%20into%20a%20parents%27%20war%20room%20for%20Hanukkah%20vacation%3A%20a%20huge%20whiteboard%20covered%20in%20color-coded%20shift%20schedules%2C%20a%20map%20with%20pins%2C%20walkie-talkies%2C%20a%20menorah%20and%20a%20box%20of%20sufganiyot%20on%20the%20desk%2C%20two%20exhausted%20parents%20with%20headsets%2C%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StartupStockPhotos",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-29-v1.jpg",
+  "tg_message_ids": [
+    285,
+    286,
+    292
+  ],
+  "active_message_id": 285,
+  "kb": 3
 }
