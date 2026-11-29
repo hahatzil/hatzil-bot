@@ -7,12 +7,12 @@
   "bot": "hatzil_editor_bot",
   "instagram": {
     "checked": "2026-11-29",
-    "ok": false,
-    "account": "",
-    "error": "(#12) cannot_access_user_username_field is deprecated for versions v2.0 and higherusername field is deprecated for versions v2.0 and higher"
+    "ok": true,
+    "account": "hahatzil",
+    "error": ""
   },
   "result": "ok",
   "offset": 591262391,
   "warnings": [],
-  "time": "2026-11-29T15:52:13.931359Z"
+  "time": "2026-11-29T15:53:34.486715Z"
 }
