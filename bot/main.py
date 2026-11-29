@@ -229,7 +229,12 @@ def on_message(msg):
 
 def poll():
     offset = store.get_offset()
-    for u in telegram.updates(offset):
+    ups = telegram.updates(offset)
+    WARNINGS.append("telegram updates: " + (", ".join(
+        ("callback:" + (u.get("callback_query") or {}).get("data", "")) if u.get("callback_query")
+        else ("reply" if (u.get("message") or {}).get("reply_to_message") else "message" if u.get("message") else "other")
+        for u in ups) or "none"))
+    for u in ups:
         offset = u["update_id"] + 1
         msg = u.get("message") or {}
         cb = u.get("callback_query") or {}
