@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-62",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T22:30:00+02:00",
   "story_url": "",
   "headline": "המפכ\"ל לא ייסע לכנס האינטרפול בהונג קונג. מה עושים עם מזוודה שכבר ארוזה?",
@@ -28,5 +28,19 @@
       "query": "police officer airport"
     }
   ],
-  "editor_note": "קרוסלה: כל שקופית עם תמונה משלה. בלי ציטוטים מומצאים בפי אנשים אמיתיים."
+  "editor_note": "קרוסלה: כל שקופית עם תמונה משלה. בלי ציטוטים מומצאים בפי אנשים אמיתיים.",
+  "slides": [
+    "media/formats/2026-11-29-62-1.jpg",
+    "media/formats/2026-11-29-62-2.jpg",
+    "media/formats/2026-11-29-62-3.jpg",
+    "media/formats/2026-11-29-62-4.jpg",
+    "media/formats/2026-11-29-62-5.jpg"
+  ],
+  "media": "media/formats/2026-11-29-62-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    625
+  ],
+  "active_message_id": 625,
+  "kb": 3
 }

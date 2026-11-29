@@ -1,6 +1,6 @@
 {
   "id": "2026-11-29-61",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T22:30:00+02:00",
   "story_url": "",
   "headline": "נתניהו הציע לאייזנקוט להיות ראשון ברוטציה. עוד דברים שהוא מוכן לתת לו להיות ראשון בהם:",
@@ -32,5 +32,20 @@
       "query": "calendar countdown"
     }
   ],
-  "editor_note": "קרוסלה: כל שקופית עם תמונה משלה. בלי ציטוטים מומצאים בפי אנשים אמיתיים."
+  "editor_note": "קרוסלה: כל שקופית עם תמונה משלה. בלי ציטוטים מומצאים בפי אנשים אמיתיים.",
+  "slides": [
+    "media/formats/2026-11-29-61-1.jpg",
+    "media/formats/2026-11-29-61-2.jpg",
+    "media/formats/2026-11-29-61-3.jpg",
+    "media/formats/2026-11-29-61-4.jpg",
+    "media/formats/2026-11-29-61-5.jpg",
+    "media/formats/2026-11-29-61-6.jpg"
+  ],
+  "media": "media/formats/2026-11-29-61-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    619
+  ],
+  "active_message_id": 619,
+  "kb": 3
 }
