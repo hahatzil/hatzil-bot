@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-44",
+  "status": "new",
+  "created": "2026-11-29T21:10:00+02:00",
+  "story_url": "",
+  "headline": "בן 38 עדיין מבקש רשות לפתוח את המקרר בבית של ההורים",
+  "caption": "למרות שגר בבית עד גיל 26 ויש לו מפתח, יואב מזרחי, 38, מנתניה, ממשיך לשאול \"אפשר?\" לפני כל פתיחה של המקרר. \"זה לא שהם יגידו לא\", הסביר. \"אבל אמא תשאל מה אני מחפש, ואני אגיד 'כלום', ואז היא תכין לי משהו\". לדבריו, בביקור האחרון הוא שאל גם לפני שפתח את הברז.",
+  "section": "חברה",
+  "visual_brief": "גבר עומד מול מקרר פתוח בבית של ההורים, מהסס",
+  "image_queries": [
+    "man open fridge",
+    "man looking in refrigerator",
+    "kitchen fridge hesitant"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a 38-year-old Israeli man standing hesitantly in front of a half-open refrigerator in his parents' old-fashioned kitchen, editorial news photo"
+}
