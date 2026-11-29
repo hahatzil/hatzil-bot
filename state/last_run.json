@@ -3,10 +3,16 @@
   "chat_id_set": true,
   "pexels_set": false,
   "pixabay_set": true,
-  "instagram_set": false,
+  "instagram_set": true,
   "bot": "hatzil_editor_bot",
+  "instagram": {
+    "checked": "2026-11-29",
+    "ok": false,
+    "account": "",
+    "error": "(#12) cannot_access_user_username_field is deprecated for versions v2.0 and higherusername field is deprecated for versions v2.0 and higher"
+  },
   "result": "ok",
   "offset": 591262391,
   "warnings": [],
-  "time": "2026-11-29T15:12:41.536817Z"
+  "time": "2026-11-29T15:52:13.931359Z"
 }
