@@ -80,6 +80,7 @@ body.social #band,body.social #cutout{display:none}
 (function(){
   const P=Object.assign({layout:"collage"},window.POST||{});
   const $=id=>document.getElementById(id);
+  let lines=[];
   const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   document.body.classList.add(P.layout);
   if(P.image) $('bg').style.backgroundImage=`url("${P.image}")`;
@@ -95,7 +96,7 @@ body.social #band,body.social #cutout{display:none}
       <div class="stats"><span>💬 ${esc(st[0]||"")}</span><span>🔁 ${esc(st[1]||"")}</span><span>♡ ${esc(st[2]||"")}</span><span>🔖 ${esc(st[3]||"")}</span></div>`;
     if(S.reply){const R=S.reply;h+=`<div class="reply"><div class="who">${av(R.name,R.color)}<div><div class="nm">${esc(R.name)}</div><div class="hd">${esc(R.handle)}</div></div></div><div class="txt">${esc(R.text)}</div></div>`;}
     $('card').innerHTML=h;
-    const lines=(P.banners&&P.banners.length)?P.banners:[P.headline];
+    lines=(P.banners&&P.banners.length)?P.banners:[P.headline];
     $('banners').innerHTML=lines.map(l=>`<div class="ban">${esc(l)}</div>`).join("");
   }
   const h=$('headline'); let size=76;
@@ -109,7 +110,7 @@ body.social #band,body.social #cutout{display:none}
       if(zone.classList.contains('on')){
         c.style.top='60px'; c.style.padding='32px 38px 20px';  // tighter card leaves room for the characters
         let t2=Math.min(t,34); c.querySelectorAll('.txt').forEach(e=>e.style.fontSize=t2+'px');
-        const avail=1350-c.getBoundingClientRect().bottom-16, maxW=520, im=[...zone.querySelectorAll('img')];
+        const avail=1350-c.getBoundingClientRect().bottom-16, maxW=460, im=[...zone.querySelectorAll('img')];
         const lay=(H)=>{ // back figure tall on the left, front figure lower and overlapping, like a tabloid collage
           let x=0; const hs=[H, H*0.8];
           im.forEach((e,i)=>{const h=hs[i]||H*0.8, w=h*e.naturalWidth/e.naturalHeight;
@@ -118,8 +119,15 @@ body.social #band,body.social #cutout{display:none}
         let H=avail, W=lay(H); if(W>maxW){H=H*maxW/W; W=lay(H);}
         zone.style.width=W+'px'; zone.style.height=avail+'px';
         b.style.left=(W+24)+'px'; b.style.alignItems='flex-start';
-        let f=58; const fit=()=>[...b.children].every(x=>x.scrollWidth<=b.clientWidth+1);
-        while(!fit() && f>30){f-=2;[...b.children].forEach(x=>x.style.fontSize=f+'px');}
+        // keep the headline big: re-break the words into as many red lines as the column needs
+        const words=lines.join(' ').split(/\s+/), colW=b.clientWidth;
+        const build=(f)=>{b.innerHTML='';let cur=[];
+          const mk=t=>{const e=document.createElement('div');e.className='ban';e.style.fontSize=f+'px';e.textContent=t;b.appendChild(e);return e;};
+          words.forEach(w=>{const e=mk([...cur,w].join(' '));
+            if(e.scrollWidth>colW+1 && cur.length){e.textContent=cur.join(' ');cur=[w];} else {b.removeChild(e);cur.push(w);}});
+          if(cur.length) mk(cur.join(' '));
+          return b.getBoundingClientRect().top>c.getBoundingClientRect().bottom+20;};
+        let f=60; while(!build(f) && f>44) f-=2;
       }
     }
     document.body.dataset.ready='1';
