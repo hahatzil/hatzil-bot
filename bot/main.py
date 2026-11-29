@@ -244,6 +244,33 @@ def poll():
     store.set_offset(offset)
 
 
+def ig_health(status):
+    """Once a day: check the Instagram token and warn on Telegram if it is about to stop working."""
+    import json, datetime
+    path = config.ROOT / "state" / "ig.json"
+    try:
+        st = json.loads(path.read_text())
+    except Exception:
+        st = {}
+    today = datetime.date.today().isoformat()
+    if st.get("checked") == today:
+        status["instagram"] = st
+        return
+    ok, info = instagram.check_token()
+    st = {"checked": today, "ok": ok, "account": info if ok else "", "error": "" if ok else info}
+    if ok:
+        r = instagram.refresh_instagram_login_token()
+        if r:
+            st.update(r)
+            if not r["same_token"] and r["days_left"] < 10:
+                telegram.send(f"⚠️ הטוקן של אינסטגרם יפוג בעוד {r['days_left']} ימים. "
+                              "צור טוקן חדש בלוח הבקרה של Meta ועדכן את IG_ACCESS_TOKEN בגיטהאב.")
+    else:
+        telegram.send(f"⚠️ החיבור לאינסטגרם לא עובד: {info}\nצור טוקן חדש ועדכן את IG_ACCESS_TOKEN בגיטהאב.")
+    path.write_text(json.dumps(st, ensure_ascii=False, indent=2) + "\n")
+    status["instagram"] = st
+
+
 def write_status(**kw):
     """Non-secret diagnostics, committed to the repo so problems are visible without logs."""
     import json, datetime
@@ -263,6 +290,8 @@ if __name__ == "__main__":
         poll()
         if config.TELEGRAM_CHAT_ID:
             process_new()
+            if config.ig_enabled():
+                ig_health(status)
         write_status(**status, result="ok", offset=store.get_offset(), warnings=WARNINGS)
     except Exception as e:
         write_status(**status, result="error", error=str(e).replace(config.TELEGRAM_TOKEN, "***"))

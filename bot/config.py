@@ -14,7 +14,9 @@ PIXABAY_KEY = os.environ.get("PIXABAY_API_KEY", "")
 POLLINATIONS_KEY = os.environ.get("POLLINATIONS_KEY", "")  # optional, removes watermark
 IG_USER_ID = os.environ.get("IG_USER_ID", "")
 IG_TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
-GRAPH = "https://graph.facebook.com"  # unversioned: uses the app default version
+# Tokens from "API setup with Instagram login" start with "IG" and use graph.instagram.com;
+# Page tokens from Facebook login use graph.facebook.com. Unversioned = app default version.
+GRAPH = "https://graph.instagram.com" if IG_TOKEN.startswith("IG") else "https://graph.facebook.com"
 
 # "owner/repo" — set automatically inside GitHub Actions
 REPO = os.environ.get("GITHUB_REPOSITORY", "")

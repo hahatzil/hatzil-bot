@@ -29,3 +29,23 @@ def publish(image_url, caption, ai_generated=False):
     if "id" not in data:
         raise RuntimeError(f"publish: {data}")
     return data["id"]
+
+
+def check_token():
+    """Returns (ok, message). Used to warn the editor before the token stops working."""
+    r = requests.get(f"{GRAPH}/me", params={"fields": "id,username", "access_token": IG_TOKEN}, timeout=30).json()
+    if "error" in r:
+        return False, r["error"].get("message", "unknown error")
+    return True, r.get("username", "")
+
+
+def refresh_instagram_login_token():
+    """Instagram-login tokens last 60 days; refreshing extends them. Returns days left or None."""
+    if not IG_TOKEN.startswith("IG"):
+        return None
+    r = requests.get("https://graph.instagram.com/refresh_access_token",
+                     params={"grant_type": "ig_refresh_token", "access_token": IG_TOKEN}, timeout=30).json()
+    if "expires_in" not in r:
+        return None
+    same = r.get("access_token") == IG_TOKEN
+    return {"days_left": int(r["expires_in"]) // 86400, "same_token": same}
