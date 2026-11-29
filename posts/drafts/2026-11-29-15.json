@@ -11,7 +11,83 @@
     "traffic lights night"
   ],
   "ai_prompt": "heavy traffic on the Ayalon highway in Tel Aviv at dusk, one car in the middle lane with its orange turn signal blinking while surrounding drivers lean out of windows staring at it in shock, a police car arriving, editorial news photo",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T18:45:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gcabd9f8cbc36f5e3e635d802a9c7b91dbcaf3e1f16bfaae6d6833f1c2408adfc8b2b4e11210c7224c337084ee7b2060ec7b60828aea8ec67be5f305a1edce93a_1280.jpg",
+      "credit": "Pixabay / pixaoppa"
+    },
+    {
+      "url": "https://pixabay.com/get/g3605b71b283c220475656799a0f8ea96ea4fec5c07d8c622775fd28f7390c1074c2f06153209644af862a873b6e293c2d2b7725cd16ba7a228c92ba2c051051a_1280.jpg",
+      "credit": "Pixabay / Ralphs_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g1f9d52daee2ba3319d2d6f3eec757785596004d571cb63755fb79b11bf154b95ed75dea354e190b19a4e798ba2e5dc1a5962157f164d3b354708f12e8f30737e_1280.jpg",
+      "credit": "Pixabay / Didgeman"
+    },
+    {
+      "url": "https://pixabay.com/get/gc1755bee31553609b0998c1bccdae341a8211587ba443dcf7fadb18b595b839524bc2dd5b0b494bdd16a5bd900461b92e8b7bf7c7e3d812ccef41645e221a71b_1280.jpg",
+      "credit": "Pixabay / hpgruesen"
+    },
+    {
+      "url": "https://pixabay.com/get/gf42700e322f075fd1ee739b38dd74af2bb0c0c9f74115e36f174aed4c0ee6575239e1481bc4f82407e54a190c4a7d22f608e6e68e1b087b0be0c26bdb4c03777_1280.jpg",
+      "credit": "Pixabay / Ralphs_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g7dc1d60717ba3a02eae2adb0477039c34001dc891a7068b9a8b32f175d6729dce1c197e141bf8bab92070c169af481e5_1280.jpg",
+      "credit": "Pixabay / Hans"
+    },
+    {
+      "url": "https://pixabay.com/get/g2990d6b11066bc09c6d4e18d2081ec2325441ed8669779474ad0311d7b00f2dbf0a0224aa3331d265c3233ae3c45bfb1976942341364ee87cc6676d8b9a6744f_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/g140e75784ab8d4c08b1918e2dc8bb8ecb4d4065bf6f67c95b3c49a0bb676c83a49b7c9d53e4771100e90ee8cada66b5399b3c85c474c9cee44fddfc1b4f6c626_1280.jpg",
+      "credit": "Pixabay / Ralphs_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd732015880340304cace40380ad474b2fe9a9c093d3896a0d3a2ddaf1c7282058666d9ab13b6724d42fb71a4d57695ab14cef06add0f2d6227b5cd7ced44544_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb8e6f9b2199a4f4abfa084194081fb2360fc61301d8bc17811ea66c9b32ea3cf37064f8b9dbabfdc31d338f10d44573411b697b71af69dc0cc4edea2644481b_1280.jpg",
+      "credit": "Pixabay / SD-Pictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g27868547ac054af93db311f2014bbb34ecc737ec0097862e4c606b4eb2765f7109033ff2c3826dd47493bd91190a2ac0b324aa39b5e4ac87311cd8bc84986f47_1280.jpg",
+      "credit": "Pixabay / Zotx"
+    },
+    {
+      "url": "https://pixabay.com/get/g061ccb181c4ad42c1c0bf29e962a4858a8d6a17274fe6c448dda8075739b6eff930afd0f8c0332b571a4d2f359f62027cc9df0ea61b31837416932939665a3e4_1280.jpg",
+      "credit": "Pixabay / paulsteuber"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/heavy%20traffic%20on%20the%20Ayalon%20highway%20in%20Tel%20Aviv%20at%20dusk%2C%20one%20car%20in%20the%20middle%20lane%20with%20its%20orange%20turn%20signal%20blinking%20while%20surrounding%20drivers%20lean%20out%20of%20windows%20staring%20at%20it%20in%20shock%2C%20a%20police%20car%20arriving%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/heavy%20traffic%20on%20the%20Ayalon%20highway%20in%20Tel%20Aviv%20at%20dusk%2C%20one%20car%20in%20the%20middle%20lane%20with%20its%20orange%20turn%20signal%20blinking%20while%20surrounding%20drivers%20lean%20out%20of%20windows%20staring%20at%20it%20in%20shock%2C%20a%20police%20car%20arriving%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/heavy%20traffic%20on%20the%20Ayalon%20highway%20in%20Tel%20Aviv%20at%20dusk%2C%20one%20car%20in%20the%20middle%20lane%20with%20its%20orange%20turn%20signal%20blinking%20while%20surrounding%20drivers%20lean%20out%20of%20windows%20staring%20at%20it%20in%20shock%2C%20a%20police%20car%20arriving%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / pixaoppa",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-15-v1.jpg",
+  "tg_message_ids": [
+    154,
+    155,
+    161
+  ],
+  "active_message_id": 154
 }

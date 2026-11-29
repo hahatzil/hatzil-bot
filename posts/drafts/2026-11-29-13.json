@@ -11,7 +11,83 @@
     "power outlet cafe"
   ],
   "ai_prompt": "a hipster café in south Tel Aviv with a chalkboard menu on the wall, a laptop on a wooden table plugged into a wall socket with a small handwritten price tag hanging from the socket, tiny espresso cup, natural window light",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T18:45:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g4b3d0a7591c27d55f37a56a2b778fad14c45e66dfe26cba31c8fb9d749877bfb8024b50698cd07b30d8cf923d4c52dcc6c18772f1216c8c3c8c98dada9b9bef3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2d352d8be094534a0180eb8d9562ce93ac824a853f4297c9c49ba1d6e941ff7fae1447d38b1f4792966600b3efc99c2aeb0f13daaf28bc04be50e10193bc5c59_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5ff4e8f378db1980494a2ffa9e0c14df2dcad7e9ad7245e8a8406ecbd726560cf73501b9733e78528ca7b082b2910a0449c47f87b40d4632bb04ac53f342c305_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g6ae9f1c341fcc10e229376b64436967c65d9003b7dca60be3ded502d4c2edc46023065f11b750bc809877c42c7e9b26c0b66585505e98f4a76817f81d6bcd14e_1280.jpg",
+      "credit": "Pixabay / Engin_Akyurt"
+    },
+    {
+      "url": "https://pixabay.com/get/g340317231ed9633ead9a007aea4008db3413c72469596107337689a08c3789172c01439fd520ae083920e15a8fd6709d_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/g27307328750a1c87d486dadd072076f54bfbf3771130dcc3e31d08f00696160770ffc20aea5cac3e640e3a263e5a7cd6c11107e4afe936689161f02bc86c32fb_1280.jpg",
+      "credit": "Pixabay / Alexandra_Koch"
+    },
+    {
+      "url": "https://pixabay.com/get/g810f2182cfb42dbc6ab7762fe1193003ac6645230f80bfeb734a707048a30702fc5d2383279116aa4610149c8863e3f797459f521f21cc6a14083148611456d6_1280.jpg",
+      "credit": "Pixabay / Engin_Akyurt"
+    },
+    {
+      "url": "https://pixabay.com/get/gc295d364ba6c18498ea3dd475acafbcf086924aeeb6c80f127c617385f110ed9be72f8c55d80c3fa79c284b522ffbc1c75130c87634b8e2db29f3a7dc9e82009_1280.jpg",
+      "credit": "Pixabay / spasibokras"
+    },
+    {
+      "url": "https://pixabay.com/get/gf29adab9d59a0164580cb2a9f91741ee41e3f1429a38aa414ce0ed4c1519d1248e25e26d828d424b6a0c04d114db8d389559a17a8f4e3b1947e0cfb5e5dc1d49_1280.jpg",
+      "credit": "Pixabay / ha11ok"
+    },
+    {
+      "url": "https://pixabay.com/get/g4430157f0a1168c809955282324f1bcea9324532bf5364854d4f7dd86a565b90eef4742179429cc39cea0a0a341d340a491261a5f4f2fe59499ca7dfedbecd6a_1280.jpg",
+      "credit": "Pixabay / Engin_Akyurt"
+    },
+    {
+      "url": "https://pixabay.com/get/ga8e7d89bd8f9feaffe1293bd270f6f1cf2815e94c02a0b69cd5c34fbd8ace747659b00ddfff714e14568985d3b10948857667ad935a4cc755f82a19ecb1885f9_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g34637ec7a800e3329f367871c9d26e094a3955ac74ed0fbf0cdd10cc2f3256afbb7a97be5cf9b8f0acfd2a0d9add50dab80f0c7ef729083d28385638ad6091ec_1280.jpg",
+      "credit": "Pixabay / is463940"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20hipster%20caf%C3%A9%20in%20south%20Tel%20Aviv%20with%20a%20chalkboard%20menu%20on%20the%20wall%2C%20a%20laptop%20on%20a%20wooden%20table%20plugged%20into%20a%20wall%20socket%20with%20a%20small%20handwritten%20price%20tag%20hanging%20from%20the%20socket%2C%20tiny%20espresso%20cup%2C%20natural%20window%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20hipster%20caf%C3%A9%20in%20south%20Tel%20Aviv%20with%20a%20chalkboard%20menu%20on%20the%20wall%2C%20a%20laptop%20on%20a%20wooden%20table%20plugged%20into%20a%20wall%20socket%20with%20a%20small%20handwritten%20price%20tag%20hanging%20from%20the%20socket%2C%20tiny%20espresso%20cup%2C%20natural%20window%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20hipster%20caf%C3%A9%20in%20south%20Tel%20Aviv%20with%20a%20chalkboard%20menu%20on%20the%20wall%2C%20a%20laptop%20on%20a%20wooden%20table%20plugged%20into%20a%20wall%20socket%20with%20a%20small%20handwritten%20price%20tag%20hanging%20from%20the%20socket%2C%20tiny%20espresso%20cup%2C%20natural%20window%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-13-v1.jpg",
+  "tg_message_ids": [
+    138,
+    139,
+    145
+  ],
+  "active_message_id": 138
 }

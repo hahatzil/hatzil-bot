@@ -11,7 +11,83 @@
     "server room lights"
   ],
   "ai_prompt": "an empty modern Israeli high-tech open-space office at night, rows of glowing monitors at unoccupied desks, a half-eaten tray of bourekas on the meeting table, a single sticky note on a screen, cinematic editorial photo",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T18:45:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf798252927bb084ec53c5ea017e585f4acb0dc48e378a381191df19a445df10802ca7cf1d01bfee5bed4089c5df7f5884b92e2100a8c64c56ce0555744362947_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gf54c2942544b8e3bf8f8b8ae76971624cc3d55f5834e5aa8af9e812bca7ec25a50f3c8fc2ae49c6fa30d0b3a30885ef5a9a2e93d35bc45c09178477b43fae4db_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g806c009f33ee40dd4c08d58dc553f6728f72fe2a61730cdaa884222811cd1c7e9fa6af53bd2932de5f4053d5b69bc82a961fa324c4ec9378065ff19c1594ee60_1280.jpg",
+      "credit": "Pixabay / Schäferle"
+    },
+    {
+      "url": "https://pixabay.com/get/gb9c79b16140ba37a4d46f4f9d0830345312d57c4cafe755a7820497e68886db23943a41c3e5b243b3e823901fc35d4ca88848847743752a7794dd1c7c799956e_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gea73c1023914b13055f20236c90a0b8c0b6f81296d0781576568399f0ad44c373b9bfbab3c182051aa91d819895cee5c25822ae39f9582c5a21d839054ae5d84_1280.jpg",
+      "credit": "Pixabay / rkarkowski"
+    },
+    {
+      "url": "https://pixabay.com/get/ge00cba97d539af12f24db5c73fb17e5c17bd70c21459ad6b36468e7bf7f61df0d4a87f1eba291d0eadd8cc1a07ebc432df60c1fd44aad03ac9d84455b4df469d_1280.jpg",
+      "credit": "Pixabay / 11287688"
+    },
+    {
+      "url": "https://pixabay.com/get/ga850f70412c49ab15b5daddb545a6161d0e619e89a130630ac35f4b23fca4ca41752c648e608e003c17e5211f3d3738cf6d98ca46aa1788709d09b6233c89b49_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://pixabay.com/get/g06dfa4a51852afe210cde2247e9e2fc8ebc94f0f2ed52eaf3dcaa09bc16ef0116c42806d539fbc7d5353bdd8ed3e6aa4f7d8f39401c5aa30a718d8442f7c09db_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gf076f125ca7e930b5541327c4554c2fca206102dd2701df4ae015b5dc53a321b39649bed3893819f82258ae0530ed1804ef96ddf2aa5a83c7d1d08ae3ad423c4_1280.jpg",
+      "credit": "Pixabay / u_bc2fqtvsus"
+    },
+    {
+      "url": "https://pixabay.com/get/g4aef56d9fc7f76fb8a3a9b7b328ac5c5498185f3c447fcb3a2bd1a67825288039ef9a4f3d7e65f5899f3368a3f48e15cdebfb1e530095119af69d6cfee2da804_1280.jpg",
+      "credit": "Pixabay / drshohmelian"
+    },
+    {
+      "url": "https://pixabay.com/get/gd6b8a386b756a67137bd84f964c1f5658eb533947b007549fff6b09a474e31b2919591e0de74dc6fa349a8007ba55eb47cb2050721e9023bcea8cf069f28d783_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g59789b162d0932ccfb5c20e97aa778a5b544625b34b031da567bed5faeb185528513af6aa63272114f8e1553990e21c6573404b63babedf31a713d9bdba94a55_1280.jpg",
+      "credit": "Pixabay / Yng_saad"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20modern%20Israeli%20high-tech%20open-space%20office%20at%20night%2C%20rows%20of%20glowing%20monitors%20at%20unoccupied%20desks%2C%20a%20half-eaten%20tray%20of%20bourekas%20on%20the%20meeting%20table%2C%20a%20single%20sticky%20note%20on%20a%20screen%2C%20cinematic%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20modern%20Israeli%20high-tech%20open-space%20office%20at%20night%2C%20rows%20of%20glowing%20monitors%20at%20unoccupied%20desks%2C%20a%20half-eaten%20tray%20of%20bourekas%20on%20the%20meeting%20table%2C%20a%20single%20sticky%20note%20on%20a%20screen%2C%20cinematic%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20modern%20Israeli%20high-tech%20open-space%20office%20at%20night%2C%20rows%20of%20glowing%20monitors%20at%20unoccupied%20desks%2C%20a%20half-eaten%20tray%20of%20bourekas%20on%20the%20meeting%20table%2C%20a%20single%20sticky%20note%20on%20a%20screen%2C%20cinematic%20editorial%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-14-v1.jpg",
+  "tg_message_ids": [
+    146,
+    147,
+    153
+  ],
+  "active_message_id": 146
 }

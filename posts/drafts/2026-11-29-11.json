@@ -11,7 +11,83 @@
     "cardboard boxes stack"
   ],
   "ai_prompt": "dozens of small grey plastic shipping parcels from China piled on an Israeli kitchen table next to an open laptop showing an online shopping cart, a tired father in a t-shirt counting them, late night warm light",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T18:45:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g17f42d3e738c430aab5e3602dca1c6d40bb55d7d09b464551d466c63cf96589188385a3ff49a7c32f8eb96593282f005a21c2b2e2af29ec65b30121da5f60255_1280.jpg",
+      "credit": "Pixabay / ivabalk"
+    },
+    {
+      "url": "https://pixabay.com/get/g81db4a61c990107ad8d1fe075eb0bb06013a4290a142cbc0bef3490f06cc85ed1eccff70f3d2f9b686ef3d2b355680c67b11269b4e7207df274b7f7b7e11fd9c_1280.jpg",
+      "credit": "Pixabay / Mediamodifier"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a4614ddac659bc69f3df4ea4f6cad5c14e688fbe4ca57edb277b5fbb28fd088044c179128b755014ebf9ceeb4399ca31d952acb955bf18ebc0ba2b8278a5fe6_1280.jpg",
+      "credit": "Pixabay / ulleo"
+    },
+    {
+      "url": "https://pixabay.com/get/g36a3e98252f4d661fa45362febbbcb7bbe93392934263584c7b65137c555276a62fb309b2c64cabf6ded24f71a83ea0f0144790505e971eabc000e9788d96e35_1280.jpg",
+      "credit": "Pixabay / Pezibear"
+    },
+    {
+      "url": "https://pixabay.com/get/gb9688519dd7dde672f3b8798e0b2a6e46ec83efd5b6f2f9c8f2e022426e6fb77b62c2f5bb9d31c6ebf228f773882dff300b35dc5aaeb3727d036405df0451b98_1280.jpg",
+      "credit": "Pixabay / QuinceCreative"
+    },
+    {
+      "url": "https://pixabay.com/get/gaa911e90aa6c6a8e9e6d476739950d2351013b256cac472af1f8d6d79f48111e5a84cf6bf14d3d15be7c089e1e4099d008ba7fb8d97ab592e53484d1ece1e8a6_1280.jpg",
+      "credit": "Pixabay / siala"
+    },
+    {
+      "url": "https://pixabay.com/get/g1e0e3b57b6f54d983deabff6aa37ebf8c6a5eec71d7bbe173986ada3bdf2b5c3ea643682237d96f42fe3e734b694d0beab321c5b813ec8b683882cec9abacf76_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g64966bedaf7d0e02d2a242c142efe8d88045f83c1b05d0d83fa0d03aabe46165c0fe16587151f69d4c7e92f2aeaf2c58b29c3e6406dfbb25591bb8b01828f40c_1280.jpg",
+      "credit": "Pixabay / athree23"
+    },
+    {
+      "url": "https://pixabay.com/get/g476445b1e28bd8013c52eaeca8b18b3d79f56bd4928b0505cc757d2ce8029d1bfc5f0c1413ef73115fc5fd37dc857d941ef49db27ced4c543c4c8c8205c60a55_1280.png",
+      "credit": "Pixabay / Msaeedsalem"
+    },
+    {
+      "url": "https://pixabay.com/get/g23331ea37814ea61de57ebd2f48d904398e6c54b936d43caa21947dab13df9ca09ade49c9191d339b84415df0d815dc55eabdea683bfc1ad515d0a6717249698_1280.png",
+      "credit": "Pixabay / nehasharma01"
+    },
+    {
+      "url": "https://pixabay.com/get/g636c228e1a5da4e9c681c338d64990b30c840865477e4639d68ebef8079d5006c553eabdfbc5a6c85aad170200092ea4136ce6a7f3be7fd0c8bff318c274e35b_1280.jpg",
+      "credit": "Pixabay / Mohamed_hassan"
+    },
+    {
+      "url": "https://pixabay.com/get/g9031ed5f4bf86ad1a15ae0b4d3fc03ceee02a32669a869fe75b515a53eb104fe58a27737dd423c4bc4c97e4ce291b173d63e00cf6441b5af798158a47c9698b1_1280.jpg",
+      "credit": "Pixabay / No-longer-here"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/dozens%20of%20small%20grey%20plastic%20shipping%20parcels%20from%20China%20piled%20on%20an%20Israeli%20kitchen%20table%20next%20to%20an%20open%20laptop%20showing%20an%20online%20shopping%20cart%2C%20a%20tired%20father%20in%20a%20t-shirt%20counting%20them%2C%20late%20night%20warm%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/dozens%20of%20small%20grey%20plastic%20shipping%20parcels%20from%20China%20piled%20on%20an%20Israeli%20kitchen%20table%20next%20to%20an%20open%20laptop%20showing%20an%20online%20shopping%20cart%2C%20a%20tired%20father%20in%20a%20t-shirt%20counting%20them%2C%20late%20night%20warm%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/dozens%20of%20small%20grey%20plastic%20shipping%20parcels%20from%20China%20piled%20on%20an%20Israeli%20kitchen%20table%20next%20to%20an%20open%20laptop%20showing%20an%20online%20shopping%20cart%2C%20a%20tired%20father%20in%20a%20t-shirt%20counting%20them%2C%20late%20night%20warm%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ivabalk",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-11-v1.jpg",
+  "tg_message_ids": [
+    122,
+    123,
+    129
+  ],
+  "active_message_id": 122
 }

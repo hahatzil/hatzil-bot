@@ -11,7 +11,83 @@
     "dry lake shoreline"
   ],
   "ai_prompt": "close-up of a chrome shower head blasting water in a steamy Israeli bathroom with old cream tiles, a rubber duck and a phone on the sink showing a news app, photorealistic",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-29T18:45:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g71559398841b568ebd1c9a0412c6b30fa75779a78c339109905c874996085eaaf09f4af52e180aafa46046e7671fdbdfb088164e5bad24b7dbc43fe4a4ff783e_1280.jpg",
+      "credit": "Pixabay / StephanieAlbert"
+    },
+    {
+      "url": "https://pixabay.com/get/g9d8406448e001a9b5c05a6abccf5cac70b4ae0406ff90c072ed9cf775c118c8ac7def06c2e4af42ce27ffec14eb347ac92844880ed9b6f541daeab90d01c2ca4_1280.jpg",
+      "credit": "Pixabay / dozemode"
+    },
+    {
+      "url": "https://pixabay.com/get/gf0230b11cd6e5dcc3790afe2386a5ee8cc9584646d53f377f3a9711a0a3a6280725996b5d7b3076ce095c712483534dfdc3b62dd46ff3df07a45bc814e09ff61_1280.jpg",
+      "credit": "Pixabay / pen_ash"
+    },
+    {
+      "url": "https://pixabay.com/get/gc332aaed311ba96a61af3b651b9672fb66702aeaaf95974a3a797bef9714a3a829cd934325a7c9c020b3b8c77251bbefe29a21ccff44c43f4b111171b85e8cb6_1280.jpg",
+      "credit": "Pixabay / giselaatje"
+    },
+    {
+      "url": "https://pixabay.com/get/ge0f5a38d7153247c66ba5915fbf273c9582c7ac26950738b6318ecd378023426d74984ebdcc4e2b86beaf950e7e23a04976ae015d50f7b31a09e91dca53665f0_1280.jpg",
+      "credit": "Pixabay / ArvidO"
+    },
+    {
+      "url": "https://pixabay.com/get/gb7dbda5fd51f54d66efca29659e32953f895bfef282c921864d946091b00bf311c80bc521bb7964bfcd5d7a9356620cc480b6fc8075375424f6e211fd0f90700_1280.jpg",
+      "credit": "Pixabay / jggrz"
+    },
+    {
+      "url": "https://pixabay.com/get/gaa7da4d75eee9f0838aa517b0dcdd95459e566c1ced065096e81cdd1ecd7dc976f2df6e83d25f398786f3c675376fd57bd9b170089e18f5754e967cae61bf838_1280.jpg",
+      "credit": "Pixabay / giselaatje"
+    },
+    {
+      "url": "https://pixabay.com/get/g5a9690413cf205c678cc3d225b73c5c658c0e48a81cb0514527835213ff948879caea29b2dc6809188aacb7fbab8373bde7f34c0c7abaddefca8e129da1869b1_1280.jpg",
+      "credit": "Pixabay / dagmarbendel"
+    },
+    {
+      "url": "https://pixabay.com/get/g7eed4c9f92ffdd222896af926887d683912ff2fdbfe99411581d3ae1df22afb9bed12d8280e12e8dcdeecccd40d41975d412aa47b1a5ba938432ca0ebab74021_1280.jpg",
+      "credit": "Pixabay / Leolo212"
+    },
+    {
+      "url": "https://pixabay.com/get/g08085690218d89a1d13dd379df19b312e8dfde19553d9062b0d855a0db3987aa811d71e8942466f621c8efcd9b9b5fe1d2dc1a3f4b121957f3f5954c5647038a_1280.jpg",
+      "credit": "Pixabay / ReinhardThrainer"
+    },
+    {
+      "url": "https://pixabay.com/get/gdea5238413dbc739cde6742269fa27e4ea953800a5284abf2844a0544100a5e48563569d0e02ae5ad8e12cb362c6e63e8c9594166ed00a06f9b91b302580a7b7_1280.jpg",
+      "credit": "Pixabay / dagmarbendel"
+    },
+    {
+      "url": "https://pixabay.com/get/ge6f0efd7468b5c5907545d1a54ea7cdc03db9e4c0802c771f65e411f7db9585f050f8931f0e488698fb9bc58816cf7ebe533020ec9c86cf4d5c073bc3e7a5ed1_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20of%20a%20chrome%20shower%20head%20blasting%20water%20in%20a%20steamy%20Israeli%20bathroom%20with%20old%20cream%20tiles%2C%20a%20rubber%20duck%20and%20a%20phone%20on%20the%20sink%20showing%20a%20news%20app%2C%20photorealistic%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20of%20a%20chrome%20shower%20head%20blasting%20water%20in%20a%20steamy%20Israeli%20bathroom%20with%20old%20cream%20tiles%2C%20a%20rubber%20duck%20and%20a%20phone%20on%20the%20sink%20showing%20a%20news%20app%2C%20photorealistic%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20of%20a%20chrome%20shower%20head%20blasting%20water%20in%20a%20steamy%20Israeli%20bathroom%20with%20old%20cream%20tiles%2C%20a%20rubber%20duck%20and%20a%20phone%20on%20the%20sink%20showing%20a%20news%20app%2C%20photorealistic%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StephanieAlbert",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-29-12-v1.jpg",
+  "tg_message_ids": [
+    130,
+    131,
+    137
+  ],
+  "active_message_id": 130
 }
