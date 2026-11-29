@@ -14,7 +14,7 @@ PIXABAY_KEY = os.environ.get("PIXABAY_API_KEY", "")
 POLLINATIONS_KEY = os.environ.get("POLLINATIONS_KEY", "")  # optional, removes watermark
 IG_USER_ID = os.environ.get("IG_USER_ID", "")
 IG_TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
-GRAPH = "https://graph.facebook.com/v25.0"
+GRAPH = "https://graph.facebook.com"  # unversioned: uses the app default version
 
 # "owner/repo" — set automatically inside GitHub Actions
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
