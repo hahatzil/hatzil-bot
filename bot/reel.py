@@ -105,3 +105,22 @@ def save_track(raw, name_hint):
         subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", f.name, "-vn", "-t", "90",
                         "-c:a", "libmp3lame", "-b:a", "160k", str(out)], check=True)
     return out
+
+
+def mix_premade(video, out_path, track=None, start=0.0):
+    """A reel made in advance (tools/reelfx) whose audio holds only sound effects: lay the song under them."""
+    if not track:
+        shutil.copyfile(video, out_path)
+        return out_path
+    probe = subprocess.run([_ffmpeg(), "-i", str(video)], capture_output=True, text=True).stderr
+    import re
+    m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", probe)
+    total = int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]) if m else 15.0
+    subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(video), "-ss", f"{start}", "-i", str(track),
+                    "-filter_complex",
+                    f"[1:a]atrim=0:{total},asetpts=PTS-STARTPTS,volume=0.55,afade=t=in:d=0.2,"
+                    f"afade=t=out:st={max(total - 1.2, 0)}:d=1.2,aresample=44100[m];"
+                    "[0:a]aresample=44100[s];[s][m]amix=inputs=2:duration=first:normalize=0[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
+                    "-movflags", "+faststart", str(out_path)], check=True)
+    return out_path
