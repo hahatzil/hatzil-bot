@@ -360,9 +360,9 @@ def reel_sources(d):
     return d.get("slides") or [d["media"]]
 
 
-def make_reel(d):
-    """Render the post as a Reel with music and send it to Telegram with its own buttons."""
-    track = reel.pick_track(d)
+def make_reel(d, silent=False, send_preview=True):
+    """Render the post as a Reel (with music unless silent) and send it to Telegram with its own buttons."""
+    track = None if silent else reel.pick_track(d)
     rv = d.get("reel_video") or {}
     n = rv.get("n", 0) + 1
     rel = f"media/reels/{d['id']}-r{n}.mp4"
@@ -371,6 +371,9 @@ def make_reel(d):
     old = config.ROOT / rv["media"] if rv.get("media") else None
     if old and old.exists() and old != config.ROOT / rel:
         old.unlink()   # keep only the latest render in the repo
+    if not send_preview:
+        d["reel_video"] = {**rv, "n": n, "media": rel, "track": track.name if track else ""}
+        return
     if rv.get("msg"):
         telegram.clear_buttons(rv["msg"])
     name = track.stem if track else "בלי מוזיקה"
@@ -392,11 +395,13 @@ def auto_reel(d):
         WARNINGS.append(f"reel {d.get('id')}: {str(e)[:300]}")
 
 
-def publish_reel(d, callback_id):
+def publish_reel(d, callback_id, silent=False):
+    if silent:
+        make_reel(d, silent=True, send_preview=False)
     rv = d["reel_video"]
     path = config.ROOT / rv["media"]
     if not path.exists():   # e.g. lost between runs: render again with the same track
-        make_reel(d)
+        make_reel(d, send_preview=False)
         rv = d["reel_video"]; path = config.ROOT / rv["media"]
     caption = d.get("caption", "") + config.HASHTAGS
     if not config.ig_enabled():
@@ -470,8 +475,8 @@ def on_callback(cb):
             d["music_index"] = d.get("music_index", 0) + 1
         telegram.answer(cb["id"], "מכין רילז…" if action == "rel" else "מחליף שיר…")
         make_reel(d)
-    elif action == "rpub" and d.get("reel_video"):
-        publish_reel(d, cb["id"])
+    elif action in ("rpub", "rsil") and d.get("reel_video"):
+        publish_reel(d, cb["id"], silent=action == "rsil")
         if d["status"] in ("published", "approved_manual"):
             telegram.clear_buttons(d["reel_video"].get("msg"))
             telegram.clear_buttons(old_mid)

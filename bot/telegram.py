@@ -39,7 +39,9 @@ def reel_buttons(draft_id):
         {"text": "✅ פרסם כרילז", "callback_data": f"rpub:{draft_id}"},
         {"text": "🎵 שיר אחר", "callback_data": f"rmus:{draft_id}"},
     ], [
-        {"text": "📲 בלי מוזיקה, אעלה לבד", "callback_data": f"rman:{draft_id}"},
+        {"text": "🔇 פרסם בלי מוזיקה", "callback_data": f"rsil:{draft_id}"},
+        {"text": "📲 אעלה לבד עם שיר מאינסטגרם", "callback_data": f"rman:{draft_id}"},
+    ], [
         {"text": "❌ גנוז", "callback_data": f"rej:{draft_id}"},
     ]]}
 
