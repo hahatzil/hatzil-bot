@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-25",
+  "status": "new",
+  "created": "2026-11-30T13:30:00+02:00",
+  "story_url": "https://www.ynet.co.il/economy/article/sjn00xscyql",
+  "headline": "מוקד שירות הלקוחות של 019 קרס בזמן התקלה; הלקוחות לא שמו לב להבדל",
+  "caption": "תקלה בקווי הסלולר של 019 השביתה הבוקר (שני) שיחות וגלישה אצל אלפי לקוחות, ובמקביל קרסו גם אתר החברה ומוקד השירות. \"התקשרתי למוקד כמו בכל בוקר, והמתנתי 47 דקות כמו בכל בוקר,\" סיפר אחד הלקוחות, אבי שמואלי, 44, מפתח תקווה. \"רק בערב הבנתי שהיום זה בגלל תקלה.\"",
+  "section": "צרכנות",
+  "visual_brief": "אדם עם טלפון צמוד לאוזן, מבט ריק, מוזיקת המתנה",
+  "image_queries": [
+    "man phone waiting",
+    "call center empty",
+    "bored phone call"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a middle-aged Israeli man sitting on his couch with a phone pressed to his ear and a completely blank resigned expression, a cold cup of coffee beside him, morning light, press photo",
+  "reel": true,
+  "music": "comedy"
+}

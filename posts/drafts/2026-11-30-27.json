@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-27",
+  "status": "new",
+  "created": "2026-11-30T13:30:00+02:00",
+  "story_url": "https://www.timesofisrael.com/liveblog-november-30-2026",
+  "headline": "אל על השיקה טיסה ישירה לבואנוס איירס, הארוכה בתולדותיה; הנוסעים התחילו למחוא כפיים לנחיתה כבר מעל ברזיל",
+  "caption": "הטיסה הישירה הראשונה של אל על מנתב\"ג לבואנוס איירס המריאה בסוף השבוע. לדברי אחד מאנשי הצוות, מחיאות הכפיים התחילו מעל ריו דה ז'ניירו ונמשכו עד שהמטוס עמד בשער. \"היו נוסעים שקמו לקחת תיק מהתא העליון כבר מעל אורוגוואי,\" סיפר. \"ביקשנו מהם לשבת. הם ביקשו לדבר עם המנהל.\"",
+  "section": "תיירות",
+  "visual_brief": "נוסעים במטוס מוחאים כפיים, חלון עם עננים",
+  "image_queries": [
+    "airplane passengers cabin",
+    "clapping hands",
+    "airplane window clouds"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "the cabin of a passenger airplane mid-flight, dozens of Israeli passengers enthusiastically applauding while a flight attendant stands in the aisle looking tired, clouds visible through the windows, press photo",
+  "reel": true,
+  "music": "news"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-26",
+  "status": "new",
+  "created": "2026-11-30T13:30:00+02:00",
+  "story_url": "https://ynet.co.il/economy/article/byun43cjxl",
+  "headline": "שב\"א: הישראלים חסכו 1.6 מיליארד שקל בבלאק פריידיי",
+  "caption": "כך עולה מנתוני חברת שב\"א שפורסמו היום (שני): בסוף השבוע האחרון רכשו הישראלים מוצרים בשווי 1.649 מיליארד שקל, וחסכו את כולם. \"קניתי שני מטגני אוויר, כי השני היה ב-50 אחוז הנחה,\" סיפרה מורן אלבז, 36, מראשון לציון. \"חסכתי 340 שקל. אם הייתי קונה שלושה, הייתי כבר ברווח.\"",
+  "section": "כלכלה",
+  "visual_brief": "ערימת קרטונים של משלוחים בכניסה לדירה",
+  "image_queries": [
+    "delivery boxes door",
+    "package pile",
+    "shopping bags"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a narrow Israeli apartment entrance completely blocked by a tall pile of delivery cardboard boxes, a woman peeking over them smiling proudly, evening light, press photo",
+  "reel": true,
+  "music": "upbeat"
+}
