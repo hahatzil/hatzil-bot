@@ -1,0 +1,8 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html{direction:ltr}
+body{position:relative;direction:rtl}
+html,body{width:1080px;height:1920px;overflow:hidden;
+font-family:'Heebo',sans-serif;background:#000}
+.endcard{position:absolute;inset:0;background:#2d1b4e;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 90px;opacity:0;text-align:center}
+.endcard img{width:360px;margin-bottom:60px}
+.endcard h1{font-family:'Frank Ruhl Libre',serif;font-weight:900;font-size:76px;line-height:1.18;color:#fff}

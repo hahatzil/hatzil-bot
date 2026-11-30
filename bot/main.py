@@ -303,7 +303,7 @@ def refresh_keyboards():
     """Give already-sent posts the current set of buttons (once per keyboard version)."""
     for d in store.load_all():
         if d.get("status") in ("sent", "needs_image") and d.get("active_message_id") \
-                and d.get("kb") != KEYBOARD_VERSION:
+                and d.get("kb") != KEYBOARD_VERSION and not d.get("reel_file"):
             telegram.set_buttons(d["active_message_id"], d["id"], simple=bool(d.get("slides")))
             d["kb"] = KEYBOARD_VERSION
             store.save(d)
@@ -315,6 +315,14 @@ def process_new():
         if d.get("status", "new") != "new":
             continue
         try:
+            if d.get("reel_file"):   # a ready-made reel: the video itself is the post
+                d.setdefault("image_credit", "עיצוב")
+                make_reel(d)
+                d["active_message_id"] = d["reel_video"]["msg"]
+                d["status"], d["kb"] = "sent", KEYBOARD_VERSION
+                store.save(d)
+                sent += 1
+                continue
             if d.get("carousel") and not d.get("slides"):
                 build_carousel(d)
             if d.get("slides"):
@@ -367,7 +375,10 @@ def make_reel(d, silent=False, send_preview=True):
     n = rv.get("n", 0) + 1
     rel = f"media/reels/{d['id']}-r{n}.mp4"
     (config.ROOT / rel).parent.mkdir(parents=True, exist_ok=True)
-    reel.make([config.ROOT / s for s in reel_sources(d)], config.ROOT / rel, track, d.get("music_start", 0))
+    if d.get("reel_file"):   # made in advance (tools/reelfx): only the song is added here
+        reel.mix_premade(config.ROOT / d["reel_file"], config.ROOT / rel, track, d.get("music_start", 0))
+    else:
+        reel.make([config.ROOT / s for s in reel_sources(d)], config.ROOT / rel, track, d.get("music_start", 0))
     old = config.ROOT / rv["media"] if rv.get("media") else None
     if old and old.exists() and old != config.ROOT / rel:
         old.unlink()   # keep only the latest render in the repo
