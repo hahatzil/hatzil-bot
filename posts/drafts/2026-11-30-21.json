@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-21",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T10:05:00+02:00",
   "story_url": "https://www.timesofisrael.com/herzog-invites-netanyahu-prosecution-for-talks-on-potential-deal-to-end-trial/",
   "headline": "השופטים בתיק נתניהו המליצו לבטל את רוב האישומים, והציעו לנאשם לבחור בעצמו אישום אחד שנוח לו איתו",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "an empty Israeli courtroom, on the wooden defense table lies a large laminated restaurant-style menu opened next to legal files and a glass of water, soft daylight, press photo",
   "reel": true,
-  "music": "drama"
+  "music": "drama",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g79275ab6e5ae86b03b363d1673bda5b8c67bfd2222d188f1d5f045dbc0ffb09fb65075f8cac60e570c85f6fe6329b84c6f1627fdc1bf7cf1e6c4df342f69d3b9_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/g09bf7cf92b7b0733b579de4d445d6a24d84e154dbf3328483e5cf4e1529e3cbe365bd579696a3284dc7ca9b9597a4d263d05f387c731abbfda39e4b1272034c3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g90bc43fb427d43caa0b25be00fcc20c1e7504377e402681bbceda85be9502e0cf470d0ac9eda7e6539ec5ec75ded11209fa78a1413c9b336d917c9dbf515075d_1280.jpg",
+      "credit": "Pixabay / qimono"
+    },
+    {
+      "url": "https://pixabay.com/get/g260a39314944a4aec88f8b518d6f51bce0fdd4e90c6bd50b3327d2b0167e4b22ef5bb9835b9e01c4bc7105991e6d7ffb8fd6aa60dab994425fb2fbd704d4b47a_1280.jpg",
+      "credit": "Pixabay / Mariakray"
+    },
+    {
+      "url": "https://pixabay.com/get/g94e40caaea2423142ccefc10c6d99efa1041a6f3ea91887ddcaaf5f3094cb7b686050ebb18703d3d2b348eed6467dfba7271e48795c699488ba0ba0cb282ad09_1280.jpg",
+      "credit": "Pixabay / Darkmoon_Art"
+    },
+    {
+      "url": "https://pixabay.com/get/gb4a55ef5029a0513b1c84b8185a247e54bdca55ef3264d86df6aaa5df46ad6c225fc4ecd9d9539f9315966fbec212ed69c4783a1defe0077d697b29e4e358359_1280.jpg",
+      "credit": "Pixabay / succo"
+    },
+    {
+      "url": "https://pixabay.com/get/gcfd942bdb4c09f2f1ff69e102f99f3a96697c51170534f4e20938bf5351c10862e32edbe023f276d51942ea8f26940a49d02aeef30898040ae4ecda296e44282_1280.jpg",
+      "credit": "Pixabay / ohioduidefense"
+    },
+    {
+      "url": "https://pixabay.com/get/gdbb9b03281af19758e25f4d53949c48527857a01ad9da2efc8f972c81e8a1805ab71def8755272e27c183b512f83a34b00bd88416e8c2a2ae3c4daaf00304062_1280.jpg",
+      "credit": "Pixabay / Foundry"
+    },
+    {
+      "url": "https://pixabay.com/get/ga0e13f0c3baa648c2b0c0951780851f12dd533e5fd7b179b01ad0d608adbda9d941a07bb04bab4cd53c38546a79b8f8a77db8cf6403aca8d6a689f7543869e17_1280.jpg",
+      "credit": "Pixabay / QuinceCreative"
+    },
+    {
+      "url": "https://pixabay.com/get/g5d1d35b545fb13ff7603cf28ac2f00131a3a1584ded2854e9af3e2baa5f998ae5d2c1fb453f993b4bbd3e1708cc163e431787491ae5826b08a1c8ee92c5691e9_1280.jpg",
+      "credit": "Pixabay / qimono"
+    },
+    {
+      "url": "https://pixabay.com/get/g9bbd2a2c992154bee2d91127dda14d77b0e73626aed7e108d9b849fcf14940e74f0957815938f9aa392d637bfe7c14d3a9366f490307de4c6453ca6ba6634674_1280.jpg",
+      "credit": "Pixabay / DonnaSenzaFiato"
+    },
+    {
+      "url": "https://pixabay.com/get/gb5b95b0b1401d7068e8f36afddd6224ee34e9b7124e7ad069ffbb2dfbbed70618038bee3670dddb2ab2b9e2fb461b0aef15bd48256cb810408a04d2ec57d1600_1280.jpg",
+      "credit": "Pixabay / QuinceCreative"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20Israeli%20courtroom%2C%20on%20the%20wooden%20defense%20table%20lies%20a%20large%20laminated%20restaurant-style%20menu%20opened%20next%20to%20legal%20files%20and%20a%20glass%20of%20water%2C%20soft%20daylight%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20Israeli%20courtroom%2C%20on%20the%20wooden%20defense%20table%20lies%20a%20large%20laminated%20restaurant-style%20menu%20opened%20next%20to%20legal%20files%20and%20a%20glass%20of%20water%2C%20soft%20daylight%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20Israeli%20courtroom%2C%20on%20the%20wooden%20defense%20table%20lies%20a%20large%20laminated%20restaurant-style%20menu%20opened%20next%20to%20legal%20files%20and%20a%20glass%20of%20water%2C%20soft%20daylight%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 12019",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-21-v1.jpg",
+  "tg_message_ids": [
+    1035,
+    1036,
+    1042,
+    1043
+  ],
+  "active_message_id": 1035,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-21-r1.mp4",
+    "track": "drama-tension.mp3",
+    "msg": 1043
+  }
 }

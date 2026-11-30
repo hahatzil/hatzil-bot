@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-23",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T10:05:00+02:00",
   "story_url": "https://www.timesofisrael.com/liveblog-november-29-2026/",
   "headline": "גוש האופוזיציה ביקש מחבריו נוכחות מלאה במליאה עד יום שני; ח\"כ אחד כבר שינה את הכתובת בתעודת הזהות למזנון הכנסת",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "a long marble government building corridor at night with a row of colorful sleeping bags along the wall, a man in a suit and tie asleep sitting next to a coffee vending machine, a suit hanging on a door handle, dim fluorescent light, press photo",
   "reel": true,
-  "music": "news"
+  "music": "news",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gfc289d14b9126414d6f3bbb1eef62bd50b93fede72d160c40c953cbf8abfdf54cea028ffa5f77cfb1aa42c81d3a374b8ed3804602b24460100da7847df568e45_1280.jpg",
+      "credit": "Pixabay / freephotocc"
+    },
+    {
+      "url": "https://pixabay.com/get/g91cf1f1c7a5925ce99dacd1878b61f0435d9f37a53f0d3ea06d56b28a06eb34c4f5bec9737713b8ad963bb3cb6fd012ca75bf876d775d403abc43fa628f4d4d6_1280.jpg",
+      "credit": "Pixabay / preserved-eggs"
+    },
+    {
+      "url": "https://pixabay.com/get/gc498bdcdff04fbaedeefffc8eba1fcd1dd11c03cca5aab79bbdf6333708c9430c17d1d651ba10c88d7de10ac81ae0da28f26bf8bb628c1fbcc32854c006434a5_1280.jpg",
+      "credit": "Pixabay / aknologia6path"
+    },
+    {
+      "url": "https://pixabay.com/get/gacda2663e03c044db4e38b634e9eaf6836612340dd012ac6f41752dd9db8b7586a85bab846a024742b987fccafcdb575b8774811073016e41e0ffd74dec3dec1_1280.jpg",
+      "credit": "Pixabay / daha3131053"
+    },
+    {
+      "url": "https://pixabay.com/get/gf6bd65e162a4fd7209544e4fbf23f275febd3ed867d73a4683c0504b9b85aff0508ba28febd19990b0fe8954dee53f05a9712737ca4bb74e1cfdcb6b859f4138_1280.jpg",
+      "credit": "Pixabay / trietcm1811"
+    },
+    {
+      "url": "https://pixabay.com/get/gfc6b75560c6988627eaeec2cfc2c5c89dbb5a57c3f0cad66aef14c9085338b267ac76b6984a8d16391434e2b16ff147ee83af73675ca2a4023036134148017c8_1280.jpg",
+      "credit": "Pixabay / mherfurt"
+    },
+    {
+      "url": "https://pixabay.com/get/gb97b8d6bf9cdae24bd27fe708c641e544d57859e5f895cbb20b60bd27a24a02bbac29901b90b103e9dcac6d85c4c6cfdcc0b36bf38b14ccc8df301e65a9bc972_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gf4760443b6485d398e9891ca248e898e4b39d8f886017ac9f59da63d671648abc53d25b517e47e5a0a06a8d228543d75097abfd901d6c5b75073c2885fd1b524_1280.jpg",
+      "credit": "Pixabay / Tho-Ge"
+    },
+    {
+      "url": "https://pixabay.com/get/gbba51264e03e84938ef6cc7ac97c30c86e4ac7c2e99279fd56cbd7365723db08ad67d13eb01e6228f9259b8288358febc20c58fb43f196d3e0d16ab9cb4d2d6e_1280.jpg",
+      "credit": "Pixabay / domitian"
+    },
+    {
+      "url": "https://pixabay.com/get/gba3f23cd6bff33c2b94bac507c7b16665dec3481c4bd9bf4852b44a051c68a2580294b2428bbcf8aceeea548e0c9ead5fbfaabfad49314ac274f91e6563cb4be_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g60ed9a621ed4bb6f826a98e60eee97973dbeabebe89c40a75a0eb1b7d65a05c35e021d091a360513d6b095160166426cc0dbc3a1e71d38717c82b1d9304c5133_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g42d4f4602b3f20492008ae6d8cbc1491130b0111e6a326b29059ad495433c695bd7a112e43bf79c4d9c26b239491a8e55344f7cabf4038f5030f69f62259c50c_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20long%20marble%20government%20building%20corridor%20at%20night%20with%20a%20row%20of%20colorful%20sleeping%20bags%20along%20the%20wall%2C%20a%20man%20in%20a%20suit%20and%20tie%20asleep%20sitting%20next%20to%20a%20coffee%20vending%20machine%2C%20a%20suit%20hanging%20on%20a%20door%20handle%2C%20dim%20fluorescent%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20long%20marble%20government%20building%20corridor%20at%20night%20with%20a%20row%20of%20colorful%20sleeping%20bags%20along%20the%20wall%2C%20a%20man%20in%20a%20suit%20and%20tie%20asleep%20sitting%20next%20to%20a%20coffee%20vending%20machine%2C%20a%20suit%20hanging%20on%20a%20door%20handle%2C%20dim%20fluorescent%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20long%20marble%20government%20building%20corridor%20at%20night%20with%20a%20row%20of%20colorful%20sleeping%20bags%20along%20the%20wall%2C%20a%20man%20in%20a%20suit%20and%20tie%20asleep%20sitting%20next%20to%20a%20coffee%20vending%20machine%2C%20a%20suit%20hanging%20on%20a%20door%20handle%2C%20dim%20fluorescent%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / freephotocc",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-23-v1.jpg",
+  "tg_message_ids": [
+    1053,
+    1054,
+    1060,
+    1061
+  ],
+  "active_message_id": 1053,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-23-r1.mp4",
+    "track": "news-bulletin.mp3",
+    "msg": 1061
+  }
 }

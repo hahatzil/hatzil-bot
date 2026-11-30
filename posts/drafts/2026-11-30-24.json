@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-24",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T10:05:00+02:00",
   "story_url": "https://www.maariv.co.il/news/politics/article-1388811",
   "headline": "האינפלציה ירדה אבל המחירים בסופר לא זזו; רשת שיווק גדולה הודיעה שתעביר את ההוזלה לצרכנים ב-36 תשלומים",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "close-up of a very long supermarket receipt spilling over a checkout counter, a shopper's hand holding a single tiny coin above it, shopping cart and groceries blurred behind, bright supermarket light, press photo",
   "reel": true,
-  "music": "upbeat"
+  "music": "upbeat",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g5e34098e93cd58e6932ab55ffa6c840a38961dec44a0c2bd2c9394766cc72100af1851830263e17082ee677a818c99ce443d99ed6a24d0cbfd7eb0ec943ffc98_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g55e1852ec4b41a7eaa07d80248cedf2c23096ed51b932948fab9008d44e62626f7f9dcca8906c6d1b1bacc2c5414d103a1d4e356ce8483b04db29cb0824701cd_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/gf7d6675dc575524bcfaeb40873bb0d76981dd1382c09b2dacc5dd682c2ea144260e3b74b07d6be2e0e30e33df34add2aab943e88b39bd42853df269160f4451c_1280.jpg",
+      "credit": "Pixabay / Frantisek_Krejci"
+    },
+    {
+      "url": "https://pixabay.com/get/gf98f809b265ad9864f84852f3ba4a7001f72739b21827109bac9e56b8dbbbebe14d38c90ed608269f0d1853000df49ae597e306bca1623555eefc1d6a5c91195_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gc0b981740116d671950ac25863e7afb1a600e38e6f12f1b93cd91b5e26058e0a7be2706bf9ef8e0225810f5e855f657371a57885b1da6c3d78c916d454329cac_1280.jpg",
+      "credit": "Pixabay / athree23"
+    },
+    {
+      "url": "https://pixabay.com/get/gfa93cc4e9964a12c2eb1b1f4ff12db23271c889e99eebb872b19d4ffc67106129a52e855fde89206909e8d95ec775cc135c6bd5f95952592ebfeee40e0a738ce_1280.jpg",
+      "credit": "Pixabay / alandsmann"
+    },
+    {
+      "url": "https://pixabay.com/get/g715739e37d171b20ab65b7c901f67493059c865c1fdad35283485d147d536588fcb920d12938983c855f224b6ce3e6d1e61049971de545fe90a150ae6e93729f_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g60900d4d54fcb6e3bdd6f932e258b0423ea58efa40e377591f48d1673dee252e5b7fba0ce6e8ee8c25d41b03ad910f8bac1959acd1ff557af3226af05c53a906_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd1ce48b8f5164c087ae567b280c22fe1c097bf6feca06ed442ddd4107b97a62b9fa9f3b1327416c4cc060d1c9fa724b6086f4077331283bdc194853049384c1_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g038bdde8b0f6e41aa3d3017cb6bcc48490c43ccb7e45c452637bec79175cc92099d87da32209eac2b1a42a252d02556cb108d9ebef3ba2ba05cc019d1fb0c229_1280.jpg",
+      "credit": "Pixabay / sabinevanerp"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e99070f0a1e3a584cc1803b11885ed2101b1d97f9b12ac1d6f3aa0b654b96c4774235680c0de47a03eb58ea9bf962261e85e3ccba974d232930163e5059c14b_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/gb39bda1fac53b57c30e0d3e3cf912a567c229f95a0cfe00cc2c5aa1a6265c5754450cf67c166f7c0571ecef6e17f57113cfcefcae580f72d9cf16d10ab2c0369_1280.jpg",
+      "credit": "Pixabay / DiyadinFahri98"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20of%20a%20very%20long%20supermarket%20receipt%20spilling%20over%20a%20checkout%20counter%2C%20a%20shopper%27s%20hand%20holding%20a%20single%20tiny%20coin%20above%20it%2C%20shopping%20cart%20and%20groceries%20blurred%20behind%2C%20bright%20supermarket%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20of%20a%20very%20long%20supermarket%20receipt%20spilling%20over%20a%20checkout%20counter%2C%20a%20shopper%27s%20hand%20holding%20a%20single%20tiny%20coin%20above%20it%2C%20shopping%20cart%20and%20groceries%20blurred%20behind%2C%20bright%20supermarket%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20of%20a%20very%20long%20supermarket%20receipt%20spilling%20over%20a%20checkout%20counter%2C%20a%20shopper%27s%20hand%20holding%20a%20single%20tiny%20coin%20above%20it%2C%20shopping%20cart%20and%20groceries%20blurred%20behind%2C%20bright%20supermarket%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / stevepb",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-24-v1.jpg",
+  "tg_message_ids": [
+    1062,
+    1063,
+    1069,
+    1070
+  ],
+  "active_message_id": 1062,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-24-r1.mp4",
+    "track": "upbeat-pop.mp3",
+    "msg": 1070
+  }
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-22",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T10:05:00+02:00",
   "story_url": "https://www.timesofisrael.com/iran-reportedly-used-elon-musks-starlink-system-in-attacks-on-us-forces/",
   "headline": "אילון מאסק גילה שהצבא האמריקאי מפעיל רחפנים על חבילת סטארלינק ביתית; הפנטגון קיבל הודעה שטכנאי יגיע מחר בין 8:00 ל-18:00",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "a military operations room with large screens, a cheap white home Wi-Fi router taped with duct tape under the main screen, two uniformed officers staring at its blinking lights, one on hold on a phone, cool blue light, press photo",
   "reel": true,
-  "music": "comedy"
+  "music": "comedy",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge10c9c54410734ca93fba9f5c8daac602df241c590b205923323ee226bcee22e17761be8df8b806c2f7a2e9bf4c37764efe8c93d46ffa412fc70b6a74fe153db_1280.jpg",
+      "credit": "Pixabay / tejasp"
+    },
+    {
+      "url": "https://pixabay.com/get/g27b8f302c71b61e0b5a5b907fb5685b5e83838cfdb84263daa855cc155f34e6637254886ceca72c64a69cbdbbb4fc17936576e1f981682171b83b34e4ea16d85_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc93c75d8b496c43e84138abd24ba847cbf1516c9ca1e5fc5d633a043612c603ca7b6f44f97b2cf449d5100990c1173fa57d2074b2356f17eb64cf1ec4321fd1b_1280.jpg",
+      "credit": "Pixabay / VinzentWeinbeer"
+    },
+    {
+      "url": "https://pixabay.com/get/ga5a17ed1564e80f6db71eafeb8db77e7c88e01ddceb784f43d7d8bba39bf97340b2ffde7aa54184deb0480ea5fa117d49a500455ab5dbf6d354924366ee7257a_1280.jpg",
+      "credit": "Pixabay / USA-Reiseblogger"
+    },
+    {
+      "url": "https://pixabay.com/get/g96193bbb9ebb91d7e7fd42a1d4042ce5dbf55945eae56d18aec7bb7bcfa1c29c3aa26e593af39f1e057d39e6497afd101f489a956e12e3168f2e8834f4063895_1280.jpg",
+      "credit": "Pixabay / SpaceX-Imagery"
+    },
+    {
+      "url": "https://pixabay.com/get/g3fe7460d041727844117486f1eaeb6543f53555968394890447965bb17ec6947adcbe3bc1229e2682e878c0c94136c96253a19277922f993da0e6324b05a1b9c_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g4e6ffd899ec7093ca7251aaf2f3b1160b3603d5b7d52d3e80ae58569c2a8a12fbfd47932d70cdbbf686d26293175b28513f02dbf541c9bb1b12cc434c72111af_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/g60b167902d4f9aa94010d4914613ac17c6e8fc6767ddc34fdc78fa066e8a70fdcc4f24a15c799c3eded537849163a0813a64010ffd7ce914372b54827d7af01d_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g2020164f830e9dbab8a70408e7c264aef23f4813b0bd3e5d5e4ee2b22deb589cafd45271fdc02a02ce9fed70cee90cad529c9d00cd7f99c85fd8360c655f8243_1280.jpg",
+      "credit": "Pixabay / realtor-go"
+    },
+    {
+      "url": "https://pixabay.com/get/ga36bd04147457df8961bd11d4cc570e3c629b483b13c01b7a15788c41344932a31815e05ec3aff421722312feec5c3beea0a36c878ec2024ee77d275b979d138_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g12fc4100bd52a1a68ba4ef7fce0bb6c860d6f572c3f8a3ecc3997ab3c5c592d414f9e1f7e76cb1d9f4b99db51e748031c494b8027e47cc3357d637266d611a9f_1280.jpg",
+      "credit": "Pixabay / renateko"
+    },
+    {
+      "url": "https://pixabay.com/get/g8931709d680ca8ee4b676a04da206aadfb15119f129cbe8bc006259db009995d348333f5b204ad9970c53c793b8b219549e2ec21a45f8b956fbfd386cc138ca7_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20military%20operations%20room%20with%20large%20screens%2C%20a%20cheap%20white%20home%20Wi-Fi%20router%20taped%20with%20duct%20tape%20under%20the%20main%20screen%2C%20two%20uniformed%20officers%20staring%20at%20its%20blinking%20lights%2C%20one%20on%20hold%20on%20a%20phone%2C%20cool%20blue%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20military%20operations%20room%20with%20large%20screens%2C%20a%20cheap%20white%20home%20Wi-Fi%20router%20taped%20with%20duct%20tape%20under%20the%20main%20screen%2C%20two%20uniformed%20officers%20staring%20at%20its%20blinking%20lights%2C%20one%20on%20hold%20on%20a%20phone%2C%20cool%20blue%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20military%20operations%20room%20with%20large%20screens%2C%20a%20cheap%20white%20home%20Wi-Fi%20router%20taped%20with%20duct%20tape%20under%20the%20main%20screen%2C%20two%20uniformed%20officers%20staring%20at%20its%20blinking%20lights%2C%20one%20on%20hold%20on%20a%20phone%2C%20cool%20blue%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / tejasp",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-22-v1.jpg",
+  "tg_message_ids": [
+    1044,
+    1045,
+    1051,
+    1052
+  ],
+  "active_message_id": 1044,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-22-r1.mp4",
+    "track": "comedy-pizzicato.mp3",
+    "msg": 1052
+  }
 }
