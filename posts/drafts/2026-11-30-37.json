@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-37",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T15:35:00+02:00",
   "story_url": "",
   "headline": "ישראלי צפה בפרק שלם בנטפליקס בלי להסתכל בטלפון; רופאים במכון ויצמן מבקשים לבחון את מוחו",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli man in his thirties sitting perfectly still on a living room couch, completely absorbed in a TV show, his phone lying face down and untouched on the coffee table, his partner staring at him from the doorway with concern, evening TV glow, press photo",
   "reel": true,
-  "music": "lofi"
+  "music": "lofi",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g428ac28991262e0262b53708d1245d26dec16c8594b3a8316ab8bab62f0f9cc90c9d96695e34034c52b46c4e7fc66c892bd678e4e3bcc5ec088519ef7e967abe_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g40743d99a77e88f6a4565ee77c62608a6c2574d586164840853b98418cacb593c0cf121e048728fd8897cb6d06c0a3ac40a0803a6a5a9ac10a3c7b01976b1ba9_1280.jpg",
+      "credit": "Pixabay / kaboompics"
+    },
+    {
+      "url": "https://pixabay.com/get/g08e515eaef65efcfa43672ad6bbfbe8c8f7c9e86a96b10c30ea55ecef78f563eeca9e46f642217d1d5bcdef43c9c12918b927e5eaf3f3b8d73f02ccf588d8ab6_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/gabaf13cd648f585c05fd377237a5df76c3b3ab348b2031c2c64bca3532594553eed739aae92b27527f0da874034fc9cd186531312a4923fee51c79ac62ec7ac7_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gda5e86bcd03d162dd5414e4e63dcd5da1ace91b3ba016c03a353a6cdef6c5cff9eb57669a361d319f5ae516b72e086a52e35ef0b645895b51f9c056e3d10c019_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g72e68b93ae54ae31eef09dca85997abc46cea04208d5afdd6597ea275236d410cf69cb117fdeea8cc720164110f13cc61642aa932971cadbc0ae0406f69e3f1f_1280.jpg",
+      "credit": "Pixabay / yousafbhutta"
+    },
+    {
+      "url": "https://pixabay.com/get/gdc0dfc9f0611a7eab2d5c3235ce6154c1da38b81a59945febb0a1d375cddc790dba3cef8dd81cd3746f9505c448273ce8e96df28c252b376525b3b9bd43f723b_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g4ff135761fa862393c882db79899add773816d20cbadaab72eb866c2f60380e21f8a3050b2ed03321ccfd69e0c9658f1332e9eeefae99fff68c1acdbdf8d9550_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g53d0075cd1a57cf539164685892d6a53d87fd2ffd64576da003ee752041b02c2d6a30b872364b04fa150141e7921727f3dd3c8d02716f363d32254e59ef10f2e_1280.jpg",
+      "credit": "Pixabay / Frank_Rietsch"
+    },
+    {
+      "url": "https://pixabay.com/get/g9cf6dab88ebd31bb8fd42918afa7f7ad071381c66e9523bbb01373e0abc57f653060e222b8413b7a3aa0b3df92bb479fb3d5e4138e1e2b94c9fc3ef2bf33b1f5_1280.jpg",
+      "credit": "Pixabay / yousafbhutta"
+    },
+    {
+      "url": "https://pixabay.com/get/g77fd2cb28a1cf4803efca88491d452ddb92c7eeaf3cfa2e57e3424da9006a5013622ca06de45140d902d3386311fa67208764dd83f58a03d89b43cceafac7c3f_1280.jpg",
+      "credit": "Pixabay / MarieXMartin"
+    },
+    {
+      "url": "https://pixabay.com/get/g0b35a5156369173139e68a97bb5b4243ef4a0bf9d0f05d93f232031275dada8f26e37ebe434e5f09f91519d89c0b127b59a9fb4903e64bedc0220a6f4181e9b2_1280.jpg",
+      "credit": "Pixabay / yousafbhutta"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%20thirties%20sitting%20perfectly%20still%20on%20a%20living%20room%20couch%2C%20completely%20absorbed%20in%20a%20TV%20show%2C%20his%20phone%20lying%20face%20down%20and%20untouched%20on%20the%20coffee%20table%2C%20his%20partner%20staring%20at%20him%20from%20the%20doorway%20with%20concern%2C%20evening%20TV%20glow%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%20thirties%20sitting%20perfectly%20still%20on%20a%20living%20room%20couch%2C%20completely%20absorbed%20in%20a%20TV%20show%2C%20his%20phone%20lying%20face%20down%20and%20untouched%20on%20the%20coffee%20table%2C%20his%20partner%20staring%20at%20him%20from%20the%20doorway%20with%20concern%2C%20evening%20TV%20glow%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%20thirties%20sitting%20perfectly%20still%20on%20a%20living%20room%20couch%2C%20completely%20absorbed%20in%20a%20TV%20show%2C%20his%20phone%20lying%20face%20down%20and%20untouched%20on%20the%20coffee%20table%2C%20his%20partner%20staring%20at%20him%20from%20the%20doorway%20with%20concern%2C%20evening%20TV%20glow%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / jarmoluk",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-37-v1.jpg",
+  "tg_message_ids": [
+    1185,
+    1186,
+    1192,
+    1193
+  ],
+  "active_message_id": 1185,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-37-r1.mp4",
+    "track": "lofi-chill.mp3",
+    "msg": 1193
+  }
 }

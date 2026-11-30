@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-36",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T15:35:00+02:00",
   "story_url": "",
   "headline": "רכבת ישראל הגיעה בזמן לתחנת בנימינה; הנוסעים לא עלו כי חשבו שזו הרכבת של אתמול",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli train station platform in the morning, a train standing with its doors wide open, a crowd of commuters standing back from it with folded arms and suspicious looks, nobody boarding, the platform clock showing exactly the departure time, press photo",
   "reel": true,
-  "music": "news"
+  "music": "news",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g111af547c81be0a193c81f711963e41de79fe4caf35971f42197a53fad6040c017bd7ef84a8af8e0c4f774091d8deb5374721216d2c8122cdccf769137b4c8bf_1280.jpg",
+      "credit": "Pixabay / alibon05"
+    },
+    {
+      "url": "https://pixabay.com/get/ge311b211963b3831275a3e13c1d37f9a89973ecd54afa1b21be482460305776ad861ea978e2f3f44f2b479c55f6e7ac6220c95e371dc4841effd1d254d004113_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g73476dca1bb38ffbb96d822f5c0f25e48cfe50c0fc1583b27f7baf489a9b846536bfa515484efaa9c22899f61d5a6256d816fa7dfb318003dcc1c0fa4a78b8dc_1280.jpg",
+      "credit": "Pixabay / Fang_Y_M"
+    },
+    {
+      "url": "https://pixabay.com/get/g6e20d49beac9df19b9de5025b6450ee96adf769d8476264243a90b8842f06eb8304ef0738bdb362c14502704ce76541d973c1f93442acf62dbffce74c90f6cff_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc85a62874385d80d7d3e258039b5e1444bf932d2ef36d3319ef792eff3fd1e1301f0a1d60677031ce88c350d9bd6728cfb856da4b86750f53e445b9b3becb753_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/gd764058795cb2710821a9a2908e10b6c8a618001c21d27e62d5e57beeac01b1ca55ff2b55678787b6bfeb2f0ba6fcecee9b1a27da70c18c7221a23e57f3b01e3_1280.jpg",
+      "credit": "Pixabay / Michael_Kastelic"
+    },
+    {
+      "url": "https://pixabay.com/get/g5ac3b9ffcde0f00dce095f4e0f1cf9438f23edec9f1b3f382745f43b57ee7009c4d98318e1a0edff3cacd73654d7d36f1f0e2deba6d04f73b2a03c55b7ec8df3_1280.jpg",
+      "credit": "Pixabay / LAUXAN"
+    },
+    {
+      "url": "https://pixabay.com/get/g0bcd154beab47d079748bcb66366c9a18bda98182c6d55fb23c787d34b9d82d4bf737546937eb09af2288781d3f5b015fc3178bd08af160a89bcc2acb0d9dce3_1280.jpg",
+      "credit": "Pixabay / TheOtherKev"
+    },
+    {
+      "url": "https://pixabay.com/get/g64e78ce7b14f8822b8ff75071ea651cfe93d73698c367c52e8909e1d364becf885a2350719a821c788dca8d684b587f3e3e5cd17263009b0a218dd5e01d6f2d8_1280.jpg",
+      "credit": "Pixabay / 3935302"
+    },
+    {
+      "url": "https://pixabay.com/get/g7e12bd7f88cb5f9a50bbdb64762771f08b0574a24dc29f0dd3fb0278f9cc4f84f9d57983b6b95799d5f57df1e1bb7ed88a7d7e439cd645536fae0c866f03ebf0_1280.jpg",
+      "credit": "Pixabay / shalender"
+    },
+    {
+      "url": "https://pixabay.com/get/g2ac3e26f5336037e4f32c98880dd3ea6e2b948e5d263ed7f08d8dd7c9a06e754d8e78f7e4abb89de4c95c6e044975dcbc18c0658a7918c73c09d1159c06d28f6_1280.jpg",
+      "credit": "Pixabay / planet_fox"
+    },
+    {
+      "url": "https://pixabay.com/get/gcdc8e51a85bcac953f1a19764678a5aeb2a4ddb067feac4f32a81c84b454c459faf7a42344e1a04380fd0e1e23519807b08f14f44e14827abf4cf209433887b0_1280.jpg",
+      "credit": "Pixabay / vlrondon"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20train%20station%20platform%20in%20the%20morning%2C%20a%20train%20standing%20with%20its%20doors%20wide%20open%2C%20a%20crowd%20of%20commuters%20standing%20back%20from%20it%20with%20folded%20arms%20and%20suspicious%20looks%2C%20nobody%20boarding%2C%20the%20platform%20clock%20showing%20exactly%20the%20departure%20time%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20train%20station%20platform%20in%20the%20morning%2C%20a%20train%20standing%20with%20its%20doors%20wide%20open%2C%20a%20crowd%20of%20commuters%20standing%20back%20from%20it%20with%20folded%20arms%20and%20suspicious%20looks%2C%20nobody%20boarding%2C%20the%20platform%20clock%20showing%20exactly%20the%20departure%20time%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20train%20station%20platform%20in%20the%20morning%2C%20a%20train%20standing%20with%20its%20doors%20wide%20open%2C%20a%20crowd%20of%20commuters%20standing%20back%20from%20it%20with%20folded%20arms%20and%20suspicious%20looks%2C%20nobody%20boarding%2C%20the%20platform%20clock%20showing%20exactly%20the%20departure%20time%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / alibon05",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-36-v1.jpg",
+  "tg_message_ids": [
+    1176,
+    1177,
+    1183,
+    1184
+  ],
+  "active_message_id": 1176,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-36-r1.mp4",
+    "track": "news-bulletin.mp3",
+    "msg": 1184
+  }
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-38",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T15:35:00+02:00",
   "story_url": "",
   "headline": "כללית קבעה לתושב חולון תור לרופא עור לשבוע הבא; הוא חושש שהם יודעים משהו שהוא לא יודע",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "an older Israeli man in a clinic waiting room squinting worriedly at an appointment text message on his phone, a smiling receptionist behind a counter in the background, fluorescent light, press photo",
   "reel": true,
-  "music": "drama"
+  "music": "drama",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf9b6730cbf83785147f9e9499c8130795343a75f50385140fd5052aae07675a3a92bcc0808848f751f23b149e173276df718828fc9f9af6dbd126be9ba5e5bb9_1280.jpg",
+      "credit": "Pixabay / FunkyFocus"
+    },
+    {
+      "url": "https://pixabay.com/get/gd1cc6bbf153d5f7fdf50315fd99c60f92b1a19ce5b1f6886d667e459700cbf0888d66fb0535419b32f6548b4e236fac7e163cf5d86c8cf00a53c7cfd9d3e7255_1280.jpg",
+      "credit": "Pixabay / Mollyroselee"
+    },
+    {
+      "url": "https://pixabay.com/get/g92524546a26a499d0577347d747ce892530e228720d18ad99a3cb15ec7479d6efa8196f8f6210385323490785a67432cfb86d6b2b5d1d3fe8c36da6a05098dbe_1280.jpg",
+      "credit": "Pixabay / fernandozhiminaicela"
+    },
+    {
+      "url": "https://pixabay.com/get/gffe2ac2bd6561233c8d0052d16816f7a740fad3d14536d859c418268e56e6c460f6b28608dedfcdeb5ce3a00846588af8491a2b8872af2ec559852ce153cc225_1280.jpg",
+      "credit": "Pixabay / kaboompics"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e29a4c0d1d0d8ff59efd534ea0b6d164922cf26bd0c8d4b9c3001e26c4ee55077065108e6a358e3dca396060bd5448f15f872a5e7c619d8e034430755407679_1280.jpg",
+      "credit": "Pixabay / ulleo"
+    },
+    {
+      "url": "https://pixabay.com/get/gb033f3564372bf1fbb6d71965b2e5c6a0e3475ea2b7df3b4ba0a3b1903c8f954c4b3704048ed92f21f8aa386b6e3a7c3ad758eb69121fb30b97f969c6022b4cf_1280.jpg",
+      "credit": "Pixabay / ovariancancer1"
+    },
+    {
+      "url": "https://pixabay.com/get/g08fdf336e46b3500efd8dbe06db84e5ccda7b1a784609aef9271e7fcc161d28975a925bf2d6c1a0cd96f99d19516838dffe788197fadc5238fbc33eb2396eb8d_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g4753f6df83a2374af666b5661edf3bc7a86afa2068dccb2c4000b399fb78e2bdd1d05cbd6959564ca3984754c04cac0ff63c3893f9ab9eea81fcb535907bf0af_1280.jpg",
+      "credit": "Pixabay / DanielCubas"
+    },
+    {
+      "url": "https://pixabay.com/get/g152f324b284b0ae05a216ae62131be0adae287c26e814de7b5548f6dd37a6922433ae9f98a8019239d0eea4242a1022db18b2f8e9d6f080023f6e0a54e0bef04_1280.jpg",
+      "credit": "Pixabay / DarkoStojanovic"
+    },
+    {
+      "url": "https://pixabay.com/get/ge51e043300dad1a048d5c6cd77c762ff7b1ce7a1ed0aba328cd85cdd7e6765bbd7d369d6036d422b4021c027ab1edcddb413a5f1ba0a43b9de9a898543d6a4b8_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f617148df0f38aa1e045368df6da81e1c05c7caa708871bca901dc9bcf18f986d7bbdb6a2cdb2a66e17c9af7c8ffebbf8d6f8f0cc4956796efce36be2154c14_1280.jpg",
+      "credit": "Pixabay / arturdrobniak"
+    },
+    {
+      "url": "https://pixabay.com/get/g99b38efabaec46bf92611c95189e47e0a3f3df6440267874196e2a146a0cdec88667d47e5603b74ae05f5271280f4aa4a413d013c536ccae706236c0255e7a21_1280.jpg",
+      "credit": "Pixabay / jump1987"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20older%20Israeli%20man%20in%20a%20clinic%20waiting%20room%20squinting%20worriedly%20at%20an%20appointment%20text%20message%20on%20his%20phone%2C%20a%20smiling%20receptionist%20behind%20a%20counter%20in%20the%20background%2C%20fluorescent%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20older%20Israeli%20man%20in%20a%20clinic%20waiting%20room%20squinting%20worriedly%20at%20an%20appointment%20text%20message%20on%20his%20phone%2C%20a%20smiling%20receptionist%20behind%20a%20counter%20in%20the%20background%2C%20fluorescent%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20older%20Israeli%20man%20in%20a%20clinic%20waiting%20room%20squinting%20worriedly%20at%20an%20appointment%20text%20message%20on%20his%20phone%2C%20a%20smiling%20receptionist%20behind%20a%20counter%20in%20the%20background%2C%20fluorescent%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / FunkyFocus",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-38-v1.jpg",
+  "tg_message_ids": [
+    1194,
+    1195,
+    1201,
+    1202
+  ],
+  "active_message_id": 1194,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-38-r1.mp4",
+    "track": "drama-tension.mp3",
+    "msg": 1202
+  }
 }
