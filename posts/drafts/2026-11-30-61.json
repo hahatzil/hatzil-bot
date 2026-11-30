@@ -1,0 +1,20 @@
+{
+  "id": "2026-11-30-61",
+  "layout": "fridge",
+  "section": "בריאות",
+  "fridge": {
+    "photo_caption": "חנוכה 2026 ♥"
+  },
+  "headline": "מד\"א פרסם הנחיות בטיחות לחנוכה; 62% מהכוויות נגרמות אחרי \"תנו לי, אני יודע\"",
+  "caption": "לפי הנתונים, רוב הפציעות בחג נגרמות בדקות שבהן אבא לוקח את הגפרורים מהילדים כדי להראות איך עושים את זה. במד\"א ממליצים להשאיר את ההדלקה לילדים, ואת הסופגניות למבוגר אחראי.",
+  "visual_brief": "אבא עם אצבע חבושה מחזיק חנוכייה דולקת, המשפחה מגלגלת עיניים",
+  "image_queries": [
+    "family hanukkah candles",
+    "dad bandaged finger",
+    "hanukkah menorah family"
+  ],
+  "ai_prompt": "a family snapshot in an Israeli living room: a dad in his 40s with a bandaged finger proudly holding a lit hanukkiah, the mom and two kids next to him rolling their eyes, everyone looking straight into the camera",
+  "status": "new",
+  "created": "2026-11-30T23:30:00+02:00",
+  "needs_ai_image": false
+}

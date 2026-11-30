@@ -1,0 +1,26 @@
+{
+  "id": "2026-11-30-58",
+  "layout": "tv",
+  "section": "פוליטיקה",
+  "headline": "נתניהו קרא לציבור להפגין מול הכנסת; המפגינים התבקשו לא לחסום את השיירה שלו בדרך להפגנה",
+  "caption": "ראש הממשלה קרא לציבור להגיע מחר ב-19:30 להפגנה מול הכנסת, יחד עם השרים לוין, קיש, סמוטריץ' ובן גביר. במשטרה מסרו כי כדי לאפשר את מעבר שיירות השרים לבמה, מתחם ההפגנה ייסגר בפני מפגינים.",
+  "tv": {
+    "tag": "ירושלים",
+    "box": "נתניהו קורא לציבור להפגין מול הכנסת",
+    "ticker": [
+      "המשטרה: מתחם ההפגנה ייסגר בפני מפגינים",
+      "השרים יגיעו בשיירה של 14 רכבים",
+      "בהמשך: נגד מי ההפגנה"
+    ]
+  },
+  "visual_brief": "מפגינים עם דגלים מאחורי מחסום, שיירת רכבים שחורים עוברת באמצע",
+  "image_queries": [
+    "protest israeli flags",
+    "police barrier crowd",
+    "black government cars"
+  ],
+  "ai_prompt": "a crowd of ordinary Israeli demonstrators holding Israeli flags behind a police barrier outside a government building at dusk, a line of black official cars with flashing lights driving right through the middle of the crowd, several demonstrators looking straight into the camera, annoyed",
+  "status": "new",
+  "created": "2026-11-30T23:30:00+02:00",
+  "needs_ai_image": false
+}

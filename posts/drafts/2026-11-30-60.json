@@ -1,0 +1,25 @@
+{
+  "id": "2026-11-30-60",
+  "layout": "listing",
+  "section": "ארכיאולוגיה",
+  "headline": "רשות העתיקות חשפה מטבע של אנטיוכוס בנס ציונה; המוכר כבר פרסם אותו ביד שלישית",
+  "caption": "מטבע ברונזה מהמאה השנייה לפני הספירה, עם פיל מלחמה, נחשף בנס ציונה. לפי רשות העתיקות, המטבע אבד לפני כ-2,200 שנה \"במהלך עזיבה דחופה של האזור\".",
+  "listing": {
+    "price": "₪ 4,000,000",
+    "title": "מטבע ברונזה עם פיל, שמור, 2,200 שנה",
+    "location": "נס ציונה · פורסם לפני שעה",
+    "desc": "מוכר בגלל עזיבה דחופה של האזור.\nבעלים יחיד, רק קצת אדמה.\nפיל מקורי, לא שופץ.\nלא מקבל פניות ממכבים.",
+    "seller": "אנטיוכוס ה-4",
+    "seller_note": "באפליקציה מ-175 לפנה\"ס"
+  },
+  "visual_brief": "כף יד מחזיקה מטבע עתיק עם פיל על שולחן מטבח",
+  "image_queries": [
+    "ancient bronze coin hand",
+    "old coin palm",
+    "ancient coin table"
+  ],
+  "ai_prompt": "an amateur photo for a classified ad: a man's open palm holding a small ancient green bronze coin with an elephant on it, above a plastic kitchen table with a vinyl tablecloth, the seller's ordinary kitchen in the background",
+  "status": "new",
+  "created": "2026-11-30T23:30:00+02:00",
+  "needs_ai_image": false
+}

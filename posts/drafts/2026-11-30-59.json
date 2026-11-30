@@ -1,0 +1,21 @@
+{
+  "id": "2026-11-30-59",
+  "layout": "clip",
+  "section": "פוליטיקה",
+  "clip": {
+    "section": "פוליטיקה",
+    "page": "עמוד 12"
+  },
+  "headline": "חבר כנסת חדש נשא נאום בכורה; שלושה חברי כנסת הקשיבו, שניים מהם בטעות",
+  "caption": "חבר הכנסת עלה לדוכן בשעה 16:40 ונאם במשך 22 דקות על חזונו לחינוך, לתחבורה ולשלום. במליאה נכחו שלושה חברי כנסת. הראשון חיכה להצבעה על חוק אחר, והשני נכנס לחפש מטען לטלפון. השלישי, לפי עדי ראייה, הקשיב באמת, אבל התברר שזה אבא שלו, שהגיע ביום הזה כאורח. בסיום הנאום מחא לו כפיים המאבטח, שלפי הנוהל אסור לו.",
+  "visual_brief": "נואם צעיר בדוכן מול מליאה כמעט ריקה",
+  "image_queries": [
+    "empty parliament hall",
+    "speaker podium empty seats",
+    "politician speech"
+  ],
+  "ai_prompt": "a young politician in a suit at a parliament podium giving an enthusiastic speech to an almost empty plenary hall with rows of empty blue seats, only two people seated far apart, one of them looking at his phone, the speaker looking toward the camera",
+  "status": "new",
+  "created": "2026-11-30T23:30:00+02:00",
+  "needs_ai_image": false
+}
