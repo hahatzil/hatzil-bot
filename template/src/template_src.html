@@ -18,18 +18,18 @@ body.dark{ --band:#410a39; --ink:#ffffff; --rule:#ffffff; }
 html,body{width:1080px;height:1350px;background:var(--band)}
 #post{width:1080px;height:1350px;display:flex;flex-direction:column;background:var(--band);overflow:hidden}
 
-#photo{flex:0 0 860px;background:#cfd3d6 center/cover no-repeat}
+#photo{flex:0 0 880px;background:#cfd3d6 center/cover no-repeat}
 #photo.placeholder{background:linear-gradient(160deg,#9aa4ad,#5d6872)}
 #seam{flex:0 0 6px;background:var(--purple)}
 body.dark #seam{display:none}
 
-#band{flex:1 1 auto;display:flex;flex-direction:column;padding:0 64px 54px}
+#band{flex:1 1 auto;display:flex;flex-direction:column;padding:0 90px 40px}
 #headline-wrap{flex:1 1 auto;display:flex;align-items:center;justify-content:center}
-#headline{font:900 62px/1.22 'Frank Ruhl Libre';color:var(--ink);text-align:center;text-wrap:balance;max-width:880px}
+#headline{font:600 60px/1.2 'Rubik';color:var(--ink);text-align:center;text-wrap:balance;max-width:900px;white-space:pre-line}
 
-#footer{flex:0 0 auto;display:flex;align-items:center;gap:30px;margin:0 -64px}
+#footer{flex:0 0 auto;display:flex;align-items:center;gap:30px;margin:0 -90px}
 #footer .rule{flex:1;height:3px;background:var(--rule)}
-#footer img{height:70px;display:block}
+#footer img{height:46px;display:block}
 #footer img.logo-white{display:none}
 body.dark #footer img.logo-color{display:none}
 body.dark #footer img.logo-white{display:block}
@@ -61,14 +61,15 @@ body.dark #footer img.logo-white{display:block}
   const P=Object.assign({},window.POST||{});
   for(const k of ['headline','image','theme']) if(q.get(k)) P[k]=q.get(k);
   const $=id=>document.getElementById(id);
-  if(P.headline) $('headline').textContent=P.headline;
+  if(P.headline){const h0=$('headline');h0.textContent='';  // new line after ';', each part balanced (Yair 30.11)
+    P.headline.split(/(?<=;)\s*/).forEach(t=>{const sp=document.createElement('span');sp.style.display='block';sp.style.textWrap='balance';sp.textContent=t;h0.appendChild(sp);});}
   if(P.theme==='dark') document.body.classList.add('dark');
   if(P.image){const ph=$('photo');ph.classList.remove('placeholder');ph.style.backgroundImage=`url("${P.image}")`;}
   // Auto-fit: shrink the headline until it fits its area with some breathing room
-  const h=$('headline'), wrap=$('headline-wrap'); let size=62;
+  const h=$('headline'), wrap=$('headline-wrap'); let size=60;
   const imgs=[...document.images].map(i=>i.complete?Promise.resolve():new Promise(r=>{i.onload=i.onerror=r;}));
   Promise.all([document.fonts.ready,...imgs]).then(()=>{
-    while(h.scrollHeight>wrap.clientHeight-40 && size>44){size-=2;h.style.fontSize=size+'px';}
+    const lines=()=>h.scrollHeight/parseFloat(getComputedStyle(h).lineHeight);while((lines()>3.2||h.scrollHeight>wrap.clientHeight-30) && size>38){size-=1;h.style.fontSize=size+'px';}
     document.body.dataset.ready='1';
   });
 })();
