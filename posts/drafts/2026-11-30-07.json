@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T08:10:00+02:00",
   "story_url": "",
   "headline": "רכבת ישראל חגגה את מערכת האיתות החדשה במופע רחפנים מעל תל אביב; המופע התחיל באיחור של 20 דקות בגלל תקלה במסילה",
@@ -13,5 +13,82 @@
     "train station night"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a drone light show over Tel Aviv at night, editorial news photo"
+  "ai_prompt": "a drone light show over Tel Aviv at night, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g6107b24d4f54d08995c92f786d20304e1edcd9dd9a8a540f162aa0ca83462c435c28fd714af038c3ecad83b9117692fdc0199ab3413f12bb3af0bed446b65a63_1280.jpg",
+      "credit": "Pixabay / Leslin_Liu"
+    },
+    {
+      "url": "https://pixabay.com/get/g2cab50495c1e9632c96e0a35d36cdc70691758e5f089c6553f00b9ac12ba9b4ff464626c90ff6a671012d0cfef4518c3806f47741bbee6c7e077e893ce7d7847_1280.jpg",
+      "credit": "Pixabay / timjl"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f309415473433cf0d948d482e533bf7eb2d56d8b1e0c86d1df92f74830b71ef8e1861c1ce4860bdb6f0f980b001b8f0d41c9856c0ac434199177316dec48f8b_1280.jpg",
+      "credit": "Pixabay / TheOtherKev"
+    },
+    {
+      "url": "https://pixabay.com/get/g535f05cd1495ef3fe81bfee3e0394af36371d88afab3479ddb092dd89dce7712e6f31750baa14daed89e14e365e8b23ac77c6557ebeddb8c11e000fc9a9c92ef_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gd500d98cefef1da6812d95f8e6c749c3883a6f1f08f88b1c4183be981c14b422c03675485ffe137d9522662ad4253e47dbcd03765224e474a2a513d6dc30d174_1280.jpg",
+      "credit": "Pixabay / Ri_Lens"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb89cbb8d252534c0a0c912a42cb46d7de2a862d7fb7972d4e33d4ddea0b74aa4f98e513b93d96f2b9f55a2569b62fd4b96dd3a74b0f8f0f1ad93da941b2097d_1280.jpg",
+      "credit": "Pixabay / strohmi"
+    },
+    {
+      "url": "https://pixabay.com/get/gb5526c7d26d0a78b207f46384bc850f1a4a01f454206b273a2a33107ad7dd8ad8b024c6a3dc83143c9f9bae8a1e8ba86d9bda0044948daf172fda34376f1bc74_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5304eeb1e32a832eb667af1cdbe0e23444ed24ff00d3b93cc008fa7c680cada8086fa99156dfdb11b7252d04701b1b8fd24cc75bd585d04682bec1fbd6bd8af7_1280.jpg",
+      "credit": "Pixabay / Felix-Mittermeier"
+    },
+    {
+      "url": "https://pixabay.com/get/gc001c23e71fcc360a19d9a04ffa64d6baba263c41c2d16a22b0a105c70244e404d1bb14d0d1e189327125549a2e7e073244ded400cb4de078d3cad23f6146c2b_1280.jpg",
+      "credit": "Pixabay / 17672941"
+    },
+    {
+      "url": "https://pixabay.com/get/g8ad32cfb14e6d9eea314c57ab8618d67e455027aefc0cc4a8256691bb74c9b92cd9e725df713e5efea792ff605ab500043849a095eaf59e0a263ac5ebbb19433_1280.jpg",
+      "credit": "Pixabay / fredrikwandem"
+    },
+    {
+      "url": "https://pixabay.com/get/gf066bc523dcadfaddf9005ca989692dca1451ef01db6340f5a5acb605047980aa4ec780317c7dc42123dc7aa7f157b7fd1b63a4d64a4091cfb9a0e28e7455335_1280.jpg",
+      "credit": "Pixabay / rkarkowski"
+    },
+    {
+      "url": "https://pixabay.com/get/gcd8f759e71b799f0766de0a84f49dbef5925fbd15ad3c3082bbf7e47e595d40947cd8891fdbef2aae716542017aa84c10907381163c0681e60a6b462b4583c47_1280.jpg",
+      "credit": "Pixabay / kokygonzalez"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20drone%20light%20show%20over%20Tel%20Aviv%20at%20night%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20drone%20light%20show%20over%20Tel%20Aviv%20at%20night%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20drone%20light%20show%20over%20Tel%20Aviv%20at%20night%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Leslin_Liu",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-07-v1.jpg",
+  "tg_message_ids": [
+    918,
+    919,
+    925
+  ],
+  "active_message_id": 918,
+  "kb": 3
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-10",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T08:10:00+02:00",
   "story_url": "",
   "headline": "KFC ישראל נמכרה יחד עם החובות; המתכון הסודי של 11 התבלינים התגלה כ-11 ספקים שלא קיבלו כסף",
@@ -13,5 +13,82 @@
     "chicken wings box"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a bucket of fried chicken on a fast food counter, editorial news photo, no logos"
+  "ai_prompt": "a bucket of fried chicken on a fast food counter, editorial news photo, no logos",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb7633412b377c53ad5e350702d391f68d48d9a02080d03e3d4a2af8349d90c366bb71ea139b008303c325c2c8f3ead030b17729fa0b42cc3cdb318b40d186d10_1280.jpg",
+      "credit": "Pixabay / IstiakHossen"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb5a7ca4d99922b9ce2eec620120e42a4be3ae310a9a3e8fc4af78fc721bfc8a9ffcb36962680de393dd295f615943b1dc56861245c05c210ac5d105e42b9d7b_1280.jpg",
+      "credit": "Pixabay / buffetcrush"
+    },
+    {
+      "url": "https://pixabay.com/get/gb2e96d085722e69b9c4bcf4e2587f2d5bfebb9c5243a534f31868531e4f783149914821c5e8b41e3cd9ee46b7bd3b7168e4a58ad2e0733f72506cd3f861304a5_1280.jpg",
+      "credit": "Pixabay / HRSEO"
+    },
+    {
+      "url": "https://pixabay.com/get/gab3276d95e6129798ff87aa652c69c1383d7f255b095e6a5fa20736a93df30f30e3a3e80735dcd381cc36cda5b8ea88f69f05958b097e6dccfb17ed9a42acc73_1280.jpg",
+      "credit": "Pixabay / 2SIF"
+    },
+    {
+      "url": "https://pixabay.com/get/gef320bf10e19aae7fa60002a50004ed91b08f61faf72bc8bf24f2be2a03b288d318dbc6480ab88b6fa0b2804ff4f5fde4b26b5d263ba875593817410a8f74a9e_1280.jpg",
+      "credit": "Pixabay / sharonang"
+    },
+    {
+      "url": "https://pixabay.com/get/g489bb425b66f5dddc6c8357928f48a6d2e63acb910eede7b53359f9b8fa92bfa93ed45708fcffad7dc689091ba27c76f0e0fff817ca27b0af805f2a75e814013_1280.jpg",
+      "credit": "Pixabay / onefox"
+    },
+    {
+      "url": "https://pixabay.com/get/ge7ed1febe0cf3611b59bcd0a9c688b428635b8a9ed7d311405f6ba633afc304fd69de5c2796d57dff42fdb42022efc149331aa17baff7bcb9ca1518cb9077d1a_1280.png",
+      "credit": "Pixabay / 2SIF"
+    },
+    {
+      "url": "https://pixabay.com/get/g8156bb200bd2f92ac611e3b684ecd5a42b7932c64ae36e4fb97f4d0782169e0f1c838b594cccc9c8beed2ffefa695b940d52763e4c20c028a6850f0171ca6684_1280.png",
+      "credit": "Pixabay / u_zo3rgrmzh7"
+    },
+    {
+      "url": "https://pixabay.com/get/geda17a098c11fd5c8dd6f7453adaee33d55d9751ae373f99ae82442e0b542f9eafc42ca51d54dac82f9752a8cc4ebd0eb284e56e3d6395fa4e6ed7595aeff0f8_1280.jpg",
+      "credit": "Pixabay / onefox"
+    },
+    {
+      "url": "https://pixabay.com/get/g411c65f033d34b53c5d7b4767229fb7bc2f85ac6bbfdcabae8c9f9f7ef919b6533fc66a78546f418065a451fb1a298e2f5939cd63b25ebaaa0f056873fc3e06f_1280.jpg",
+      "credit": "Pixabay / sharonang"
+    },
+    {
+      "url": "https://pixabay.com/get/g0e489ca05600808a8ba4614e5bf921ca952d49299666b9e8edbd52d62d3edf85ab855d3b383e374bb6c3e42cee0a9804c063566865b4642225625b5d08604cae_1280.jpg",
+      "credit": "Pixabay / 4793641"
+    },
+    {
+      "url": "https://pixabay.com/get/g3d956dd22b28e440d6049cb334a03e7697fac50483e5a7e5803d2529dc166b5b61f245f2b37436a87ec19f1404cc7b33b2e0a69c9f1801cabc22c77f5b1ab4fe_1280.jpg",
+      "credit": "Pixabay / image4you"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20bucket%20of%20fried%20chicken%20on%20a%20fast%20food%20counter%2C%20editorial%20news%20photo%2C%20no%20logos%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20bucket%20of%20fried%20chicken%20on%20a%20fast%20food%20counter%2C%20editorial%20news%20photo%2C%20no%20logos%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20bucket%20of%20fried%20chicken%20on%20a%20fast%20food%20counter%2C%20editorial%20news%20photo%2C%20no%20logos%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / IstiakHossen",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-10-v1.jpg",
+  "tg_message_ids": [
+    942,
+    943,
+    949
+  ],
+  "active_message_id": 942,
+  "kb": 3
 }

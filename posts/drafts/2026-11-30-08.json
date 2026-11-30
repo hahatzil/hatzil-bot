@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T08:10:00+02:00",
   "story_url": "",
   "headline": "איגוד הכדורסל דורש להשעות לשני משחקים שחקן שסירב לשחק בנבחרת; בנבחרת מקווים שהעונש ירתיע אותו מלשחק",
@@ -13,5 +13,82 @@
     "basketball on bench"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an empty basketball team bench with a single ball, arena lights, editorial sports photo"
+  "ai_prompt": "an empty basketball team bench with a single ball, arena lights, editorial sports photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gee3831b8b2de871bb2b5815582cb8ebb4a9d896d0dcf2260f8dd8c960842f04703ffa77dbdf25595d5de70c318c73c0ac6ecead71533d9b2e082dafc9445a8de_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/g5093739de6c9d02fe6621dc8939695c347160572c0d5dd8f5fc2fd458d59e9621b94c7d82de7316efacccd871831596f5e9bed3b770566efa5023ec29e3cafe3_1280.jpg",
+      "credit": "Pixabay / KaiPilger"
+    },
+    {
+      "url": "https://pixabay.com/get/g360226cf2b1f7e869f95700e0a076f350ccdf0d74ca8ca40814682fd8e7bebb1d4ba21644476023e2b03f4490c439e766a4dc28b262e492c74ad758a15dc78a6_1280.jpg",
+      "credit": "Pixabay / Compose_the_Seen"
+    },
+    {
+      "url": "https://pixabay.com/get/g6ad1e4762b4aedec4633a593d7c7d3796b6006fa2e379d52da2756fcd1a0f9e6a12819b4332fe9feb8f0323c213ca3b455bd1fa0cd89b913d285eae86e0f1350_1280.jpg",
+      "credit": "Pixabay / wenwenf_foto"
+    },
+    {
+      "url": "https://pixabay.com/get/g4292bc492bb3aa3eb439ccf431d643ffd02988140fe98edded73cdbdae3aee43fe00ee01968bc848bc314d7161b24e800c7a3c098a110a248d71e9a573427d23_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g01bbb8e3551439c408c32697620e5ac89cf0b0acf944cd0b369b00b45b5c1d1d5d7fe286bf4cc891d4e866a4309c01dc9c7ccf089e1c86e1727dbe381071ef3c_1280.jpg",
+      "credit": "Pixabay / jeffjuit"
+    },
+    {
+      "url": "https://pixabay.com/get/g3f2728bf6f3f54b569da52272ca73e242a90797b7283aad3029120ddb9ef05ebaba988da5571e42773fec9fa3995595ee8c70a8e607f0409747f71aa459ff04b_1280.jpg",
+      "credit": "Pixabay / pepperminting"
+    },
+    {
+      "url": "https://pixabay.com/get/gc7cc580c62ba5c0ac5dc0015a4c5f907c172d5ee6a81d93c3902d7213bdcb2baf9b7c809457e6c04f2b6bfed3ae19684e63bd2b64eb0a38bd067661177239520_1280.jpg",
+      "credit": "Pixabay / webentwicklerin"
+    },
+    {
+      "url": "https://pixabay.com/get/g718fc925e59753283d7a22118422f9dfc4b4ba9207d50a4a2197e4fb21df6539c7511f10eb014e01d3075571d5f6c59575ebf8bb0143bc552b910538c4275d8b_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://pixabay.com/get/g6d4a414c65a15e3309d9e32e4b43e220e65ad09990669163a257a475945591ab982bc75ade1913ad3655e162fb56a9552325c223e009cb693eaa41297121a4a2_1280.jpg",
+      "credit": "Pixabay / Peggychoucair"
+    },
+    {
+      "url": "https://pixabay.com/get/ga6d7b98d977a015fa05a482a00739b4007740068d6f8295cbe92d123f41a444a3491d24676cfc2d0148687b850c35b6172b2256f0d78daea3651e47f42e265c6_1280.jpg",
+      "credit": "Pixabay / picselweb"
+    },
+    {
+      "url": "https://pixabay.com/get/g57cae2103f4ab7cb83ea8dd7b196a245f515856ebef73633dfa1d77431c9465fe6c2738c51b297457c2b8f7a0549680fcbbd64685cc22e0b98e3a21f5dcbbe72_1280.jpg",
+      "credit": "Pixabay / Peggychoucair"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20basketball%20team%20bench%20with%20a%20single%20ball%2C%20arena%20lights%2C%20editorial%20sports%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20basketball%20team%20bench%20with%20a%20single%20ball%2C%20arena%20lights%2C%20editorial%20sports%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20basketball%20team%20bench%20with%20a%20single%20ball%2C%20arena%20lights%2C%20editorial%20sports%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 12019",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-08-v1.jpg",
+  "tg_message_ids": [
+    926,
+    927,
+    933
+  ],
+  "active_message_id": 926,
+  "kb": 3
 }

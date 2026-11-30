@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T08:10:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -44,5 +44,85 @@
   ],
   "characters_en": [
     "a man in his 50s holding a thermos"
-  ]
+  ],
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gad2339b51033e09cdb81d806096fbcb6677dfe1b180a500a863adfd7bb0a1a69bd7ae933f2a69829a93da12fb050e1812e5f3493869bdeab386e7f157df9b927_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g20a16fee8c45338a1e200e3507f45e4b72a9c41706920f92ebe4391edc8813e5e7c8dcb1b984d7276adb05ab90afd6cc7c75e5a303b249bb28e5b3137a2d3a7a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2e891a222f112d85458f9cc97d84324a1ac09a68f71e6a4dd485572791cc4438c4c48511569f1dc0f3f74a161f9e67ff52edd79ceb7ef87ac6bf630f52a71164_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g7daf76537fa41ac5f1e9f234cbdcb1ee3302e82ac51e1dfed4bb6a2b7f16624a78aaf013809ebe7a87aeb9d972d4719ab4577ae305c91c5fcecb61628c307e75_1280.jpg",
+      "credit": "Pixabay / chapay"
+    },
+    {
+      "url": "https://pixabay.com/get/g8ae2c28ac6548d75d337c4f0f327582504f1b7e6d39eda5801a828682948b9cf9b8cf80e3f40cca78717ef1c3adf3c534016b56a25849769058eab3827ce3112_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g4ee746ad98fad4447b63b82361a099b91094ab71d081c43c97cb76608ca14f719634f19a6d23267d2a64f85a94cffb61414d1d9bca42dc23056588e6c165e6a0_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g98309f0818552aa8e7e5019e9de526b54545e51d283c80778b1663493dc65ff376a1000f3ee546bb9dfb548e4636bceda104723631f32b9878805a1e5c7a2789_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g344f9ce9b9b24a89297b8cfc022142827f54df0fcf5eaecac0308d752527f895d23a79a4c6cb22483b73b8647966d5bfc5a92b2bf8d0afb7b9804a08bec6aef0_1280.jpg",
+      "credit": "Pixabay / photoeightyeight"
+    },
+    {
+      "url": "https://pixabay.com/get/gaaff6fd72023e84926f18b0b97cc31a631b4efdf84b0268d3a2655569282f3744df89d5d130213633d4eea7ed998cb5290fb4a81ba2d467c61d63515b779bd51_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/gd7fea53abbd39a265ead087ad28ff7a0335662c851ec3f3451482cadbe2fd20b2dce10113751bafd206d01cdbb1d41d5c3a9c88b05c8f8303ea659bc5a5a106d_1280.jpg",
+      "credit": "Pixabay / LeBonVieuxMax"
+    },
+    {
+      "url": "https://pixabay.com/get/g941d81152c5ac1ac423ffc7496cb85f622f9d58e81c3ea2c21f0c73898133d998aec0a003cf6256f0fcd640b201b74f5e92b865c75faaf437e45f184600b8eb4_1280.jpg",
+      "credit": "Pixabay / alibon05"
+    },
+    {
+      "url": "https://pixabay.com/get/gbe1efb1ada24f2f757185d26c55a700ba8d7a589d805ca849d00c4f0c5a82c929e26c136aa559526317af354ff12e0e46907ada494be15736321d96020bf4dba_1280.jpg",
+      "credit": "Pixabay / Jan_Meyes"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20gas%20station%20at%20night%20with%20a%20man%20waiting%20next%20to%20his%20car%20with%20jerry%20cans%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20gas%20station%20at%20night%20with%20a%20man%20waiting%20next%20to%20his%20car%20with%20jerry%20cans%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20gas%20station%20at%20night%20with%20a%20man%20waiting%20next%20to%20his%20car%20with%20jerry%20cans%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-11-v1.jpg",
+  "tg_message_ids": [
+    950,
+    951,
+    957,
+    965,
+    966
+  ],
+  "active_message_id": 950,
+  "kb": 3,
+  "people_asked": true
 }

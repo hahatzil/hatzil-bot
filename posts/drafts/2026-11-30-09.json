@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T08:10:00+02:00",
   "story_url": "",
   "headline": "התחלות הבנייה עלולות לרדת ב-22% בלי ממשלה ותקציב; קבלנים חוששים שיצטרכו לסיים פרויקטים קיימים",
@@ -13,5 +13,82 @@
     "abandoned construction"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an unfinished concrete apartment building with a crane and no workers, Israel, editorial news photo"
+  "ai_prompt": "an unfinished concrete apartment building with a crane and no workers, Israel, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd1482209025c10a8f7a3072100d13f32ee7ecac12b9977256505bf286146e088b0c4116ffe733373693604325fb4397f159f080a7b765c7cee655a28d5255d7d_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g9d5a32bfff50de2b8dfa8813978a17d978547498a4b2561eb53c69d60e51905d838ba927bc5115ec31e0e9c07095fe6c540b0bd352bc39189738e90a3d85af65_1280.jpg",
+      "credit": "Pixabay / analogicus"
+    },
+    {
+      "url": "https://pixabay.com/get/g666a0c6af1b8dacbebaba63a71c2d2cc05c9037342aac3f38dc7cd070da1573eeb81fc2f6d55f5c580faacf659fb27f9d46e4eace0f461055f7a436437b8127f_1280.jpg",
+      "credit": "Pixabay / ZenJoe"
+    },
+    {
+      "url": "https://pixabay.com/get/g120b5a82201b8b0087b3fe9da5f41704b046db21c701f29cddbf8c5ba375b1d2de799abbc6fd2e256f110c7bc02d6b7f77367d73e4ec7db72e4f2662e4e5f0d0_1280.jpg",
+      "credit": "Pixabay / manfredrichter"
+    },
+    {
+      "url": "https://pixabay.com/get/g21df10cf733ad559bba7ee946f96e7c2007b40fc77cdc5811aa59b4ce3b5e180cbbad4e1b758ebe2e64cbde7afe2e02f1e4d43ff0539eaf63ca1928d127ddf1c_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e84cd28662fa84c0592f8b2970e3f840c3a9ff0444c02c51c9465d7a967a5d8bec14539c6fa53fa46de2cd6fc868729f8c91003d67182806ffeff1bc9841a36_1280.jpg",
+      "credit": "Pixabay / Photomat"
+    },
+    {
+      "url": "https://pixabay.com/get/gaa0bfa47f12aa578936e609074974d98db0f5d698f6d5587284002927227960d842049fee3995bacfc44fea8fb40a2e397fc7f50511b1155563ef6f0713c1213_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g405c98246d1b9a846640e3cacc8a91bb92fb9032fe1a9a2b6f884aeeb3570b4ddea3e6b9e9d3070c8a0f7304ab77998909b11d3ff77cc9db78977777ec64277f_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/gb4a4783c224101232247683a3ae50ba23fa40daa0aef7718b5de0b2716c07a2f698dc8c146bd73b45105691ce5746fd060c9923ae827ee58ca43dee261087f38_1280.jpg",
+      "credit": "Pixabay / Laney5569"
+    },
+    {
+      "url": "https://pixabay.com/get/g20fe31b3bf681e3b7a97470a6afdad14446f333ec4b34be8a7011d46547a46d27c9c4886517ae14d376522772aaeb12890db6c9f92a34b6dda45e6c903c4a0e5_1280.jpg",
+      "credit": "Pixabay / mostafa_meraji"
+    },
+    {
+      "url": "https://pixabay.com/get/gadedec0b3bc71ddc08f1a33e940e4b8ddebaa1a644da40fd3b5734a471c5e43c1905bc5a031abcef43690b85afb34f8055904376319cb90d9b3aa1ee9daebca5_1280.jpg",
+      "credit": "Pixabay / igorovsyannykov"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a788cc18fd5e73684335ed92efa1cc4a5880b68bea2e206563e4ce57e6763249d98d86547ed5d69717e5769421d0c60066221cae373cb3a4f5861c5443804f3_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20unfinished%20concrete%20apartment%20building%20with%20a%20crane%20and%20no%20workers%2C%20Israel%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20unfinished%20concrete%20apartment%20building%20with%20a%20crane%20and%20no%20workers%2C%20Israel%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20unfinished%20concrete%20apartment%20building%20with%20a%20crane%20and%20no%20workers%2C%20Israel%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / wal_172619",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-09-v1.jpg",
+  "tg_message_ids": [
+    934,
+    935,
+    941
+  ],
+  "active_message_id": 934,
+  "kb": 3
 }
