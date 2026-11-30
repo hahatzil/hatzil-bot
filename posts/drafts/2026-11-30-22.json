@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-22",
+  "status": "new",
+  "created": "2026-11-30T10:05:00+02:00",
+  "story_url": "https://www.timesofisrael.com/iran-reportedly-used-elon-musks-starlink-system-in-attacks-on-us-forces/",
+  "headline": "אילון מאסק גילה שהצבא האמריקאי מפעיל רחפנים על חבילת סטארלינק ביתית; הפנטגון קיבל הודעה שטכנאי יגיע מחר בין 8:00 ל-18:00",
+  "caption": "לפי דיווח בוושינגטון פוסט, צבא ארצות הברית הפעיל רחפנים באמצעות חבילה זולה שמיועדת לשימוש ביתי, ובחברה שמו לב רק כשהרחפנים גמרו את נפח הגלישה כבר ב-20 לחודש. בעקבות הגילוי שלחה החברה לפנטגון הודעת SMS על \"שימוש חריג\", עם הצעה לשדרג לחבילת פרימיום ב-49.90 דולר לחודש בשלושת החודשים הראשונים.\n\n\"ניסינו לבטל, אבל הנציגה העבירה אותנו למחלקת שימור לקוחות,\" סיפר קצין אמריקאי בכיר שביקש להישאר בעילום שם. \"אחרי 40 דקות היא הציעה לנו נטפליקס חינם לשנה. לקחנו.\"",
+  "section": "טכנולוגיה",
+  "visual_brief": "חדר מבצעים צבאי עם ראוטר ביתי לבן מודבק לקיר המסכים",
+  "image_queries": [
+    "wifi router",
+    "control room screens",
+    "soldier phone call"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a military operations room with large screens, a cheap white home Wi-Fi router taped with duct tape under the main screen, two uniformed officers staring at its blinking lights, one on hold on a phone, cool blue light, press photo",
+  "reel": true,
+  "music": "comedy"
+}

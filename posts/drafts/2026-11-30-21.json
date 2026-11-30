@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-21",
+  "status": "new",
+  "created": "2026-11-30T10:05:00+02:00",
+  "story_url": "https://www.timesofisrael.com/herzog-invites-netanyahu-prosecution-for-talks-on-potential-deal-to-end-trial/",
+  "headline": "השופטים בתיק נתניהו המליצו לבטל את רוב האישומים, והציעו לנאשם לבחור בעצמו אישום אחד שנוח לו איתו",
+  "caption": "שלושת השופטים בבית המשפט המחוזי בירושלים הציעו לצדדים לסיים את המשפט בהסדר, שבמסגרתו יבוטלו רוב האישומים והנאשם יבחר מתוך קטלוג את האישום שיישאר. לדברי גורם בבית המשפט, הקטלוג כולל 14 עבירות קלות, מסודרות לפי צבעים. \"אחרי שש שנים ומאות שעות של עדויות, הגענו למסקנה שהכי הוגן זה שהוא ירגיש בנוח,\" הסביר גורם המעורב בהליך.\n\nבמקביל הזמין נשיא המדינה את הצדדים לשיחה בבית הנשיא. לפי ההערכות, הפגישה תתקיים סביב שולחן עגול, כדי שלאף צד לא יהיה ראש שולחן, ותימשך עד שמישהו יסכים לשלם על הכיבוד.",
+  "section": "משפט",
+  "visual_brief": "שולחן ההגנה באולם בית משפט, ועליו תפריט מנוילן כמו במסעדה",
+  "image_queries": [
+    "courtroom empty",
+    "restaurant menu",
+    "judge gavel"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an empty Israeli courtroom, on the wooden defense table lies a large laminated restaurant-style menu opened next to legal files and a glass of water, soft daylight, press photo",
+  "reel": true,
+  "music": "drama"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-24",
+  "status": "new",
+  "created": "2026-11-30T10:05:00+02:00",
+  "story_url": "https://www.maariv.co.il/news/politics/article-1388811",
+  "headline": "האינפלציה ירדה אבל המחירים בסופר לא זזו; רשת שיווק גדולה הודיעה שתעביר את ההוזלה לצרכנים ב-36 תשלומים",
+  "caption": "למרות הירידה במדד המחירים, סל הקניות הממוצע בסופר לא הוזל השבוע אפילו באגורה. בעקבות הביקורת הודיעה אמש (ראשון) רשת שיווק גדולה כי תעביר את ההוזלה לצרכנים, אבל בגלל \"מורכבות תפעולית\" היא תתפרס על פני 36 תשלומים חודשיים שווים של 0.4 אגורות כל אחד.\n\n\"אנחנו מחויבים לצרכן הישראלי,\" אמר גורם בכיר ברשת. \"מי שרוצה לקבל את כל ההוזלה מראש יוכל לעשות את זה בתוספת דמי טיפול של 9.90 שקלים.\"",
+  "section": "צרכנות",
+  "visual_brief": "קבלה ארוכה מהסופר עם שורה של תשלומים זעירים",
+  "image_queries": [
+    "supermarket receipt",
+    "shopping cart checkout",
+    "coins hand"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "close-up of a very long supermarket receipt spilling over a checkout counter, a shopper's hand holding a single tiny coin above it, shopping cart and groceries blurred behind, bright supermarket light, press photo",
+  "reel": true,
+  "music": "upbeat"
+}

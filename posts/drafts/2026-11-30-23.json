@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-23",
+  "status": "new",
+  "created": "2026-11-30T10:05:00+02:00",
+  "story_url": "https://www.timesofisrael.com/liveblog-november-29-2026/",
+  "headline": "גוש האופוזיציה ביקש מחבריו נוכחות מלאה במליאה עד יום שני; ח\"כ אחד כבר שינה את הכתובת בתעודת הזהות למזנון הכנסת",
+  "caption": "על רקע ההערכות שהממשלה עשויה להיות מושבעת בימים הקרובים, ביקשו ראשי הגוש מכל חברי הכנסת שלו להישאר בבניין עד יום שני הבא, כולל בלילות. לפי גורם בגוש, חולקו לח\"כים 31 שקי שינה, ונקבעה תורנות מקלחות במלתחות של חדר הכושר.\n\n\"זה לא קל, אבל אנחנו מגויסים,\" סיפר עוזר פרלמנטרי, ליאור דהן, 29, שישן ליד מכונת הקפה בקומה 2. \"אתמול בלילה ח\"כ אחד הצביע מתוך שינה נגד הצעת חוק על כלבי נחייה. הבוקר הוא כבר ביקש להעלות אותה שוב.\"",
+  "section": "פוליטיקה",
+  "visual_brief": "מסדרון בכנסת בלילה עם שקי שינה לאורך הקיר",
+  "image_queries": [
+    "sleeping bag office",
+    "coffee machine night",
+    "empty corridor night"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a long marble government building corridor at night with a row of colorful sleeping bags along the wall, a man in a suit and tie asleep sitting next to a coffee vending machine, a suit hanging on a door handle, dim fluorescent light, press photo",
+  "reel": true,
+  "music": "news"
+}
