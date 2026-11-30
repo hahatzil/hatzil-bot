@@ -79,16 +79,17 @@
       "ai": true
     }
   ],
-  "image_index": 0,
-  "image_credit": "Pixabay / RobinHiggins",
+  "image_index": 1,
+  "image_credit": "Pixabay / 15181329",
   "ai_image": false,
-  "version": 1,
-  "media": "media/2026-11-30-05-v1.jpg",
+  "version": 2,
+  "media": "media/2026-11-30-05-v2.jpg",
   "tg_message_ids": [
     901,
     902,
-    908
+    908,
+    1031
   ],
-  "active_message_id": 901,
+  "active_message_id": 1031,
   "kb": 3
 }
