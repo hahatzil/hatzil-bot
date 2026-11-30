@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-35",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T15:05:00+02:00",
   "story_url": "",
   "headline": "גבר בן 47 מכפר סבא החזיר עגלת סופר למקום; אשתו בטוחה שהוא בוגד",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "a supermarket parking lot in an Israeli town, a middle-aged man carefully pushing a shopping cart back into the cart row, his wife watching him from the passenger seat of their car with narrowed suspicious eyes, afternoon sun, press photo",
   "reel": true,
-  "music": "comedy"
+  "music": "comedy",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd53a1ed2802c49b7e203315f35c86ec22c387d4c564d9ec099b2295a7d643895d09b172dab3fde6291a7abf43bda7992_1280.jpg",
+      "credit": "Pixabay / Beeki"
+    },
+    {
+      "url": "https://pixabay.com/get/g5740d951f75ee6d6d7e8bf0453c09802290248f348b88ceb514a7cdf2cef2e9710871a30c0611c2637f6a4eba5e5be31456a22aaabdd4ac97e6432d9925b5301_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g8e92726f02b75baba04f6db185260a210e77c01cb00906b2885269d36063a1809a96ecae12f4eec8bd3b2fef453820cdd4b9262472d848b472495f008d68fcc9_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g1f2e7597a4ac51b562e9c732626563386ef9bca3ddf8de22635f2ee0653055c5d833b9f847bc60ded71909e1a889aa33_1280.jpg",
+      "credit": "Pixabay / Beeki"
+    },
+    {
+      "url": "https://pixabay.com/get/ge7028fce3acf7f308259f995358ed14d970fa47d690f5840add488d10130de51693e729cf9bf3ed72f22d485f3a8601253f615fa7feb773aa595a691fae3b8d9_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g4866dfd9f4725b5e3d12ec5353ed6e7341f94d7ddd355998637e9216d6180b4ee632c730bc0d83d8ebfef8a3861a4b670abb5e87de2926248845c909c56e6509_1280.jpg",
+      "credit": "Pixabay / Daniil_Kondrashin"
+    },
+    {
+      "url": "https://pixabay.com/get/gbbdab3b7dc7b9bc267e051987f98ee0b816d0f45eda71ec6b17a4b18fa7edbd20ea81ebdaf7958e5215cb71f7e5249ae_1280.jpg",
+      "credit": "Pixabay / Beeki"
+    },
+    {
+      "url": "https://pixabay.com/get/gd83e21f661fb4f325d4ffa9757a6a66980e705152ac073cba73abe35509ecc0c8eb6669d681e46e6dcac8f591332ca10f8e343e3e819a9462249abe5d3130a01_1280.jpg",
+      "credit": "Pixabay / manfredrichter"
+    },
+    {
+      "url": "https://pixabay.com/get/g30c5b833e316a97755322a25672e92268b3b4aa76c7102481a4e259e5c4509eb6a0eb2b0bf647883839ec99abe0b85d3c694dad4e699de46a5cac8a93ada2641_1280.jpg",
+      "credit": "Pixabay / Greyerbaby"
+    },
+    {
+      "url": "https://pixabay.com/get/gefaba285fbfc24b26ee553744bf95b75dabcd15d2bb41d72808b52f4b20280002697593617e007d49c7d369fa94ed6e5350e0315681857bba8efdc2229321e49_1280.jpg",
+      "credit": "Pixabay / aled7"
+    },
+    {
+      "url": "https://pixabay.com/get/g52c1a64564d60654dded6922bcf1380af7f024af93798c0a776716bf78aa0107923ee67f933bc1b18a66cc0858c35f82ea87715840ccbb161ef508f16918e11e_1280.jpg",
+      "credit": "Pixabay / violetta"
+    },
+    {
+      "url": "https://pixabay.com/get/g1c72904512a40a6a7638f1ba0f882d950deb8b691d82a8fe3b41529e74b22333a7a842db45a93679b8499ac6ad154758964c1d6b18e4316535ed6be46f9e7cfc_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20supermarket%20parking%20lot%20in%20an%20Israeli%20town%2C%20a%20middle-aged%20man%20carefully%20pushing%20a%20shopping%20cart%20back%20into%20the%20cart%20row%2C%20his%20wife%20watching%20him%20from%20the%20passenger%20seat%20of%20their%20car%20with%20narrowed%20suspicious%20eyes%2C%20afternoon%20sun%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20supermarket%20parking%20lot%20in%20an%20Israeli%20town%2C%20a%20middle-aged%20man%20carefully%20pushing%20a%20shopping%20cart%20back%20into%20the%20cart%20row%2C%20his%20wife%20watching%20him%20from%20the%20passenger%20seat%20of%20their%20car%20with%20narrowed%20suspicious%20eyes%2C%20afternoon%20sun%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20supermarket%20parking%20lot%20in%20an%20Israeli%20town%2C%20a%20middle-aged%20man%20carefully%20pushing%20a%20shopping%20cart%20back%20into%20the%20cart%20row%2C%20his%20wife%20watching%20him%20from%20the%20passenger%20seat%20of%20their%20car%20with%20narrowed%20suspicious%20eyes%2C%20afternoon%20sun%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Beeki",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-35-v1.jpg",
+  "tg_message_ids": [
+    1166,
+    1167,
+    1173,
+    1174
+  ],
+  "active_message_id": 1166,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-35-r1.mp4",
+    "track": "comedy-pizzicato.mp3",
+    "msg": 1174
+  }
 }

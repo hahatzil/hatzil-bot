@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-34",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T15:05:00+02:00",
   "story_url": "",
   "headline": "אוהד כדורגל בן 52 מבאר שבע הודה שהשופט צדק; משפחתו מבקשת פרטיות",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "a crowded Israeli football stadium stand at night, one middle-aged fan in a scarf calmly nodding and gesturing approval toward the pitch, while all the fans around him stare at him in shocked silence, floodlights, press photo",
   "reel": true,
-  "music": "drama"
+  "music": "drama",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf3923fd98757f4ac670dda591c18a0d73a3c736fe92b25aa6a2524dd6d2db267c0722f32807e7877cf1f974f5b81bf72140bbccd5436f8195438423130571094_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g652f567f43f2ae25437df6331d0f8496adcd9d7eb92ba1689f165a962aa0815063ac20b940c19022b953f5fcd34042b13796a999b68d76847ee9ac96710e4ad6_1280.jpg",
+      "credit": "Pixabay / LoiTran97"
+    },
+    {
+      "url": "https://pixabay.com/get/gde489f664d0f8b35065f9402a33a574bfe884c700d168eb194fb1a454e45efa4c9e3a540c8d98b607fc935238df661016a1e39c05f6768d30000679491e2b4b7_1280.jpg",
+      "credit": "Pixabay / KeithJJ"
+    },
+    {
+      "url": "https://pixabay.com/get/g9c94081cb99e24947f95cf599c2129d24641bf793423790b6f0cd98053edb7423f563136f621f49a7099b93d5f9a567ea031b02405ad600f77e908a0562cecca_1280.jpg",
+      "credit": "Pixabay / tookapic"
+    },
+    {
+      "url": "https://pixabay.com/get/g12f5c456eb70cd569a08502fb384f98bd3b15a540a0783312db9a27e07c8c7b9d4121fb666e4e222e49040c18232be1a20d17e8bda2beed5de33f862f4b37639_1280.jpg",
+      "credit": "Pixabay / whitedaemon"
+    },
+    {
+      "url": "https://pixabay.com/get/ge33587a9aa03e017b6e83b796c08530cb65b87fbee4209c77dc8cabfb7655a8a35fb0f0eada611e960d945d8c0468d370a003e9f3ebb9491b00048f115636697_1280.jpg",
+      "credit": "Pixabay / taniadimas"
+    },
+    {
+      "url": "https://pixabay.com/get/g6ee1a362fd6b312e8116927eeb9c7f5c19f0435dfb90ff2ec2b2639df10ea6de7c2561e0f0dc740f5739f71a256ecc94451dc8e0538629d89e05f88327ddebb4_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g848a026715355c23992c88dfbad95671caa97cbe35c6248f3a828dff74b1a9e84cc80d7055d535d1bf58f94cae354f3df437c3e9117071ebbf98fff12cac4baa_1280.jpg",
+      "credit": "Pixabay / 饿狐网www_ewhooo_com"
+    },
+    {
+      "url": "https://pixabay.com/get/g8c8e17ef9a8fda2478dd5b9100aa526afdce01f822c8b62a279e067b5d7c2d8c263c6f4dee4c4c3da779bcb7425ebb49316dbdad9c9c38cdeca3e8b0d25b28f8_1280.jpg",
+      "credit": "Pixabay / bluebudgie"
+    },
+    {
+      "url": "https://pixabay.com/get/g21a9d64d0cfd41533426c5cb56311dc8e5f8ff73a6a6d57682281914c28746002026e4940b3103322581b8c7723c120901b74b5ccd936c676217f1ddc2de05be_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g82f3c94f156a71f8e1d67b8669d5f717733cec31f8c9efa2535f05da11fd41c9a6e9b50dca9e02e58c59c388d3b9b52c37afd34e570d16dcb8c612ad7810688d_1280.jpg",
+      "credit": "Pixabay / Chuotanhls"
+    },
+    {
+      "url": "https://pixabay.com/get/gb894e526f4b718e434c2c3099bc0758604a383550b952be05b1c7012a7f88c94a91e362da7ebae5f42458f838652d6605a61942ea0c2e50a028d00ecbc6a3102_1280.jpg",
+      "credit": "Pixabay / 27707"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20Israeli%20football%20stadium%20stand%20at%20night%2C%20one%20middle-aged%20fan%20in%20a%20scarf%20calmly%20nodding%20and%20gesturing%20approval%20toward%20the%20pitch%2C%20while%20all%20the%20fans%20around%20him%20stare%20at%20him%20in%20shocked%20silence%2C%20floodlights%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20Israeli%20football%20stadium%20stand%20at%20night%2C%20one%20middle-aged%20fan%20in%20a%20scarf%20calmly%20nodding%20and%20gesturing%20approval%20toward%20the%20pitch%2C%20while%20all%20the%20fans%20around%20him%20stare%20at%20him%20in%20shocked%20silence%2C%20floodlights%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20Israeli%20football%20stadium%20stand%20at%20night%2C%20one%20middle-aged%20fan%20in%20a%20scarf%20calmly%20nodding%20and%20gesturing%20approval%20toward%20the%20pitch%2C%20while%20all%20the%20fans%20around%20him%20stare%20at%20him%20in%20shocked%20silence%2C%20floodlights%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-34-v1.jpg",
+  "tg_message_ids": [
+    1157,
+    1158,
+    1164,
+    1165
+  ],
+  "active_message_id": 1157,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-34-r1.mp4",
+    "track": "drama-tension.mp3",
+    "msg": 1165
+  }
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-33",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T15:05:00+02:00",
   "story_url": "",
   "headline": "עובד הייטק מהרצליה סיים את כל המשימות שלו עד 11:00; ההנהלה פתחה בחקירה",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "a bright open-space tech office in Herzliya, everyone hunched over laptops typing intensely, except one young man leaning back with his hands behind his head and a closed laptop, colleagues glancing at him suspiciously, a manager approaching with an HR person, press photo",
   "reel": true,
-  "music": "lofi"
+  "music": "lofi",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gdf25ee34a2063dc4e66696f98df100ee12478c1b4130445be844e53d5da51a745dd6b0a789e4a35405f484f2910bf866a83d6d8b1169ae4cb01ed5d49deecdd2_1280.png",
+      "credit": "Pixabay / Darkmoon_Art"
+    },
+    {
+      "url": "https://pixabay.com/get/g11930ecbecbdc949e5f67dcc1b977ca6d9f29e8f3e0818430f8c44b35d2af63728c9cc4aa0d85f6ecd1e70f29eb0fcab297a2370c2aa1d2a67139194658376ba_1280.jpg",
+      "credit": "Pixabay / Awaix_Mughal"
+    },
+    {
+      "url": "https://pixabay.com/get/gb1ac776ea3cefa2fbcb79d5f873407af917b156de7c39d0c7c65b891e4a091783de8ad93ed945e8dafbcf477a84ea360382ae28349e1b3e228fc2628fb4e9ca3_1280.jpg",
+      "credit": "Pixabay / markusspiske"
+    },
+    {
+      "url": "https://pixabay.com/get/g45e7191618bff58a381a57f51ed41208733d60e8ca2455ff62acc5e3bae976d37de01b6eb6b58c2ea894311635177cbdb5b042d5c194ec46480390bd7c4bedaf_1280.jpg",
+      "credit": "Pixabay / 6689062"
+    },
+    {
+      "url": "https://pixabay.com/get/g55db4f5cb61ab2f143bd7b1e4e5a92fb5e11284af7fa4ce186eaf35bde413916f7c1658719bd20e819d01668e711b92f7ab0c3068ac398d53f6c763b5c56f82a_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g41aeea7c90dc1ef93e7f5cc9864112f3ccd68ed45e3173ac2829d26b73f3a078a92d303b4996220d2dc08063e8ab97980252bd473df02c6bae41073c6219b7f1_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/g3d57d6b48585b3135f65fe99d76d10a538957a7840a4fccc981f4912e1981c07f9e529d7dc37eead0f87950efa8b8cc27a6bb9a748886a4961a4d4a0db4fee4e_1280.jpg",
+      "credit": "Pixabay / toodlingstudio"
+    },
+    {
+      "url": "https://pixabay.com/get/ge7dbba4a2bc4e5ec8a26d0b0df052a2e0c6811bc202b95ed920cfa08ab7cc8645d6e386d76786a85c1af50bd8c77aba52b84b627d2922d6c407cf8ba0b05fad9_1280.jpg",
+      "credit": "Pixabay / kaboompics"
+    },
+    {
+      "url": "https://pixabay.com/get/g71dd33d545ee99a82f2fdd27496d23e9e77451ee6b8c994e222d3541a9ad1ee970a4b088d799533ed256559c6edee22033577a7afa74b8fd99b30967c9923ae6_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g01e90af9a8c4da897ea0f6b22e87ed86c120222deab8a93045d5d686f51d93120af93b2d49ce686e7c2771a8a492687180b92538ccea33fa0c98d0fa40759ea5_1280.jpg",
+      "credit": "Pixabay / webandi"
+    },
+    {
+      "url": "https://pixabay.com/get/g34f10188893de29d4b8f97ecf4f45c1e8c9942182bbe6726109e89b08c2fad0fd8643c5f09d94dcfffe0c90410d97926630b279c6758d8882584e8293430ae77_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb8cd58caea47977a6b965059353f89388152c2d39d8382eb91305f6f036ae0aaa26ea7b41db7e232b34ff3f524d4a6dedd98d3b882784893b71f46b92675f9f_1280.jpg",
+      "credit": "Pixabay / This_is_Engineering"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20bright%20open-space%20tech%20office%20in%20Herzliya%2C%20everyone%20hunched%20over%20laptops%20typing%20intensely%2C%20except%20one%20young%20man%20leaning%20back%20with%20his%20hands%20behind%20his%20head%20and%20a%20closed%20laptop%2C%20colleagues%20glancing%20at%20him%20suspiciously%2C%20a%20manager%20approaching%20with%20an%20HR%20person%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20bright%20open-space%20tech%20office%20in%20Herzliya%2C%20everyone%20hunched%20over%20laptops%20typing%20intensely%2C%20except%20one%20young%20man%20leaning%20back%20with%20his%20hands%20behind%20his%20head%20and%20a%20closed%20laptop%2C%20colleagues%20glancing%20at%20him%20suspiciously%2C%20a%20manager%20approaching%20with%20an%20HR%20person%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20bright%20open-space%20tech%20office%20in%20Herzliya%2C%20everyone%20hunched%20over%20laptops%20typing%20intensely%2C%20except%20one%20young%20man%20leaning%20back%20with%20his%20hands%20behind%20his%20head%20and%20a%20closed%20laptop%2C%20colleagues%20glancing%20at%20him%20suspiciously%2C%20a%20manager%20approaching%20with%20an%20HR%20person%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Darkmoon_Art",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-33-v1.jpg",
+  "tg_message_ids": [
+    1148,
+    1149,
+    1155,
+    1156
+  ],
+  "active_message_id": 1148,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-33-r1.mp4",
+    "track": "lofi-chill.mp3",
+    "msg": 1156
+  }
 }
