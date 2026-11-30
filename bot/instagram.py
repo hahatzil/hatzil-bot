@@ -63,6 +63,52 @@ def publish(image_url, caption, ai_generated=False):
     return data["id"]
 
 
+def publish_reel(video_path, caption, video_url=None):
+    """Reel with the music baked into the MP4. Uploads the file directly (resumable upload);
+    falls back to a public URL if given. Video processing can take a few minutes."""
+    import os
+    container, last_err = None, None
+    try:
+        r = requests.post(f"{GRAPH}/{IG_USER_ID}/media", data={
+            "media_type": "REELS", "upload_type": "resumable", "caption": caption,
+            "share_to_feed": "true", "access_token": IG_TOKEN}, timeout=60).json()
+        if "id" not in r:
+            raise RuntimeError(f"reel container: {r}")
+        uri = r.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{r['id']}"
+        with open(video_path, "rb") as f:
+            up = requests.post(uri, data=f, timeout=300, headers={
+                "Authorization": f"OAuth {IG_TOKEN}", "offset": "0",
+                "file_size": str(os.path.getsize(video_path))}).json()
+        if not up.get("success", True) or "error" in up:
+            raise RuntimeError(f"reel upload: {up}")
+        container = r["id"]
+    except Exception as e:
+        last_err = e
+        if not video_url:
+            raise
+        r = requests.post(f"{GRAPH}/{IG_USER_ID}/media", data={
+            "media_type": "REELS", "video_url": video_url, "caption": caption,
+            "share_to_feed": "true", "access_token": IG_TOKEN}, timeout=60).json()
+        if "id" not in r:
+            raise RuntimeError(f"reel container: {r} (upload error before: {last_err})")
+        container = r["id"]
+    for _ in range(60):  # up to ~5 minutes
+        s = requests.get(f"{GRAPH}/{container}", params={"fields": "status_code,status", "access_token": IG_TOKEN},
+                         timeout=30).json()
+        if s.get("status_code") == "FINISHED":
+            break
+        if s.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"reel processing: {s}")
+        time.sleep(5)
+    else:
+        raise RuntimeError("reel processing took too long")
+    r = requests.post(f"{GRAPH}/{IG_USER_ID}/media_publish",
+                      data={"creation_id": container, "access_token": IG_TOKEN}, timeout=60).json()
+    if "id" not in r:
+        raise RuntimeError(f"publish: {r}")
+    return r["id"]
+
+
 def check_token():
     """Returns (ok, message). Used to warn the editor before the token stops working."""
     # Ask about the Instagram account itself; "/me" means different things for different token types.

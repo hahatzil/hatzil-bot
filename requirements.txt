@@ -1,3 +1,5 @@
 requests>=2.31
 playwright>=1.45
 rembg[cpu]>=2.0.50
+imageio-ffmpeg>=0.5
+pillow>=10
