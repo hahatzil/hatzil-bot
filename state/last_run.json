@@ -6,7 +6,7 @@
   "instagram_set": true,
   "bot": "hatzil_editor_bot",
   "instagram": {
-    "checked": "2026-11-29",
+    "checked": "2026-11-30",
     "ok": true,
     "account": "hahatzil",
     "error": ""
@@ -16,5 +16,5 @@
   "warnings": [
     "telegram updates: none"
   ],
-  "time": "2026-11-29T23:36:51.502660Z"
+  "time": "2026-11-30T00:27:01.593680Z"
 }
