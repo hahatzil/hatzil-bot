@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-13",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T09:10:00+02:00",
   "story_url": "",
   "headline": "הימין ניצח בספרד ותהיה שם ממשלה תוך שבועות; ישראל ביקשה מספרד להשאיל לה ראש ממשלה לשנה, ברוטציה",
@@ -13,5 +13,82 @@
     "madrid congress"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "the Spanish parliament building in Madrid with Spanish flags, editorial news photo"
+  "ai_prompt": "the Spanish parliament building in Madrid with Spanish flags, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc13cf4391c976bb353e0aaffa47c662c627da6c5c78d3cc78a60898f1bfcd94a636b81e375b9df117504b35de3d2b79fdeace1ce5d2f74131ed930c7e612dea5_1280.jpg",
+      "credit": "Pixabay / Carlos_Bonilla_Miranda"
+    },
+    {
+      "url": "https://pixabay.com/get/g0057467d941a9a798c95a841b8f9259a38c9fd40e7b96ea9684fceadf50084fa7b9f1478d4a7468b34f2bc2573f8cfe5adf3953926940c118b9d196f1d4d5695_1280.png",
+      "credit": "Pixabay / Norman_Gil"
+    },
+    {
+      "url": "https://pixabay.com/get/gba7708a44b1af8be6f5feab3e3db4f73de9db462564cbe6ab5b2a4cecc3bfc5f55abb7709069f3940b780eb0ad1d8606c4f1716823f66191626f2e4fa89f9d11_1280.jpg",
+      "credit": "Pixabay / Carlos_Bonilla_Miranda"
+    },
+    {
+      "url": "https://pixabay.com/get/gd9bbbeb5d18a1c84cd40dbfff4d39f0245c32c168812252773a40aacd9e6ac1af5dab728cc4404816b896773b0e03902d2f09d50db3ef94228e3f04c3995f2fb_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8b09e085fe8ed3ac152a69c234d828853c4393869809812c9b29892121e81d80fc3c77978780c12fc1ec5a191a60cf4ddcee7f8d368fc150f84fbcb898334664_1280.jpg",
+      "credit": "Pixabay / falco"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb9cd7baf5bd893de1f4a49ede82bb2bfc10599b319edd56fa4053852a9de8adfe875e93ae9d99c57f8b1ded73da35c67b6d05d4a9df24f1ac8c5f809de63e6f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g273d4b48a9f359847d44b02831fddb9b9eac7a2528c6722b83ce201efbc96cbbd9d4120d19853b3dc7d6e022dfbe9891360737595f723cc31d5d8f5c93330a70_1280.jpg",
+      "credit": "Pixabay / alessandra1barbieri"
+    },
+    {
+      "url": "https://pixabay.com/get/g988301421b499bafd8cec9e55840a4bd0ec480048fecbc8a432b3e5214090e6f3f6bffb3eb26ee6c3ea2deba82b6a76b5e83401988991dfdeab108d1218b8c04_1280.jpg",
+      "credit": "Pixabay / Lacherlott"
+    },
+    {
+      "url": "https://pixabay.com/get/gcad8a26fb9b75fd584084a387ad317dbc4128068edd0dad6e08e9945660152a1ffd8056f13309e0599057cc3b0479963cb55dac8237cf7524b468eb94d6dd98e_1280.jpg",
+      "credit": "Pixabay / 16041499"
+    },
+    {
+      "url": "https://pixabay.com/get/gcebbd028680759265c1c097e2780855f022e419e9e9842dde84c161f4e096d3bd821171da0fec3f308ed0fcbc3a9646e5a4b47b618f7ffddc279bf9c87fbfc0c_1280.jpg",
+      "credit": "Pixabay / c1n3ma"
+    },
+    {
+      "url": "https://pixabay.com/get/gc2f734f9bff9aaea1cae498883a1be6d1413b13c01d6dd8527d06de6571a2a92f6509e00535d402e671a56975443a096f2134a9454badeb67fcdd48f4402015b_1280.jpg",
+      "credit": "Pixabay / caslopsan"
+    },
+    {
+      "url": "https://pixabay.com/get/g35be1640e1f69380ebbee229b3e652fe71f422ace8018156eb7ac8649c1cd235cd0fd18958569bd2e131e921428193ef51a3f01aba5b49766df22dbdeaf40ac6_1280.jpg",
+      "credit": "Pixabay / alessandra1barbieri"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20Spanish%20parliament%20building%20in%20Madrid%20with%20Spanish%20flags%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20Spanish%20parliament%20building%20in%20Madrid%20with%20Spanish%20flags%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20Spanish%20parliament%20building%20in%20Madrid%20with%20Spanish%20flags%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Carlos_Bonilla_Miranda",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-13-v1.jpg",
+  "tg_message_ids": [
+    967,
+    968,
+    974
+  ],
+  "active_message_id": 967,
+  "kb": 3
 }

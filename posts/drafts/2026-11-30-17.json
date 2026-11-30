@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-17",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T09:10:00+02:00",
   "story_url": "",
   "headline": "טראמפ דרש לחקור את \"הטעות המכוונת\" בנתוני הצמיחה, אחרי שהתברר שהכלכלה צמחה יותר משדווח; כלכלנים: \"פעם ראשונה שמישהו כועס שהמצב טוב\"",
@@ -13,5 +13,82 @@
     "financial news screen"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a large screen showing a rising economic growth chart in an empty office, editorial news photo"
+  "ai_prompt": "a large screen showing a rising economic growth chart in an empty office, editorial news photo",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g5907f672a0ee26b54fe5cb958affdd9206184ee9977fe98735dde581a2bf80bde154a119b3b8519317677da2048b129c07a44acb04630cb01d17efe042b83cbf_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g3ed425199670bba71c7c2a9331d5b9dc0c569714eca22ba038f20db95ade294b6c02c97978630312952d483c2b3fd35f3c9b5e6a56717bed6020f7bff4c4b866_1280.jpg",
+      "credit": "Pixabay / 6689062"
+    },
+    {
+      "url": "https://pixabay.com/get/g64b884824a8fe1658df3c7e353494941dda72113f67efd86dc7580492eea3d07f2c0537f4a0c26f02a08170e6e31c78cc3da9f0d88f7b680d4077ae27d734280_1280.jpg",
+      "credit": "Pixabay / mpewny"
+    },
+    {
+      "url": "https://pixabay.com/get/gfc3bca15574a5771f5ed0ff3a2027bf932e3c9993b037335bc780b13c04612a3fd587847eac1c9a95d25dd1c2a977981541d08db40424b2951eb9f567b7e95d1_1280.jpg",
+      "credit": "Pixabay / 3844328"
+    },
+    {
+      "url": "https://pixabay.com/get/gba0fe8f37d1aec35b135f7aa9d9b72f5cfb88535050a5274ce7c7d00293eac3da59fae30ab26df5cc51ba62b1530621101e4288e18e37ebd50fefe70f16b9570_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gf51bb0977e7ea738555bd3d9d48dff94fef0796defdc0bb4b12d69917d6db60c5215e6d4f1ad00cbdd30079167559411fd735ad469a2abdce831e11aa8bf044e_1280.jpg",
+      "credit": "Pixabay / FrankyFromGermany"
+    },
+    {
+      "url": "https://pixabay.com/get/gd51219975840334a6cd72439f3899dc23efa81c1388eff7fa62ee9ed7eb43eb5b5a31b2854594f6f96eaae3e9b7606c5c5ba7e0dfaf0ccaf5ccaffd18ea1d009_1280.jpg",
+      "credit": "Pixabay / IqbalStock"
+    },
+    {
+      "url": "https://pixabay.com/get/gb53dab9b01995df5962e7670095dae88ea7dc321dea83b864db9abf555acdb691e7165b833f8eee54665fe8a3476e4a172faabb9bba49de225daa29dc963a6f1_1280.jpg",
+      "credit": "Pixabay / Mohamed_hassan"
+    },
+    {
+      "url": "https://pixabay.com/get/g742af87e194229ce485314d47718b12645872ecc097374a539ba9da856d6caa44982cca435b3f4f340d2ba5f6df0c382a93504f060793d682ca822cddd68be97_1280.jpg",
+      "credit": "Pixabay / RGY23"
+    },
+    {
+      "url": "https://pixabay.com/get/gae34d4f0fb154d0cece0a13eb58b0f38164ce20e284e7a82f507f54f1094e454710fe48a92d4e0f46a8e2f2c3027d37ea757cd74f591ed6df76a6643b6670e32_1280.jpg",
+      "credit": "Pixabay / PriismaDesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g41569fdba4d663e309841fad1842901a7af57e9097daf2b6389939c51ee3364acda26597a7ba0fb6ad1dff2bb80dffb272246ab7e4d9394a6c608c8016b2a41e_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/ga5dcd9a1a4d5fab7f70717a918f567d6fa68be1641d6308e711151edae82dfb2da3b00ffe38b979e836cb6a8a5bbca8379a5d9d3c631ed1e7c6654bd3e99b352_1280.jpg",
+      "credit": "Pixabay / Ichigo121212"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20large%20screen%20showing%20a%20rising%20economic%20growth%20chart%20in%20an%20empty%20office%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20large%20screen%20showing%20a%20rising%20economic%20growth%20chart%20in%20an%20empty%20office%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20large%20screen%20showing%20a%20rising%20economic%20growth%20chart%20in%20an%20empty%20office%2C%20editorial%20news%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-17-v1.jpg",
+  "tg_message_ids": [
+    998,
+    999,
+    1005
+  ],
+  "active_message_id": 998,
+  "kb": 3
 }

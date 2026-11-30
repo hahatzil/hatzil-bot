@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-19",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T09:10:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -48,5 +48,82 @@
     "luxury hotel lobby evening",
     "hotel bar night empty"
   ],
-  "ai_prompt": "an elegant hotel lobby lounge at night with empty armchairs and coffee cups on a low table, warm lights, softly out of focus, no people"
+  "ai_prompt": "an elegant hotel lobby lounge at night with empty armchairs and coffee cups on a low table, warm lights, softly out of focus, no people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gcaabf4110f60dd2e2e3e8ee831c04166530b3fd1b71bc67bf0ca96d9c5a5e829126ae29284a93c6e98af8197033e750d694ef4c413a2e099e2dd0a83219f5103_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g4a5aea7bc19ac2a8cbd03a1144e26869bcf15169faf9727cac87f9813eea262badb7e6ed3e8e3f1c03a63b8a41148103_1280.jpg",
+      "credit": "Pixabay / pilostic"
+    },
+    {
+      "url": "https://pixabay.com/get/geade4dbe3eac4e57eaabb11cb7fe11cd6fa379f6ea1f2e9921b15ee1f44423f5ca641db7a4484726f83cb2e3b9746045ecd4fceb581a6f9c16fe007d3c02fd97_1280.jpg",
+      "credit": "Pixabay / AnnaPannaAnna"
+    },
+    {
+      "url": "https://pixabay.com/get/g2b08d1e4d6ec6cd8602218b1f7b14679b49f37c8233f6c9f41cf9a6e90af83d30c7ae074d80a787cda20f4730d324f137270841a86ddcfbbf3139e89e7bc40cd_1280.jpg",
+      "credit": "Pixabay / ata211"
+    },
+    {
+      "url": "https://pixabay.com/get/g071d2d63387a80e95a8d349efcb5cf00306f7c30fbef54f85789b6120ecf86adcf61926d29ec9c6b01f70cb3060f0dc45faa0e72e8f49ba28758930e5b378618_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/ge0a3f45828408edbf35bef7f9a34225eae5f8b88f0fdd621d7009fc5ade693237734fceb048e1b19146478fa6290f334cd33e92cf1dbc6a565250489438b7033_1280.jpg",
+      "credit": "Pixabay / jrydertr"
+    },
+    {
+      "url": "https://pixabay.com/get/g839275dfa414d1c6fc28a4c553c7797c8b352fa4ff5767d60b36be27d7fd6a9a8f2ed35f823292f0da39e1e2127676b33261befd5fac0930c039b790bb25b5dc_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gaa7aefa18ffdbfaba1093a169992f15cc43a978630068a1c91beb2abc15d87a33e5e67c5542b18a8b938207df3193ba12895fe52aa249d59d53b7a563f400616_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g99f0d7034187e31d786099d3c3d1499f36db81aca9c548d7f27345daf87aee5fe320b772af5256f8f616c9c5fe00a83ae5f87d9582bd280885794aa0965c2464_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/gb7a9e3b696802608d4c6d22551ac400cb511cd47c5dcac1b0e8250c7c5e79aff0e2fb891f9cd6b68a2b62005b5a1a7a2fbb0d28b5229c3112650191693887415_1280.jpg",
+      "credit": "Pixabay / Photowill"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e9437091affecc234c2d087b63909dc5fe4a6c464bf6393fdd3995eaebe5459d7b0311d85a5931fe18b8feee38c779ddf399546f6c6b15c11b19d185ff6f303_1280.jpg",
+      "credit": "Pixabay / Rodrigo_SalomonHC"
+    },
+    {
+      "url": "https://pixabay.com/get/gcabf6c8a71cec6236a67ff97ba41b943e26b6124058b912074d274df2a39baabfe0270c2015b9f6a879acdb2ddaf5a15b5b2df64d020645b79bc1ba60a485c9d_1280.jpg",
+      "credit": "Pixabay / Nordseher"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20elegant%20hotel%20lobby%20lounge%20at%20night%20with%20empty%20armchairs%20and%20coffee%20cups%20on%20a%20low%20table%2C%20warm%20lights%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20elegant%20hotel%20lobby%20lounge%20at%20night%20with%20empty%20armchairs%20and%20coffee%20cups%20on%20a%20low%20table%2C%20warm%20lights%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20elegant%20hotel%20lobby%20lounge%20at%20night%20with%20empty%20armchairs%20and%20coffee%20cups%20on%20a%20low%20table%2C%20warm%20lights%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / wal_172619",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-19-v1.jpg",
+  "tg_message_ids": [
+    1014,
+    1015,
+    1021
+  ],
+  "active_message_id": 1014,
+  "kb": 3
 }

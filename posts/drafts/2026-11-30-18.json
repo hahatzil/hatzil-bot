@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-18",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T09:10:00+02:00",
   "story_url": "",
   "headline": "KFC ישראל נמכרה יחד עם החובות שצברה; הקונה קיבל אותם בדלי משפחתי, עם צ'יפס ושתייה גדולה",
@@ -13,5 +13,82 @@
     "fast food tray"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a big family bucket of fried chicken with fries and a large soda on a tray, editorial food photo, no logos"
+  "ai_prompt": "a big family bucket of fried chicken with fries and a large soda on a tray, editorial food photo, no logos",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc54857e207c0c1bb281522f97fb33179532e137460ea4ac977f3088bd2fa907714832b9929df03a2f8b3e8a7206d5990c54d2a8ae5adc8e6d0ea2e74a55c10e5_1280.jpg",
+      "credit": "Pixabay / IstiakHossen"
+    },
+    {
+      "url": "https://pixabay.com/get/g001bbb859f0763372acfe6e010d0d05eeea4dc2bdbddc92dc26d21adef72ac1abe86435f4340b48be30de86fd5bb63124f6ab9229239b9d5664617457a3abb03_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/g502b09fec70ff07bf25048c795cba68f57b0943159099722c3bdc7041f34619e48986392599044a915aa59a06a9838acbd99be89d09fe19db5de595fa79662a6_1280.jpg",
+      "credit": "Pixabay / kgberlin"
+    },
+    {
+      "url": "https://pixabay.com/get/g0831649708de1fe31c82809857bda60acc483d3e4e495095a9048c9aaffa5fcc016b784b5a1d091b0863d4d25f84a639ef808b4b3c2c7568bb29a3d211bfc068_1280.jpg",
+      "credit": "Pixabay / 2SIF"
+    },
+    {
+      "url": "https://pixabay.com/get/g9464ef8c8f303ce58ee6151b6207c2c27ed8e71cf496d7e3af84e46c0869a6aa5881018de49ffd6fd300079925d845b7ea67b47378d78d1781a994b07fdbc731_1280.jpg",
+      "credit": "Pixabay / rudyanderson"
+    },
+    {
+      "url": "https://pixabay.com/get/g67104e7533f8bc885f091bad88655985171eac4135422048278e76a4194a85fe4d68252e04a236c2788ed73392f15801dbd69769072ddbcfe60c25666254d635_1280.jpg",
+      "credit": "Pixabay / emkanicepic"
+    },
+    {
+      "url": "https://pixabay.com/get/g86fbe9431b25656e2db76fa8ae1eacb3e0d8be5a49e5972837e642e24677d2b24a713d4d9f8552f738b37042e73121bd0c57f756a2c13339f3ec83998e6cb485_1280.png",
+      "credit": "Pixabay / 2SIF"
+    },
+    {
+      "url": "https://pixabay.com/get/g0bc07193ddd885e9d4f460aa69bb163a1ed017fb44f876b1b8415eb26736b7edf174b5a2a242e4d4e65933cf6fc12d4a6a94e9f640e71fe77fb04c91c1979d97_1280.jpg",
+      "credit": "Pixabay / epochalstock"
+    },
+    {
+      "url": "https://pixabay.com/get/g1f72d843c1161868d9aca536c910b6989bbfdfe5ed8b90bbf7befa1ca439001634aef7423e7dd5b26e80b762cc155c63b2724c59a2f96a8596cfdd5af97a8976_1280.jpg",
+      "credit": "Pixabay / 47313974"
+    },
+    {
+      "url": "https://pixabay.com/get/gc1a3747777a5911f31bb7a898abb4c2b5ba94add286853aaa433ec297f880e7b367e9954f75ed4b124a5a69386925891b1aedf0e74e5153a832cf3de8f403988_1280.jpg",
+      "credit": "Pixabay / karriezhu"
+    },
+    {
+      "url": "https://pixabay.com/get/gedcdb779c3b94e76dac0a9531949f31f150b9496428d6394959acb4161cdb68e9464033bff0057b6ac56b1ef06bde7f8690e8a739d74cb547ee212a9bf3136d9_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g4ed59fd4ee02e0c7b8b0b4a5e1b9c171064325722028b8bcaf432159179eaa510396a328ae707f6354dbd2b44778271124fe311b091e16e9a3ed00a4483ffffd_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20big%20family%20bucket%20of%20fried%20chicken%20with%20fries%20and%20a%20large%20soda%20on%20a%20tray%2C%20editorial%20food%20photo%2C%20no%20logos%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20big%20family%20bucket%20of%20fried%20chicken%20with%20fries%20and%20a%20large%20soda%20on%20a%20tray%2C%20editorial%20food%20photo%2C%20no%20logos%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20big%20family%20bucket%20of%20fried%20chicken%20with%20fries%20and%20a%20large%20soda%20on%20a%20tray%2C%20editorial%20food%20photo%2C%20no%20logos%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / IstiakHossen",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-18-v1.jpg",
+  "tg_message_ids": [
+    1006,
+    1007,
+    1013
+  ],
+  "active_message_id": 1006,
+  "kb": 3
 }

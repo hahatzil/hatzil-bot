@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-14",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T09:10:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -52,5 +52,82 @@
     "woman holding phone morning kitchen",
     "phone on kitchen table morning"
   ],
-  "ai_prompt": "an out of focus Israeli kitchen in the morning light, cereal bowl and school bag on the table, no people"
+  "ai_prompt": "an out of focus Israeli kitchen in the morning light, cereal bowl and school bag on the table, no people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g73ca9bf28de8050a32e77dccc9fb3cf3a3d8eac9438ec198c80382a3460aee1e31cb2dec056e68f6bfa110b7c45bd231e88c6eafa905ae08aedc024a4222b2a7_1280.jpg",
+      "credit": "Pixabay / 26797441"
+    },
+    {
+      "url": "https://pixabay.com/get/g35dbc84eab9a907d70da7aa197313807b3b624ec0c8411f87311676352648fff6c8a96821b23e9162d76c7e771d2bdde25aed9ff118e04c216cbf2988fb3f9b5_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g93d154cf67ac158d489ca8b125d5fd31d976e6619326ec33d2ccb0cfcb514bda85673b20acb3dd0b47f42e59bc95d7362f21d91bb9324e5d735dfda43ae29e28_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g31256c3875d726613763776135007c62fa244d001788c85461ecee282fca292507d957f97f46122518fd8c7f55fcec930cf39bc98ddf6dbe8922801068e19ad0_1280.jpg",
+      "credit": "Pixabay / StefanCoders"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a9993940905ecc234e773a8f29f06c9b64644c8f5a29899f88aa0b127171d1f8007a07537dfa50814228f875193edb75d8ff3de2be95dbc1a87c1a6b208dc55_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g1b19791ef7be21e3c9a87426c1e73deb7b0d99ee68a35f67080e1b4c664bebd556841f2a137d204329be96682dcf3fb2f0e80db0541db54b0b735861104cc54f_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/gea1db62694f773bb3ec96f7156f0bf80eb84e87c7109d51c2f84936100a23ed48dde51b5887c56d0e9a76050e165ed78750df463a29b9f85bb7504dc6b3e1483_1280.jpg",
+      "credit": "Pixabay / ductuyenpham"
+    },
+    {
+      "url": "https://pixabay.com/get/g6fba03c3ee46e9b0cd39e9cd1437f1f4c3df78dd93c52db799a273d168ee50c7c7a79dd94a54090c4a59c23301dec9e80ccbd825aef25db1c6b484e441620270_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g778d999d9c676c0dddf8793e4b24d5ad86f8004ce9744b600787ff87eece27589dcb910fdbce4aa1cc85927bcf49f9d39a1f0ceb735507d406567d0428615a8d_1280.jpg",
+      "credit": "Pixabay / lishuang111"
+    },
+    {
+      "url": "https://pixabay.com/get/g5a9dd7cd9eab13fc19437bd2a6915bf865eb896ab4fce4c9e8a546c3a1b76e34ffeeeb61254225293773619c9d0aacb22e1eab2dccbebea11199152d0f4927b7_1280.jpg",
+      "credit": "Pixabay / StefanCoders"
+    },
+    {
+      "url": "https://pixabay.com/get/g6eacde447df2253a9dfd302f85118f14eb4b595f1b79c43b3092e17190a8ed1ee7fda19b97e8dfd4b1f42b3beb380b692e5ca50f926eb87aaa8b5b31efda0bc7_1280.jpg",
+      "credit": "Pixabay / sewuparistudio"
+    },
+    {
+      "url": "https://pixabay.com/get/g92f73c380d9e736f72e0f8818fb2996beed3c1d83547b8ea98deb1588593e0c3ce7ed56f14b7ede135a9a7392ae5dfc4f19f565b6d5ba015a7bf00b0fa5ee817_1280.jpg",
+      "credit": "Pixabay / rahulsankraft"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20out%20of%20focus%20Israeli%20kitchen%20in%20the%20morning%20light%2C%20cereal%20bowl%20and%20school%20bag%20on%20the%20table%2C%20no%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20out%20of%20focus%20Israeli%20kitchen%20in%20the%20morning%20light%2C%20cereal%20bowl%20and%20school%20bag%20on%20the%20table%2C%20no%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20out%20of%20focus%20Israeli%20kitchen%20in%20the%20morning%20light%2C%20cereal%20bowl%20and%20school%20bag%20on%20the%20table%2C%20no%20people%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 26797441",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-14-v1.jpg",
+  "tg_message_ids": [
+    975,
+    976,
+    982
+  ],
+  "active_message_id": 975,
+  "kb": 3
 }

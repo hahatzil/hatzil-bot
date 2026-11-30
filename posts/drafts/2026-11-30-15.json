@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-15",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T09:10:00+02:00",
   "story_url": "",
   "headline": "נשיא איראן צולם עובד במשרד לא מוסק לאור מנורת שולחן כדי לחסוך באנרגיה; סטודנטים בירושלים: \"סוף סוף מנהיג שמבין אותנו\"",
@@ -13,5 +13,82 @@
     "cold dark office desk lamp"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a man in a winter coat reading papers by a small desk lamp in a dark cold office, editorial news photo, face not visible"
+  "ai_prompt": "a man in a winter coat reading papers by a small desk lamp in a dark cold office, editorial news photo, face not visible",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gbee340fee69eef07a0762d1ea5ea7b50c988d2f99c20ecd9bc16f4ac95058f459cc9be69e6de339b8f1e78724fd356c1ae8560145ef58fa4a2493ab9c638085b_1280.jpg",
+      "credit": "Pixabay / tookapic"
+    },
+    {
+      "url": "https://pixabay.com/get/gdfd173b70843a34f184fed5b92f98ba9d7f52fa149020646808954c7580f6ed0017376f828ca6fbcae6116d5d1b5cc8ecf7028ee9e9e3d806786b96db348ee29_1280.jpg",
+      "credit": "Pixabay / kaboompics"
+    },
+    {
+      "url": "https://pixabay.com/get/g33a65c717fd93bf7b1a0793d5ec21f9450af24cc6317014d0bc948fe5bf77c5f421f7c03707529ba008fd6cbb3109a26ba661b79ab7d22e4a07f59fb62ca3802_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g37cf38b9975c7104bc0e364699a9bc0f9d38a93b4988fdb9e82ad21bdd1ba83afcdfaee83679320a73ede5482cba3ca3043b421dc51bf7645795f6f2db20b344_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2f4c197b8082d45188703935b7cd50ff76377a020a50f25aeed21856426af38b24f89d3d909f5895d3a1991357d0c85dfc58504b42757a7ca9d07ad7ab0a6443_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g946b550877ccebd76fe0e7acd26ad18bf328e1cda7108381f7246064ee45988cbd2a01ffa04249026a12c9e20397a8922cb14c8f1f1b13b2856e04c82ffd6234_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gd5343d3606c6fec611e10621e8bbea391c490cb464d1e85b15e67a0c08e27ef8cb0a285bd7d913f294988eefa9f6523ae22f199e86cc502e62cef744b511f78d_1280.jpg",
+      "credit": "Pixabay / arthakanyildirim"
+    },
+    {
+      "url": "https://pixabay.com/get/g6e1c4ffe8d95de6db3b43e526601146fea3cc2b996f6778e87280a7628c7c7a78303703f5ea36e5eed11c232845d0b83ebdfe930e667815ec6a36cdc05a03b2f_1280.jpg",
+      "credit": "Pixabay / karishea"
+    },
+    {
+      "url": "https://pixabay.com/get/g7b6796360a2323b6c7615e4d6cdbb88e4afce7a60a3dc33cf74be5537d4a7a43c48c0f6ed7264ec59e62e1494426b60ffa68310638afb4cf4317941c11650b2b_1280.jpg",
+      "credit": "Pixabay / tookapic"
+    },
+    {
+      "url": "https://pixabay.com/get/ged7bef562e3d40f18b9581cdbe45ab4db4c5be2e3eda574734e5ab4e64603c912d267bd783fb175fd5e31d7c7b026e9125bdb6fd30ab33780a5ac9461ffd5f07_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g4021181c8254e33d2f96053bdec4f1b3b4edcffb74d31bae8dc6fba3e93c53287e454652350124c7da85f064d0535aae49847b6fe4b8f23d1b8768fc46703238_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gefacc28c1980bb71d207b522cbdc361f6ea9a9941dbad987d42ef37930fb01646cae198fee99cd3c437f21c12cd7f1ca4346b137b80193ec4b5b80853944ab3b_1280.jpg",
+      "credit": "Pixabay / theglassdesk"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20man%20in%20a%20winter%20coat%20reading%20papers%20by%20a%20small%20desk%20lamp%20in%20a%20dark%20cold%20office%2C%20editorial%20news%20photo%2C%20face%20not%20visible%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20man%20in%20a%20winter%20coat%20reading%20papers%20by%20a%20small%20desk%20lamp%20in%20a%20dark%20cold%20office%2C%20editorial%20news%20photo%2C%20face%20not%20visible%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20man%20in%20a%20winter%20coat%20reading%20papers%20by%20a%20small%20desk%20lamp%20in%20a%20dark%20cold%20office%2C%20editorial%20news%20photo%2C%20face%20not%20visible%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / tookapic",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-15-v1.jpg",
+  "tg_message_ids": [
+    983,
+    984,
+    990
+  ],
+  "active_message_id": 983,
+  "kb": 3
 }
