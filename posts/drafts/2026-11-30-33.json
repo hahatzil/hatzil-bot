@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-33",
+  "status": "new",
+  "created": "2026-11-30T15:05:00+02:00",
+  "story_url": "",
+  "headline": "עובד הייטק מהרצליה סיים את כל המשימות שלו עד 11:00; ההנהלה פתחה בחקירה",
+  "caption": "מנהלת הצוות בחברת סייבר בהרצליה פיתוח שמה לב לחריגה כשבשעה 11:04 נשלחה ממנו הודעה בסלאק: \"סיימתי, יש עוד משהו?\". לדברי גורם בחברה, העובד הועבר לשיחת בירור עם משאבי אנוש, והמחשב שלו נלקח לבדיקה. \"אף אחד לא מסיים לפני הדיילי,\" אמר עמית, 33, שיושב לידו. \"או שהוא הוריד מהבינה המלאכותית משהו שאנחנו לא מכירים, או שהוא עובד בשביל המתחרים.\"",
+  "section": "הייטק",
+  "visual_brief": "עובד יושב לבד מול מחשב סגור, מסביבו כולם מקלידים",
+  "image_queries": [
+    "open space office",
+    "man relaxed desk",
+    "laptop closed office"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a bright open-space tech office in Herzliya, everyone hunched over laptops typing intensely, except one young man leaning back with his hands behind his head and a closed laptop, colleagues glancing at him suspiciously, a manager approaching with an HR person, press photo",
+  "reel": true,
+  "music": "lofi"
+}
