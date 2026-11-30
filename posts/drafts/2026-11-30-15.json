@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-30-15",
+  "status": "new",
+  "created": "2026-11-30T09:10:00+02:00",
+  "story_url": "",
+  "headline": "נשיא איראן צולם עובד במשרד לא מוסק לאור מנורת שולחן כדי לחסוך באנרגיה; סטודנטים בירושלים: \"סוף סוף מנהיג שמבין אותנו\"",
+  "caption": "פזשכיאן צולם במעיל, קורא מסמכים לאור מנורה קטנה. גורמים שמרניים באיראן טענו שהתמונה \"משדרת חולשה\". שוכרי דירות בנחלאות טענו שהיא משדרת דצמבר.",
+  "section": "עולם",
+  "visual_brief": "desk lamp dark office",
+  "image_queries": [
+    "desk lamp dark office",
+    "man reading desk lamp coat",
+    "cold dark office desk lamp"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a man in a winter coat reading papers by a small desk lamp in a dark cold office, editorial news photo, face not visible"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "2026-11-30-14",
+  "status": "new",
+  "created": "2026-11-30T09:10:00+02:00",
+  "story_url": "",
+  "needs_ai_image": false,
+  "layout": "social",
+  "section": "ביטחון",
+  "headline": "איראן איימה לחשוף מטרות ותוכניות התקפה חדשות; ישראלים החליקו את ההתראה ופתחו את קבוצת ההורים",
+  "banners": [
+    "איראן איימה בתוכניות התקפה חדשות.",
+    "ישראלים החליקו את ההתראה",
+    "ופתחו את קבוצת ההורים."
+  ],
+  "social": {
+    "style": "notify",
+    "date": "יום שני, 30 בנובמבר",
+    "clock": "07:42",
+    "notifications": [
+      {
+        "app": "חדשות",
+        "time": "עכשיו",
+        "title": "מבזק",
+        "text": "מפקד בכיר במשמרות המהפכה: ייחשפו מטרות, נשקים ותוכניות התקפה חדשים",
+        "color": "#c8102e"
+      },
+      {
+        "app": "וואטסאפ",
+        "time": "עכשיו",
+        "title": "הורים כיתה ג'2 (87 הודעות)",
+        "text": "דפנה: מי לקח בטעות את הכובע של עומרי?",
+        "color": "#25a244"
+      },
+      {
+        "app": "וואטסאפ",
+        "time": "לפני דקה",
+        "title": "הורים כיתה ג'2",
+        "text": "גיל: זה לא כובע של עומרי זה של שחר",
+        "color": "#25a244"
+      },
+      {
+        "app": "תזכורות",
+        "time": "07:30",
+        "text": "להחזיר את הכובע של שחר",
+        "color": "#e08a00"
+      }
+    ]
+  },
+  "caption": "בעוד גורמים בכירים באיראן מאיימים ב\"מטרות ותוכניות התקפה חדשות\", ישראלים רבים מדווחים על סדר עדיפויות אחר לגמרי. נכון לבוקר, הכובע הוחזר.",
+  "image_queries": [
+    "phone lock screen hand",
+    "woman holding phone morning kitchen",
+    "phone on kitchen table morning"
+  ],
+  "ai_prompt": "an out of focus Israeli kitchen in the morning light, cereal bowl and school bag on the table, no people"
+}

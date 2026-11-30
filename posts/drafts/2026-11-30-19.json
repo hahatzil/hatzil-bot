@@ -1,0 +1,52 @@
+{
+  "id": "2026-11-30-19",
+  "status": "new",
+  "created": "2026-11-30T09:10:00+02:00",
+  "story_url": "",
+  "needs_ai_image": false,
+  "layout": "social",
+  "section": "פוליטיקה",
+  "headline": "בנט ואייזנקוט נפגשו שוב במלון בהרצליה; צוות הלובי כבר פתח להם קבוצה",
+  "banners": [
+    "בנט ואייזנקוט נפגשו שוב במלון.",
+    "צוות הלובי כבר בקבוצה,",
+    "ושואל מי משלם על הקפה."
+  ],
+  "social": {
+    "style": "chat",
+    "name": "משמרת ערב לובי ☕",
+    "subtitle": "רונית, אלי, סהר, את",
+    "messages": [
+      {
+        "name": "אלי",
+        "text": "הם שוב פה. שולחן 4",
+        "time": "21:04",
+        "color": "#b0552b"
+      },
+      {
+        "name": "רונית",
+        "text": "קפה שלישי. החשבון פתוח מ-18 בנובמבר",
+        "time": "22:31",
+        "color": "#7a3b9f"
+      },
+      {
+        "name": "סהר",
+        "text": "שאלתי אם לסגור. אמרו שעדיין לא חתמו",
+        "time": "23:50",
+        "color": "#2f6f9f"
+      },
+      {
+        "me": true,
+        "text": "אז שיעשו כבר צ'ק אין",
+        "time": "23:51"
+      }
+    ]
+  },
+  "caption": "בנט ואייזנקוט נפגשו אמש לשיחה ארוכה במלון דן אכדיה, ודווח על \"התקדמות\" ללא חתימה. במלון לא מסרו אם החשבון נחתם.",
+  "image_queries": [
+    "hotel lobby night",
+    "luxury hotel lobby evening",
+    "hotel bar night empty"
+  ],
+  "ai_prompt": "an elegant hotel lobby lounge at night with empty armchairs and coffee cups on a low table, warm lights, softly out of focus, no people"
+}

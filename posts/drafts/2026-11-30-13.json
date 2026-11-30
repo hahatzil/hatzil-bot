@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-30-13",
+  "status": "new",
+  "created": "2026-11-30T09:10:00+02:00",
+  "story_url": "",
+  "headline": "הימין ניצח בספרד ותהיה שם ממשלה תוך שבועות; ישראל ביקשה מספרד להשאיל לה ראש ממשלה לשנה, ברוטציה",
+  "caption": "גוש הימין בספרד זכה בכ-185 מושבים, וראש הממשלה המכהן הודה בהפסדו עוד באותו לילה. בירושלים, שבה הבחירות התקיימו לפני חמישה שבועות, הביעו עניין \"בכל מה שעובד\". לפי ההצעה, ראש הממשלה הספרדי יכהן כאן ראשון, אם יסכים לחכות לאירוע ביטחוני רגיש.",
+  "section": "עולם",
+  "visual_brief": "spain parliament madrid",
+  "image_queries": [
+    "spain parliament madrid",
+    "spanish flag building",
+    "madrid congress"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "the Spanish parliament building in Madrid with Spanish flags, editorial news photo"
+}

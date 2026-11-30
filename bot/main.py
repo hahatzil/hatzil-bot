@@ -256,10 +256,21 @@ def ask_missing_people():
 
 
 def gemini_prompt(d):
+    """Prompt the editor pastes into Gemini. Composition depends on where text will sit, so the image is easy to use."""
+    if d.get("layout") == "social":
+        frame = ("Composition: this is only a BACKGROUND photo. A phone screen / social post will cover the upper "
+                 "two thirds and red headline strips the lower third, so keep the scene simple and readable around "
+                 "the edges, no main subject in the center, slightly out of focus depth of field. Portrait 4:5.")
+    elif d.get("layout") == "collage":
+        frame = ("Composition: dramatic wide background scene, empty middle area where an object will be pasted, "
+                 "darker bottom third for a headline. Portrait 4:5.")
+    else:
+        frame = ("Composition: one clear subject in the center, uncluttered background, nothing important near the "
+                 "top or bottom edge (the image is cropped to a wide 4:3 frame above a headline). Landscape 4:3.")
     return (f"Create a photorealistic image: {d['ai_prompt']}. "
             "Style: candid editorial news photograph, shot on a full-frame camera, 35mm lens, "
             "natural light, realistic skin texture, slightly muted colors, Israeli setting. "
-            "Landscape 4:3. No text, no logos, no watermark.")
+            f"{frame} No text, no logos, no watermark, no real famous people.")
 
 
 def send_alternatives(d, max_stock=5, max_ai=0):

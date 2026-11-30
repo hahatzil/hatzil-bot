@@ -58,6 +58,28 @@ body.social #card,body.social #banners,body.social #foot{z-index:2}
 #banners,#foot{display:none}
 body.social #banners,body.social #foot{display:flex}
 body.social #band,body.social #cutout{display:none}
+
+/* social variants: phone lock-screen notifications, group chat */
+body.social #card.notify{background:none;box-shadow:none;padding:0;color:#fff;left:70px;right:70px}
+.lock{text-align:center;text-shadow:0 2px 12px rgba(0,0,0,.45);margin-bottom:34px}
+.lock .dt{font:400 34px 'Heebo'}
+.lock .clk{font:700 150px/1 'Heebo';letter-spacing:-2px;direction:ltr}
+.nt{background:rgba(245,245,247,.82);backdrop-filter:blur(18px);border-radius:30px;padding:22px 28px 24px;margin-bottom:16px;color:#111;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.nt .top{display:flex;align-items:center;gap:14px;font:400 26px 'Heebo';color:#555}
+.nt .ic{width:44px;height:44px;border-radius:11px;display:flex;align-items:center;justify-content:center;color:#fff;font:700 24px 'Heebo'}
+.nt .tm{margin-inline-start:auto}
+.nt .tt{font:700 33px/1.25 'Heebo';margin-top:10px}
+.nt .tx{font:400 33px/1.35 'Heebo';white-space:pre-line}
+body.social #card.chat{padding:0;overflow:hidden;background:#efe7dc;border-radius:30px}
+.ch-h{background:#1f6f5c;color:#fff;display:flex;align-items:center;gap:18px;padding:22px 28px}
+.ch-h .av{width:72px;height:72px;flex-basis:72px;font-size:32px;background:#7aa79a}
+.ch-h .nm{font:700 32px 'Heebo'} .ch-h .sb{font:400 24px 'Heebo';opacity:.85}
+.ch-b{padding:20px 22px 24px;display:flex;flex-direction:column;gap:12px}
+.bb{max-width:82%;background:#fff;border-radius:22px;padding:12px 20px 10px;box-shadow:0 1px 2px rgba(0,0,0,.15);align-self:flex-start}
+.bb.me{background:#d9fdd3;align-self:flex-end}
+.bb .who2{font:700 25px 'Heebo'}
+.bb .tx{font:400 33px/1.35 'Heebo';white-space:pre-line}
+.bb .tm{font:400 21px 'Heebo';color:#777;text-align:left;direction:ltr}
 </style>
 </head>
 <body>
@@ -91,11 +113,22 @@ body.social #band,body.social #cutout{display:none}
   if(P.layout==="social"){
     const S=P.social||{}, av=(n,c)=>`<div class="av" style="background:${c||'#7a3b6e'}">${esc((n||"?").trim()[0])}</div>`;
     const st=S.stats||[];
+    if(S.style==="notify"){
+      $('card').classList.add('notify');
+      $('card').innerHTML=`<div class="lock"><div class="dt">${esc(S.date||"")}</div><div class="clk">${esc(S.clock||"")}</div></div>`+
+        (S.notifications||[]).map(n=>`<div class="nt"><div class="top"><div class="ic" style="background:${n.color||'#5a5a5a'}">${esc((n.icon||n.app||"?").trim()[0])}</div><span>${esc(n.app)}</span><span class="tm">${esc(n.time)}</span></div>${n.title?`<div class="tt">${esc(n.title)}</div>`:""}<div class="tx">${esc(n.text)}</div></div>`).join("");
+    } else if(S.style==="chat"){
+      $('card').classList.add('chat');
+      $('card').innerHTML=`<div class="ch-h"><div class="av">${esc((S.name||"?").trim()[0])}</div><div><div class="nm">${esc(S.name)}</div><div class="sb">${esc(S.subtitle||"")}</div></div></div><div class="ch-b">`+
+        (S.messages||[]).map(m=>`<div class="bb${m.me?' me':''}">${m.me?"":`<div class="who2" style="color:${m.color||'#1f6f5c'}">${esc(m.name)}</div>`}<div class="tx">${esc(m.text)}</div><div class="tm">${esc(m.time||"")}</div></div>`).join("")+`</div>`;
+    }
+    if(!S.style || S.style==="post"){
     let h=`<div class="who">${av(S.name,S.color)}<div><div class="nm">${esc(S.name)}</div><div class="hd">${esc(S.handle)}</div></div></div>
       <div class="txt">${esc(S.text)}</div><div class="meta">${esc(S.time)}${S.views?` · <b>${esc(S.views)}</b> צפיות`:""}</div>
       <div class="stats"><span>💬 ${esc(st[0]||"")}</span><span>🔁 ${esc(st[1]||"")}</span><span>♡ ${esc(st[2]||"")}</span><span>🔖 ${esc(st[3]||"")}</span></div>`;
     if(S.reply){const R=S.reply;h+=`<div class="reply"><div class="who">${av(R.name,R.color)}<div><div class="nm">${esc(R.name)}</div><div class="hd">${esc(R.handle)}</div></div></div><div class="txt">${esc(R.text)}</div></div>`;}
     $('card').innerHTML=h;
+    }
     lines=(P.banners&&P.banners.length)?P.banners:[P.headline];
     $('banners').innerHTML=lines.map(l=>`<div class="ban">${esc(l)}</div>`).join("");
   }
@@ -104,7 +137,7 @@ body.social #band,body.social #cutout{display:none}
   Promise.all([document.fonts.ready,...imgs]).then(()=>{
     if(P.layout==="collage") while(h.scrollHeight>330 && size>48){size-=2;h.style.fontSize=size+'px';}
     if(P.layout==="social"){const c=$('card'),b=$('banners');let t=38;
-      while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-30 && t>26){t-=2;c.querySelectorAll('.txt').forEach(e=>e.style.fontSize=t+'px');}
+      while(c.getBoundingClientRect().bottom>b.getBoundingClientRect().top-30 && t>26){t-=2;c.querySelectorAll('.txt,.tx').forEach(e=>e.style.fontSize=t+'px');}
       // characters: bottom-left below the post card. The son stands behind, the second figure in front and lower.
       // The red lines keep the author's breaks and sit over their bodies, below their faces.
       const fitBanners=()=>{let f=60;const ok=()=>[...b.children].every(x=>x.scrollWidth<=b.clientWidth+1);
