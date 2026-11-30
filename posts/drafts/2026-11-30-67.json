@@ -1,0 +1,15 @@
+{
+  "id": "2026-11-30-67",
+  "status": "new",
+  "created": "2026-12-01T00:05:00+02:00",
+  "section": "טכנולוגיה",
+  "headline": "סקר: 31% מהישראלים אומרים \"תודה\" לצ'אטבוט; 4% מתנצלים כשהם עונים לו באיחור",
+  "caption": "לפי הסקר, עוד 12% מאחלים לצ'אטבוט שבת שלום, ו-2% הזמינו אותו לחתונה. \"הוא היחיד ששואל אותי מה שלומי ומחכה לתשובה,\" אמרה אחת המשתתפות, שביקשה לא להיחשף כי הצ'אטבוט \"עלול להיפגע\".",
+  "image_queries": [
+    "woman laptop smiling",
+    "person typing laptop",
+    "woman computer home"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli woman in her 40s sitting at a kitchen table in front of a laptop, hands together in an apologetic gesture toward the screen, looking straight into the camera with an embarrassed smile"
+}

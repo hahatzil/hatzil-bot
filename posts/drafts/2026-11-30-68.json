@@ -1,0 +1,15 @@
+{
+  "id": "2026-11-30-68",
+  "status": "new",
+  "created": "2026-12-01T00:05:00+02:00",
+  "section": "תיירות",
+  "headline": "תייר ישראלי באתונה לא שאל אף ישראלי מאיפה הוא בארץ; השגרירות מנסה ליצור איתו קשר",
+  "caption": "לפי עדי ראייה, התייר עבר ליד שלושה זוגות ישראלים ברחוב ארמו, שמע עברית ופשוט המשיך ללכת. \"הוא אפילו לא אמר 'אה, גם אתם מהארץ?'\" סיפרה תיירת מראשון לציון. במשרד החוץ חוששים שמדובר במקרה של התבוללות.",
+  "image_queries": [
+    "tourist athens street",
+    "man tourist backpack",
+    "tourist map city"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli tourist in his 30s with a backpack and sunglasses walking alone down a busy Athens street, ignoring a group of loud Israeli tourists waving at him in the background, he looks straight into the camera with a calm expression"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2026-11-30-65",
+  "status": "new",
+  "created": "2026-12-01T00:05:00+02:00",
+  "section": "פוליטיקה",
+  "headline": "חבר כנסת חדש נשא נאום בכורה; שלושה חברי כנסת הקשיבו, שניים מהם בטעות",
+  "caption": "חבר הכנסת עלה לדוכן ונאם 22 דקות על חזונו לחינוך, לתחבורה ולשלום. הראשון במליאה חיכה להצבעה על חוק אחר, והשני נכנס לחפש מטען לטלפון. השלישי הקשיב באמת, אבל התברר שזה אבא שלו, שהגיע כאורח.",
+  "image_queries": [
+    "empty parliament hall",
+    "politician podium speech",
+    "empty seats auditorium"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a young politician in a suit at a parliament podium giving an enthusiastic speech to an almost empty plenary hall with rows of empty blue seats, only two people seated far apart, one looking at his phone, the speaker looking toward the camera"
+}
