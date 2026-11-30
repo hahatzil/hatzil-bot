@@ -1,0 +1,16 @@
+{
+  "id": "2026-11-30-54",
+  "section": "תחבורה",
+  "headline": "נהג מונית בתל אביב הדליק מונה; הנוסע הגיש תלונה במשטרה",
+  "caption": "\"הוא לחץ על כפתור ופתאום הופיעו מספרים,\" סיפר הנוסע, אבי כהן, 38, מרמת גן. \"אף אחד לא הכין אותי לזה.\" הנהג מסר כי התבלבל, וכי הנסיעה תעלה 120 שקל כרגיל.",
+  "visual_brief": "נהג מונית מצביע בגאווה על המונה ומסתכל למצלמה, הנוסע מאחור בהלם",
+  "image_queries": [
+    "taxi driver meter",
+    "taxi passenger back seat",
+    "taxi dashboard"
+  ],
+  "ai_prompt": "an Israeli taxi driver in his 50s turned around in the driver seat, proudly pointing at the taxi meter on the dashboard and looking straight into the camera, a passenger in the back seat looking alarmed",
+  "status": "new",
+  "created": "2026-11-30T22:40:00+02:00",
+  "needs_ai_image": false
+}

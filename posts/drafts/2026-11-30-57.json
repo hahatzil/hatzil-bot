@@ -1,0 +1,29 @@
+{
+  "id": "2026-11-30-57",
+  "section": "משפחה",
+  "reel_style": "story",
+  "music": "comedy",
+  "headline": "משפחה מהוד השרון ניסתה לצלם תמונה אחת לכרטיס חנוכה; הכרטיס יצא עם התמונה מ-2019",
+  "caption": "אחרי שלוש שעות, 212 ניסיונות ושני סוודרים קרועים, הוחלט פה אחד לחזור לתמונה הישנה. \"אף אחד לא ישים לב,\" אמרה האם. הבן, שהיה בתמונה בן שנתיים, בן היום תשע.",
+  "cast_en": "The family (same people in every image): mom about 40 with dark curly hair, dad about 45, bald with glasses, a teen girl about 15, a boy about 8, a grandmother with short white hair, and a small brown dog.",
+  "scenes": [
+    {
+      "text": "משפחה מהוד השרון ניסתה לצלם תמונה אחת לכרטיס חנוכה",
+      "prompt": "the whole family and the dog squeezed together on a living room sofa in matching blue sweaters, holding a lit hanukkiah, all smiling stiffly straight into the camera"
+    },
+    {
+      "text": "ניסיון 14: אבא עצם עיניים",
+      "prompt": "the same family on the same sofa, the dad has his eyes closed mid-blink while everyone else smiles into the camera"
+    },
+    {
+      "text": "ניסיון 61: הכלב יצא מושלם. כל השאר לא",
+      "prompt": "the same family on the sofa, the small dog sits perfectly posed looking into the camera while the people are a mess: the teen rolling her eyes, the boy pulling a face, the grandmother looking at her phone, the mom mid-yell"
+    },
+    {
+      "text": "הכרטיס יישלח עם התמונה מ-2019",
+      "prompt": "an old faded printed family photo from 2019 of the same family, the kids much younger (the boy a toddler), red-eye from the flash, slightly yellowed print"
+    }
+  ],
+  "status": "new",
+  "created": "2026-11-30T22:40:00+02:00"
+}
