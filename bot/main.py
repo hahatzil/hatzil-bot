@@ -213,7 +213,8 @@ def people_prompt(d):
     who = "; ".join(f"person {i + 1}: {c}" for i, c in enumerate(chars))
     return (f"A collage of {len(chars)} separate photorealistic people standing side by side, each one clearly cut out "
             f"from a different photo, with slightly different lighting, color and sharpness, like a cheap tabloid news "
-            f"collage. {who}. Waist-up, natural candid expressions, Israeli setting and clothing. "
+            f"collage. {who}. Waist-up, looking straight into the camera, each photo looks like it was taken on a "
+            "cheap digital camera with flat flash, Israeli setting and clothing. "
             "Plain solid white background behind them, no shadows on the background, no text, no logos, "
             "not famous people. Portrait orientation.")
 
@@ -262,7 +263,7 @@ def gemini_prompt(d):
     if d.get("layout") == "social":
         frame = ("Composition: this is only a BACKGROUND photo. A phone screen / social post will cover the upper "
                  "two thirds and red headline strips the lower third, so keep the scene simple and readable around "
-                 "the edges, no main subject in the center, slightly out of focus depth of field. Portrait 4:5.")
+                 "the edges, no main subject in the center, background a bit plain. Portrait 4:5.")
     elif d.get("layout") == "collage":
         frame = ("Composition: dramatic wide background scene, empty middle area where an object will be pasted, "
                  "darker bottom third for a headline. Portrait 4:5.")
@@ -270,8 +271,7 @@ def gemini_prompt(d):
         frame = ("Composition: one clear subject in the center, uncluttered background, nothing important near the "
                  "top or bottom edge (the image is cropped to a wide 4:3 frame above a headline). Landscape 4:3.")
     return (f"Create a photorealistic image: {d['ai_prompt']}. "
-            "Style: candid editorial news photograph, shot on a full-frame camera, 35mm lens, "
-            "natural light, realistic skin texture, slightly muted colors, Israeli setting. "
+            "Style: looks like a cheap staged stock photo shot on an inexpensive point-and-shoot digital camera: flat direct flash or plain overhead indoor light, slightly washed-out colors, mild noise and softness, everything in focus (no cinematic blur, no dramatic lighting), ordinary unglamorous Israeli setting. Real-looking ordinary people as the subject, preferably looking straight into the camera. "
             f"{frame} No text, no logos, no watermark, no real famous people.")
 
 
