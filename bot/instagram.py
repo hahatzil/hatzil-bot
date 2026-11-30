@@ -128,3 +128,30 @@ def refresh_instagram_login_token():
         return None
     same = r.get("access_token") == IG_TOKEN
     return {"days_left": int(r["expires_in"]) // 86400, "same_token": same}
+
+
+def media_insights(media_id):
+    """Reach / views / interactions for one post. Tries the newest metric set first, then older ones,
+    because which metrics exist depends on the API version and the media type."""
+    last = None
+    for metrics in ("reach,views,likes,comments,shares,saved", "reach,likes,comments,shares,saved", "reach"):
+        r = requests.get(f"{GRAPH}/{media_id}/insights",
+                         params={"metric": metrics, "access_token": IG_TOKEN}, timeout=30).json()
+        if "data" in r:
+            out = {}
+            for m in r["data"]:
+                if m.get("values"):
+                    out[m["name"]] = m["values"][0].get("value")
+                elif m.get("total_value"):
+                    out[m["name"]] = m["total_value"].get("value")
+            return out
+        last = r.get("error", {}).get("message", str(r))
+    raise RuntimeError(last)
+
+
+def account_info():
+    r = requests.get(f"{GRAPH}/{IG_USER_ID}", params={"fields": "username,followers_count,media_count",
+                                                     "access_token": IG_TOKEN}, timeout=30).json()
+    if "error" in r:
+        raise RuntimeError(r["error"].get("message", "unknown error"))
+    return r
