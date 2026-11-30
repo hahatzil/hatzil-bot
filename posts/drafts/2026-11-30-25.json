@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-25",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T13:30:00+02:00",
   "story_url": "https://www.ynet.co.il/economy/article/sjn00xscyql",
   "headline": "מוקד שירות הלקוחות של 019 קרס בזמן התקלה; הלקוחות לא שמו לב להבדל",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "a middle-aged Israeli man sitting on his couch with a phone pressed to his ear and a completely blank resigned expression, a cold cup of coffee beside him, morning light, press photo",
   "reel": true,
-  "music": "comedy"
+  "music": "comedy",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g296664763f27e1ee726911b83f1be177c592996306c69da26be1a614b9f91be3eb2c592529d98e843974e53ce892d79cd5704c4ab3f99dc34101ec6aaa9f6066_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g1b94d48908a94a9f3e61893f133a09d37ce67dc57ecd055e0620728538485a74a17ded2b78461ee9da35358981b81dba41159b98fe14474ee36ac0f1bf3a7e18_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/g8faae47a8f9ab4e5fd2758bcc5c5f59985bba6e479cd416ba73affcd33b6026af36f4505731003843c595a84ccf70933c1c04265596ee23126f7d7e769e90ede_1280.jpg",
+      "credit": "Pixabay / VinzentWeinbeer"
+    },
+    {
+      "url": "https://pixabay.com/get/g743298460da84c5bfc83882990b28e5aba894a3d6d40dcfeab0714dff223d1fa9897685918e703e34e7013839681a0505c95cc5462bacdaf27efaca88e8d8c97_1280.jpg",
+      "credit": "Pixabay / anaterate"
+    },
+    {
+      "url": "https://pixabay.com/get/g3e8fd8b4370c718d45af7a51b6f3afa419661ee4d40a9d29d4d93b3f5183e20371e4eadd91a1432a6a572ca5b718403c6868f64a603e62efa56499ffff0477d9_1280.jpg",
+      "credit": "Pixabay / HarryJBurgess"
+    },
+    {
+      "url": "https://pixabay.com/get/g628c2da3ccea1a9da2b2ae93cd6567e51c193f068b1d0186f30cf16d14d6ff8dbfab7dee1ab315a1c755033faaea017cfbeab013bc3933afc9f9b4051eac3d22_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gba599e0a06a3c1a4857c7dc935ccce6606a5bb07e02d3d883dfb4015712b77b548ce2994328107c3c1974a616601694db46539211b58a9ba12f86d65e90cac6e_1280.jpg",
+      "credit": "Pixabay / Joergelman"
+    },
+    {
+      "url": "https://pixabay.com/get/g3d7cf38aa6a66acb1ca4ec61ab3507c26db159be0736385b01683f61aac6d520f65e0119d674ad3d3406abe6431d8613f9562822abf36329a5796aad040df917_1280.png",
+      "credit": "Pixabay / MV-Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/ge4034e1581305b41658651b7cc7d064ea6fbc4fcf986e81ee3f256f0b8955741935bca4c54ee6e2aedd6e237e251b0fe8b936362f1c183ecdebb9d693cd97b83_1280.jpg",
+      "credit": "Pixabay / Shlomaster"
+    },
+    {
+      "url": "https://pixabay.com/get/g299921871a4a4b065b1e382983daa29839103a3d72bf708872957b928afc75fda3ce104a5bbc9fa943a64a368b4d30786167d0abf2a30521f318a9bfed9ddd7c_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/ga5c74f77a51995b081eb1d07764d7118cc7d77f8c65b41d6bec8015a06fef0753bdc5cb8dae99277fa175d87ac05546816190a5ac099bd4cf2b923c994180496_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g45365c660eee476115ddebf3e06ea17d7052b92a19c2ebf0903b7f0e6af8133e5089fb411ba690e50a374c22383675cb528cbb3785b8c4becd6e068b5e3b78ca_1280.jpg",
+      "credit": "Pixabay / Pitsch"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20man%20sitting%20on%20his%20couch%20with%20a%20phone%20pressed%20to%20his%20ear%20and%20a%20completely%20blank%20resigned%20expression%2C%20a%20cold%20cup%20of%20coffee%20beside%20him%2C%20morning%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20man%20sitting%20on%20his%20couch%20with%20a%20phone%20pressed%20to%20his%20ear%20and%20a%20completely%20blank%20resigned%20expression%2C%20a%20cold%20cup%20of%20coffee%20beside%20him%2C%20morning%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20man%20sitting%20on%20his%20couch%20with%20a%20phone%20pressed%20to%20his%20ear%20and%20a%20completely%20blank%20resigned%20expression%2C%20a%20cold%20cup%20of%20coffee%20beside%20him%2C%20morning%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ClickerHappy",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-25-v1.jpg",
+  "tg_message_ids": [
+    1072,
+    1073,
+    1079,
+    1080
+  ],
+  "active_message_id": 1072,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-25-r1.mp4",
+    "track": "comedy-pizzicato.mp3",
+    "msg": 1080
+  }
 }

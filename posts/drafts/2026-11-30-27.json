@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-27",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T13:30:00+02:00",
   "story_url": "https://www.timesofisrael.com/liveblog-november-30-2026",
   "headline": "אל על השיקה טיסה ישירה לבואנוס איירס, הארוכה בתולדותיה; הנוסעים התחילו למחוא כפיים לנחיתה כבר מעל ברזיל",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "the cabin of a passenger airplane mid-flight, dozens of Israeli passengers enthusiastically applauding while a flight attendant stands in the aisle looking tired, clouds visible through the windows, press photo",
   "reel": true,
-  "music": "news"
+  "music": "news",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g1fda61e7c258cd38d769867e63205c8d64cc898cd6eb9900686e25585a4e231d9af8d900d1f9f57600d23ee836d51d29c4069a50f14ca9c724d3f7f6537e8f67_1280.jpg",
+      "credit": "Pixabay / Javaistan"
+    },
+    {
+      "url": "https://pixabay.com/get/g0699dc68be25cdc6b82e113f74c07625e474a3d03c4a3da056f2f827abc12ee3de74af183639dc90a51068438cab81f3475fb04b240cb960004044494888c59a_1280.jpg",
+      "credit": "Pixabay / niekverlaan"
+    },
+    {
+      "url": "https://pixabay.com/get/gefe1ee3c28823f9ac70f8aee7cc0fdacd9b42763966f6a8311daeb9b1c06727b4be6979b0662a8e16597d9a3c751512c2b2222493f67ff871941bd6cb66aa66d_1280.jpg",
+      "credit": "Pixabay / annekroiss"
+    },
+    {
+      "url": "https://pixabay.com/get/g18cdd1928a43da252dd0f0f5f1cb8e9fdd732557f3194321806de35c37edd71bcf9a86fb3113d51b94942d87b12787448dac973b97fcc7a0e68aba6ac7241261_1280.jpg",
+      "credit": "Pixabay / StuBaileyPhoto"
+    },
+    {
+      "url": "https://pixabay.com/get/ge70075d41f29b6691539ba3b8f22b53ac413c972777172a7d0797f1010d2639533ad0b7f92c963adab5acaf782c8bd8a2826210d5f0e122d4d3adbb1ae219335_1280.jpg",
+      "credit": "Pixabay / Gigxels"
+    },
+    {
+      "url": "https://pixabay.com/get/g1c6d8d602a6db0b627bdc143ab7a37e8ff6eae205ab139c11d2a163c5239a5cacc85ddb871eea485b80a1480dc442bf4a07b824864dae33c36d570636c3facdc_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g9a0e38b200e2e0887ed1c273be971b19dba6d11f94667fc245b976c077905b60c3d1ef13bca939280515e7f006b2147c5bd5731af5f7469c3e553e737277f133_1280.jpg",
+      "credit": "Pixabay / OrnaW"
+    },
+    {
+      "url": "https://pixabay.com/get/g4430125ea7f0e165b99c65c38beae157d5daa97172c8dd074ada9750af58441010461ecd39c6523a3807979746ffe8357eacee14541079bc0587a5ea9785e687_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gfc29fd294b3cde65f9b7edc0eb31fcc5bfa58dc22b4b09dd37310e889019f00fcda1be6d922542bcabc68fb8699eeb475c5aa7e56f5d75b6022de1f4741bd0dd_1280.jpg",
+      "credit": "Pixabay / bottlein"
+    },
+    {
+      "url": "https://pixabay.com/get/g59db4c2cf0e7361b509449c896b78d499d240bd46e9932bc99879a81ac996ebc49f071feb128d92de02f063dd6fdb0c23e8e45566ef8e90ccf0f654849f78b1d_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g61aff9546950aa377dbfd4ab0bb3f2ef73ac4ec8ef39873e1f87124ac384e5024480d66982f8b2581806348a686bd9ed61cd4b6e29a447b0379d89e18a3adff5_1280.jpg",
+      "credit": "Pixabay / pavstern"
+    },
+    {
+      "url": "https://pixabay.com/get/gf66c1b978167f3bab1df491d7522bbb2f8833a48562937973ecd9d86137bf5f4f177404ab9e92e225276c0000b9bf76caacf84a778e15d1553f6cac945db86b7_1280.jpg",
+      "credit": "Pixabay / Fuzz"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20cabin%20of%20a%20passenger%20airplane%20mid-flight%2C%20dozens%20of%20Israeli%20passengers%20enthusiastically%20applauding%20while%20a%20flight%20attendant%20stands%20in%20the%20aisle%20looking%20tired%2C%20clouds%20visible%20through%20the%20windows%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20cabin%20of%20a%20passenger%20airplane%20mid-flight%2C%20dozens%20of%20Israeli%20passengers%20enthusiastically%20applauding%20while%20a%20flight%20attendant%20stands%20in%20the%20aisle%20looking%20tired%2C%20clouds%20visible%20through%20the%20windows%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20cabin%20of%20a%20passenger%20airplane%20mid-flight%2C%20dozens%20of%20Israeli%20passengers%20enthusiastically%20applauding%20while%20a%20flight%20attendant%20stands%20in%20the%20aisle%20looking%20tired%2C%20clouds%20visible%20through%20the%20windows%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Javaistan",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-27-v1.jpg",
+  "tg_message_ids": [
+    1090,
+    1091,
+    1097,
+    1098
+  ],
+  "active_message_id": 1090,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-27-r1.mp4",
+    "track": "news-bulletin.mp3",
+    "msg": 1098
+  }
 }

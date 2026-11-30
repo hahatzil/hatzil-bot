@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-26",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T13:30:00+02:00",
   "story_url": "https://ynet.co.il/economy/article/byun43cjxl",
   "headline": "שב\"א: הישראלים חסכו 1.6 מיליארד שקל בבלאק פריידיי",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "a narrow Israeli apartment entrance completely blocked by a tall pile of delivery cardboard boxes, a woman peeking over them smiling proudly, evening light, press photo",
   "reel": true,
-  "music": "upbeat"
+  "music": "upbeat",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb5a7e934564084865d35a8c746facb7ccd005dcebcdc97f8641157ce6b397e90b067a90a27b44dce0beba1e00d31cf75c211002840a29b59178e7e723df504fa_1280.jpg",
+      "credit": "Pixabay / MonsterDealz"
+    },
+    {
+      "url": "https://pixabay.com/get/g83bb708ad0e7860924c967998bcd39abdd28600e43902745c7cc587105b482b0b2eddc0523c2f6721b1d0b7f577cfade803611d6e5499e6499342d833ea35e21_1280.jpg",
+      "credit": "Pixabay / Bru-nO"
+    },
+    {
+      "url": "https://pixabay.com/get/gd56cbd0af5f1d5d230c88ec1c8ed718f6dbb7e93ced87432dcb07328a44be631883b877289ed7f24b7d9d3d794a132ac20591ee62159439963ed4fbd8c7b13b2_1280.jpg",
+      "credit": "Pixabay / gonghuimin468"
+    },
+    {
+      "url": "https://pixabay.com/get/g9736954d6b96291596d8d24a191132d65b61de6478fac0dc9ee714e1f168ec5ebaf39d91a23e2d7b561960039c9e59fdb9d098bdc6f0e8ae2924940657838e3d_1280.jpg",
+      "credit": "Pixabay / u_c48rf6ybx8"
+    },
+    {
+      "url": "https://pixabay.com/get/gd119472f133f7c1d88e0d2b74c66d940f0ad3b1bf16dcca2ec46cc7604106efa37055ef3b8bbf55c3ff73d5fb591937d47a6503934c8dd5d51624efc18e75d2e_1280.jpg",
+      "credit": "Pixabay / Hans"
+    },
+    {
+      "url": "https://pixabay.com/get/g311d59019d80b3b457e1e2e734cb88bcb8d43091f6ad750e92a952c4f4f37066c82be3f7f8f08f5ccad10989e33f1750e969705817c491bb6edf5b5d21f47ddf_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gada03db0fe6bdc3a13c31f5f627b5496f6721d3e3a8d716738fee592c772d726788af38fdeab946f67319e43c75d882d10b3c7b314399199af03b0d3db830524_1280.jpg",
+      "credit": "Pixabay / jamesfoley71"
+    },
+    {
+      "url": "https://pixabay.com/get/g21ef460e048716c6d5fb10d4b050dbbbf4d85ac6c24d28c79cdb49781bbc7500835cd9d0c9200d7bfb60acd4c8954a7735c7f5e7f4ebc335e1deb1ffe474e455_1280.jpg",
+      "credit": "Pixabay / pixel1"
+    },
+    {
+      "url": "https://pixabay.com/get/gf5b9675bbd255385977f9f7ccbb170471fe94924b6300742d31520d8f93262a457163a3ac44541c71462392897b47b955bd3626c8681a6b083c569052b289568_1280.jpg",
+      "credit": "Pixabay / haruudu"
+    },
+    {
+      "url": "https://pixabay.com/get/g8f952094e50dda09a2e57ad1361a22ca046b424e63afd351a7b38902647b37ea6600f7003df6e2896a77ade84289316c40286e8f73e0c8e6cd3b8298c61bd671_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gb15f1cf07626afe104a35735abada144c9a461cad9bee3f20ee202645c4fdcde79e3bec9b8951fbe4f0c235acd0bb2b25e375406cf3a3e342b10ea0e2fdb0358_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g501f1313ee14d8771c01b5d651d001980cdd07418a10b2084a98ab81d5236bf381072548a57517d452b24bd86c1d69f00698e2b5436cdaa02090deb5b0c7b300_1280.jpg",
+      "credit": "Pixabay / kaboompics"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20narrow%20Israeli%20apartment%20entrance%20completely%20blocked%20by%20a%20tall%20pile%20of%20delivery%20cardboard%20boxes%2C%20a%20woman%20peeking%20over%20them%20smiling%20proudly%2C%20evening%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20narrow%20Israeli%20apartment%20entrance%20completely%20blocked%20by%20a%20tall%20pile%20of%20delivery%20cardboard%20boxes%2C%20a%20woman%20peeking%20over%20them%20smiling%20proudly%2C%20evening%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20narrow%20Israeli%20apartment%20entrance%20completely%20blocked%20by%20a%20tall%20pile%20of%20delivery%20cardboard%20boxes%2C%20a%20woman%20peeking%20over%20them%20smiling%20proudly%2C%20evening%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / MonsterDealz",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-26-v1.jpg",
+  "tg_message_ids": [
+    1081,
+    1082,
+    1088,
+    1089
+  ],
+  "active_message_id": 1081,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-26-r1.mp4",
+    "track": "upbeat-pop.mp3",
+    "msg": 1089
+  }
 }
