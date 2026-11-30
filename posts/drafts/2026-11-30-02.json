@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T07:45:00+02:00",
   "story_url": "https://www.ynetnews.com/business/article/h1ee3gwezx",
   "headline": "מלחמת הסופגניות מסלימה: רשת שיווק הורידה את המחיר לשקל, והמתחרה הודיעה שתשלם ללקוחות שקל וחצי על כל סופגנייה",
@@ -13,5 +13,82 @@
     "supermarket bakery"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a woman in her late 40s pushing a supermarket cart piled high with trays of jelly donuts toward the exit, holding a fan of banknotes in her other hand with a satisfied expression, bright supermarket lighting"
+  "ai_prompt": "a woman in her late 40s pushing a supermarket cart piled high with trays of jelly donuts toward the exit, holding a fan of banknotes in her other hand with a satisfied expression, bright supermarket lighting",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g9a8e0c6435407b4679e925be7614c0b4255492bf0386c2beb412ac381a4225150c5141447d857a1b7392272dad852105a37a87e49cc8cc0919d4bab1cfa80166_1280.jpg",
+      "credit": "Pixabay / RitaE"
+    },
+    {
+      "url": "https://pixabay.com/get/gd4c12a9f4020df4d2960797eca6f72e17ab640a7f81650454d862637919aff6c13e21fe138396a4342fc551bfe0a9a189fb1bbf32bcf8af3a89658f8014a7c99_1280.jpg",
+      "credit": "Pixabay / shaq64"
+    },
+    {
+      "url": "https://pixabay.com/get/g0c158df50eaeb01e2d2321e14a9e562bb91b1863b2926b2f94532eeaf58dd49ecdddb4dcc3caf6db96d6cc8c1c12b62a984eed5b16ef5b0d705b568215a595b7_1280.jpg",
+      "credit": "Pixabay / Feygrace"
+    },
+    {
+      "url": "https://pixabay.com/get/ga6dba25c4cb9f43aa69d468b317c477fcb00393bf795ddf371635e1b2bf4d1610212adf4dd5949c88c956f5e70cffaf1c06b407cdccff1aa119851f2c5138420_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gede2aa709dedf4e961e62c4edca13b7b963aa4e66d759017b54377c3a8597e64f6b329ed34c7f319bd6a603fa5060d6ce146eeefcbde9571d5f960fd7e961ebf_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/gf9eeac239e60cc2e121067ceca7d7e15eb76164a274c13671ec3fa4bd1c28a2086aefdfe04f152d8f3c70ed2e4b6b3b7003d151064015771f34fc0e015d7e160_1280.jpg",
+      "credit": "Pixabay / cvictora"
+    },
+    {
+      "url": "https://pixabay.com/get/gaaa1776ae3e56eb7f813dfd7c6591700c501558ab82987ff35e3af5ed2f9e6aa5aef798ce94b05e7e04c26113c1040c7b962e3a21815bd5f3e4b60667d193eb7_1280.jpg",
+      "credit": "Pixabay / TastyLens"
+    },
+    {
+      "url": "https://pixabay.com/get/gf8f2561b5a58f40ec4f1a240fcd6499538c64804820397516284a9a6e4dc4e935e49f6e5875afa25e98b491db0f0a92f48ebefa7de2d9d58136318475de73fc1_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g1d4de00f051c4d216e1ebe4ebefa98940ab571dd3abda8c0f396166907fd4420caa8f276fc67809bc269b7b05210d32d6b2d9d9bf7015112b8e7e8870da2a81a_1280.jpg",
+      "credit": "Pixabay / ElasticComputeFarm"
+    },
+    {
+      "url": "https://pixabay.com/get/gdf17d6fff1b0f28a44fbad8034de6e74db3b1a4ec7f5217daac64ebf5d72f6ff8c5dfdc50810ccd3e5df94a3728482717802cb50cbaccf4ff357fd8b5c3b7094_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ge4d62a7199ea6486d7d2b1cd9389726fcebe2bdc26cf4b11f6b311bb0a245c7dafd917ac184121bd238fbdf271e248019b4f97596ae34b233a6cbfe7fbf21be8_1280.jpg",
+      "credit": "Pixabay / athree23"
+    },
+    {
+      "url": "https://pixabay.com/get/g8f3ee6f3adc86fc6a7e80602dfb106520a68bb4491e65f27b440c61c4ea09775b500f38601caec80fd575c6668afbcdebf5b08a4d0e0be13accf057e8f0bdc88_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20woman%20in%20her%20late%2040s%20pushing%20a%20supermarket%20cart%20piled%20high%20with%20trays%20of%20jelly%20donuts%20toward%20the%20exit%2C%20holding%20a%20fan%20of%20banknotes%20in%20her%20other%20hand%20with%20a%20satisfied%20expression%2C%20bright%20supermarket%20lighting%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20woman%20in%20her%20late%2040s%20pushing%20a%20supermarket%20cart%20piled%20high%20with%20trays%20of%20jelly%20donuts%20toward%20the%20exit%2C%20holding%20a%20fan%20of%20banknotes%20in%20her%20other%20hand%20with%20a%20satisfied%20expression%2C%20bright%20supermarket%20lighting%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20woman%20in%20her%20late%2040s%20pushing%20a%20supermarket%20cart%20piled%20high%20with%20trays%20of%20jelly%20donuts%20toward%20the%20exit%2C%20holding%20a%20fan%20of%20banknotes%20in%20her%20other%20hand%20with%20a%20satisfied%20expression%2C%20bright%20supermarket%20lighting%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / RitaE",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-02-v1.jpg",
+  "tg_message_ids": [
+    877,
+    878,
+    884
+  ],
+  "active_message_id": 877,
+  "kb": 3
 }

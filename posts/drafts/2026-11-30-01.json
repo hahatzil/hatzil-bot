@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T07:45:00+02:00",
   "story_url": "https://www.timesofisrael.com/liveblog-november-30-2026",
   "headline": "ראש מפלגה הודיע כי לא יחתום על ההסכם הקואליציוני לפני שיקרא אותו; בכנסת חוששים מתקדים מסוכן",
@@ -13,5 +13,82 @@
     "thick paper stack"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a middle-aged politician in a dark suit at a long conference table slowly reading a thick bound document with a highlighter, while three anxious aides stand behind him holding pens and checking their watches, fluorescent office light"
+  "ai_prompt": "a middle-aged politician in a dark suit at a long conference table slowly reading a thick bound document with a highlighter, while three anxious aides stand behind him holding pens and checking their watches, fluorescent office light",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g66e69ba31dd08a4673c0071a0c8e55d490f5bfcaa4f94f3bba4b10e0ac95b6f0fa6c3792fa296fff8504a47bcb4674162b123acba6f05b28c00805219ef96dd5_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/ga01711d94403973c664a435f12f368633c47cb0c1f1a347b5da2758aac4660353186ca3e30ee480c0dc20dcaf4a90eac0ad9b3d3686e57e1600fee73799d802e_1280.jpg",
+      "credit": "Pixabay / AymaneJed"
+    },
+    {
+      "url": "https://pixabay.com/get/g784a7e82be50cedac6011fea35d02a39150a965b85396104ea38df1fb3935f67002f6a2edf8744ce17d79f3f3c592d4622be05e98861035051b9eec4be532f13_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga090a223c070db9c76c77a448186b4048b5cf3d82131fd92c3b559ef85f4df696bca34bd46a9ece0c0a1d9245f1070c097d3cd8847829145b78936a0776de120_1280.jpg",
+      "credit": "Pixabay / TheDigitalWay"
+    },
+    {
+      "url": "https://pixabay.com/get/g89e40fa6a0f1e2c8b6d72559423034351deaca9a52eaa02a382149df99f5316f3c7b557e57e6dfd16c94d5b954aa7f5d69f945f4e619181dfe1bf9d31afeec7b_1280.jpg",
+      "credit": "Pixabay / Maximilianovich"
+    },
+    {
+      "url": "https://pixabay.com/get/gd20c02e7c03ca418e68840a5bfd686497c4c5a5a99a7a3a9c460f72eae7d6a9b6343acb3925c7f6d1343e6904592e6cf7d966b391eb97a1d59bc67b6b032d786_1280.jpg",
+      "credit": "Pixabay / Hermann"
+    },
+    {
+      "url": "https://pixabay.com/get/ga34d3d6f89ef56c72641475afa69a502a704b84586914dea6f3938dd63994510d5f82d209314e3b5c73e14e5c74401ac1f00186be1c9406d150ec2c35951d350_1280.jpg",
+      "credit": "Pixabay / AymaneJed"
+    },
+    {
+      "url": "https://pixabay.com/get/g688efdbd119a456a759ee2acaa60518fcbd642f434ae07814638e5501566402496439ce55924afec11b60926d9cb3be70ff5a25afce12cffef622292f8b816dc_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/gfcb64e6455fb9be47d35649dc0488b8035be6fd663f9bd0b7153d37f1a389fd18680dcc3a75ed4b39c9164950cc7eddcbfd24d9b2147bcef4abede0ef6077c4d_1280.jpg",
+      "credit": "Pixabay / 4262159"
+    },
+    {
+      "url": "https://pixabay.com/get/g7a1f5c68ad0adc13e96b5ef02138bc3c0f6fc11ce2aaec1bad29fce369bf87aa8445c891668df90d199743ab46af550cd386c2b7daf06ca28b48fb75894f149e_1280.jpg",
+      "credit": "Pixabay / OleksandrPidvalnyi"
+    },
+    {
+      "url": "https://pixabay.com/get/g9e407d458a237519d7ff2c6c0d309e6fd63855b9c503005faf507c1f24cd54025155b8e9a73def2e756e875d0122fddd54727579d2c7085ac9b37bff91b9dda4_1280.jpg",
+      "credit": "Pixabay / ernestoeslava"
+    },
+    {
+      "url": "https://pixabay.com/get/g23958ae646a14b854a12ab66b5528a773d9609e4a1b922164f807b071cdd35926e9fc46ac0d39858c8dddca33a7736063f9a9888402107497ba6e2724f947a32_1280.jpg",
+      "credit": "Pixabay / bohdanchreptak"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20politician%20in%20a%20dark%20suit%20at%20a%20long%20conference%20table%20slowly%20reading%20a%20thick%20bound%20document%20with%20a%20highlighter%2C%20while%20three%20anxious%20aides%20stand%20behind%20him%20holding%20pens%20and%20checking%20their%20watches%2C%20fluorescent%20office%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20politician%20in%20a%20dark%20suit%20at%20a%20long%20conference%20table%20slowly%20reading%20a%20thick%20bound%20document%20with%20a%20highlighter%2C%20while%20three%20anxious%20aides%20stand%20behind%20him%20holding%20pens%20and%20checking%20their%20watches%2C%20fluorescent%20office%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20politician%20in%20a%20dark%20suit%20at%20a%20long%20conference%20table%20slowly%20reading%20a%20thick%20bound%20document%20with%20a%20highlighter%2C%20while%20three%20anxious%20aides%20stand%20behind%20him%20holding%20pens%20and%20checking%20their%20watches%2C%20fluorescent%20office%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / congerdesign",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-01-v1.jpg",
+  "tg_message_ids": [
+    869,
+    870,
+    876
+  ],
+  "active_message_id": 869,
+  "kb": 3
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T07:45:00+02:00",
   "story_url": "https://sg.finance.yahoo.com/news/israel-set-become-worlds-25th-171140678.html",
   "headline": "תחזית: המשק הישראלי יצמח ב-4.5% בשנה הבאה; האוצר הציב מסך ענק בתל אביב כדי שהציבור יוכל לראות את הצמיחה",
@@ -13,5 +13,82 @@
     "family watching outdoors"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a crowd of ordinary people photographed from behind in an urban plaza, staring up at a giant outdoor screen showing a rising green line chart, a father with two kids on his shoulders in the foreground, overcast morning light, no readable text"
+  "ai_prompt": "a crowd of ordinary people photographed from behind in an urban plaza, staring up at a giant outdoor screen showing a rising green line chart, a father with two kids on his shoulders in the foreground, overcast morning light, no readable text",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd85680bcebcc5f2c8736345c3442670a935aa75b67593b7b1b86d8b791d05fcc9a972b8e36832bb84368200ee3b916f8fd330aab941c8ffe72396714a6e36967_1280.jpg",
+      "credit": "Pixabay / SplitShire"
+    },
+    {
+      "url": "https://pixabay.com/get/g7b01421e24c60ebb3843655ca8fbf8a6e7909c84d7fffe61b99232bf5f9ee10e00d37383f3337f0d64bc7bb22b5a03710228bbb727d83c2d37bad97b84822fa1_1280.jpg",
+      "credit": "Pixabay / Lalmch"
+    },
+    {
+      "url": "https://pixabay.com/get/g34c5bd6345416c4bebb36c501e306f1d5bb5ce7dd912289d8e7e590177516188df3f7e896fcf7b8fa389f2155248ed41aa9d58577f42b5b4e9b2ce35d570b256_1280.jpg",
+      "credit": "Pixabay / Leuchtturm81"
+    },
+    {
+      "url": "https://pixabay.com/get/g5f4b05f18d51e6e39fb8a5f1d6b2baabaa490f8cfc81e9bfe2826e56eec2f9655c656173d72fb9b63d861292c84fb6209c70d2f2402e8da1a64d509ac4f1e9e6_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g7ff4c451ebb67b18b6d3c1e6ba163b85008a931f71587c75c46d497b52851b9d46fdc09d9f9ba04db95a51d38d1a910199517839f55131d97cddbfb9592b7efa_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gb79a8139695e33b36451e622f7ffdaefb05c140f07833bf378c51dcc80397c2a98b7ffbf08e460464ff3fe53b69cdb2ec44e8bf97226bd639c869a6a06fd0b63_1280.jpg",
+      "credit": "Pixabay / 1532276"
+    },
+    {
+      "url": "https://pixabay.com/get/g0aa9b7cf8dd29307e1ad850878b43bc74ac611c45f06ce85d093f4218dadb6585601a7a4bdf94597a420b18004fa38465de62be7f63fb34a49170cccafe136bb_1280.jpg",
+      "credit": "Pixabay / fredrikwandem"
+    },
+    {
+      "url": "https://pixabay.com/get/g5488ca4b758300789d84e85a3f65bae65a0f23ffcd24820827ce923704c313eba766d71e984648b37820a1e25857d5c764d44c45b484dbb3dd2f84961a2c74f5_1280.jpg",
+      "credit": "Pixabay / 3844328"
+    },
+    {
+      "url": "https://pixabay.com/get/gce124040b4fec52ee1941490994394d451dac6418d5f320bc9932d0c25ad570f53c73f942540504b7619180e672a3428606cce7d910ac8bc23e6ca6e267989ab_1280.jpg",
+      "credit": "Pixabay / tx0402"
+    },
+    {
+      "url": "https://pixabay.com/get/ga4eb650dabe199bfa54c8b2edeef34ff9ecd0d7fed4875cee89a0344d87073543d2f74b600573310dda0abdd5aa278835744dca0aaf9f6bd6520e46c6d4e468a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gcae89d1e30efa9231ea9176a77c711762d5c9d051a4079554c942ba5b5499ab8d1852f4cc62ca7e07befa4f69aa17dd3461fb9a8c210e782adf973519e4b85e0_1280.jpg",
+      "credit": "Pixabay / AS_Photography"
+    },
+    {
+      "url": "https://pixabay.com/get/g54e77301ec9ad44d21fc592d84217dea41c5c581dcb53770898742473c9af969032649dab2c202eec9d6b5993330b3c28a21dcd98033bc3ce0317b62720e5b73_1280.jpg",
+      "credit": "Pixabay / Barni1"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowd%20of%20ordinary%20people%20photographed%20from%20behind%20in%20an%20urban%20plaza%2C%20staring%20up%20at%20a%20giant%20outdoor%20screen%20showing%20a%20rising%20green%20line%20chart%2C%20a%20father%20with%20two%20kids%20on%20his%20shoulders%20in%20the%20foreground%2C%20overcast%20morning%20light%2C%20no%20readable%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowd%20of%20ordinary%20people%20photographed%20from%20behind%20in%20an%20urban%20plaza%2C%20staring%20up%20at%20a%20giant%20outdoor%20screen%20showing%20a%20rising%20green%20line%20chart%2C%20a%20father%20with%20two%20kids%20on%20his%20shoulders%20in%20the%20foreground%2C%20overcast%20morning%20light%2C%20no%20readable%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowd%20of%20ordinary%20people%20photographed%20from%20behind%20in%20an%20urban%20plaza%2C%20staring%20up%20at%20a%20giant%20outdoor%20screen%20showing%20a%20rising%20green%20line%20chart%2C%20a%20father%20with%20two%20kids%20on%20his%20shoulders%20in%20the%20foreground%2C%20overcast%20morning%20light%2C%20no%20readable%20text%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / SplitShire",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-06-v1.jpg",
+  "tg_message_ids": [
+    909,
+    910,
+    916
+  ],
+  "active_message_id": 909,
+  "kb": 3
 }

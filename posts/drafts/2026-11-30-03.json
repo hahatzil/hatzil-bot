@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T07:45:00+02:00",
   "story_url": "https://www.ynetnews.com/business/article/skofzljxze",
   "headline": "מחקר: כדי להתקבל למשרת ג'וניור בהייטק נדרשים היום שבע שנות ניסיון ומכתב המלצה מהבינה המלאכותית שתחליף אותך",
@@ -13,5 +13,82 @@
     "young man laptop"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a nervous young man in his mid-20s in an oversized blazer sitting alone across a desk from a laptop that is conducting his job interview, clutching a printed resume, sterile modern office, cold daylight"
+  "ai_prompt": "a nervous young man in his mid-20s in an oversized blazer sitting alone across a desk from a laptop that is conducting his job interview, clutching a printed resume, sterile modern office, cold daylight",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb469deec3a7513976566722dd39fcd1a7e4770652814a828367ddc58be71c4ef7dc50f33c6be9b1c2fd9c0ba873a57a76083711b33555f31924170dccf80b3c7_1280.jpg",
+      "credit": "Pixabay / erwinbosman"
+    },
+    {
+      "url": "https://pixabay.com/get/gca3839cd0d863b0bfd5cd4fce74b41f3616f83c56e859601dfb8c8fa21e8aad4f2f84523c15c700f3603420402513906bfd6ff04a3149897e6d01821a8ecef6d_1280.jpg",
+      "credit": "Pixabay / Barta4"
+    },
+    {
+      "url": "https://pixabay.com/get/ge42eac77212031e0dedc44c74c1c181c669b2268f07551da83f4a9da530dcbd55c6f37e1279acf339c49b5f8b4a66eb345e8d214b96da7fcb4c84e008b1e3a07_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g389fe370353a9227af74325fa77b0069ad1c1437c007ca362ea4b891c17a0d0d0350f4398a29fb9d1370d6ad4720216208080d1c6dc60b238f8c2fdf081d8d80_1280.jpg",
+      "credit": "Pixabay / kirill_makes_pics"
+    },
+    {
+      "url": "https://pixabay.com/get/gf008fca69335769be64545e3890936f9b944fded6d4919dafcd1cfa484af5a283f91321f746344282aab1f3f1d28d377b2a0817239ce590f6296668f0435e938_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g594f9f05790ef2088a731ae61016b0d707ba9dd277fa58cda28cdbb4713c47fd2cbc020270e0d5e26da7dab1ccf7551d3781b3a9284118ac380353d2e07a9315_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g4b8d59a9535a93868e06f2d97c6d3cfd7099de424dd65ff1eb937f3ef355aff9d64c9971d7ad400426c71cc83abd6717da167f4e6a39eb8ba28148c64a9c02db_1280.jpg",
+      "credit": "Pixabay / erwinbosman"
+    },
+    {
+      "url": "https://pixabay.com/get/g31d91984c160d303876091043915029e807e0ff587b5f312b4840c70ab45a018c6f51b3a60d028ea9c750fc32edb655843ec28f132cb62445908c137f93c682a_1280.jpg",
+      "credit": "Pixabay / myrfa"
+    },
+    {
+      "url": "https://pixabay.com/get/g151651379c83f1ed99cb7fdcf9007e25036151186b627d82240513a8a99534b43429647f0e7efcf39f6e2888d46d0d65bc37014cc0f43ff23d6fb77a8875a7fd_1280.jpg",
+      "credit": "Pixabay / Macdongtran"
+    },
+    {
+      "url": "https://pixabay.com/get/g250d936295dce331a0c2e49470b1b14754c2e0c76a5b4ae323d20e32f5625540704d268abe975f10c7a1e9117dfedb5e88e073f44c7131ad1a17b1af2a5139d1_1280.jpg",
+      "credit": "Pixabay / 5138153"
+    },
+    {
+      "url": "https://pixabay.com/get/g96d1fff66d7fd159bb24ca573bf96345ca482ba1dc3a18194a2ac92fbc1791087c8250aba7e35f522bb3b829c16a48c1287941978b07207529731fc264681639_1280.jpg",
+      "credit": "Pixabay / Goumbik"
+    },
+    {
+      "url": "https://pixabay.com/get/gafe32970003faad30bc55c0a1bcad63b055a98675ac3de6f8586d905038d06b94fc0ef21b5b8d6bf2dc0df85437cc7ea17a42b19c66692f41c65ae1b6c472a3b_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20nervous%20young%20man%20in%20his%20mid-20s%20in%20an%20oversized%20blazer%20sitting%20alone%20across%20a%20desk%20from%20a%20laptop%20that%20is%20conducting%20his%20job%20interview%2C%20clutching%20a%20printed%20resume%2C%20sterile%20modern%20office%2C%20cold%20daylight%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20nervous%20young%20man%20in%20his%20mid-20s%20in%20an%20oversized%20blazer%20sitting%20alone%20across%20a%20desk%20from%20a%20laptop%20that%20is%20conducting%20his%20job%20interview%2C%20clutching%20a%20printed%20resume%2C%20sterile%20modern%20office%2C%20cold%20daylight%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20nervous%20young%20man%20in%20his%20mid-20s%20in%20an%20oversized%20blazer%20sitting%20alone%20across%20a%20desk%20from%20a%20laptop%20that%20is%20conducting%20his%20job%20interview%2C%20clutching%20a%20printed%20resume%2C%20sterile%20modern%20office%2C%20cold%20daylight%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / erwinbosman",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-03-v1.jpg",
+  "tg_message_ids": [
+    885,
+    886,
+    892
+  ],
+  "active_message_id": 885,
+  "kb": 3
 }

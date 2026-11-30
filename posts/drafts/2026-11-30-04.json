@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T07:45:00+02:00",
   "story_url": "",
   "headline": "בעל דירה בגבעתיים הודיע על העלאת שכר הדירה ב-9% בגלל \"המצב\"; כשנשאל איזה מצב, הצביע על הכול",
@@ -13,5 +13,82 @@
     "apartment for rent"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an older man in a cardigan standing in the doorway of a modest apartment, spreading his arms wide in a vague all-encompassing gesture, while a bewildered young woman tenant holds her phone and stares at him, stairwell light"
+  "ai_prompt": "an older man in a cardigan standing in the doorway of a modest apartment, spreading his arms wide in a vague all-encompassing gesture, while a bewildered young woman tenant holds her phone and stares at him, stairwell light",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g2825394aa2970c255c6b4819b4fc1f45165c6c6945bd36e2e64847d2f2cbd2d09ccfc85f269a62bb5c46683f9d856c7958182411c3da84e3c31c33bda8cdeef6_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/g02e8792080b525c43238b2e41f0c890e0eb6a69a8f27a31b3af95fe46058e1286bce4c6e1027ff57bd70977943dfbcf61d1776ee560219556303abd3af7088ba_1280.jpg",
+      "credit": "Pixabay / JerzyGórecki"
+    },
+    {
+      "url": "https://pixabay.com/get/g8311eca41e5d98fb27c2afdb5b94671345d3829cc6d2757093c5a6fc431389a08a7aebc3d2f06941e0b6162f239dc3b6a2bd06ae765e53322d4c5804a1aa57ab_1280.jpg",
+      "credit": "Pixabay / antonin77"
+    },
+    {
+      "url": "https://pixabay.com/get/g658e60e0074537fc5c3d6098ac5fd3a5769c99bd14b5a36deb0f1987578d77bbf8c654addbfff310379aeabfc9a084188ea49cdf09a901adb478f6ef6ce8d3d0_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/gabeaca750a1052f4bd3ea55180a91c298e55b66f42db504f73101f64f3f4d4b87629f78f2746f5458185d87c0e6edd708806565372615cc9e1474a4b15d99971_1280.jpg",
+      "credit": "Pixabay / sewuparistudio"
+    },
+    {
+      "url": "https://pixabay.com/get/gc88728a19c0df9124ad1e766ce54d6c5f1fc194c70589cce58979ca1f034686c5c5c7b3f1b0f8f8e98ae8915162dc50e56a21c3ebd7d5cb28710323cd1b9d355_1280.jpg",
+      "credit": "Pixabay / antonin77"
+    },
+    {
+      "url": "https://pixabay.com/get/g2fcb53c10ff819d0415728ad0c111f88f8d0a6db6e91275ed6c2d5bd4f49d5c1c6131e2a53227c0345e6c61c73154314c1974a0ebddefc8e2506c7ab87ea755d_1280.jpg",
+      "credit": "Pixabay / Schluesseldienst"
+    },
+    {
+      "url": "https://pixabay.com/get/gef0ae66614bf57719ac9f74b740784b3eb1210a34463d31d58d40b29e2b4f48c9e23b96805615ec2056bba1c702aa812e58328173ff512147391a6dc69c864e3_1280.jpg",
+      "credit": "Pixabay / Zhumabaevna"
+    },
+    {
+      "url": "https://pixabay.com/get/g0ee2a45f732632ebb9d1d7636415f864a0fcd4300c0af12d967ac0243db0cf741d46d2330d1b963088a4672277db0971a1652b893784d911c979ff487c58b8e6_1280.jpg",
+      "credit": "Pixabay / ed4st"
+    },
+    {
+      "url": "https://pixabay.com/get/g478fd5ecdf6645bf5a828962a6fdd20eaa7268ff80c3b4a9578936a3652316138e0535525c95a70fe9e9bed82b17cef115ab7a638512261ce85938623511023c_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/g71c2ded8bdf64bcdde853acf2eb1c60d6ac9f8e6d505962fec38e13e8f479840bb524d0e993ad05223b9fe3e05570d925537afce9404edfc741c8abd7ff225ad_1280.jpg",
+      "credit": "Pixabay / Rocapurpura"
+    },
+    {
+      "url": "https://pixabay.com/get/ga210b30d8214d97c01d96ca0cbd2ade99b06fd7d094230334c35eef700f222d8b4ed48a67c3e5dd6d379eb8d9e700c52990cdc9c6b12a15467b7594ef35e695b_1280.jpg",
+      "credit": "Pixabay / ThorstenF"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20older%20man%20in%20a%20cardigan%20standing%20in%20the%20doorway%20of%20a%20modest%20apartment%2C%20spreading%20his%20arms%20wide%20in%20a%20vague%20all-encompassing%20gesture%2C%20while%20a%20bewildered%20young%20woman%20tenant%20holds%20her%20phone%20and%20stares%20at%20him%2C%20stairwell%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20older%20man%20in%20a%20cardigan%20standing%20in%20the%20doorway%20of%20a%20modest%20apartment%2C%20spreading%20his%20arms%20wide%20in%20a%20vague%20all-encompassing%20gesture%2C%20while%20a%20bewildered%20young%20woman%20tenant%20holds%20her%20phone%20and%20stares%20at%20him%2C%20stairwell%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20older%20man%20in%20a%20cardigan%20standing%20in%20the%20doorway%20of%20a%20modest%20apartment%2C%20spreading%20his%20arms%20wide%20in%20a%20vague%20all-encompassing%20gesture%2C%20while%20a%20bewildered%20young%20woman%20tenant%20holds%20her%20phone%20and%20stares%20at%20him%2C%20stairwell%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Tumisu",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-04-v1.jpg",
+  "tg_message_ids": [
+    893,
+    894,
+    900
+  ],
+  "active_message_id": 893,
+  "kb": 3
 }

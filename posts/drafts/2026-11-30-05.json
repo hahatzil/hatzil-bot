@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T07:45:00+02:00",
   "story_url": "",
   "headline": "בנק גדול שלח ללקוח סקר שביעות רצון על שיחתו עם המוקד הטלפוני; הלקוח עדיין בהמתנה",
@@ -13,5 +13,82 @@
     "waiting phone call"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an exhausted man slumped on a couch late at night with one phone on speaker playing hold music on the cushion beside him, staring blankly at a second phone in his hand, dim living room lamp light"
+  "ai_prompt": "an exhausted man slumped on a couch late at night with one phone on speaker playing hold music on the cushion beside him, staring blankly at a second phone in his hand, dim living room lamp light",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gfb349878543e000747087ff5016584b0a76d0696ef348d53ac2d39be697fc8fe1c32d4c423a81c578ff06dc907473a36d6d7c1ae643d80cff97c5a54ca144a36_1280.jpg",
+      "credit": "Pixabay / RobinHiggins"
+    },
+    {
+      "url": "https://pixabay.com/get/g7b2eb20a3a47a7e0f7378aa53cb1d18704e2aaca28b9b1dfce5a77b1d8a4f3538ab26ed6f630b505bc7fa37cd279aaac29b45633b580e5497a50405769774445_1280.jpg",
+      "credit": "Pixabay / 15181329"
+    },
+    {
+      "url": "https://pixabay.com/get/g25e8fb28406e02760c3eb24515b349f83c9b9a5c50a35c576ed57c82bc9eec78f77800edf894aba5859afa9dd25c56b81f9a0c6b291dfb5fb21597b7344a5b58_1280.jpg",
+      "credit": "Pixabay / friday2022"
+    },
+    {
+      "url": "https://pixabay.com/get/g7ea1d8a7b33ed8a48d8be31c7cbc251a21519e9e7aff4a0fa872af1c9a4558d121b93fe5c9091aec931ee6ea3db4454c912b30b96ab55490c4ecd80c13279174_1280.jpg",
+      "credit": "Pixabay / Arulonline"
+    },
+    {
+      "url": "https://pixabay.com/get/ga096e4a510c25ebe06773815d549c208d6b0dd58051411eb9ecda19195c6abb46290518c325cccb85114831ce52e4ddc54c80e17bbc8f7823acb31a2fceaf5a1_1280.jpg",
+      "credit": "Pixabay / rinkujareda93"
+    },
+    {
+      "url": "https://pixabay.com/get/g1fc23d02beb12c57913d1144e75351b7b1d59d9684d86bb99ec1cc807690bfe121c847a8209c6c07016afceb9923a3b16f118f8d5c03e7b8f786ac78f20805f5_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g140d46e644ad8effc92624d331143544699b484815c9eaf655fe8ea5874f4105144c17dd68a3caacbdbdb2d82ed4aed713d95a7434b1b7fdad476c3487da0255_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g7ac4bd5d2a89861a78b0e9d470b348c966277327a536c2e1a355bfea437ced8e00b2ffebbec7c400dc062042fd16191d3948e3e518689841fb20fb652ffaeddc_1280.jpg",
+      "credit": "Pixabay / Icsilviu"
+    },
+    {
+      "url": "https://pixabay.com/get/g75082a78af733436fba2b1d9507947600b4789fecb90fddc0c53822b6e53b60c178ca530b19a7e29ae422f5603d2db06990c8377570d84dc564ce32c292ccfc3_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/geb62ecdfabde410a426a552af0907388f3d9bd47e3ca22e596c2f1f9fbb4d437f0ceb1243884d9abfa803c6a4fea863491749a82ea16eca140d69c2fff4faaa7_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd714e3979b71ca644809a97eecd6c8d7f82948d9e3f452f65c539827e62842e04965b3b7736adbc2a657546fccc7d5412e602db889be74c492a966b5ff95200_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g9a9f817ee2a599d140429602449ad91daf0fb69433f553cb7bda0cbba61f04566504e4451ccb87475e97c94fbbe81e34600308d55cce21d9a98e9b2caa11a49d_1280.jpg",
+      "credit": "Pixabay / Alesya-Lesechka"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20man%20slumped%20on%20a%20couch%20late%20at%20night%20with%20one%20phone%20on%20speaker%20playing%20hold%20music%20on%20the%20cushion%20beside%20him%2C%20staring%20blankly%20at%20a%20second%20phone%20in%20his%20hand%2C%20dim%20living%20room%20lamp%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20man%20slumped%20on%20a%20couch%20late%20at%20night%20with%20one%20phone%20on%20speaker%20playing%20hold%20music%20on%20the%20cushion%20beside%20him%2C%20staring%20blankly%20at%20a%20second%20phone%20in%20his%20hand%2C%20dim%20living%20room%20lamp%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20man%20slumped%20on%20a%20couch%20late%20at%20night%20with%20one%20phone%20on%20speaker%20playing%20hold%20music%20on%20the%20cushion%20beside%20him%2C%20staring%20blankly%20at%20a%20second%20phone%20in%20his%20hand%2C%20dim%20living%20room%20lamp%20light%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / RobinHiggins",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-05-v1.jpg",
+  "tg_message_ids": [
+    901,
+    902,
+    908
+  ],
+  "active_message_id": 901,
+  "kb": 3
 }
