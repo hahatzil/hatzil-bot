@@ -1,0 +1,32 @@
+<!doctype html><html lang="he"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css">
+<style>
+#bg{position:absolute;inset:0;background:url(../bg-phone.jpg) 30% center/cover;filter:brightness(.7)}
+.cap{position:absolute;left:60px;right:60px;top:760px;text-align:center;opacity:0}
+.cap .k{display:block;font-size:56px;font-weight:900;color:#ffe14d;-webkit-text-stroke:3px #000;paint-order:stroke fill;margin-bottom:10px}
+.cap .x{font-size:96px;font-weight:900;color:#fff;line-height:1.15;-webkit-text-stroke:7px #000;paint-order:stroke fill}
+#big{position:absolute;left:0;right:0;top:640px;text-align:center;opacity:0;font-size:300px;font-weight:900;color:#fff;-webkit-text-stroke:12px #000;paint-order:stroke fill;direction:ltr}
+#big small{display:block;font-size:90px;-webkit-text-stroke:6px #000;direction:rtl}
+</style></head><body>
+<div id="bg"></div>
+<div class="cap" data-a="0" data-b="1.5"><span class="k">POV:</span><span class="x">הטלפון מצלצל</span></div>
+<div id="big" data-a="1.5" data-b="2.9"><small style="font-size:150px;line-height:1.1">מספר<br>לא מזוהה</small></div>
+<div class="cap" data-a="2.9" data-b="4.3"><span class="x">אתה עונה. בטעות</span></div>
+<div class="cap" data-a="4.3" data-b="5.8"><span class="x">"שלום, זה סקר קצר"</span></div>
+<div class="cap" data-a="5.8" data-b="7.2"><span class="k">40 דקות אחרי</span><span class="x">הסכמת לקבל עדכונים בוואטסאפ</span></div>
+<div class="cap" data-a="7.2" data-b="9.4"><span class="k">ובטעות גם</span><span class="x">להצביע להם בפריימריז</span></div>
+<script src="../lib.js"></script>
+<script>
+window.DURATION = 9.6;
+const caps = $$('.cap, #big');
+window.SFX = caps.map(c => ({t: +c.dataset.a, type: c.id === 'big' ? 'boom' : 'whoosh'}));
+window.seek = t => {
+  // cut to a new crop of the photo on every caption, like a hand edit
+  const idx = caps.filter(c => t >= +c.dataset.a).length;
+  const crops = [[1.25, 0, 0], [1.6, -80, 40], [1.35, 60, -30], [1.8, -40, 80], [1.45, 90, 20], [1.7, -60, -50], [1.3, 0, 0]];
+  const [z, x, y] = crops[Math.min(idx, crops.length - 1)];
+  $('#bg').style.transform = `scale(${z + 0.02 * (t % 1.4)}) translate(${x}px, ${y}px)`;
+  caps.forEach(c => { const a = +c.dataset.a, b = +c.dataset.b; const on = t >= a && t < b; c.style.opacity = on ? 1 : 0;
+    if (on) { const p = easeOutBack(prog(t, a, 0.2)); c.style.transform = `scale(${(c.id === 'big' ? 0.4 : 0.75) + (c.id === 'big' ? 0.6 : 0.25) * p}) rotate(${c.id === 'big' ? -4 : 0}deg)`; } });
+};
+</script></body></html>
