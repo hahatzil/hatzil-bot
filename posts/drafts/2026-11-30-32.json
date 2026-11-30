@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-32",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T13:55:00+02:00",
   "story_url": "https://www.i24news.co.il/news/real-time-news/houthis-down-saudi-drone-eastern-yemen",
   "headline": "לקראת המערכת החורפית מחר בלילה, עיריית תל אביב פרסמה את מפת ההצפות המתוכננות",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "a flooded Tel Aviv boulevard at night in heavy rain, water up to the car wheels, a city worker in a yellow raincoat calmly placing a printed sign that reads nothing, people paddling a kayak past a bus stop, street lights reflecting, press photo",
   "reel": true,
-  "music": "comedy"
+  "music": "comedy",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g6ce68cb0d73ad5ab9d4041d5a68250940d4ea6244e575aef29eb4f79386499d7051fd119f1d4df2b98a699d4f8be165ca5cbe8699d68697e953c252580a755bf_1280.jpg",
+      "credit": "Pixabay / trilemedia"
+    },
+    {
+      "url": "https://pixabay.com/get/g8998866f4e8abc195338e97a5045f218a1e0f677be1218f01b7c795f50eb57a589083e7e15e14e5c0bc5ee5294c1cb6e3a19d906d86adacc968e237a3c8c31ff_1280.jpg",
+      "credit": "Pixabay / MasashiWakui"
+    },
+    {
+      "url": "https://pixabay.com/get/gaf4f6e3341d621d240b2c3bff4006e1bf5da50ca6fa49892b8330fa784b83169157963603c71b584798a027a3fbf9522b752935ed41da4463f0941de5f9f1b8a_1280.jpg",
+      "credit": "Pixabay / j_lloa"
+    },
+    {
+      "url": "https://pixabay.com/get/ga91fc073f1b273a732ee21eef85fd54e1ef1b88100bd86982f181431e288c36ad9d0399c98a0b8309f4cbb0b69689c018906043f015ced723b523ffe46d02fd0_1280.jpg",
+      "credit": "Pixabay / trilemedia"
+    },
+    {
+      "url": "https://pixabay.com/get/g3d50e6c68f53bc444cf1eca3daa81edee7a2d5221abbac19c948debec51f3657b5d457b074e474dfc84b994d2598391efdc8d2c7d86c2e0168988ed73ee49f33_1280.jpg",
+      "credit": "Pixabay / 79RON"
+    },
+    {
+      "url": "https://pixabay.com/get/ge29eeb1b3d89154b6fe52247f551eee29c87e667997a4c8c8955b7632e297643d20e5aaafa6adcbe4e2fd990b502629d_1280.jpg",
+      "credit": "Pixabay / jsptoa"
+    },
+    {
+      "url": "https://pixabay.com/get/g50569166607ec0c4cdc670ba61abb9d7a7c2f58067233d4207480f2086299b66ead31edb4197099dc152a10e9461ad1a6ddb5c83861fc0665bc9d64cf802bea1_1280.jpg",
+      "credit": "Pixabay / 3935302"
+    },
+    {
+      "url": "https://pixabay.com/get/g88c33e2dd597dbec68aa8b7766bd38c3d7c18cf3aff5d0593b09da11fa9ffd1e761f8cc20826497838750a8b793b61d7ca0a6262dab47f6ffed6b1bac8d5b793_1280.jpg",
+      "credit": "Pixabay / thepoorphotographer"
+    },
+    {
+      "url": "https://pixabay.com/get/g404fd5b7b212bb0c455ef54d30e03d52e7d68a6d0c52cd94a6a3083b5bed789e84ec296a490eb2db9f95690af4cafb45_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/g4393c1aeadddc710984a01fd4c0bf34e3e1834c2e16d13fdfb36a282fe7c99325a10babd474e675fba8643eeb12e797476ed352bb16bd959628554d5c783cfe0_1280.jpg",
+      "credit": "Pixabay / BMeyendriesch"
+    },
+    {
+      "url": "https://pixabay.com/get/g2199d4009cfcafe608d8a5307bd2a24f38952dbc791bf4b3884ab5dafa9dc4075cac7704d632143980f732e19b45c9e9ad9fd9213a0c7f29b1a6b7d53ec216d5_1280.jpg",
+      "credit": "Pixabay / xusenru"
+    },
+    {
+      "url": "https://pixabay.com/get/g422d8022bd54681a0c1318bac154341b4a38bb3879a04005080f407b5dc58f945932b507a2cd03be18b5d8df2ee086481a6f44ac5b498c591d2cc7a12cdf7f2c_1280.jpg",
+      "credit": "Pixabay / 3935302"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20flooded%20Tel%20Aviv%20boulevard%20at%20night%20in%20heavy%20rain%2C%20water%20up%20to%20the%20car%20wheels%2C%20a%20city%20worker%20in%20a%20yellow%20raincoat%20calmly%20placing%20a%20printed%20sign%20that%20reads%20nothing%2C%20people%20paddling%20a%20kayak%20past%20a%20bus%20stop%2C%20street%20lights%20reflecting%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20flooded%20Tel%20Aviv%20boulevard%20at%20night%20in%20heavy%20rain%2C%20water%20up%20to%20the%20car%20wheels%2C%20a%20city%20worker%20in%20a%20yellow%20raincoat%20calmly%20placing%20a%20printed%20sign%20that%20reads%20nothing%2C%20people%20paddling%20a%20kayak%20past%20a%20bus%20stop%2C%20street%20lights%20reflecting%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20flooded%20Tel%20Aviv%20boulevard%20at%20night%20in%20heavy%20rain%2C%20water%20up%20to%20the%20car%20wheels%2C%20a%20city%20worker%20in%20a%20yellow%20raincoat%20calmly%20placing%20a%20printed%20sign%20that%20reads%20nothing%2C%20people%20paddling%20a%20kayak%20past%20a%20bus%20stop%2C%20street%20lights%20reflecting%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / trilemedia",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-32-v1.jpg",
+  "tg_message_ids": [
+    1138,
+    1139,
+    1145,
+    1146
+  ],
+  "active_message_id": 1138,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-32-r1.mp4",
+    "track": "comedy-pizzicato.mp3",
+    "msg": 1146
+  }
 }

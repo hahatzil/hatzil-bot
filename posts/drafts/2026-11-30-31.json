@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-31",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T13:55:00+02:00",
   "story_url": "https://www.walla.co.il/news/breaking-news/383963790",
   "headline": "טראמפ: ישראל לא צריכה לתקוף באיראן לפני שתושבע ממשלה חדשה; טהרן הציעה לתווך במשא ומתן הקואליציוני",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "a long hotel conference table set for coalition negotiations with water bottles and thick folders, at the far end three men in suits with suitcases checking in as if planning a very long stay, warm hotel lighting, press photo, faces not identifiable",
   "reel": true,
-  "music": "news"
+  "music": "news",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gcf315842700e47cb102d492b55db3984c306af250c37c147e23430df902da98129f6a1512ebe81d699817434be2750303d1007125898722fd94594c48653e76f_1280.jpg",
+      "credit": "Pixabay / marinabridger"
+    },
+    {
+      "url": "https://pixabay.com/get/g0c54bdc6034a355e60df9d74917d93c869c8204398cbd687cc25eaf5ff95e2cde0524ba8660079d95642650528f27081723e2f1d3bb71dd4fba309c307fb8f41_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g7283fd8afa0928540561e5b1de9004457dac00d51f91094224594e463f9d214719748e347a8a39a7603dffa77d75c10da87116a50797b2dfc6a7e10136fb9910_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g760e03ab239ae510c6a4b04f1326f610cc1f8b7a194f54d099d689a2a4141516909146c11e9a8ae692f3d32c841cf20eb9bbd47895829ebb49fee510585d9bdc_1280.jpg",
+      "credit": "Pixabay / Mariakray"
+    },
+    {
+      "url": "https://pixabay.com/get/g5aed1eae8c5f06e3ea9d88c0c9502b826fc0892d5e224e3418546bcca0ad1205fb74b688abed25d88b9efd899b4b06f78a5c5f802b3af7cbb98fd04f6e24d80a_1280.jpg",
+      "credit": "Pixabay / LoboStudioHamburg"
+    },
+    {
+      "url": "https://pixabay.com/get/g5fb824e5c2d648e49968830f8f2bc09b7b2ae016a35f2b8c6561b652d3fdf2c85fc36a924aa988e872817c324e05f10c573bc9b6124d02ff03b16359052a6d49_1280.jpg",
+      "credit": "Pixabay / kaenie"
+    },
+    {
+      "url": "https://pixabay.com/get/g728b59d54635b0945da27f137bfc5423ed638dfdc50ad93f6bb9537882ecb25bf561782daddbd69634c050667e48ac430d512c2335c9fbd4a937de9124b3372e_1280.jpg",
+      "credit": "Pixabay / Mariakray"
+    },
+    {
+      "url": "https://pixabay.com/get/g02c854361df04bf8e22d58ac22805c8e145cb5579f332c5e4d5e199168111009283c2b6b8697456ebe8eea1fecea8d691513d1aed5274f3b0df2f44d42c27bb2_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g0ea46caf81ce2af09679de7b7e4470f5494ba4569fc7c3c611c0e3e99bef00f36b837daf5d43748087d694c526c8110fade788fa93046e308ad7718c329c4c80_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/gd9e9ed3f5a0862044c2d870b104d79d781eeb98d02bf14a83ed0550d16d9d5ca0d22b79b455b39255f77e0065d78c5dd6cf6083f98a199a87ac6f9024fdd3029_1280.jpg",
+      "credit": "Pixabay / KaweewatT"
+    },
+    {
+      "url": "https://pixabay.com/get/g60b0b8ba6134f7382090a1012c4107ff47bd7c9f6e69d3e7bfea16da57b06b61299aa4aa0a124a7da428ced1ae357f7b30e8d6be7b8fa7af5dd2b0edca82b3b6_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g9bc37caf21f555ad47147ac97d5b48fef4509bb1dd8134c62006bba14060654353626631c96e36504b08c614e2cf7ad96103ac3300bd43b3a4c747485654f492_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20long%20hotel%20conference%20table%20set%20for%20coalition%20negotiations%20with%20water%20bottles%20and%20thick%20folders%2C%20at%20the%20far%20end%20three%20men%20in%20suits%20with%20suitcases%20checking%20in%20as%20if%20planning%20a%20very%20long%20stay%2C%20warm%20hotel%20lighting%2C%20press%20photo%2C%20faces%20not%20identifiable%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20long%20hotel%20conference%20table%20set%20for%20coalition%20negotiations%20with%20water%20bottles%20and%20thick%20folders%2C%20at%20the%20far%20end%20three%20men%20in%20suits%20with%20suitcases%20checking%20in%20as%20if%20planning%20a%20very%20long%20stay%2C%20warm%20hotel%20lighting%2C%20press%20photo%2C%20faces%20not%20identifiable%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20long%20hotel%20conference%20table%20set%20for%20coalition%20negotiations%20with%20water%20bottles%20and%20thick%20folders%2C%20at%20the%20far%20end%20three%20men%20in%20suits%20with%20suitcases%20checking%20in%20as%20if%20planning%20a%20very%20long%20stay%2C%20warm%20hotel%20lighting%2C%20press%20photo%2C%20faces%20not%20identifiable%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / marinabridger",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-31-v1.jpg",
+  "tg_message_ids": [
+    1129,
+    1130,
+    1136,
+    1137
+  ],
+  "active_message_id": 1129,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-31-r1.mp4",
+    "track": "news-bulletin.mp3",
+    "msg": 1137
+  }
 }
