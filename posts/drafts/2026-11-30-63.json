@@ -12,7 +12,7 @@
     "young waiter portrait",
     "cafe worker smiling"
   ],
-  "ai_prompt": "a young Israeli man about 30 wearing a cafe apron, holding up his own professional headshot photo next to his face, standing behind a cafe counter and looking straight into the camera with a hopeful tired smile",
+  "ai_prompt": "Lia Koenig, the 97-year-old Israeli stage actress, taking a bow alone on a theater stage under a spotlight, while in the wings behind her a row of tired young actors around 30 in cafe aprons wait holding their headshot photos",
   "candidates": [
     {
       "url": "https://pixabay.com/get/g02518232e2236f31ba298de77a1de78541f003b36c9648bb2631ea33fdc9fbff3ce1d2f5411eb6b5581b4c6baee8325142a88cdca372e1cb63e3df39ed7ae2f5_1280.jpg",
@@ -89,5 +89,6 @@
     1360
   ],
   "active_message_id": 1353,
-  "kb": 4
+  "kb": 4,
+  "rerender": true
 }
