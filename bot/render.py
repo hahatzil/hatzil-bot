@@ -38,7 +38,9 @@ def render(headline, image_bytes, section, out_path, date="", theme="light"):
 def render_layout(d, image_bytes, out_path, cutout_png=None, people_pngs=None):
     """Collage / social-post layouts (template/hatzil_layouts.html)."""
     post = {"layout": d["layout"], "headline": d.get("headline", ""),
-            "social": d.get("social"), "banners": d.get("banners")}
+            "social": d.get("social"), "banners": d.get("banners"), "caption": d.get("caption", ""),
+            "section": d.get("section", ""), "tv": d.get("tv"), "clip": d.get("clip"),
+            "listing": d.get("listing"), "fridge": d.get("fridge")}
     if image_bytes:
         post["image"] = "data:image/jpeg;base64," + base64.b64encode(image_bytes).decode()
     if cutout_png:
