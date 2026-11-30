@@ -14,7 +14,8 @@
   "result": "ok",
   "offset": 591262452,
   "warnings": [
-    "telegram updates: none"
+    "telegram updates: none",
+    "draft 2026-11-30-48: ('Connection aborted.', TimeoutError('The write operation timed out'))"
   ],
-  "time": "2026-11-30T18:40:24.951201Z"
+  "time": "2026-11-30T19:29:09.711161Z"
 }
