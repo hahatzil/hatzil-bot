@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-28",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T13:45:00+02:00",
   "story_url": "https://haipo.co.il/item/663154",
   "headline": "עיריית חיפה מקדמת חניה בתעריף של עד 20 שקל לשעה; תושבים שאלו מה זה חניה",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "a very steep narrow residential street on Mount Carmel in Haifa, cars parked tightly on both sidewalks up the hill, a confused older man standing next to a brand-new parking payment machine, afternoon light, press photo",
   "reel": true,
-  "music": "comedy"
+  "music": "comedy",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ga2c8ba50ba5598b5aa66f4de82071d1828d3749c41c82bfc2a57fc7be2f2f919a188ce14c88e400b65dab27575b7ea090b723c128a0287f78a8839c573034cc5_1280.jpg",
+      "credit": "Pixabay / Artem_Makarov"
+    },
+    {
+      "url": "https://pixabay.com/get/gdb1f6d54b387f8d82451143fdd442e464be207d293b980b7c7603c2c928ba47e945b20a8d5b21eefafeea57e0ca440edd7fb2d5194e0331002898a61b95c3770_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2257935f878fad3806d2401a451d87602d0ec53234dbf88f43104ce8e2be3198f5f6ec412b034af59ab781140acc3e51e2f38ddf36d7985cccba3edf07205058_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g90ab2d99ccc6061dcf35c39ad160b8a0c9df70688a394d16bcca1ed1715849f4a42302a0b5c7dff36a39ee9ada2601c404011d828c472a303f881f9a0e434acf_1280.jpg",
+      "credit": "Pixabay / Ramiro--"
+    },
+    {
+      "url": "https://pixabay.com/get/g0f9a90a491956a33b8c0fce3d16987a85bfab7fae00f280b6ef57b12e127cf169c59b5c4754c59b3509f8aad5bdd212013a58f38cecd235317ea93321565ff26_1280.jpg",
+      "credit": "Pixabay / jwvein"
+    },
+    {
+      "url": "https://pixabay.com/get/gff381fd3c501ed0c077f6e7d5dd07eaa2c5255d9dc5696f359678cf474d5a33ba80c9e60e08075f9d3e9016b33d43e84d8f3e448f336b973f74d7ea3cadaa5a6_1280.jpg",
+      "credit": "Pixabay / planet_fox"
+    },
+    {
+      "url": "https://pixabay.com/get/g373ccf88a9db8afa5e86cf30f810e11ecb6b6c71476d8e1d65f729f54976aa77f73f0cb4d9b11766fa9010a5c122af6d21da8eca3de2aea07c80996475e658c6_1280.jpg",
+      "credit": "Pixabay / balichaca"
+    },
+    {
+      "url": "https://pixabay.com/get/gee48a835668df17a732d98a2089186faca7f2ee1992df065c98e8f788241648023916e1f2930517cc09d8ddb5ee779e2917815ccb2a425ceb09d2cd3b181ad16_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd5d3d5fb174b023d94931432b8c4c184241e7161729a21e492642c28ac441dcbc49eefc087f47eab6e411b6b7baae902812fa00114c1a20b7cb0b959186de074_1280.jpg",
+      "credit": "Pixabay / RonaldPlett"
+    },
+    {
+      "url": "https://pixabay.com/get/gbc9bb6ebe7766590645dc077f1a98f548abec3635026f02aa97218d58119daaba90f71574ea2d36c106624815b852b0b9752b9cf439bc6322b775537d1f4bfcb_1280.jpg",
+      "credit": "Pixabay / chrisjzammit"
+    },
+    {
+      "url": "https://pixabay.com/get/gd5475a702da01a9cd1e50eaa737867f40e212d2c51fb24bf1f1a1d1ad9caeacb668fe783e9b3a08901dab2783586467f467e5be2ae7069ad216bbe451093b465_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g502f430880f671091c319f4cf14856baa2b89a9df6816722203b169b0fa60422d7ab7a6394d49b9f3430fe0be390ba12a5d85b6fdbcf51c9f37aa36afe41840c_1280.jpg",
+      "credit": "Pixabay / Gentle07"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20very%20steep%20narrow%20residential%20street%20on%20Mount%20Carmel%20in%20Haifa%2C%20cars%20parked%20tightly%20on%20both%20sidewalks%20up%20the%20hill%2C%20a%20confused%20older%20man%20standing%20next%20to%20a%20brand-new%20parking%20payment%20machine%2C%20afternoon%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20very%20steep%20narrow%20residential%20street%20on%20Mount%20Carmel%20in%20Haifa%2C%20cars%20parked%20tightly%20on%20both%20sidewalks%20up%20the%20hill%2C%20a%20confused%20older%20man%20standing%20next%20to%20a%20brand-new%20parking%20payment%20machine%2C%20afternoon%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20very%20steep%20narrow%20residential%20street%20on%20Mount%20Carmel%20in%20Haifa%2C%20cars%20parked%20tightly%20on%20both%20sidewalks%20up%20the%20hill%2C%20a%20confused%20older%20man%20standing%20next%20to%20a%20brand-new%20parking%20payment%20machine%2C%20afternoon%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Artem_Makarov",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-28-v1.jpg",
+  "tg_message_ids": [
+    1100,
+    1101,
+    1107,
+    1108
+  ],
+  "active_message_id": 1100,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-28-r1.mp4",
+    "track": "comedy-pizzicato.mp3",
+    "msg": 1108
+  }
 }

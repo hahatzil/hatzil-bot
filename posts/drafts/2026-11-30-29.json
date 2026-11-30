@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-29",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T13:45:00+02:00",
   "story_url": "https://ynet.co.il/economy/article/sjwezwk1xg",
   "headline": "יותר מ-16 אלף חנויות עומדות ריקות בניו יורק; זוגות צעירים מתל אביב כבר שאלו כמה חדרים",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "an empty New York storefront with a 'for lease' sign in the window, inside a young Israeli couple measuring the floor with a tape measure and holding a folded mattress, street reflection in the glass, press photo",
   "reel": true,
-  "music": "lofi"
+  "music": "lofi",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g6a9e66a8f1aa46734fbe584775f925ca02b987ceac3c3b8d7bb4837b03462fc1994f2e38d7069e12ad046509bf8c7c62fdbb01e375f06f5b4836fc6c376cba8d_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g65af29696fdc597cda262a01cd6a9412329fff437e5e95f7d324da73bf7acfe098b4c17a0f43113214f3d34b318a96b95f39c748af448defeb955348b95169e2_1280.jpg",
+      "credit": "Pixabay / antonin77"
+    },
+    {
+      "url": "https://pixabay.com/get/gdffd07cbcf77fa3ccb22b0c6f536670aee424397808c50499138298c6b0a92238a579f11c443e7c65e29056097a2552051a058616736d07c81013dfcf12cd278_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/gfe748db46dacf3a8cdcf9cfb197a7b2a1fcccc2c8dba66273229c668a260f9881bdef3b80f4752452817573098503c4e44a4b12a01dece5001e0ff9bf36e21e9_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gff698ea6c12eaa65f94e1a9f9a37923bbd655179d407b10fb54250caf01b017dd625d9ec2749448f047ebd055b06b73576c345881f89cb441879ef34ac546c44_1280.jpg",
+      "credit": "Pixabay / jayaprime"
+    },
+    {
+      "url": "https://pixabay.com/get/g72c10be7fd7218fca6f985ab6bf117457908eb59824c1621212bc2c175826c29cc83899ea32a068eeec64be1aff4ebefb6f347ebfc021cc63d6cb4b07adf1a84_1280.jpg",
+      "credit": "Pixabay / nhattienle94"
+    },
+    {
+      "url": "https://pixabay.com/get/g2946b402e29a9b023a1be6a79b4efcbda98ffd585760e3f848b8beeed2d23442eb537923e3e4b8d3bdae6a2c2804ca11fe85f4d2f049960ac224c2d2ea2f6f84_1280.jpg",
+      "credit": "Pixabay / Cparks"
+    },
+    {
+      "url": "https://pixabay.com/get/ge1736ad9a7565ecb9828eaa54a33d0674a8836a2c765a09dc17202b529beb552f695d67a74834d2bc0a49e80c7b3951f258e26c951824e2b38e6aca12b9ba141_1280.jpg",
+      "credit": "Pixabay / knerri61"
+    },
+    {
+      "url": "https://pixabay.com/get/g0d4e005dcd6671e8f2de847844b2896d06a36d293a3a0546630a5c0f67c41aa9e8c551cdabfb41e54026a44695ca0bfd0b706c3f07b82b922416ece5217f09ab_1280.jpg",
+      "credit": "Pixabay / HOCKULUS"
+    },
+    {
+      "url": "https://pixabay.com/get/g544208920a2cf016c2b62b7bcf6926d9b0af1e10747a0c14b0daa7d9bd2bfa0a2f1672707cc0630bf10a5671e64c746e9ea914785b35d1bd87bfa073875ec40e_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gb960ab55e1effaa617db9f778ff2b19df25b9beb4343ab1ab04755c0eca964e156cbf536fe029168f0b560407fbc234cda74580f7aee015bd1cca1ca4e00d17d_1280.jpg",
+      "credit": "Pixabay / antonin77"
+    },
+    {
+      "url": "https://pixabay.com/get/gef618f739550d128afc201679323d1cd6dc7a693b725b270715189d709f63b2358e4ee8f5735e2f6b79f30557064491b2eb6a169e116b4d50f396995479517d5_1280.jpg",
+      "credit": "Pixabay / 4262159"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20New%20York%20storefront%20with%20a%20%27for%20lease%27%20sign%20in%20the%20window%2C%20inside%20a%20young%20Israeli%20couple%20measuring%20the%20floor%20with%20a%20tape%20measure%20and%20holding%20a%20folded%20mattress%2C%20street%20reflection%20in%20the%20glass%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20New%20York%20storefront%20with%20a%20%27for%20lease%27%20sign%20in%20the%20window%2C%20inside%20a%20young%20Israeli%20couple%20measuring%20the%20floor%20with%20a%20tape%20measure%20and%20holding%20a%20folded%20mattress%2C%20street%20reflection%20in%20the%20glass%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20New%20York%20storefront%20with%20a%20%27for%20lease%27%20sign%20in%20the%20window%2C%20inside%20a%20young%20Israeli%20couple%20measuring%20the%20floor%20with%20a%20tape%20measure%20and%20holding%20a%20folded%20mattress%2C%20street%20reflection%20in%20the%20glass%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-29-v1.jpg",
+  "tg_message_ids": [
+    1109,
+    1110,
+    1116,
+    1117
+  ],
+  "active_message_id": 1109,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-29-r1.mp4",
+    "track": "lofi-chill.mp3",
+    "msg": 1117
+  }
 }
