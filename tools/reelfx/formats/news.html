@@ -26,11 +26,10 @@
  <div class="box">סבתא שלחה לקבוצת המשפחה הודעה קולית של 14 דקות</div>
  <div class="box2">המשפחה הקימה צוות האזנה במשמרות</div></div>
 <div id="ticker"><div class="lab">עכשיו</div><div class="run">המשפחה מבקשת לא לכתוב בקבוצה "שמעתם?" &nbsp;•&nbsp; אבא: "קיבלתי שוב את 5 הדקות הראשונות" &nbsp;•&nbsp; סבתא הבהירה: "זה היה רק משהו קצר" &nbsp;•&nbsp; בהמשך: ההודעה השנייה, 21 דקות &nbsp;•&nbsp; המשפחה מבקשת לא לשלוח עוד הודעות קוליות &nbsp;•&nbsp;</div></div>
-<div class="endcard"><img src="../logo_white.png"><h1>סבתא מראשון לציון שלחה לקבוצת המשפחה הודעה קולית של 14 דקות; המשפחה הקימה צוות האזנה במשמרות</h1></div>
 <script src="../lib.js"></script>
 <script>
-window.DURATION = 11;
-window.SFX = [{t: 0, type: 'sting'}, {t: 1.5, type: 'whoosh'}, {t: 3.0, type: 'whoosh'}, {t: 9.0, type: 'whoosh'}];
+window.DURATION = 9.2;  // no end card: the lower third already carries the headline (Yair, 30.11)
+window.SFX = [{t: 0, type: 'sting'}, {t: 1.5, type: 'whoosh'}, {t: 3.0, type: 'whoosh'}];
 window.seek = t => {
   $('#bg').style.transform = `scale(${1.15 + 0.12 * t / 11}) translateX(${-10 * t}px)`;
   // flash: big red "מבזק" for the first 1.5s, blinking
@@ -39,11 +38,10 @@ window.seek = t => {
   f.style.transform = `scaleY(${0.2 + 0.8 * easeOut(fp)})`;
   slide($('#lower'), t, 1.5, 0.4, 600, 0);
   const c = $('#counter'); slide(c, t, 3.0, 0.3, 0, -40);
-  const secs = Math.min(842, Math.max(0, (t - 3.0) / 5.5 * 842)); c.querySelector('.n').textContent = fmtTime(secs).padStart(5, '0');
+  const secs = Math.min(842, Math.max(0, (t - 3.0) / 5.2 * 842)); c.querySelector('.n').textContent = fmtTime(secs).padStart(5, '0');
   $('#clock').textContent = '23:' + String(41 + Math.floor(t)).padStart(2, '0');
   $('#live .dot').style.opacity = Math.floor(t * 2) % 2 ? 0.3 : 1;
   const run = $('.run'); run.style.left = (-run.offsetWidth + 1080 + (t * 260) - 200) + 'px';
   run.style.left = (1080 - 190 - run.offsetWidth + t * 260) + 'px';
-  const e = prog(t, 9.0, 0.4); $('.endcard').style.opacity = e; $('.endcard').style.transform = `translateY(${(1 - easeOut(e)) * 200}px)`;
 };
 </script></body></html>
