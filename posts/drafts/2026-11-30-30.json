@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-30",
+  "status": "new",
+  "created": "2026-11-30T13:45:00+02:00",
+  "story_url": "https://www.timesofisrael.com/liveblog-november-30-2026",
+  "headline": "איראן איימה לתקוף מרכזי נתונים אמריקאיים במזרח התיכון; ישראלים מיהרו לשאול את הבינה המלאכותית אם להיבהל",
+  "caption": "איראן הזהירה כי אם תותקף, היא תפגע במרכזי נתונים של חברות אמריקאיות ברחבי האזור. זמן קצר אחר כך דיווחו ספקיות הענן על עלייה חדה בשאלות בעברית. \"שאלתי אותו אם לדאוג,\" סיפר עידו פרץ, 27, מבאר שבע. \"הוא כתב לי שזו שאלה מצוינת, ואז השרת נפל.\"",
+  "section": "טכנולוגיה",
+  "visual_brief": "אדם במיטה בלילה מקליד בטלפון, המסך מאיר את פניו",
+  "image_queries": [
+    "phone at night",
+    "server room",
+    "worried man phone"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a young Israeli man sitting up in bed at night typing anxiously on his phone, the screen lighting his worried face, a laptop with a chat window open beside him, dark bedroom, press photo",
+  "reel": true,
+  "music": "drama"
+}

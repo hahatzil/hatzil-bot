@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-29",
+  "status": "new",
+  "created": "2026-11-30T13:45:00+02:00",
+  "story_url": "https://ynet.co.il/economy/article/sjwezwk1xg",
+  "headline": "יותר מ-16 אלף חנויות עומדות ריקות בניו יורק; זוגות צעירים מתל אביב כבר שאלו כמה חדרים",
+  "caption": "משבר המסחר בניו יורק מעמיק, ויותר מ-16 אלף חנויות בעיר עומדות ריקות. \"ראינו חנות נעליים לשעבר בברוקלין, 40 מטר עם ויטרינה,\" סיפרה נועה גבאי, 31, שגרה עם בן זוגה ברחוב פלורנטין. \"זה פחות או יותר מה שיש לנו עכשיו, רק עם יותר אור. שאלנו אם בעל הבית מוכן לחוזה לשנתיים.\"",
+  "section": "נדל\"ן",
+  "visual_brief": "חלון ראווה ריק של חנות סגורה עם שלט להשכרה",
+  "image_queries": [
+    "empty storefront",
+    "for lease sign",
+    "closed shop window"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an empty New York storefront with a 'for lease' sign in the window, inside a young Israeli couple measuring the floor with a tape measure and holding a folded mattress, street reflection in the glass, press photo",
+  "reel": true,
+  "music": "lofi"
+}

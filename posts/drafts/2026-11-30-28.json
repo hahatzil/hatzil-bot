@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-28",
+  "status": "new",
+  "created": "2026-11-30T13:45:00+02:00",
+  "story_url": "https://haipo.co.il/item/663154",
+  "headline": "עיריית חיפה מקדמת חניה בתעריף של עד 20 שקל לשעה; תושבים שאלו מה זה חניה",
+  "caption": "עיריית חיפה מקדמת הסדרה של חניונים חדשים בעיר, בתעריף שיגיע לעד 20 שקל לשעה. \"אני גר בכרמל 22 שנה, ואף פעם לא ראיתי מקום פנוי,\" סיפר דני רוזנברג, 58, מרחוב מוריה. \"אם יש מקום שמשלמים עליו, אני רוצה לראות אותו לפני שאני מתחייב.\"",
+  "section": "ערים",
+  "visual_brief": "רחוב תלול בחיפה עם רכבים חונים צפוף על המדרכה",
+  "image_queries": [
+    "steep street cars",
+    "parked cars sidewalk",
+    "parking sign"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a very steep narrow residential street on Mount Carmel in Haifa, cars parked tightly on both sidewalks up the hill, a confused older man standing next to a brand-new parking payment machine, afternoon light, press photo",
+  "reel": true,
+  "music": "comedy"
+}
