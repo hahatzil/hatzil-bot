@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-30-05",
+  "status": "new",
+  "created": "2026-11-30T07:45:00+02:00",
+  "story_url": "",
+  "headline": "בנק גדול שלח ללקוח סקר שביעות רצון על שיחתו עם המוקד הטלפוני; הלקוח עדיין בהמתנה",
+  "caption": "בנק גדול שלח ללקוח סקר שביעות רצון על שיחתו עם המוקד הטלפוני; הלקוח עדיין בהמתנה",
+  "section": "צרכנות",
+  "visual_brief": "גבר עייף על הספה עם טלפון על רמקול, בטלפון השני הודעת סקר שביעות רצון",
+  "image_queries": [
+    "phone on hold",
+    "tired man phone",
+    "waiting phone call"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an exhausted man slumped on a couch late at night with one phone on speaker playing hold music on the cushion beside him, staring blankly at a second phone in his hand, dim living room lamp light"
+}

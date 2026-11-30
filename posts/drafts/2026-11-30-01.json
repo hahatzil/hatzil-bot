@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-30-01",
+  "status": "new",
+  "created": "2026-11-30T07:45:00+02:00",
+  "story_url": "https://www.timesofisrael.com/liveblog-november-30-2026",
+  "headline": "ראש מפלגה הודיע כי לא יחתום על ההסכם הקואליציוני לפני שיקרא אותו; בכנסת חוששים מתקדים מסוכן",
+  "caption": "על רקע המגעים להקמת הממשלה, הודיע אמש (ראשון) ראש אחת המפלגות בגוש המתגבש כי לא יחתום על ההסכם הקואליציוני לפני שיעיין בהסכמים שנחתמו עם השותפות האחרות. ההודעה עוררה סערה במשכן. \"יש פה מסורת של עשרות שנים,\" אמר יועץ משפטי ותיק באחת הסיעות, אבי שטרנברג, 61. \"חותמים, מצטלמים, ואחרי שנה וחצי מגלים בעיתון מה הבטחנו. מה הוא רוצה, שנתחיל לעבוד לפי מסמכים?\"\nבכנסת כבר מזהירים מאפקט דומינו. לפי גורם בוועדת הכנסת, לפחות שלושה חברי כנסת ביקשו אמש לראות את ההסכם הקואליציוני של הסיעה שלהם, ואחד ביקש לדעת מי בכלל השותפים. \"זה מתחיל בקריאה,\" הזהיר שטרנברג, \"ונגמר בזה שמישהו מבקש לקיים את ההסכם.\"",
+  "section": "פוליטיקה",
+  "visual_brief": "פוליטיקאי בחליפה מעיין בעיון בערימת מסמכים עבה, בזמן שעוזרים סביבו מחזיקים עטים ומסתכלים בשעון בלחץ",
+  "image_queries": [
+    "reading contract",
+    "signing document pen",
+    "thick paper stack"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a middle-aged politician in a dark suit at a long conference table slowly reading a thick bound document with a highlighter, while three anxious aides stand behind him holding pens and checking their watches, fluorescent office light"
+}

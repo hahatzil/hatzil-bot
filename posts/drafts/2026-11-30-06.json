@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-30-06",
+  "status": "new",
+  "created": "2026-11-30T07:45:00+02:00",
+  "story_url": "https://sg.finance.yahoo.com/news/israel-set-become-worlds-25th-171140678.html",
+  "headline": "תחזית: המשק הישראלי יצמח ב-4.5% בשנה הבאה; האוצר הציב מסך ענק בתל אביב כדי שהציבור יוכל לראות את הצמיחה",
+  "caption": "על רקע תחזית שלפיה ישראל צפויה להיות מהכלכלות הצומחות בעולם המערבי, הודיעו היום (שני) במשרד האוצר על הצבת מסך ענק בכיכר מרכזית בתל אביב, שבו יוצג נתון הצמיחה בזמן אמת, \"כדי שגם האזרח הפשוט יוכל ליהנות ממנה\". \"אנחנו מבינים שלא כולם מרגישים את הצמיחה בכיס,\" אמר גורם בכיר במשרד. \"לכן החלטנו לתת להם לפחות לראות אותה.\"\nמאות תושבים כבר הגיעו למקום הבוקר. \"באתי עם הילדים,\" סיפר רונן דהן, 44, מבת ים. \"הם שאלו מתי נקבל מזה משהו, אמרתי להם שבגלל זה באנו מוקדם, לתפוס מקום טוב.\" לפי האוצר, הכניסה למתחם חינם, אך החניה בסביבה תעלה 18 שקל לשעה, והתעריף יתעדכן בהתאם לקצב הצמיחה.",
+  "section": "כלכלה",
+  "visual_brief": "קהל מצולם מהגב בכיכר עירונית, מביט במסך ענק עם גרף עולה",
+  "image_queries": [
+    "crowd big screen",
+    "rising chart screen",
+    "family watching outdoors"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a crowd of ordinary people photographed from behind in an urban plaza, staring up at a giant outdoor screen showing a rising green line chart, a father with two kids on his shoulders in the foreground, overcast morning light, no readable text"
+}
