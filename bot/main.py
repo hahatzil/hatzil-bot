@@ -4,7 +4,7 @@
 2. Telegram updates -> publish / next image / reject / edit headline / edit caption / own photo.
 """
 import requests
-from . import config, store, images, render, telegram, instagram, reel
+from . import config, store, images, render, telegram, instagram, reel, pubqueue
 
 WARNINGS = []
 
@@ -12,9 +12,12 @@ HELP = ("עריכה: השב (Reply) להודעה של הפוסט עם\n"
         "• טקסט חדש — מחליף את הכותרת\n"
         "• קפשן: ... — מחליף את הקפשן\n"
         "• תמונה — מחליף את התמונה\n"
-        "• פרסם — מפרסם (עובד גם בתשובה לתמונה מתוך קרוסלה)\n"
+        "• פרסם — מכניס לתור הפרסום (עובד גם בתשובה לתמונה מתוך קרוסלה)\n"
+        "• פרסם עכשיו — מפרסם מיד, בלי תור\n"
+        "• בטל — מוציא פוסט מהתור\n"
         "• 🎬 רילז: הכפתור הופך את הפוסט לסרטון עם מוזיקה. "
-        "שיר משלך: שלח קובץ אודיו כתשובה לפוסט או לרילז")
+        "שיר משלך: שלח קובץ אודיו כתשובה לפוסט או לרילז\n\n"
+        "פקודות: /queue — מה בתור ומתי יעלה · /stats — חשיפה של הפוסטים האחרונים")
 
 
 def source_path(d):
@@ -418,6 +421,8 @@ def publish_reel(d, callback_id, silent=False):
     try:
         post_id = instagram.publish_reel(path, caption, video_url=url)
         d["status"], d["ig_post_id"], d["published_as"] = "published", post_id, "reel"
+        d["published_at"] = pubqueue.now().isoformat()
+        pubqueue.record_publish()
         telegram.send("הרילז פורסם באינסטגרם ✅", reply_to=rv.get("msg"))
     except Exception as e:
         telegram.send(f"שגיאה בפרסום הרילז:\n{e}", reply_to=rv.get("msg"))
@@ -452,11 +457,131 @@ def publish(d, callback_id):
         else:
             post_id = instagram.publish(urls[0], caption, ai_generated=d.get("ai_image", False))
         d["status"], d["ig_post_id"] = "published", post_id
+        d["published_at"] = pubqueue.now().isoformat()
+        pubqueue.record_publish()
         telegram.answer(callback_id, "פורסם")
         telegram.send("פורסם באינסטגרם ✅", reply_to=d.get("active_message_id"))
     except Exception as e:
         telegram.answer(callback_id, "שגיאה בפרסום")
         telegram.send(f"שגיאה בפרסום:\n{e}", reply_to=d.get("active_message_id"))
+
+
+def queued_drafts():
+    q = [d for d in store.load_all() if d.get("status") == "queued"]
+    return sorted(q, key=lambda d: d.get("queue", {}).get("at", ""))
+
+
+def enqueue(d, callback_id, kind, silent=False):
+    """Approve: put the post in the publishing queue instead of publishing right away.
+    Without Instagram access, fall back to the manual flow (file sent to Telegram)."""
+    if not config.ig_enabled():
+        if kind == "reel":
+            publish_reel(d, callback_id, silent=silent)
+        else:
+            publish(d, callback_id)
+        return
+    if d.get("status") != "queued":
+        d["status"] = "queued"
+        d["queue"] = {"kind": kind, "silent": silent, "at": pubqueue.now().isoformat()}
+    pos = sum(1 for q in queued_drafts() if q["id"] != d["id"]) + 1
+    eta = pubqueue.upcoming(pos)[-1]
+    telegram.answer(callback_id, "נכנס לתור")
+    telegram.send(f"⏳ בתור לפרסום (מקום {pos}). יעלה בערך {pubqueue.fmt(eta)}.\n"
+                  "לפרסום מיד: השב \"פרסם עכשיו\". להוצאה מהתור: השב \"בטל\".",
+                  reply_to=(d.get("reel_video") or {}).get("msg") if kind == "reel" else d.get("active_message_id"))
+
+
+def process_queue():
+    """Publish the oldest queued post if a slot is due. At most one per run."""
+    q = queued_drafts()
+    if not q or not config.ig_enabled():
+        return
+    slot = pubqueue.due_slot()
+    if not slot:
+        return
+    d = q[0]
+    info = d.get("queue", {})
+    if info.get("kind") == "reel" and d.get("reel_video"):
+        publish_reel(d, None, silent=info.get("silent", False))
+    else:
+        publish(d, None)
+    if d["status"] == "published":
+        pubqueue.mark_used(slot)
+        d.pop("queue", None)
+    else:   # publish() already reported the error on Telegram; retry on the next runs, then give up
+        info["fails"] = info.get("fails", 0) + 1
+        if info["fails"] >= 3:
+            d["status"] = "sent"
+            d.pop("queue", None)
+            if d.get("active_message_id"):
+                telegram.set_buttons(d["active_message_id"], d["id"], simple=bool(d.get("slides")))
+            telegram.send("⚠️ הפרסום נכשל 3 פעמים, הפוסט הוצא מהתור. אפשר ללחוץ שוב ✅.",
+                          reply_to=d.get("active_message_id"))
+    store.save(d)
+
+
+def send_queue_status():
+    q = queued_drafts()
+    if not q:
+        telegram.send("התור ריק.")
+        return
+    lines = [f"{i}. {pubqueue.fmt(t)} · {'🎬 ' if d['queue'].get('kind') == 'reel' else ''}{d.get('headline', d['id'])[:60]}"
+             for i, (d, t) in enumerate(zip(q, pubqueue.upcoming(len(q))), 1)]
+    telegram.send("⏳ בתור לפרסום:\n\n" + "\n".join(lines))
+
+
+def collect_stats(limit=15):
+    """Insights for the latest published posts. Also saved to state/stats.json for later analysis."""
+    import json
+    pub = [d for d in store.load_all() if d.get("status") == "published" and d.get("ig_post_id")]
+    pub.sort(key=lambda d: (d.get("published_at", ""), d["id"]))
+    rows, err = [], None
+    for d in pub[-limit:]:
+        try:
+            m = instagram.media_insights(d["ig_post_id"])
+        except Exception as e:
+            m, err = {}, str(e)
+        rows.append({"id": d["id"], "ig_post_id": d["ig_post_id"], "as": d.get("published_as", "post"),
+                     "published_at": d.get("published_at", ""), "headline": d.get("headline", ""), **m})
+    try:
+        acct = instagram.account_info()
+    except Exception as e:
+        acct, err = {}, err or str(e)
+    snap = {"time": pubqueue.now().isoformat(), "account": acct, "posts": rows, "error": err or ""}
+    (config.ROOT / "state" / "stats.json").write_text(json.dumps(snap, ensure_ascii=False, indent=2) + "\n")
+    return snap
+
+
+def send_stats():
+    if not config.ig_enabled():
+        telegram.send("אין חיבור לאינסטגרם, אז אין נתונים.")
+        return
+    snap = collect_stats()
+    a = snap["account"]
+    head = f"📊 @{a.get('username', '?')} · {a.get('followers_count', '?')} עוקבים · {a.get('media_count', '?')} פוסטים"
+    lines = []
+    for r in reversed(snap["posts"]):
+        nums = " ".join(f"{icon}{r[k]}" for k, icon in (("reach", "👁"), ("views", "▶️"), ("likes", "❤️"),
+                        ("comments", "💬"), ("shares", "↗️"), ("saved", "🔖")) if r.get(k) is not None)
+        lines.append(f"{nums or '—'} · {'🎬 ' if r['as'] == 'reel' else ''}{r['headline'][:40]}")
+    msg = head + "\n👁 חשיפה (אנשים) ▶️ צפיות\n\n" + "\n".join(lines)
+    if snap["error"]:
+        msg += f"\n\n⚠️ חלק מהנתונים לא נטענו: {snap['error'][:300]}"
+    telegram.send(msg[:4000])
+
+
+def daily_stats():
+    """Once a day, save a stats snapshot to the repo (no Telegram message)."""
+    import json
+    try:
+        last = json.loads((config.ROOT / "state" / "stats.json").read_text()).get("time", "")
+    except Exception:
+        last = ""
+    if last[:10] != pubqueue.now().date().isoformat():
+        try:
+            collect_stats()
+        except Exception as e:
+            WARNINGS.append(f"stats: {str(e)[:200]}")
 
 
 def on_callback(cb):
@@ -476,8 +601,8 @@ def on_callback(cb):
         telegram.answer(cb["id"], "מכין רילז…" if action == "rel" else "מחליף שיר…")
         make_reel(d)
     elif action in ("rpub", "rsil") and d.get("reel_video"):
-        publish_reel(d, cb["id"], silent=action == "rsil")
-        if d["status"] in ("published", "approved_manual"):
+        enqueue(d, cb["id"], "reel", silent=action == "rsil")
+        if d["status"] in ("published", "approved_manual", "queued"):
             telegram.clear_buttons(d["reel_video"].get("msg"))
             telegram.clear_buttons(old_mid)
     elif action == "rman":
@@ -485,8 +610,8 @@ def on_callback(cb):
         telegram.clear_buttons((d.get("reel_video") or {}).get("msg"))
         telegram.clear_buttons(old_mid)
     elif action == "pub":
-        publish(d, cb["id"])
-        if d["status"] in ("published", "approved_manual"):
+        enqueue(d, cb["id"], "post")
+        if d["status"] in ("published", "approved_manual", "queued"):
             telegram.clear_buttons(old_mid)
     elif action == "rej":
         d["status"] = "rejected"
@@ -535,8 +660,13 @@ def on_callback(cb):
 def on_message(msg):
     reply = msg.get("reply_to_message")
     if not reply:
-        if msg.get("text", "").startswith(("/help", "/start")):
+        t = msg.get("text", "")
+        if t.startswith(("/help", "/start")):
             telegram.send(HELP)
+        elif t.startswith("/queue"):
+            send_queue_status()
+        elif t.startswith("/stats"):
+            send_stats()
         return
     d = store.by_message_id(reply["message_id"])
     if not d or d.get("status") in ("published", "rejected"):
@@ -549,11 +679,31 @@ def on_message(msg):
         store.save(d)
         telegram.send("הטקסט עודכן ✔ זה מה שיעלה לאינסטגרם מתחת לפוסט.", reply_to=old_mid)
         return
-    if text.strip(" .!") in ("פרסם", "לפרסם", "תפרסם", "✅"):
-        publish(d, None)
-        if d["status"] in ("published", "approved_manual") and old_mid:
+    cmd = text.strip(" .!")
+    if cmd in ("פרסם עכשיו", "תפרסם עכשיו", "עכשיו"):
+        if (d.get("queue") or {}).get("kind") == "reel" and d.get("reel_video"):
+            publish_reel(d, None, silent=d["queue"].get("silent", False))
+        else:
+            publish(d, None)
+        if d["status"] in ("published", "approved_manual"):
+            d.pop("queue", None)
+            if old_mid:
+                telegram.clear_buttons(old_mid)
+        store.save(d)
+        return
+    if cmd in ("פרסם", "לפרסם", "תפרסם", "✅"):
+        enqueue(d, None, "post")
+        if d["status"] in ("published", "approved_manual", "queued") and old_mid:
             telegram.clear_buttons(old_mid)
         store.save(d)
+        return
+    if cmd in ("בטל", "בטל תור", "הוצא מהתור") and d.get("status") == "queued":
+        d["status"] = "sent"
+        d.pop("queue", None)
+        store.save(d)
+        if old_mid:
+            telegram.set_buttons(old_mid, d["id"], simple=bool(d.get("slides")))
+        telegram.send("הוצא מהתור. הכפתורים חזרו להודעה של הפוסט.", reply_to=old_mid)
         return
     doc = msg.get("document") or {}
     audio = msg.get("audio") or msg.get("voice") or (doc if doc.get("mime_type", "").startswith("audio/") else None)
@@ -674,7 +824,9 @@ if __name__ == "__main__":
             process_rerenders()
             ask_missing_people()
             if config.ig_enabled():
+                process_queue()
                 ig_health(status)
+                daily_stats()
         write_status(**status, result="ok", offset=store.get_offset(), warnings=WARNINGS)
     except Exception as e:
         write_status(**status, result="error", error=str(e).replace(config.TELEGRAM_TOKEN, "***"))

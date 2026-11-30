@@ -25,6 +25,11 @@ BRANCH = os.environ.get("GITHUB_REF_NAME", "main")
 HASHTAGS = "\n\n#החציל #סאטירה"
 MAX_IMAGE_CANDIDATES = 8
 
+# Publishing queue (Israel time). Approved posts wait and go out one per slot.
+QUEUE_SLOTS = ["08:30", "12:30", "17:00", "21:00"]
+QUEUE_MAX_PER_DAY = 4
+QUEUE_MIN_GAP_MINUTES = 150
+
 
 def ig_enabled() -> bool:
     return bool(IG_USER_ID and IG_TOKEN)
