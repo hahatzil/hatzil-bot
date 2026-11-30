@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-50",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T21:50:00+02:00",
   "story_url": "",
   "headline": "תושב נס ציונה ענה לשיחה ממספר לא מזוהה; מצבו מוגדר יציב",
@@ -8,5 +8,17 @@
   "section": "צרכנות",
   "reel_file": "media/formats/2026-11-30-50-reel.mp4",
   "music": "news",
-  "editor_note": "נושא שני, סגנון 1/3: מבזק (בלי הסיום הסגול). מפרסמים רק אחד."
+  "editor_note": "נושא שני, סגנון 1/3: מבזק (בלי הסיום הסגול). מפרסמים רק אחד.",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    1275
+  ],
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-50-r1.mp4",
+    "track": "news-bulletin.mp3",
+    "msg": 1275
+  },
+  "active_message_id": 1275,
+  "kb": 4
 }
