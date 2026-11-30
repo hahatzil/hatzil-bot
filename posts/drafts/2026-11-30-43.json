@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-43",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T16:20:00+02:00",
   "story_url": "",
   "headline": "מלצר בתל אביב שאל \"הכול בסדר?\" ונשאר לשמוע את התשובה; הסועדים נבהלו וביקשו חשבון",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "a busy Tel Aviv restaurant, a waiter standing very still beside a table looking attentively at a couple who are frozen mid-bite with their mouths full and alarmed eyes, warm restaurant lighting, press photo",
   "reel": true,
-  "music": "drama"
+  "music": "drama",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g59da9883c84f8c3b6ae09b6f5ca54401cb7969cdf5aca8b7b3f56cbf4838a8e906081cd80afa2a348c429d3ca1e97dfd33626399e2d68e807e8b6fe9bcfe482b_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8a8acad5e50c00b0264ed570eb92ba7025ae6f56caa7007bd04df64ee9e5d4949c735a747ed747701b6ac18259c453b306671958a0cac75c0aef8065a0fdcf43_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/gd56a74e7a82ed4e3cdf8a533ecc90ca4e8d976be729bed88fee8fb855d1a68586c2d13a7e67de96503e77c64e88d2a96da4c77a309be1f6e017977be66c86d89_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g595ae1e10bd5fc05bd6dc450110e90d6ba59970810612a2d3c4f30040f5e6406864516c23a82e3e8970d62eaa670dd060a8e6f534df4c333faf12853f472013f_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g912a1dee2ae4f1e788de35d01b0d3c2b898e2f866e1a55d55fb9e1cab29a4245e1740cb0930fc0be53a0979a0bb0d490bd1e70e07dda4e626dda1184f202952a_1280.jpg",
+      "credit": "Pixabay / ShuttrJake"
+    },
+    {
+      "url": "https://pixabay.com/get/g3281b02da9fa5cab49bb87caf2a435feafe2bca2e769bc5955accef8435bf4edd981a9d0ffa2e483fdb0e1ea14efe6d39b4a1ea40faac7336e39693886673c37_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ge7163175cb6e605c8bb515007cff0e89a0f95214502a3a65d13210c57635eb20f46a43b06da0766db2ae1a15fb2dbe418003e81911d8019ffb5e0665cce7708c_1280.jpg",
+      "credit": "Pixabay / RestaurantAnticaRoma"
+    },
+    {
+      "url": "https://pixabay.com/get/gca36f05ad281be81aa907742f902b62483e7df7754af01128219d346d63d04eddb1a8d539bf5d290a8f0460054c53ae2ba46c864212e98308635823b34e5b963_1280.jpg",
+      "credit": "Pixabay / SmartTega"
+    },
+    {
+      "url": "https://pixabay.com/get/g75302466c6b5c04b6998435b6da54434599bc60543faa9e2057b58743a880aae5c91d132264f4dc9b09e853faf8890cf376d11c0d6aaaa7a8b6c465f6d40e8ec_1280.jpg",
+      "credit": "Pixabay / Life-Of-Pix"
+    },
+    {
+      "url": "https://pixabay.com/get/gfce1ef53cf300fbf224e4c5eb9a98e5e632d0a71802a8fe4d27210bb4e3e350b154dd317ad90e88a3235cd4ecdbffbcedbb745a2b6ff8b971846eb5796cdbb49_1280.jpg",
+      "credit": "Pixabay / llambrano"
+    },
+    {
+      "url": "https://pixabay.com/get/gff533e1183f7ac7212bfdcc74f2911dfb6d846c48bb4087d978a8ec9e23ed284b2e837eaa6d24d866e247d91a522c89a0b87082db1597a91fa780a55312339ca_1280.jpg",
+      "credit": "Pixabay / NadinShlyueva"
+    },
+    {
+      "url": "https://pixabay.com/get/g7d0eef87509ca905ee041a2357078a03d7857185f6acf1eed28c8464ced18b9689a8e66fe6c5bbbb47452c5643207aadd84937d8db3acc59942e79d5964e3c95_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20busy%20Tel%20Aviv%20restaurant%2C%20a%20waiter%20standing%20very%20still%20beside%20a%20table%20looking%20attentively%20at%20a%20couple%20who%20are%20frozen%20mid-bite%20with%20their%20mouths%20full%20and%20alarmed%20eyes%2C%20warm%20restaurant%20lighting%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20busy%20Tel%20Aviv%20restaurant%2C%20a%20waiter%20standing%20very%20still%20beside%20a%20table%20looking%20attentively%20at%20a%20couple%20who%20are%20frozen%20mid-bite%20with%20their%20mouths%20full%20and%20alarmed%20eyes%2C%20warm%20restaurant%20lighting%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20busy%20Tel%20Aviv%20restaurant%2C%20a%20waiter%20standing%20very%20still%20beside%20a%20table%20looking%20attentively%20at%20a%20couple%20who%20are%20frozen%20mid-bite%20with%20their%20mouths%20full%20and%20alarmed%20eyes%2C%20warm%20restaurant%20lighting%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-43-v1.jpg",
+  "tg_message_ids": [
+    1242,
+    1243,
+    1249,
+    1250
+  ],
+  "active_message_id": 1242,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-43-r1.mp4",
+    "track": "drama-tension.mp3",
+    "msg": 1250
+  }
 }

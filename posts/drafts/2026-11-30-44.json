@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-44",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T16:20:00+02:00",
   "story_url": "",
   "headline": "שכן מקומה 2 החזיר מקדחה ששאל לפני שנה; ועד הבית כינס ישיבת חירום",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "a power drill in its original case neatly placed on a doormat in an Israeli apartment building stairwell, an older woman peeking out of her half-open door at it with total disbelief, fluorescent stairwell light, press photo",
   "reel": true,
-  "music": "comedy"
+  "music": "comedy",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g307a5ef45ed3384a4bf7778b601c92415649b1f18a03c43fde1c94560a1d49ef78d5b09efb7377dba0f4873fdcc6baea834f816da1ad0b3019820cb77a7d2c65_1280.jpg",
+      "credit": "Pixabay / dreimarkfuffzig"
+    },
+    {
+      "url": "https://pixabay.com/get/g5f713529c166734de262a8076aabd3e84ca6bdcd0616d15371f70b0b71777e928033024d755f3b6d92cc3eebac43949f80fc0bc814a0ef02d09c9c88a58c43e1_1280.jpg",
+      "credit": "Pixabay / best-snap"
+    },
+    {
+      "url": "https://pixabay.com/get/gc14f67d1a1f8e41c2298bf8d1281d2c4d9775398ebf62ef77e92db87303b384fd4b2a5da3a2f0bab092ee1943a34ed334b353c58b134b2abd3ceee99256d0808_1280.jpg",
+      "credit": "Pixabay / k_michels"
+    },
+    {
+      "url": "https://pixabay.com/get/g84e6d5441d38bf0fb3770dc1ab79d946f958ef67e0a64e6ee26dde29be5ade9df91264a1f33cac153797c87e6ef54c32760ac48e069df934116e81c0ff1fe62c_1280.jpg",
+      "credit": "Pixabay / jeanvdmeulen"
+    },
+    {
+      "url": "https://pixabay.com/get/g0981a96c59f59e71d1d563cc6e24a28a5f302f7da3771d4bbc8665616e0a9d38bc260dc72356a3ce9c29018b2fd5253eca18e4e1de85008b81cb9dc6070e449c_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/g905624df15dbd2732561d087270c42d895b47bdce8f6fb6f4eaf92ee4d9735779bcb0889cb27d151f35af569f1d12ff37475d1ea57e8374b4fde1ef7d50f2edd_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga52e490ba37ed77da5331d3c47bafd7bb9bdccc7a6fa2a80c1d89b2f1edda3a2c405656c09d0df00415f2ffcd1df01ac64caa58c4c676db92d3ad94c2e4b9353_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g525fc4ca793e79dc9be2cb1bea3256d01be9968a11c9c3401df608010d0a7df5de80c848e5c830c5ecf62703337b8413dfe6ffe966b2b47ff29c3892cf06417e_1280.jpg",
+      "credit": "Pixabay / Laney5569"
+    },
+    {
+      "url": "https://pixabay.com/get/g931d95fd293d88952c8e2f032611a96f90462146be2e9d1ab99a4a73990006dae5c11a319dce38c9bdb0828a757b3599fb17bbdfe4f4b5b5a4ceea4006463b4f_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/g0ae4ff23731ce55530381d1519530e0d0a4c4913b5a7c246ba88503e20529bb067359e2753fe586a486ee7decdd052d7f59b4069b18a82abaf7b2b5b92e683ba_1280.jpg",
+      "credit": "Pixabay / image4you"
+    },
+    {
+      "url": "https://pixabay.com/get/g79dffe1772800fcc00d23f96d2580a6b44b5c3e0192c254f942c3ab111dee0acfbd3bddd336485596b291ba8626a83cb7c1da15c276b2d0aeb309d8fe5e0fc14_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g5bd2c261074f90f7b2120751270ce114b3d40fff8680679fc95803f1a80553a9a8133e3072a74efc2587c835f104265458a8235cd122bb7d179344f4d9a5d970_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20power%20drill%20in%20its%20original%20case%20neatly%20placed%20on%20a%20doormat%20in%20an%20Israeli%20apartment%20building%20stairwell%2C%20an%20older%20woman%20peeking%20out%20of%20her%20half-open%20door%20at%20it%20with%20total%20disbelief%2C%20fluorescent%20stairwell%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20power%20drill%20in%20its%20original%20case%20neatly%20placed%20on%20a%20doormat%20in%20an%20Israeli%20apartment%20building%20stairwell%2C%20an%20older%20woman%20peeking%20out%20of%20her%20half-open%20door%20at%20it%20with%20total%20disbelief%2C%20fluorescent%20stairwell%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20power%20drill%20in%20its%20original%20case%20neatly%20placed%20on%20a%20doormat%20in%20an%20Israeli%20apartment%20building%20stairwell%2C%20an%20older%20woman%20peeking%20out%20of%20her%20half-open%20door%20at%20it%20with%20total%20disbelief%2C%20fluorescent%20stairwell%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / dreimarkfuffzig",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-44-v1.jpg",
+  "tg_message_ids": [
+    1251,
+    1252,
+    1258,
+    1259
+  ],
+  "active_message_id": 1251,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-44-r1.mp4",
+    "track": "comedy-pizzicato.mp3",
+    "msg": 1259
+  }
 }
