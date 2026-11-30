@@ -10,7 +10,84 @@
     "texting in bed"
   ],
   "ai_prompt": "a woman in her 30s in pajamas with messy hair sitting in an unmade bed, typing on her phone and looking straight into the camera with a guilty half-smile, ordinary bedroom",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T22:40:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7862312506ad4ccff38c7a923a0b1663a45d4fcf9b67d6a7532285ae97a8d50cf1e4ef0a42bdc3c456725a963cd9e6d9d70d78bc4f92a945569207d343b02ec9_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g1e7345e9f30761a88cf8cfa0ed90e3de56726c7ba187669deb7fca029852826fab0b1f90310366749a87d41945cf6f4c1519ff8fd3893519be43ee1bdaeb902b_1280.jpg",
+      "credit": "Pixabay / AJS1"
+    },
+    {
+      "url": "https://pixabay.com/get/gfc058b5ce53480db366fa997b41b9cf59b6728e10d2b96006f4d137c1e9654dec8d7633872aaf381af8aa837b32021c5a92c302cbcaa6e08b31ff317df662ed7_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ge1f2fc13041733a6e7861b9de4f6e7267c492671102456c4b1ff8917e27d54cb10d3087a9741779b4cf4707cdaa183d2e67087e2cd7801f368df32d7a43da258_1280.jpg",
+      "credit": "Pixabay / 18531141"
+    },
+    {
+      "url": "https://pixabay.com/get/g44e1f9fedbf38d7942f5430707057955fec2ee0efb1cd3d68d7ddd067ffc1a538a57bb021e49f5c3b041f4c7d88f589b140092070495faf30920979210ffd357_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gea0b3bde7003076003158996110e9143e0ece8494fabf36e3a413d2b64701713bee787bd08c07bb041efaf05dcee99e46a7dbd030d4e66ae230f640171da8964_1280.jpg",
+      "credit": "Pixabay / blandinejoannic"
+    },
+    {
+      "url": "https://pixabay.com/get/ga4fdbe58725d516c3c1eccdeeaa2ac3820ae974c0f3c42375e28b53b5c9ebc34f53b75767e239d0768ded1f586cbd33b493520da1927beccea8f3ad9ef6ea7a3_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g18536b560912f7067949f8df378b39abcd6a8723142984570c4ea52d7052ff65eb4adf84549768af4e7f0738f38b0ab17436b58f371e2dd51d189800db57be20_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g87fc234ecba18087b5c7afb4f6a11e3064a49786200d6a8e0404fa1618d6b993b2898113f3109797a78e6c1d2ee415bc1b36355665cce637ac7d7f48059cbf53_1280.jpg",
+      "credit": "Pixabay / GregoryButler"
+    },
+    {
+      "url": "https://pixabay.com/get/g4d8d25b5d9010481c2ec5aca83de051efe9fcb1c14607aca3ecfa695113886378c54df013a5ca036472c1cfd54250d06f87ae26929fc6e5feea529c83e7db7ca_1280.jpg",
+      "credit": "Pixabay / Mahavir-Shah"
+    },
+    {
+      "url": "https://pixabay.com/get/g31696260feb41b8dde4608d741ffae9ce66af0afd6fcbcb418a2ba8d7fbe6911a2ffd9db64530ab9cc6a65cb29db30b76f50603b78970cfa981f447f8494c498_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5d616101a0c2ec1c79eb4e5d0c56a94b9fef4cdd7894194b7bdd7a13da7c8d03b946bb26000982a115319ac49aae2935778aaa7bed7e253c1fd45d6175b607f0_1280.jpg",
+      "credit": "Pixabay / anapaula_feriani"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20woman%20in%20her%2030s%20in%20pajamas%20with%20messy%20hair%20sitting%20in%20an%20unmade%20bed%2C%20typing%20on%20her%20phone%20and%20looking%20straight%20into%20the%20camera%20with%20a%20guilty%20half-smile%2C%20ordinary%20bedroom%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20woman%20in%20her%2030s%20in%20pajamas%20with%20messy%20hair%20sitting%20in%20an%20unmade%20bed%2C%20typing%20on%20her%20phone%20and%20looking%20straight%20into%20the%20camera%20with%20a%20guilty%20half-smile%2C%20ordinary%20bedroom%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20woman%20in%20her%2030s%20in%20pajamas%20with%20messy%20hair%20sitting%20in%20an%20unmade%20bed%2C%20typing%20on%20her%20phone%20and%20looking%20straight%20into%20the%20camera%20with%20a%20guilty%20half-smile%2C%20ordinary%20bedroom%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / JillWellington",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-53-v1.jpg",
+  "tg_message_ids": [
+    1277,
+    1278,
+    1284
+  ],
+  "active_message_id": 1277,
+  "kb": 4
 }

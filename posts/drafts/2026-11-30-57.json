@@ -24,6 +24,21 @@
       "prompt": "an old faded printed family photo from 2019 of the same family, the kids much younger (the boy a toddler), red-eye from the flash, slightly yellowed print"
     }
   ],
-  "status": "new",
-  "created": "2026-11-30T22:40:00+02:00"
+  "status": "needs_scenes",
+  "created": "2026-11-30T22:40:00+02:00",
+  "active_message_id": 1306,
+  "tg_message_ids": [
+    1306,
+    1307,
+    1308,
+    1309,
+    1310
+  ],
+  "scene_prompts": {
+    "1307": 0,
+    "1308": 1,
+    "1309": 2,
+    "1310": 3
+  },
+  "scene_images": {}
 }

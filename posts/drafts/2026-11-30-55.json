@@ -10,7 +10,84 @@
     "new leather belt"
   ],
   "ai_prompt": "a row of middle-aged men and women in suits standing in a government hall, each proudly holding up a shiny new leather belt from a gift box, all looking straight into the camera",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T22:40:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g36b9044a8a97716dfa28139093450ce4e7d6ea045ecd6ed7366c04665907a70c7e56ad6af81ed1ebf56451c49878df35eb10c7df40587d91443c81720e833016_1280.jpg",
+      "credit": "Pixabay / Penabeckie"
+    },
+    {
+      "url": "https://pixabay.com/get/g697cba8e53bac12cca586a60f092a3c4440d0afe0d6b130ea2f8ed0614ff41a9916f58a7cc8f895062751ba5ac05a86dc21580550af289aff51d326ba928e24d_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://pixabay.com/get/g857e6dbd5ae206c26320e0c3b4b56ff25bb061d7dfe9cbd447685689ee556bb853b0c96005f8d2959b2960317ed968a7d4111b352f85927e13a667ced56a6d89_1280.jpg",
+      "credit": "Pixabay / Couleur"
+    },
+    {
+      "url": "https://pixabay.com/get/g81ba697186814ab60082c31f304d036bd3f50bc23c191f3c2256854332a5e469103f9559f6661cb06be33b84700697716a2e6b66b643c65ca23aba15bda12e8d_1280.jpg",
+      "credit": "Pixabay / image4you"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb46d9d89d234a01f5b4c34318331a1a05c88b07bc9798c3376e0c42cb2f53f6f4ab527d20dd1a1e39f62a9c0ddd19aba566560b37fc35269e564bd5b8306c1f_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd74dc168fabebff03fe3da2bc4c100a0b922a60171a666ea794acb11b0d90af8238ab2fa0bb24c7041197dc7a2bc9e0e1e06db9b03facdfd8347693d28bd375_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd653c07c16580b79794eb7e75ac8e74b7b722d19ae9332ead76af46a69e848f0eea2858e7004f2c3aefae76704b852c303c8e32377bf868cf1741d8fff47d0f2_1280.jpg",
+      "credit": "Pixabay / blickpixel"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd905d01a503647f924a811508b258be8020c7989c91dd1e021247cabc9ee395e6bc4a941c3bac413d3bcef6556d0ff9eba513a9f6e73e4340f7f27f54813b5f_1280.jpg",
+      "credit": "Pixabay / trhquan"
+    },
+    {
+      "url": "https://pixabay.com/get/g64fa0567009b3fbe2b686a801b5872a8fa8d25fec6a3f1cc363460660ac23551e81d21d8963124013f111ad9570207f5aa430206a56a579510481e0fbb689752_1280.jpg",
+      "credit": "Pixabay / LUM3N"
+    },
+    {
+      "url": "https://pixabay.com/get/g028c73b851380419e42175a8fbbb5912903c900e72da5fc8ef5d8c12ae11d0488ab282d791c0556d28d22c254cdb70175d5501f8f5eedc70f194625c97f4ec7e_1280.jpg",
+      "credit": "Pixabay / blickpixel"
+    },
+    {
+      "url": "https://pixabay.com/get/gca3aa84d3d09404e08346967f8d3560e27c94be7b426bf9cebcf9232c90668d24f3f348708bb1e9b342a28a9297f2c34c3bac250dc8cf346bec814c2245fa00a_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/ga269569c0b0a87d70690fbc191c92c39764454d40a02b2c358422684bba5c603247556df8b687d98b0fdad38142b5fcd30f740237f1646e5baa7d2090fba5446_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20row%20of%20middle-aged%20men%20and%20women%20in%20suits%20standing%20in%20a%20government%20hall%2C%20each%20proudly%20holding%20up%20a%20shiny%20new%20leather%20belt%20from%20a%20gift%20box%2C%20all%20looking%20straight%20into%20the%20camera%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20row%20of%20middle-aged%20men%20and%20women%20in%20suits%20standing%20in%20a%20government%20hall%2C%20each%20proudly%20holding%20up%20a%20shiny%20new%20leather%20belt%20from%20a%20gift%20box%2C%20all%20looking%20straight%20into%20the%20camera%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20row%20of%20middle-aged%20men%20and%20women%20in%20suits%20standing%20in%20a%20government%20hall%2C%20each%20proudly%20holding%20up%20a%20shiny%20new%20leather%20belt%20from%20a%20gift%20box%2C%20all%20looking%20straight%20into%20the%20camera%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Penabeckie",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-55-v1.jpg",
+  "tg_message_ids": [
+    1293,
+    1294,
+    1300
+  ],
+  "active_message_id": 1293,
+  "kb": 4
 }

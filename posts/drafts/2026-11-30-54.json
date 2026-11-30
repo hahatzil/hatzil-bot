@@ -10,7 +10,84 @@
     "taxi dashboard"
   ],
   "ai_prompt": "an Israeli taxi driver in his 50s turned around in the driver seat, proudly pointing at the taxi meter on the dashboard and looking straight into the camera, a passenger in the back seat looking alarmed",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T22:40:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g824aa357536746daf53d7811da5d0a5dbe89f09304b334f7901fdfe89b67b0e3703e2a68e4a17ef632ebc5e01da57946a7c10d6a17dbdd7312bfe08dcb741334_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/gf04149823c8831e64992ce8327b45fe94f8f00d68ca9d1c52dff3684fc61f6fae4722eb7fc5c8726a968146919c22b960056737900014e3db2813d852ee2054e_1280.jpg",
+      "credit": "Pixabay / ha11ok"
+    },
+    {
+      "url": "https://pixabay.com/get/gc5aeef5d8197f5d0d9fba11aede881f9840b3fac5ebfbed332e07dc556dae01dd78cbdbf431c035131dbbd0fdd219577353a4879eee8c73e7e91a6772fd49ab1_1280.jpg",
+      "credit": "Pixabay / obin_studio"
+    },
+    {
+      "url": "https://pixabay.com/get/g31b28f74a400638f1c8dc0d0ead37b945b38fd442dc071ec8681d3f94c87479951c6f26b24168f2d995a8a677e1795d7aecd7f19a72b95d6f47dafbce7c17dab_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g6058548c922b516ffdec6415f76893715a9279fade545c9c5c2933285092b4512836e833ee9cb2dbc41300b54a9b43b79da1b717dd00e4f0a6076acf62d805e8_1280.jpg",
+      "credit": "Pixabay / devinedsel"
+    },
+    {
+      "url": "https://pixabay.com/get/gcd3dd183da4c6d9e5d973d31a4aca8445aead8655e2325b9ceb1fecdaee2e79d808e592dda0f3055ecc11e36eac5febd6f0ff80903165d878f65652a1a772edd_1280.jpg",
+      "credit": "Pixabay / einheriar"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb9d5955e4b9fe23cf3740bbbeced9673c5b1b6aa87ec8740879cc2f7b2a62f43ef23e093ddfe18d7e189dfbc5d35dba34b0a4df81205fd403526eff8d975ea9_1280.jpg",
+      "credit": "Pixabay / ha11ok"
+    },
+    {
+      "url": "https://pixabay.com/get/g363111ccfde958b96027658813e99f5800212a1a32e48733810b06e3188021811dfc441459c5ddf878c4c98a547b77b5f3d250e103479e1f029d0b97ad41f5b7_1280.jpg",
+      "credit": "Pixabay / Javaistan"
+    },
+    {
+      "url": "https://pixabay.com/get/g9fcb35214f0c525c7a6a7c102aaa5c0b2831f06afd10b209d1de801017e94883b1bd6bc4cb2f925402e553b8b00db32cfd72baf4684c13af4c17843bbcb77e3d_1280.jpg",
+      "credit": "Pixabay / michaelvave"
+    },
+    {
+      "url": "https://pixabay.com/get/g8084716019814f4fb7840628dc785e0d7960cee332671cf16b2c61b5fff22b3d53fb50e921fcbc9aaa5c071d2f209b6f01798c13127fed8091b0057c7a2dc58f_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/gea2c0747d173aa32e1573d1628b386f3c215c6755e8e9656816548b167e35cf33385de8795f1e6afffb63fa204f1e1840f884fffe272a54e02fea4be2db15bb8_1280.jpg",
+      "credit": "Pixabay / r-q"
+    },
+    {
+      "url": "https://pixabay.com/get/g91a58ffd717e434517c7baa450a180b42ad7cb6010376bca21f9ae25166cfb0ec23a40ceaa87a96cafc359db7f51e6f3cc27b9ba90fb828114017ac66b429560_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20taxi%20driver%20in%20his%2050s%20turned%20around%20in%20the%20driver%20seat%2C%20proudly%20pointing%20at%20the%20taxi%20meter%20on%20the%20dashboard%20and%20looking%20straight%20into%20the%20camera%2C%20a%20passenger%20in%20the%20back%20seat%20looking%20alarmed%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20taxi%20driver%20in%20his%2050s%20turned%20around%20in%20the%20driver%20seat%2C%20proudly%20pointing%20at%20the%20taxi%20meter%20on%20the%20dashboard%20and%20looking%20straight%20into%20the%20camera%2C%20a%20passenger%20in%20the%20back%20seat%20looking%20alarmed%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20taxi%20driver%20in%20his%2050s%20turned%20around%20in%20the%20driver%20seat%2C%20proudly%20pointing%20at%20the%20taxi%20meter%20on%20the%20dashboard%20and%20looking%20straight%20into%20the%20camera%2C%20a%20passenger%20in%20the%20back%20seat%20looking%20alarmed%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Peggy_Marco",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-54-v1.jpg",
+  "tg_message_ids": [
+    1285,
+    1286,
+    1292
+  ],
+  "active_message_id": 1285,
+  "kb": 4
 }

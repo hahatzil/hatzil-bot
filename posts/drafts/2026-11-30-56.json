@@ -30,6 +30,21 @@
       "prompt": "a female spokesperson in a blazer at a lectern with several microphones in a parliament corridor, looking straight into the camera with a very serious face"
     }
   ],
-  "status": "new",
-  "created": "2026-11-30T22:40:00+02:00"
+  "status": "needs_scenes",
+  "created": "2026-11-30T22:40:00+02:00",
+  "active_message_id": 1301,
+  "tg_message_ids": [
+    1301,
+    1302,
+    1303,
+    1304,
+    1305
+  ],
+  "scene_prompts": {
+    "1302": 0,
+    "1303": 1,
+    "1304": 2,
+    "1305": 3
+  },
+  "scene_images": {}
 }
