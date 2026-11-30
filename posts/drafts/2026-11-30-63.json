@@ -1,0 +1,16 @@
+{
+  "id": "2026-11-30-63",
+  "section": "תרבות",
+  "status": "new",
+  "created": "2026-11-30T23:40:00+02:00",
+  "needs_ai_image": false,
+  "headline": "ליא קניג, 97, הוכרה כשחקנית הפעילה המבוגרת בעולם; שחקנים בני 30 בתל אביב עדיין מחכים לאודישן הראשון",
+  "caption": "קניג, כלת פרס ישראל, נכנסה לספר השיאים של גינס וממשיכה לעלות על הבמה. בינתיים, דניאל לוי, 31, מפלורנטין, הגיש מאז סיום הלימודים 140 מועמדויות לאודישנים. \"בפעם האחרונה אמרו לי שאני צעיר מדי לתפקיד,\" סיפר בין משמרת למשמרת בבית הקפה.",
+  "visual_brief": "שחקן צעיר עם סינר של בית קפה מחזיק את תמונת הפורטרט שלו ומסתכל למצלמה",
+  "image_queries": [
+    "barista holding photo",
+    "young waiter portrait",
+    "cafe worker smiling"
+  ],
+  "ai_prompt": "a young Israeli man about 30 wearing a cafe apron, holding up his own professional headshot photo next to his face, standing behind a cafe counter and looking straight into the camera with a hopeful tired smile"
+}
