@@ -4,7 +4,7 @@
 2. Telegram updates -> publish / next image / reject / edit headline / edit caption / own photo.
 """
 import requests
-from . import config, store, images, render, telegram, instagram
+from . import config, store, images, render, telegram, instagram, reel
 
 WARNINGS = []
 
@@ -12,7 +12,9 @@ HELP = ("עריכה: השב (Reply) להודעה של הפוסט עם\n"
         "• טקסט חדש — מחליף את הכותרת\n"
         "• קפשן: ... — מחליף את הקפשן\n"
         "• תמונה — מחליף את התמונה\n"
-        "• פרסם — מפרסם (עובד גם בתשובה לתמונה מתוך קרוסלה)")
+        "• פרסם — מפרסם (עובד גם בתשובה לתמונה מתוך קרוסלה)\n"
+        "• 🎬 רילז: הכפתור הופך את הפוסט לסרטון עם מוזיקה. "
+        "שיר משלך: שלח קובץ אודיו כתשובה לפוסט או לרילז")
 
 
 def source_path(d):
@@ -294,7 +296,7 @@ def send_alternatives(d, max_stock=5, max_ai=0):
     d.setdefault("tg_message_ids", []).append(mid)
 
 
-KEYBOARD_VERSION = 3
+KEYBOARD_VERSION = 4  # 4: reel button
 
 
 def refresh_keyboards():
@@ -320,6 +322,7 @@ def process_new():
                 d["status"] = "sent"
                 d["kb"] = KEYBOARD_VERSION
                 store.save(d)
+                auto_reel(d)
                 sent += 1
                 continue
             d["candidates"] = images.build_candidates(d)
@@ -344,12 +347,91 @@ def process_new():
             except Exception as e:
                 print("alternatives failed", d.get("id"), e)
                 WARNINGS.append(f"alternatives {d.get('id')}: {str(e)[:300]}")
+            auto_reel(d)
             sent += 1
         except Exception as e:
             print("draft failed", d.get("id"), e)
             WARNINGS.append(f"draft {d.get('id')}: {str(e)[:300]}")
     if sent:
         telegram.send(f"{sent} טיוטות חדשות מחכות לך.\n\n{HELP}")
+
+
+def reel_sources(d):
+    return d.get("slides") or [d["media"]]
+
+
+def make_reel(d, silent=False, send_preview=True):
+    """Render the post as a Reel (with music unless silent) and send it to Telegram with its own buttons."""
+    track = None if silent else reel.pick_track(d)
+    rv = d.get("reel_video") or {}
+    n = rv.get("n", 0) + 1
+    rel = f"media/reels/{d['id']}-r{n}.mp4"
+    (config.ROOT / rel).parent.mkdir(parents=True, exist_ok=True)
+    reel.make([config.ROOT / s for s in reel_sources(d)], config.ROOT / rel, track, d.get("music_start", 0))
+    old = config.ROOT / rv["media"] if rv.get("media") else None
+    if old and old.exists() and old != config.ROOT / rel:
+        old.unlink()   # keep only the latest render in the repo
+    if not send_preview:
+        d["reel_video"] = {**rv, "n": n, "media": rel, "track": track.name if track else ""}
+        return
+    if rv.get("msg"):
+        telegram.clear_buttons(rv["msg"])
+    name = track.stem if track else "בלי מוזיקה"
+    mid = telegram.send_video(config.ROOT / rel, f"🎬 רילז · 🎵 {name}\n\n{tg_caption(d)}", d["id"],
+                              reply_to=d.get("active_message_id"))
+    d.setdefault("tg_message_ids", []).append(mid)
+    d["reel_video"] = {"n": n, "media": rel, "track": track.name if track else "", "msg": mid}
+
+
+def auto_reel(d):
+    """Drafts marked "reel": true get a reel preview right after the image post."""
+    if not d.get("reel"):
+        return
+    try:
+        make_reel(d)
+        store.save(d)
+    except Exception as e:
+        print("reel failed", d.get("id"), e)
+        WARNINGS.append(f"reel {d.get('id')}: {str(e)[:300]}")
+
+
+def publish_reel(d, callback_id, silent=False):
+    if silent:
+        make_reel(d, silent=True, send_preview=False)
+    rv = d["reel_video"]
+    path = config.ROOT / rv["media"]
+    if not path.exists():   # e.g. lost between runs: render again with the same track
+        make_reel(d, send_preview=False)
+        rv = d["reel_video"]; path = config.ROOT / rv["media"]
+    caption = d.get("caption", "") + config.HASHTAGS
+    if not config.ig_enabled():
+        telegram.send_document(path, caption)
+        d["status"] = "approved_manual"
+        telegram.answer(callback_id, "מוכן לפרסום ידני")
+        return
+    url = config.raw_url(rv["media"])
+    try:
+        url = url if requests.head(url, timeout=20).status_code == 200 else None
+    except Exception:
+        url = None
+    telegram.answer(callback_id, "מעלה רילז, זה לוקח כמה דקות…")
+    try:
+        post_id = instagram.publish_reel(path, caption, video_url=url)
+        d["status"], d["ig_post_id"], d["published_as"] = "published", post_id, "reel"
+        telegram.send("הרילז פורסם באינסטגרם ✅", reply_to=rv.get("msg"))
+    except Exception as e:
+        telegram.send(f"שגיאה בפרסום הרילז:\n{e}", reply_to=rv.get("msg"))
+
+
+def manual_reel(d, callback_id):
+    """Silent video file, so the editor can post it from the app with a trending sound."""
+    telegram.answer(callback_id, "מכין קובץ בלי מוזיקה…")
+    import tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        out = reel.make([config.ROOT / s for s in reel_sources(d)], f"{tmp}/{d['id']}.mp4", None)
+        telegram.send_document(out, "📲 הרילז בלי מוזיקה. באינסטגרם: + ← Reel ← בחר את הסרטון ← 🎵 שיר טרנדי. "
+                                    "הקפשן להעתקה:\n\n" + d.get("caption", "") + config.HASHTAGS)
+    d["status"] = "approved_manual"
 
 
 def publish(d, callback_id):
@@ -388,13 +470,29 @@ def on_callback(cb):
     if d.get("slides") and action in ("thm", "edh", "pick", "img", "ai"):
         telegram.answer(cb["id"], "בפוסט מעוצב אפשר רק לפרסם, לגנוז או לתקן את הטקסט")
         return
-    if action == "pub":
+    if action in ("rel", "rmus"):
+        if action == "rmus":
+            d["music_index"] = d.get("music_index", 0) + 1
+        telegram.answer(cb["id"], "מכין רילז…" if action == "rel" else "מחליף שיר…")
+        make_reel(d)
+    elif action in ("rpub", "rsil") and d.get("reel_video"):
+        publish_reel(d, cb["id"], silent=action == "rsil")
+        if d["status"] in ("published", "approved_manual"):
+            telegram.clear_buttons(d["reel_video"].get("msg"))
+            telegram.clear_buttons(old_mid)
+    elif action == "rman":
+        manual_reel(d, cb["id"])
+        telegram.clear_buttons((d.get("reel_video") or {}).get("msg"))
+        telegram.clear_buttons(old_mid)
+    elif action == "pub":
         publish(d, cb["id"])
         if d["status"] in ("published", "approved_manual"):
             telegram.clear_buttons(old_mid)
     elif action == "rej":
         d["status"] = "rejected"
         telegram.clear_buttons(old_mid)
+        if d.get("reel_video", {}).get("msg"):
+            telegram.clear_buttons(d["reel_video"]["msg"])
         telegram.answer(cb["id"], "נגנז")
     elif action == "thm":
         d["theme"] = "light" if post_theme(d) == "dark" else "dark"
@@ -455,6 +553,15 @@ def on_message(msg):
         publish(d, None)
         if d["status"] in ("published", "approved_manual") and old_mid:
             telegram.clear_buttons(old_mid)
+        store.save(d)
+        return
+    doc = msg.get("document") or {}
+    audio = msg.get("audio") or msg.get("voice") or (doc if doc.get("mime_type", "").startswith("audio/") else None)
+    if audio:   # editor's own song for the reel: save it to the library and re-render
+        name = audio.get("file_name") or audio.get("title") or "track.ogg"
+        path = reel.save_track(telegram.download_file(audio["file_id"]), name)
+        d["music"], d["music_index"], d["music_start"] = path.name, 0, 0
+        make_reel(d)
         store.save(d)
         return
     if d.get("slides") and not text.startswith("קפשן:"):

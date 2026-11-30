@@ -13,13 +13,16 @@ def _post(method, **kw):
     return data["result"]
 
 
+REEL_ROW = lambda draft_id: [{"text": "🎬 הפוך לרילז עם מוזיקה", "callback_data": f"rel:{draft_id}"}]
+
+
 def buttons(draft_id, simple=False):
     if simple:  # pre-designed posts: no image swap / headline / colour
         return {"inline_keyboard": [[
             {"text": "✅ פרסם", "callback_data": f"pub:{draft_id}"},
             {"text": "❌ גנוז", "callback_data": f"rej:{draft_id}"},
             {"text": "📝 תקן טקסט", "callback_data": f"edc:{draft_id}"},
-        ]]}
+        ], REEL_ROW(draft_id)]}
     return {"inline_keyboard": [[
         {"text": "✅ פרסם", "callback_data": f"pub:{draft_id}"},
         {"text": "🔄 תמונה אחרת", "callback_data": f"img:{draft_id}"},
@@ -28,7 +31,36 @@ def buttons(draft_id, simple=False):
         {"text": "✏️ תקן כותרת", "callback_data": f"edh:{draft_id}"},
         {"text": "📝 תקן טקסט", "callback_data": f"edc:{draft_id}"},
         {"text": "🎨 החלף צבע", "callback_data": f"thm:{draft_id}"},
+    ], REEL_ROW(draft_id)]}
+
+
+def reel_buttons(draft_id):
+    return {"inline_keyboard": [[
+        {"text": "✅ פרסם כרילז", "callback_data": f"rpub:{draft_id}"},
+        {"text": "🎵 שיר אחר", "callback_data": f"rmus:{draft_id}"},
+    ], [
+        {"text": "🔇 פרסם בלי מוזיקה", "callback_data": f"rsil:{draft_id}"},
+        {"text": "📲 אעלה לבד עם שיר מאינסטגרם", "callback_data": f"rman:{draft_id}"},
+    ], [
+        {"text": "❌ גנוז", "callback_data": f"rej:{draft_id}"},
     ]]}
+
+
+def send_video(path, caption_text, draft_id=None, reply_to=None):
+    data = {"chat_id": TELEGRAM_CHAT_ID, "caption": caption_text[:1024], "supports_streaming": "true",
+            "width": "1080", "height": "1920"}
+    if draft_id:
+        data["reply_markup"] = json.dumps(reel_buttons(draft_id))
+    if reply_to:
+        data["reply_to_message_id"] = reply_to
+    with open(path, "rb") as f:
+        return _post("sendVideo", data=data, files={"video": f})["message_id"]
+
+
+def download_file(file_id):
+    info = _post("getFile", data={"file_id": file_id})
+    url = f"https://api.telegram.org/file/bot{TELEGRAM_TOKEN}/{info['file_path']}"
+    return requests.get(url, timeout=120).content
 
 
 def send_post(path, caption_text, draft_id, simple=False):
