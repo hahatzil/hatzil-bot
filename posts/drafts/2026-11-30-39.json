@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-39",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T16:15:00+02:00",
   "story_url": "",
   "headline": "אורח בחתונה בראשון לציון שם צ'ק של 500 שקל; האולם החזיר לו עודף",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "the cashier counter at a large Israeli wedding hall late at night, an older man in a suit handing over a wedding envelope while the hall manager counts coins and banknotes back into his hand as change, decorated tables and empty dance floor behind, press photo",
   "reel": true,
-  "music": "upbeat"
+  "music": "upbeat",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g3a2a512530f903361aa7c232a57240cb53aa58993067a1ded88c931e29165d221029863b6de425adfb0fe6d059e7993769d9727de1ebd94cc510815e1f415272_1280.jpg",
+      "credit": "Pixabay / BabyMin"
+    },
+    {
+      "url": "https://pixabay.com/get/ge6375420927720c1df5e101242cdd5ffbc7a8f59c870c16034b96682b0a14ae914adb56fdc85a64a49bd894a5532b465fdcc57b89c8e828f9e6f2efbd06f7b9e_1280.jpg",
+      "credit": "Pixabay / Kleinheinz"
+    },
+    {
+      "url": "https://pixabay.com/get/g9448999d8a790dce41cf45f7cad3c097595b959b75f2e9e1099992ac2c831f4c8ba44826e925e9536c67578fbb16ac2eb90fc089ee6c2b674d818ca51adf9bbc_1280.jpg",
+      "credit": "Pixabay / klimkin"
+    },
+    {
+      "url": "https://pixabay.com/get/g78ebd8dd9f0c8be51dc64df9c8fd20feec08fa7fe11e409046a56a20a7bd76b7d5b87bb119ee535db5acd336c2615ad6f0f56be8ea9757092027143a17b1307d_1280.jpg",
+      "credit": "Pixabay / bayarts7"
+    },
+    {
+      "url": "https://pixabay.com/get/g5f084d2c1da7295256b1d238dd6883a64881255dbd6a9633ab72ecbbf1376d9ce99fcf5fb3df6faef4dc005b640a7e33fbbc817bc71c624be0af1e62166f095a_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g3f027d96e407b695bd9939e14ce61a45c2914f04acfc6059a1942ec336e8be1c946b04ee835fff87a5a6ad0f967f103663addc73706ae1e8a38a2a39a9331f37_1280.jpg",
+      "credit": "Pixabay / ua_Bob_Dmyt_ua"
+    },
+    {
+      "url": "https://pixabay.com/get/ga9a987a9de2b50b018e97a59e6088eac9e37c4cdd15280a9e4c858b9ffe24272ecd587c77a3aab07d9b2f06daba5b4c7e869fb2b5f80d5d587eae1769b41217c_1280.jpg",
+      "credit": "Pixabay / Daria-Yakovleva"
+    },
+    {
+      "url": "https://pixabay.com/get/g9814df88c04b7fc58a97efdc4d72ab2e6373ba5467207c6f06ad187472cf819b92363c54014975e52db8ebf754ddea15af5c28eabffd96fa18fcb815e79880ef_1280.jpg",
+      "credit": "Pixabay / Hans"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f509d02100899b9e6246ee2f13b83f3f58114b9085c78b8b859ba2e1467d45be5aed18976a836cb842f2598051d2c51bf652c7653d5064b9e59fc59dda875cd_1280.jpg",
+      "credit": "Pixabay / Ralf1403"
+    },
+    {
+      "url": "https://pixabay.com/get/g7718b6852e5674a7b50cf255afc84c350560b979669875b663f65ba963281dbc00ff98c89d42b4931b25d067172e0d7f4ac2e958a8af7241127c3dc94ebdc6ac_1280.jpg",
+      "credit": "Pixabay / Julia_Malcher"
+    },
+    {
+      "url": "https://pixabay.com/get/g44f5b3aecd97124ae1c1a5b73b37b675dd8f1239192f5b3f65038d12dc14d5ffd618bb32ab6a0358ec283098b9e1d4ad631af9cb97f374d8fed3ae577a514fae_1280.jpg",
+      "credit": "Pixabay / Hans"
+    },
+    {
+      "url": "https://pixabay.com/get/g9810af5b8b3ed9c74c079ccd875ed0223f5a00f4de94438b9505fd6399218c3b9c50c6bd38f53820baa07e29c9a11b720e9ac7094000a3329f16f5a5dbd96c49_1280.jpg",
+      "credit": "Pixabay / josealbafotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20cashier%20counter%20at%20a%20large%20Israeli%20wedding%20hall%20late%20at%20night%2C%20an%20older%20man%20in%20a%20suit%20handing%20over%20a%20wedding%20envelope%20while%20the%20hall%20manager%20counts%20coins%20and%20banknotes%20back%20into%20his%20hand%20as%20change%2C%20decorated%20tables%20and%20empty%20dance%20floor%20behind%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20cashier%20counter%20at%20a%20large%20Israeli%20wedding%20hall%20late%20at%20night%2C%20an%20older%20man%20in%20a%20suit%20handing%20over%20a%20wedding%20envelope%20while%20the%20hall%20manager%20counts%20coins%20and%20banknotes%20back%20into%20his%20hand%20as%20change%2C%20decorated%20tables%20and%20empty%20dance%20floor%20behind%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20cashier%20counter%20at%20a%20large%20Israeli%20wedding%20hall%20late%20at%20night%2C%20an%20older%20man%20in%20a%20suit%20handing%20over%20a%20wedding%20envelope%20while%20the%20hall%20manager%20counts%20coins%20and%20banknotes%20back%20into%20his%20hand%20as%20change%2C%20decorated%20tables%20and%20empty%20dance%20floor%20behind%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / BabyMin",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-39-v1.jpg",
+  "tg_message_ids": [
+    1205,
+    1206,
+    1212,
+    1213
+  ],
+  "active_message_id": 1205,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-39-r1.mp4",
+    "track": "upbeat-pop.mp3",
+    "msg": 1213
+  }
 }

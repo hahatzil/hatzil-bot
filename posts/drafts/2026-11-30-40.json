@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-40",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T16:15:00+02:00",
   "story_url": "",
   "headline": "משרד החינוך הודיע על רפורמה חדשה; מורים שאלו אם היא מחליפה את הרפורמה מספטמבר או את זו מאוקטובר",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli school teachers' room, a teacher in her late forties sitting at a cluttered table holding her head, in front of her three thick binders labeled only with colored tabs, a printed document of dozens of pages, coffee cups, daylight, press photo",
   "reel": true,
-  "music": "news"
+  "music": "news",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7523ca93621b50951edf26e3c6766c3eab688fe7861ea4b07480679c49f70f8977ae6325d9bd8c6b0029c10e53a65f856430c4182efa68d01ba7189ed0d7ad2f_1280.jpg",
+      "credit": "Pixabay / jplenio"
+    },
+    {
+      "url": "https://pixabay.com/get/g31376b239e983edae5eef67745ca849b8f61301c04705e109691ea6dbc88dd514b5044e97750fd249a3e108874aa967a073644a6eca664985cf319c05d4de4fa_1280.jpg",
+      "credit": "Pixabay / 4262159"
+    },
+    {
+      "url": "https://pixabay.com/get/g6f2a94359c5696930ad3f482752c725bb8cc6c26e37c5ab51ca7c953f81284d709183611db8a35dd49e7da1d3a941e772e9411453defe15c4a8637a0e9d6da39_1280.jpg",
+      "credit": "Pixabay / daha3131053"
+    },
+    {
+      "url": "https://pixabay.com/get/g6b61b4474441fb000a9f3909151c9aec762a5b6c1d6f6f4357abd3ce463aa9b5f9ff1df2edfd530b79dd16e9651573db2936893d6689e60849c123185358d640_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gbda58ec9c9a1c69d68ea020600ddd39960948cf801cf5e4b447b1ebfa9171105e7d7aec1fdfab19914e50478c9d616454d18bd639a4ed997a50361541d9f4900_1280.jpg",
+      "credit": "Pixabay / JerzyGórecki"
+    },
+    {
+      "url": "https://pixabay.com/get/gccf8ef36e661ff115393f59f92eae7de21f1de0c298a8161cf1e9aaa648d59585f50d91a57db445290c13dc944f66c755c77e2af42751bdedc9513b0b1caec46_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g53322430142ae0c0fe72470567b34656ca32b184644bad4bc9c865ef11384e2cd318a8be31fc7b585311dc54f7355d3389b40e641a7e5a7f33aa0a6e0dadb823_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g75eafc141f0c33b2940b06fb5786d6282c4a610ebf2882d931b13dd49887db649e84bf60932de40b6f887feef7e5039c4adf5e60db08d16b68e21b6987f355f1_1280.jpg",
+      "credit": "Pixabay / RosZie"
+    },
+    {
+      "url": "https://pixabay.com/get/ga8a833f8f1f788ff7e32c5ff1cf855ab503a04fbf133d532939024a2272c26894449829371a19d166f9f07a2fb083586a9682ff20aa956636dc48963c33fbbca_1280.jpg",
+      "credit": "Pixabay / Sohidullah007"
+    },
+    {
+      "url": "https://pixabay.com/get/ga68a944286d339ff4071167d3b127c89f19dcbb4f097a7cf05ff706f671fb3ec4a26aed39c4a4ba43946f490a30aecdcf94708b3b90c212dccf6d1da9b545860_1280.jpg",
+      "credit": "Pixabay / SyauqiFillah"
+    },
+    {
+      "url": "https://pixabay.com/get/gf24c4c4a05d911665615a744614512489f71bdc2261d7f1694e73f64b9b68d2b27762fb46d61d8dcfb4afbb1fd89071a3fb1a2fe710b574579631ed480ed3445_1280.jpg",
+      "credit": "Pixabay / fulopszokemariann"
+    },
+    {
+      "url": "https://pixabay.com/get/g31b2a76e6c0369ea6f9d149d90d5130466d52c5133f8054506c434011f617544b43ed776073f91f0042fc21a4e1348901e3584789aac428b016976a951d5609e_1280.jpg",
+      "credit": "Pixabay / steveriot1"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20school%20teachers%27%20room%2C%20a%20teacher%20in%20her%20late%20forties%20sitting%20at%20a%20cluttered%20table%20holding%20her%20head%2C%20in%20front%20of%20her%20three%20thick%20binders%20labeled%20only%20with%20colored%20tabs%2C%20a%20printed%20document%20of%20dozens%20of%20pages%2C%20coffee%20cups%2C%20daylight%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20school%20teachers%27%20room%2C%20a%20teacher%20in%20her%20late%20forties%20sitting%20at%20a%20cluttered%20table%20holding%20her%20head%2C%20in%20front%20of%20her%20three%20thick%20binders%20labeled%20only%20with%20colored%20tabs%2C%20a%20printed%20document%20of%20dozens%20of%20pages%2C%20coffee%20cups%2C%20daylight%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20school%20teachers%27%20room%2C%20a%20teacher%20in%20her%20late%20forties%20sitting%20at%20a%20cluttered%20table%20holding%20her%20head%2C%20in%20front%20of%20her%20three%20thick%20binders%20labeled%20only%20with%20colored%20tabs%2C%20a%20printed%20document%20of%20dozens%20of%20pages%2C%20coffee%20cups%2C%20daylight%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / jplenio",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-40-v1.jpg",
+  "tg_message_ids": [
+    1214,
+    1215,
+    1221,
+    1222
+  ],
+  "active_message_id": 1214,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-40-r1.mp4",
+    "track": "news-bulletin.mp3",
+    "msg": 1222
+  }
 }

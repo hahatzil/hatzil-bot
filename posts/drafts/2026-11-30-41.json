@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-41",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T16:15:00+02:00",
   "story_url": "",
   "headline": "רשות המסים החזירה לשכיר מבת ים 1,240 שקל בלי שביקש; הוא החזיר אותם ליתר ביטחון",
@@ -15,5 +15,89 @@
   "needs_ai_image": false,
   "ai_prompt": "a 37-year-old Israeli moving-company worker in a work t-shirt standing next to his truck, looking with deep suspicion at a banking app on his phone showing a deposit, cardboard boxes behind him, afternoon light, press photo",
   "reel": true,
-  "music": "comedy"
+  "music": "comedy",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g356a712d282f39e49f1b0241791ec17dc490cf8ff9e7a7291bc0d4832c3927e8ef75ed2f41dede5d2c17cbfbd186c4806055eec46818a8a2369a49e5b0aaa53f_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/gc19b56404e7bae6219fd4bb2ee593595e44451353278b070b4a340602964924fbdb770f212b984ac8167ed6d01a982edc1e2d8239e30b34fae19529dbc7bcf25_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g1cfb51617ed8b3a2b0708f2f221b00f75c5d0ca89d9712455c41c7cb2a9e47ef715b781efad574f4489460532f22e33f7a11f60bd621a60f22c5ecfce27330db_1280.jpg",
+      "credit": "Pixabay / FunkyFocus"
+    },
+    {
+      "url": "https://pixabay.com/get/g9b464b1a3d25d245ed913708618443ac3bab8d2ffa62d53a7cf32841c51bf3894a9fae170637327e05fc125f2f2b2c7563d9c98395c7068249b0fba4868b6b6c_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g6cd175ae312f9cff69ca21a4929cac22223c3afa4ece9167498639c0185587bf68112000c38e5e2a9504f959203b408046746834382a709a9e213c8bdba38d2b_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/ga539b40c8175722aef3811a7b3252bcd3479d710cf78a952bd777f2e8352bd40ef22efdfcc0fb831e88517a85ed01675cc4cb08ca5749b5b6a9eb0d38410a857_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g26f3b367ae1b3a012d991df74edb8d29a137f967f6b7e366f3b63e91fcdd7ec7f5917ff23770dc9647bd81b973bade8b021472605145407e3764df7ab68bf94f_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/g155f1575c03df2fd83c3cdb1957ca68ee612e58ead224a51ed7807d2e7dc24a056c0ba4039449857ec323fe675e73d3c76d302b87bc99fbdf4e9fef1f1a0eabe_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g8f858ef3b4327e4655223a489d5b99626b56af1b23c2c24d2e84cbe1a63162d1d34f62ef1e83039121d4d24040496c0d8dad2ef1daf94857b630f1915823f408_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g3afcefb15ea1dd350e333e40e1519fe8537c6784cd53b00cc04a82880350e6f057c5ec39b3d06263457f77f0d133be5c3aede80c8e3331525b294113df37b6ab_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gf1cbf34e5b2aec9c2b4c94c91e8b2c549fe6363e48f978bc075fbe2677147ba61991617ec44b459c55690a961c00c831ac8f5cdeb1593cf704696e4bb831c841_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g98680e836c02826ec543578b10b86eb283914fb59c854bf1b9e6916cdcab97ebf55e333d1d89393cd9bf9bdc468aa28f09920b2645c7eb64955c650af904ce48_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%2037-year-old%20Israeli%20moving-company%20worker%20in%20a%20work%20t-shirt%20standing%20next%20to%20his%20truck%2C%20looking%20with%20deep%20suspicion%20at%20a%20banking%20app%20on%20his%20phone%20showing%20a%20deposit%2C%20cardboard%20boxes%20behind%20him%2C%20afternoon%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%2037-year-old%20Israeli%20moving-company%20worker%20in%20a%20work%20t-shirt%20standing%20next%20to%20his%20truck%2C%20looking%20with%20deep%20suspicion%20at%20a%20banking%20app%20on%20his%20phone%20showing%20a%20deposit%2C%20cardboard%20boxes%20behind%20him%2C%20afternoon%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%2037-year-old%20Israeli%20moving-company%20worker%20in%20a%20work%20t-shirt%20standing%20next%20to%20his%20truck%2C%20looking%20with%20deep%20suspicion%20at%20a%20banking%20app%20on%20his%20phone%20showing%20a%20deposit%2C%20cardboard%20boxes%20behind%20him%2C%20afternoon%20light%2C%20press%20photo%2C%20realistic%20press%20photo%2C%20natural%20light%2C%20Israel%2C%20editorial%20news%20photography?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / JESHOOTS-com",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-41-v1.jpg",
+  "tg_message_ids": [
+    1223,
+    1224,
+    1230,
+    1231
+  ],
+  "active_message_id": 1223,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-11-30-41-r1.mp4",
+    "track": "comedy-pizzicato.mp3",
+    "msg": 1231
+  }
 }
