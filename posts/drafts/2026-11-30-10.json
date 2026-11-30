@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-30-10",
+  "status": "new",
+  "created": "2026-11-30T08:10:00+02:00",
+  "story_url": "",
+  "headline": "KFC ישראל נמכרה יחד עם החובות; המתכון הסודי של 11 התבלינים התגלה כ-11 ספקים שלא קיבלו כסף",
+  "caption": "הרשת עוברת לידי איש העסקים אמיר חמיאס, לאחר שצברה חובות. לפי גורמים בענף, הספקים מבקשים לדעת אם גם הם חלק מהעסקה, או רק מהמתכון.",
+  "section": "צרכנות",
+  "visual_brief": "fried chicken bucket",
+  "image_queries": [
+    "fried chicken bucket",
+    "fried chicken restaurant",
+    "chicken wings box"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a bucket of fried chicken on a fast food counter, editorial news photo, no logos"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-30-07",
+  "status": "new",
+  "created": "2026-11-30T08:10:00+02:00",
+  "story_url": "",
+  "headline": "רכבת ישראל חגגה את מערכת האיתות החדשה במופע רחפנים מעל תל אביב; המופע התחיל באיחור של 20 דקות בגלל תקלה במסילה",
+  "caption": "המופע נועד לציין את הפעלת מערכת ETCS החדשה. לפי עדי ראייה, הרחפנים נעצרו פעמיים באמצע השמיים ללא הסבר, ואחד מהם הודיע ברמקול על החלפת רציף.",
+  "section": "תחבורה",
+  "visual_brief": "drone light show night city",
+  "image_queries": [
+    "drone light show night city",
+    "drones night sky",
+    "train station night"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a drone light show over Tel Aviv at night, editorial news photo"
+}

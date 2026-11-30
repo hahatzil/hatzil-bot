@@ -1,0 +1,48 @@
+{
+  "id": "2026-11-30-11",
+  "status": "new",
+  "created": "2026-11-30T08:10:00+02:00",
+  "story_url": "",
+  "needs_ai_image": false,
+  "layout": "social",
+  "section": "צרכנות",
+  "headline": "הדלק יורד ב-24 אגורות בחצות; נהג מחולון ממתין בתחנה מתשע בערב עם ג'ריקנים",
+  "banners": [
+    "הדלק יורד ב-24 אגורות בחצות.",
+    "נהג מחולון ממתין בתחנה",
+    "מתשע בערב, עם ג'ריקנים."
+  ],
+  "social": {
+    "name": "אבי ש.",
+    "handle": "@avi_holon",
+    "text": "הדלק יורד ב-24 אגורות בחצות. אני בתחנה מתשע עם שלושה ג'ריקנים ותרמוס. כבר חסכתי בראש 18 שקל",
+    "time": "21:58 · 30.11.26",
+    "views": "27K",
+    "stats": [
+      "120",
+      "640",
+      "5.3K",
+      "290"
+    ],
+    "color": "#2f6f9f",
+    "reply": {
+      "name": "מירב ש.",
+      "handle": "@meirav_s",
+      "text": "אבי הדלק במכונית נגמר לך בדרך לשם",
+      "color": "#b04a7a"
+    }
+  },
+  "caption": "מחיר הדלק יורד הלילה ב-24 אגורות ל-7.61 שקל לליטר. בתחנות במרכז דווח על תורים ראשונים של נהגים שהגיעו מוקדם \"כדי לא לפספס\".",
+  "image_queries": [
+    "gas station night",
+    "petrol station night queue",
+    "fuel pump night"
+  ],
+  "ai_prompt": "a gas station at night with a man waiting next to his car with jerry cans, editorial news photo",
+  "characters": [
+    "גבר בשנות ה-50 עם תרמוס"
+  ],
+  "characters_en": [
+    "a man in his 50s holding a thermos"
+  ]
+}

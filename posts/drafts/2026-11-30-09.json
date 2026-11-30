@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-30-09",
+  "status": "new",
+  "created": "2026-11-30T08:10:00+02:00",
+  "story_url": "",
+  "headline": "התחלות הבנייה עלולות לרדת ב-22% בלי ממשלה ותקציב; קבלנים חוששים שיצטרכו לסיים פרויקטים קיימים",
+  "caption": "לפי ההערכות, היעדר יציבות פוליטית יפגע בשוק הבנייה כבר בשנה הבאה. בהתאחדות הקבלנים מסרו כי הם \"ערוכים לכל תרחיש, כולל מסירת דירות\".",
+  "section": "נדל\"ן",
+  "visual_brief": "unfinished building construction",
+  "image_queries": [
+    "unfinished building construction",
+    "construction site crane",
+    "abandoned construction"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an unfinished concrete apartment building with a crane and no workers, Israel, editorial news photo"
+}

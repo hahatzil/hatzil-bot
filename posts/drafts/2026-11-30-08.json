@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-30-08",
+  "status": "new",
+  "created": "2026-11-30T08:10:00+02:00",
+  "story_url": "",
+  "headline": "איגוד הכדורסל דורש להשעות לשני משחקים שחקן שסירב לשחק בנבחרת; בנבחרת מקווים שהעונש ירתיע אותו מלשחק",
+  "caption": "באיגוד מבקשים גם קנס, לאחר שהשחקן סירב לזימון לקראת המשחק מול לטביה. לפי גורם באיגוד, אם הסירוב יחזור, ישקלו עונש חמור יותר: זימון קבוע.",
+  "section": "ספורט",
+  "visual_brief": "basketball empty bench",
+  "image_queries": [
+    "basketball empty bench",
+    "basketball court empty",
+    "basketball on bench"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an empty basketball team bench with a single ball, arena lights, editorial sports photo"
+}
