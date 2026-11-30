@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-36",
+  "status": "new",
+  "created": "2026-11-30T15:35:00+02:00",
+  "story_url": "",
+  "headline": "רכבת ישראל הגיעה בזמן לתחנת בנימינה; הנוסעים לא עלו כי חשבו שזו הרכבת של אתמול",
+  "caption": "הרכבת של 07:12 לתל אביב נכנסה לרציף בדיוק ב-07:12, ועזבה אותו כמעט ריקה. \"ראיתי רכבת בשעה של הרכבת שלי, אז הנחתי שזו הרכבת של יום ראשון שנתקעה,\" סיפרה ליאת אוחנה, 39, מזכרון יעקב. \"לא עליתי, אני לא פראיירית.\" ברכבת ישראל מסרו כי האירוע נבדק, וכי הם \"פועלים למנוע הישנות\".",
+  "section": "תחבורה",
+  "visual_brief": "רציף עם נוסעים שמסתכלים בחשדנות על רכבת עם דלתות פתוחות",
+  "image_queries": [
+    "train platform people",
+    "train doors open",
+    "commuters waiting platform"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli train station platform in the morning, a train standing with its doors wide open, a crowd of commuters standing back from it with folded arms and suspicious looks, nobody boarding, the platform clock showing exactly the departure time, press photo",
+  "reel": true,
+  "music": "news"
+}

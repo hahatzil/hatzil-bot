@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-38",
+  "status": "new",
+  "created": "2026-11-30T15:35:00+02:00",
+  "story_url": "",
+  "headline": "כללית קבעה לתושב חולון תור לרופא עור לשבוע הבא; הוא חושש שהם יודעים משהו שהוא לא יודע",
+  "caption": "רפאל ביטון, 61, ביקש תור לבדיקת שומה, וקיבל אותו לעוד שישה ימים, במקום הצפי הרגיל של ארבעה חודשים. \"אף אחד לא מקבל תור בשבוע,\" אמר. \"שאלתי את הפקידה אם יש משהו שהיא רוצה להגיד לי, והיא רק חייכה.\" ביטון ביטל את התור וקבע מחדש לחודש מרץ, \"כמו בן אדם נורמלי\".",
+  "section": "בריאות",
+  "visual_brief": "גבר מבוגר מסתכל בחשש על הודעת SMS בטלפון",
+  "image_queries": [
+    "man reading phone worried",
+    "clinic waiting room",
+    "doctor appointment"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an older Israeli man in a clinic waiting room squinting worriedly at an appointment text message on his phone, a smiling receptionist behind a counter in the background, fluorescent light, press photo",
+  "reel": true,
+  "music": "drama"
+}

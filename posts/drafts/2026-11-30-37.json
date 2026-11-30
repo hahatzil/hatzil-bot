@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-37",
+  "status": "new",
+  "created": "2026-11-30T15:35:00+02:00",
+  "story_url": "",
+  "headline": "ישראלי צפה בפרק שלם בנטפליקס בלי להסתכל בטלפון; רופאים במכון ויצמן מבקשים לבחון את מוחו",
+  "caption": "הצפייה, בפרק של 52 דקות, התרחשה בשבת בערב בדירה ברחובות. לדברי בת זוגו, הוא לא בדק את הטלפון גם כשהגיעה הודעה בקבוצת הכדורגל. \"בהתחלה חשבתי שהוא נרדם בעיניים פתוחות,\" סיפרה. \"בסוף הפרק הוא אמר שהוא רוצה לראות עוד אחד ולא ידע מה השעה. התקשרתי למד\"א.\"",
+  "section": "מדע",
+  "visual_brief": "גבר על הספה מרוכז מול הטלוויזיה, הטלפון מונח הפוך על השולחן",
+  "image_queries": [
+    "man watching tv couch",
+    "phone face down table",
+    "living room tv night"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli man in his thirties sitting perfectly still on a living room couch, completely absorbed in a TV show, his phone lying face down and untouched on the coffee table, his partner staring at him from the doorway with concern, evening TV glow, press photo",
+  "reel": true,
+  "music": "lofi"
+}
