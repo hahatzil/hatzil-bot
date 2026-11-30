@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-40",
+  "status": "new",
+  "created": "2026-11-30T16:15:00+02:00",
+  "story_url": "",
+  "headline": "משרד החינוך הודיע על רפורמה חדשה; מורים שאלו אם היא מחליפה את הרפורמה מספטמבר או את זו מאוקטובר",
+  "caption": "ההודעה נשלחה לבתי הספר אתמול בשעה 22:40, בקובץ של 63 עמודים. \"עוד לא הספקנו להבין את הרפורמה של אוקטובר, שהחליפה את זו של ספטמבר שלא התחילה,\" אמרה סיגל דהן, 49, מורה לאנגלית בנתניה. \"הבוקר המנהלת חילקה לנו קלסר עם שלוש לשוניות ואמרה לבחור אחת.\" במשרד מסרו כי הפרטים יתפרסמו בקרוב, יחד עם הרפורמה הבאה.",
+  "section": "חינוך",
+  "visual_brief": "חדר מורים, ערימת קלסרים ומורה מחזיקה ראש",
+  "image_queries": [
+    "teachers room papers",
+    "stack of binders",
+    "tired teacher desk"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli school teachers' room, a teacher in her late forties sitting at a cluttered table holding her head, in front of her three thick binders labeled only with colored tabs, a printed document of dozens of pages, coffee cups, daylight, press photo",
+  "reel": true,
+  "music": "news"
+}
