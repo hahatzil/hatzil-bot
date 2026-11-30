@@ -15,7 +15,84 @@
     "waiter portrait photo"
   ],
   "ai_prompt": "a young Israeli man about 30 wearing a cafe apron, holding up his own professional headshot photo next to his face, standing behind a cafe counter and looking straight into the camera with a hopeful tired smile",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T23:30:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8027629094236ec83f8cafba7bd2caf77eae750c3e7fe0d23e149203f8d601f945f43f45c30672efc908ba861ce953a27eb0510aba5d1580f3d8f560890edb42_1280.jpg",
+      "credit": "Pixabay / gedsarts"
+    },
+    {
+      "url": "https://pixabay.com/get/g5c1caa00352dce657a1056e4749d2c36a8dbf4c213ecd9659180aa005939b16fb3fb9ff554dd77b82e4502b549cee5a84a16bebc2ceafe77e2e6330b2745483d_1280.jpg",
+      "credit": "Pixabay / Averyanovphoto"
+    },
+    {
+      "url": "https://pixabay.com/get/gaa921dd0e15d71952262af4ce870bf510c81462778504dc9525b92f2950f05ee9f1669344ababaa5004c8191f40e1625b9216071a0a8790402eb13631ed9ae31_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ge6ddf522490e09b3e8335fc8393e921e6ff8e1cc3f1ffa452f18ef68517f48f8795e014ef7957f01e142c0f456b7456161a3d584a1dbcb3f8e7b2c50b3b41eee_1280.jpg",
+      "credit": "Pixabay / tathanhtuan"
+    },
+    {
+      "url": "https://pixabay.com/get/g3af2a17aedcede5e02ffa660e7e92c5f0acd97a37969420cb226024f89cb496f777e257f7ba30d656efef371f246147341010f0e6307806a9d896afa2f152ad0_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g46195c0d31a0c135405c404fa010a17383d4ee3d62fbe9e6b0815df757249cff64ce48171371c0508fb18cf71a13b259967055b662bcd60b7cba1ecd9576a2fd_1280.jpg",
+      "credit": "Pixabay / Life-Of-Pix"
+    },
+    {
+      "url": "https://pixabay.com/get/gd19a5bd00552d9f771ffe365fa8fc13373feb018d606ace835fb2f33e1aa3c18717457f56bf268d04ef1754abb71b1c69a4ea9a2382dcd4e490f59be33104265_1280.jpg",
+      "credit": "Pixabay / Max_Dormann"
+    },
+    {
+      "url": "https://pixabay.com/get/g17883d6c32dae25b7f8bffe0e47e02f77abc113f9d9fbf1657c4e903798fc5fe3691eca989ac2eb8fc33c53f3f8c5206515b960ea27f0267bf65c56e6e2506d3_1280.jpg",
+      "credit": "Pixabay / juno1412"
+    },
+    {
+      "url": "https://pixabay.com/get/gf3c973b37043738e7e392f782f71f58a2ac3ec16d9b9716fcc315e6f1a91b5c1d862ac9ee601fac11abfe52b8892b9eb8138ebb39902eb53ab4259d651d88ee6_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g66b461b4eb05a146de5f8bc96f5ea8d70c27bda6208b91c636fc0657bb898012b8d689f11be977c6069e5bd0bdf24c2f273cbe610cffcac74b6748514f3c6dac_1280.jpg",
+      "credit": "Pixabay / 13027327"
+    },
+    {
+      "url": "https://pixabay.com/get/gb89d21e9d16b3da14251b8b44912e147d6472726807605b6cb0e12916387d7ef1e8a478d5216ad04d5dfc097e69101198a0e2d14d9109864b58ff03d04cdfd09_1280.jpg",
+      "credit": "Pixabay / JosepMonter"
+    },
+    {
+      "url": "https://pixabay.com/get/g3f60ec418a31bcb0ca1257b34959b6e5ed2726be1efe8bc36686b698b2acfb392331181044d6a33dfe1be2f67be9b7860d25a4c516b5a0aad390772dca6b3fee_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20man%20about%2030%20wearing%20a%20cafe%20apron%2C%20holding%20up%20his%20own%20professional%20headshot%20photo%20next%20to%20his%20face%2C%20standing%20behind%20a%20cafe%20counter%20and%20looking%20straight%20into%20the%20camera%20with%20a%20hopeful%20tired%20smile%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20man%20about%2030%20wearing%20a%20cafe%20apron%2C%20holding%20up%20his%20own%20professional%20headshot%20photo%20next%20to%20his%20face%2C%20standing%20behind%20a%20cafe%20counter%20and%20looking%20straight%20into%20the%20camera%20with%20a%20hopeful%20tired%20smile%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20man%20about%2030%20wearing%20a%20cafe%20apron%2C%20holding%20up%20his%20own%20professional%20headshot%20photo%20next%20to%20his%20face%2C%20standing%20behind%20a%20cafe%20counter%20and%20looking%20straight%20into%20the%20camera%20with%20a%20hopeful%20tired%20smile%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / gedsarts",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-62-v1.jpg",
+  "tg_message_ids": [
+    1344,
+    1345,
+    1351
+  ],
+  "active_message_id": 1344,
+  "kb": 4
 }

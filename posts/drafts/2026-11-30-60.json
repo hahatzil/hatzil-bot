@@ -19,7 +19,84 @@
     "ancient coin table"
   ],
   "ai_prompt": "an amateur photo for a classified ad: a man's open palm holding a small ancient green bronze coin with an elephant on it, above a plastic kitchen table with a vinyl tablecloth, the seller's ordinary kitchen in the background",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T23:30:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g25ba01dcc65f46ca2acc89494c867121555ec8217261421986ada150892e1a0e4dd5e13ae1e6e8a0d91a3e611dfdb4763ca9b82b0af27abcef6263834dfc0faf_1280.jpg",
+      "credit": "Pixabay / cho_phophimon"
+    },
+    {
+      "url": "https://pixabay.com/get/g433fb5bdf9d19d9386f6e1bd570b4f0b34702d10c6ba819329b3e2a4c657fe7910866f429b1c4e4d8a07c24c8e3c27de2d6ae61bb26a222fb0280997b4d27418_1280.jpg",
+      "credit": "Pixabay / Photorama"
+    },
+    {
+      "url": "https://pixabay.com/get/g67c99a06040918d0d7509099008feab8044cd85dc852d8e9f09b78fa50b864481c53d9ce1760cfa7c7409727d08a7b1b1618b6c28ede87a5a8691f29e7d726cd_1280.jpg",
+      "credit": "Pixabay / jeffjacobs1990"
+    },
+    {
+      "url": "https://pixabay.com/get/gf7786f447e09b1dbc277cb02d0dc61bf4311a3b445df03bd4c2b9e18b4ae6e70937bb47d68c3664bb893af764c9048e27ba1e2fc8660e62660010e6bf4e48365_1280.png",
+      "credit": "Pixabay / AlLes"
+    },
+    {
+      "url": "https://pixabay.com/get/g4c7fcfb88bd27e45a2821d62ae6218900bc3d871e2537e30b50651a29c0b7d1980fff93108d27b57e515daf5d3cfa10f1c7d1ff3118a91c6ebb946aa0622f9d3_1280.jpg",
+      "credit": "Pixabay / Ghinzo"
+    },
+    {
+      "url": "https://pixabay.com/get/g593d120db8e38b9172c581ace2616c76277faf1b72b675c24926c8a227b0d5eeab715e1c631cb87376e00e7c1e989b5bfdc9c3494ae4b612d4269d230f2c555c_1280.png",
+      "credit": "Pixabay / AlLes"
+    },
+    {
+      "url": "https://pixabay.com/get/ga5ec135c6e0d36682834b4dd21d043795e94c801d1831d30b52b418b7a67051f905178320494790db55671617a153a6b1763b025c484ead619cb56b02d8ee5be_1280.jpg",
+      "credit": "Pixabay / papazachariasa"
+    },
+    {
+      "url": "https://pixabay.com/get/g042a6679e0bee29d27e4cb92790551d3f8097253c3384d6bf8cb8ea5e69f2a8fd1e97feeeb3fe6f920f43b712d365e27e630293fc3151d857a86682a2076e252_1280.jpg",
+      "credit": "Pixabay / Black_Sea"
+    },
+    {
+      "url": "https://pixabay.com/get/g5a832df7d06b8cdbd8d155503e64ff31a70152029dead8e3e558855facab9b2b373bb43b368c86053497927aa9b2c403_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/ge6c24b6a2d7452764e7077a6d397aab34378051719c31db26c1d5ab3abe35e3f69c118ee39e56c8330442ecca441f1c1422c3cd7d620e40333dae6ee2f74f075_1280.jpg",
+      "credit": "Pixabay / Couleur"
+    },
+    {
+      "url": "https://pixabay.com/get/g1c7dfe832b29576a00d3c94e7ba98f201a043c928f7f803b5d107fe2f47e0f4383cad4417b5efb7b359f268db9bebbb41a310ea94a8fbb27e670e44f92f71a24_1280.jpg",
+      "credit": "Pixabay / MasterTux"
+    },
+    {
+      "url": "https://pixabay.com/get/g533e2b635134a136ca2f030ca1e9237cd9cfd5e787bf817a1cd69e459e04f3531056da1d525e5e39d21b9b37693b4713e79bdffd5632c92b10858a330f2b8f8b_1280.jpg",
+      "credit": "Pixabay / nattanan23"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20amateur%20photo%20for%20a%20classified%20ad%3A%20a%20man%27s%20open%20palm%20holding%20a%20small%20ancient%20green%20bronze%20coin%20with%20an%20elephant%20on%20it%2C%20above%20a%20plastic%20kitchen%20table%20with%20a%20vinyl%20tablecloth%2C%20the%20seller%27s%20ordinary%20kitchen%20in%20the%20background%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20amateur%20photo%20for%20a%20classified%20ad%3A%20a%20man%27s%20open%20palm%20holding%20a%20small%20ancient%20green%20bronze%20coin%20with%20an%20elephant%20on%20it%2C%20above%20a%20plastic%20kitchen%20table%20with%20a%20vinyl%20tablecloth%2C%20the%20seller%27s%20ordinary%20kitchen%20in%20the%20background%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20amateur%20photo%20for%20a%20classified%20ad%3A%20a%20man%27s%20open%20palm%20holding%20a%20small%20ancient%20green%20bronze%20coin%20with%20an%20elephant%20on%20it%2C%20above%20a%20plastic%20kitchen%20table%20with%20a%20vinyl%20tablecloth%2C%20the%20seller%27s%20ordinary%20kitchen%20in%20the%20background%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / cho_phophimon",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-60-v1.jpg",
+  "tg_message_ids": [
+    1328,
+    1329,
+    1335
+  ],
+  "active_message_id": 1328,
+  "kb": 4
 }

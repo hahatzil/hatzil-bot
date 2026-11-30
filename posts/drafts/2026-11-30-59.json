@@ -15,7 +15,84 @@
     "politician speech"
   ],
   "ai_prompt": "a young politician in a suit at a parliament podium giving an enthusiastic speech to an almost empty plenary hall with rows of empty blue seats, only two people seated far apart, one of them looking at his phone, the speaker looking toward the camera",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T23:30:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g2776e5ec9c4d9eaf27ed6a3bbe2dd8ffe4d29278335d67639d7978d79bc30a85627880ce12010471df3a7b0d9e6508303e7104d948322cd466e0d06eaf84e14f_1280.jpg",
+      "credit": "Pixabay / TobiasGolla"
+    },
+    {
+      "url": "https://pixabay.com/get/gec84a4cf246af0bea69cbee43f9daa2667cd3f8280626693b222f7105169b0892463ef4e2df5025e0263b19eb4e04a3f7c4303465b0a832ee8d9f9948d358af2_1280.jpg",
+      "credit": "Pixabay / creative-thoughts"
+    },
+    {
+      "url": "https://pixabay.com/get/g8d59e371fae62dea192617d64fb615891a4d4a9f6192d33f58e7caaacb9d01702c2118f70a6722d311b944c254762b89c2d61aed03fb2b35f36c4752b5b84a71_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g575c50ff9d48959ecb87dc2582c6e3a8dd8550729cc9060900b9042dcd66335e86566ade2d967a36f644cc915620a84d6699e002e4879fde6c5a4213fd4516ff_1280.jpg",
+      "credit": "Pixabay / fill"
+    },
+    {
+      "url": "https://pixabay.com/get/g6ac859c09e879496e4b23caadf694112addebccb10455e5a6bf537f9191541f52458d21505772dcfb25e94594070af86e28be2e741fa12bb95d5e75a1047c96b_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/gcadf7b35723e64d07eb7019ed0f8a59724ba0a4ea40d09faff78c7ed19ae9ab785b32308a75717bbd65268a9c1f70b1145c976ca79c524924020abca8b7c1942_1280.jpg",
+      "credit": "Pixabay / 271277"
+    },
+    {
+      "url": "https://pixabay.com/get/g6d4acab017044a0b92e0e90ae49747be9ef8c045049de3618a5ea5d7b2cb35722dc6f85b16f9f1093905a3e9ae68978e09030146c6fc5541317b2fe0ba63bad4_1280.jpg",
+      "credit": "Pixabay / marcelkessler"
+    },
+    {
+      "url": "https://pixabay.com/get/ge662a49531222715ff31d0f699921765ef39c03bd91743d07c100ac23a926868e84db356115ffb4edc1ed1de210fb98bb23cf1cb62539628c8e7f86bf9113f9c_1280.jpg",
+      "credit": "Pixabay / Nickbar"
+    },
+    {
+      "url": "https://pixabay.com/get/gbae37765caebc658d62db85b50fe476fec09c1701c3e2b5276a9a00803265e4d7ebaaa157a03ae56f2a04c31c0abecd90e6614ace8471808bd9bc5d5011b53bd_1280.jpg",
+      "credit": "Pixabay / DimitroSevastopol"
+    },
+    {
+      "url": "https://pixabay.com/get/g063e134ff16ec5934f81fdd12c66c6960551bf82d41e84915e920faab73f63935695903deaa9677fef030bb777280e08c5294ee02a73cb1ff67194a20eabfa32_1280.jpg",
+      "credit": "Pixabay / marcelkessler"
+    },
+    {
+      "url": "https://pixabay.com/get/ga110c48c6b7939eb7c54f79a4f2b8b70cdb5223bd7035138eb5b158ac348914b057bd1543ac44fbc2e3ba1d590b046d7a25dfe6577cad91e61f3e6b52129b361_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/g8c5f3beb8e6e917dbf77e1b4044badce8103f0ebca47b9a0621121edd8c56a015f1bdf4af9c8d7a964e012683073cb1a46ca9bb42d97800980487e5c13a1c296_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20politician%20in%20a%20suit%20at%20a%20parliament%20podium%20giving%20an%20enthusiastic%20speech%20to%20an%20almost%20empty%20plenary%20hall%20with%20rows%20of%20empty%20blue%20seats%2C%20only%20two%20people%20seated%20far%20apart%2C%20one%20of%20them%20looking%20at%20his%20phone%2C%20the%20speaker%20looking%20toward%20the%20camera%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20politician%20in%20a%20suit%20at%20a%20parliament%20podium%20giving%20an%20enthusiastic%20speech%20to%20an%20almost%20empty%20plenary%20hall%20with%20rows%20of%20empty%20blue%20seats%2C%20only%20two%20people%20seated%20far%20apart%2C%20one%20of%20them%20looking%20at%20his%20phone%2C%20the%20speaker%20looking%20toward%20the%20camera%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20politician%20in%20a%20suit%20at%20a%20parliament%20podium%20giving%20an%20enthusiastic%20speech%20to%20an%20almost%20empty%20plenary%20hall%20with%20rows%20of%20empty%20blue%20seats%2C%20only%20two%20people%20seated%20far%20apart%2C%20one%20of%20them%20looking%20at%20his%20phone%2C%20the%20speaker%20looking%20toward%20the%20camera%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / TobiasGolla",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-59-v1.jpg",
+  "tg_message_ids": [
+    1320,
+    1321,
+    1327
+  ],
+  "active_message_id": 1320,
+  "kb": 4
 }

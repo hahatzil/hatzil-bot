@@ -20,7 +20,84 @@
     "black government cars"
   ],
   "ai_prompt": "a crowd of ordinary Israeli demonstrators holding Israeli flags behind a police barrier outside a government building at dusk, a line of black official cars with flashing lights driving right through the middle of the crowd, several demonstrators looking straight into the camera, annoyed",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T23:30:00+02:00",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gdaa0c4e634373ad3b9606d45a71a0573f5a4c18951c6de0e78920f69cf78cf6abab480b78cc3ce5d19bc842f4f37ce987810d18f91e872d6f651e10f634604e8_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g73c020f2e8764065ce6ede9aec5c9810c7a268349378c3bfe350c313d9a03a9a3f86e439718259798fa0c638b99f01c4e84827a899aca37753c2fcf85fae13a6_1280.jpg",
+      "credit": "Pixabay / NoeNei"
+    },
+    {
+      "url": "https://pixabay.com/get/gc7dbb28f6dc0208e8f8862bfd85bf8abf5af644c1dbad1e630a5e807e02cbed8fe67ee3d4acdbee8e5b272b4d7f2cb5a91c03435f2c9b34184a1d094de997c86_1280.jpg",
+      "credit": "Pixabay / ArtisticOperations"
+    },
+    {
+      "url": "https://pixabay.com/get/g4c3f1f24af94183459ea96ce877b76e4dda9890fc329d2dbe6997a75b3edbb44948ab403ccb7eab63f4e81f995618329ae4c099aeeb2761ccc18bc5806f67b00_1280.jpg",
+      "credit": "Pixabay / Carlos_Bonilla_Miranda"
+    },
+    {
+      "url": "https://pixabay.com/get/ge2caca9336fbd2e2d981294d5a1df9582ba8974037d2d8bea5323e9ac419c27d546d33a4851877d0dba4acb7b10f46786702a45a79b8ccebb5c70e015675eda6_1280.jpg",
+      "credit": "Pixabay / MahmurMarganti"
+    },
+    {
+      "url": "https://pixabay.com/get/g30c6d0f8fb350c4e908318165a848defbbe8ce7fc632df0c825d324f0297867f1be423b2f04e7d1b33d48db9f9dbffdad13abcd627282ee8b7441eeba5ce7392_1280.jpg",
+      "credit": "Pixabay / Kingdomheart"
+    },
+    {
+      "url": "https://pixabay.com/get/gbc88ceced296c887fb78c8d1b4be216e01fec7f38a3c47dd341f15b052ca05168c852aa7faac5f21bec890906274e0e2f3e4f7383e927bf859badce85b97480f_1280.jpg",
+      "credit": "Pixabay / Antonio_Cansino"
+    },
+    {
+      "url": "https://pixabay.com/get/g1ab3d352a7cc4d786051c33ada892de194683dee96b652d415f7f4b496af29b4aeb8fbb3edc7a256f864d244eb1386bc590f931f25ef17c6b319130dff64ba40_1280.jpg",
+      "credit": "Pixabay / suman"
+    },
+    {
+      "url": "https://pixabay.com/get/g70a0f8445eddb574e9315f2ab6136f144af9a81e4c4221e8b90f2a0a1c0f36267c8a8bddf9d65b1daf15b649d2ca1e225cfd56ba6ec486eb9d0fc828a2e9ccbb_1280.jpg",
+      "credit": "Pixabay / Felix-Mittermeier"
+    },
+    {
+      "url": "https://pixabay.com/get/gf9386f0965aba66ad62888f85d386cf85498f858b825bb8110448c156004e89484a7399414247c44b2addd78ef1a27f3bc527835ec02dc41eaafcc3caa9d7e95_1280.jpg",
+      "credit": "Pixabay / edu_castro27"
+    },
+    {
+      "url": "https://pixabay.com/get/g49e56722122848edc747df89f902b766039946013d15c2681625257ac554ec10110057d8a2c2c0091e0501bf9dc9a3a4595d37993ec0070c1f74bd37f0343f04_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gda437664f021c875359fb1a1801913966700ce6e77dff7314b18ee39a54d36f2d6344bbfaf058cea3cd78b52d467be48_1280.jpg",
+      "credit": "Pixabay / oskaline"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowd%20of%20ordinary%20Israeli%20demonstrators%20holding%20Israeli%20flags%20behind%20a%20police%20barrier%20outside%20a%20government%20building%20at%20dusk%2C%20a%20line%20of%20black%20official%20cars%20with%20flashing%20lights%20driving%20right%20through%20the%20middle%20of%20the%20crowd%2C%20several%20demonstrators%20looking%20straight%20into%20the%20camera%2C%20annoyed%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowd%20of%20ordinary%20Israeli%20demonstrators%20holding%20Israeli%20flags%20behind%20a%20police%20barrier%20outside%20a%20government%20building%20at%20dusk%2C%20a%20line%20of%20black%20official%20cars%20with%20flashing%20lights%20driving%20right%20through%20the%20middle%20of%20the%20crowd%2C%20several%20demonstrators%20looking%20straight%20into%20the%20camera%2C%20annoyed%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowd%20of%20ordinary%20Israeli%20demonstrators%20holding%20Israeli%20flags%20behind%20a%20police%20barrier%20outside%20a%20government%20building%20at%20dusk%2C%20a%20line%20of%20black%20official%20cars%20with%20flashing%20lights%20driving%20right%20through%20the%20middle%20of%20the%20crowd%2C%20several%20demonstrators%20looking%20straight%20into%20the%20camera%2C%20annoyed%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Surprising_Media",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-58-v1.jpg",
+  "tg_message_ids": [
+    1312,
+    1313,
+    1319
+  ],
+  "active_message_id": 1312,
+  "kb": 4
 }
