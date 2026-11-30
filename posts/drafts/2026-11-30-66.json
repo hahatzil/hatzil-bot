@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-66",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T00:05:00+02:00",
   "section": "ספורט",
   "headline": "קבוצה מהליגה הלאומית מינתה מאמן חדש; האוהדים כבר קראו לפיטוריו כדי לחסוך זמן",
@@ -11,5 +11,82 @@
     "soccer fans banner"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a new football coach in a club tracksuit smiling and holding up a team scarf at a small press conference, while behind the glass a few fans already hold a banner, the coach looking straight into the camera"
+  "ai_prompt": "a new football coach in a club tracksuit smiling and holding up a team scarf at a small press conference, while behind the glass a few fans already hold a banner, the coach looking straight into the camera",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gba7a9e1da04ac6e23d90e7dc528dd10a41e5f94eae3c748ae9c4d1b23d92c12a7fd4566ad0403be65e68c581633249d4e43f542fcde3db29a9805ed094fbbf18_1280.jpg",
+      "credit": "Pixabay / luvmybry"
+    },
+    {
+      "url": "https://pixabay.com/get/g0f8be787a193da4e5fc03da236562f03592f38c7735b0671580171833ab2ee050361aef63581455321c3e53d75be25fccdf386e4b4013f3acde0d041a9708199_1280.jpg",
+      "credit": "Pixabay / hermelin"
+    },
+    {
+      "url": "https://pixabay.com/get/g5d28ee3607dc34dedd78fb08360b88c33a4f65f3445839837d330669fca34aa6a3f8750fbf695717830dab3ef350bbc5b57f55f794b5f3cab36a2d687751c00b_1280.jpg",
+      "credit": "Pixabay / Marco_Pomella"
+    },
+    {
+      "url": "https://pixabay.com/get/g34019b5cbcc52fe63e5d73dc1c60d2d154cc71db28ec6a0fd117be270bf555e1cdac76fed613e59dfa7b74e1fb9bfbe4bc7b67f407a6c8e59707f8034c59ad7c_1280.jpg",
+      "credit": "Pixabay / DimitroSevastopol"
+    },
+    {
+      "url": "https://pixabay.com/get/g36f68d5e862f80587442815868aa458d0f78730b980e947eda52be5e64ab04147f50392cfcbd0c2ed6affd62e8b38b500ea66378f89745ba29d636d87d599d14_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g894c663c06c161b3808f62ee94b4a272ff1ad6fb7289c6731c7c7dcdd9b1a16cfc5f2b8a04003d22e24ea4b463428e297754bf831d6f2e1c369f6ca94f52ae84_1280.jpg",
+      "credit": "Pixabay / jorono"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd4fcd927f8316e20c167e723ce8533e6c451f7cca3a990d661dd5df842b0449148d5d173826ef8bad6acd24b8046147a3f5bf330e41a7da6632ed6255edbd26_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/g08d62ec15942cd4b167f3c23f0128757b8f805a33f6126c397eb0e64a08f1c1a9f0b608b637bb26cfebe7a9664eafce07ced5ffe5d51ff3c720996beb61f0085_1280.jpg",
+      "credit": "Pixabay / tookapic"
+    },
+    {
+      "url": "https://pixabay.com/get/gf0930fda941568042b99b0998b2612b6451c72bf63ce552003cfd85f77a6e240bc737e7f158277d92b7c5cfce7f783f43e9634adb2c19f9a9d9c9f857f7fbf76_1280.jpg",
+      "credit": "Pixabay / jorono"
+    },
+    {
+      "url": "https://pixabay.com/get/g6f44cebdd904fa38d5556ff6e4cf10fdeff68778f4223a568c8b06fd38c7a6e8bb5b0e83c0a0ae9177b19531988d37afc3d68232d388341000d0075ae02ccaf3_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/g8173d9f92497b946e3c8d814a2181963c0c2783b74e4480c57f2eff7999bb15e38c4d652f2d33eeac1d335621bce6b8e4cb0b7843b24cf0ef76feeba701e6a9f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g0c9e77b70d245e7ebab750f35bcf8abc8a59ea1e43f5c55e6d0d0557ffdb75b91d0a5d595e5efcbd041289a5bb21393ddf2a4bb4c99e10e3866cf7b14e14f51e_1280.jpg",
+      "credit": "Pixabay / jorono"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20new%20football%20coach%20in%20a%20club%20tracksuit%20smiling%20and%20holding%20up%20a%20team%20scarf%20at%20a%20small%20press%20conference%2C%20while%20behind%20the%20glass%20a%20few%20fans%20already%20hold%20a%20banner%2C%20the%20coach%20looking%20straight%20into%20the%20camera%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20new%20football%20coach%20in%20a%20club%20tracksuit%20smiling%20and%20holding%20up%20a%20team%20scarf%20at%20a%20small%20press%20conference%2C%20while%20behind%20the%20glass%20a%20few%20fans%20already%20hold%20a%20banner%2C%20the%20coach%20looking%20straight%20into%20the%20camera%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20new%20football%20coach%20in%20a%20club%20tracksuit%20smiling%20and%20holding%20up%20a%20team%20scarf%20at%20a%20small%20press%20conference%2C%20while%20behind%20the%20glass%20a%20few%20fans%20already%20hold%20a%20banner%2C%20the%20coach%20looking%20straight%20into%20the%20camera%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / luvmybry",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-66-v1.jpg",
+  "tg_message_ids": [
+    1377,
+    1378,
+    1384
+  ],
+  "active_message_id": 1377,
+  "kb": 4
 }

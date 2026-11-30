@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-68",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T00:05:00+02:00",
   "section": "תיירות",
   "headline": "תייר ישראלי באתונה לא שאל אף ישראלי מאיפה הוא בארץ; השגרירות מנסה ליצור איתו קשר",
@@ -11,5 +11,82 @@
     "tourist map city"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an Israeli tourist in his 30s with a backpack and sunglasses walking alone down a busy Athens street, ignoring a group of loud Israeli tourists waving at him in the background, he looks straight into the camera with a calm expression"
+  "ai_prompt": "an Israeli tourist in his 30s with a backpack and sunglasses walking alone down a busy Athens street, ignoring a group of loud Israeli tourists waving at him in the background, he looks straight into the camera with a calm expression",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gcb70d64c5302904151db2f0800210440304e8e189c42533a5c0d49ffc87db14edbb100b3fde5540326497c01032ef0ced9017f3ef0d91274175529f1466c6c76_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g94ab37ba0e47d6ecb1dd8b4bae1249c9a9ba1e88a77bec23d4d507942785fbfadfcc362cc70b945762adf1d8ea37d8e0c1004a335805b86a257a9356368deb8a_1280.jpg",
+      "credit": "Pixabay / sbtlneet"
+    },
+    {
+      "url": "https://pixabay.com/get/g31421bd5ee81eda2d10a3697a3121d51f8e9aedbd1bd6f46564760d922f5ddfb294cd95a2c0376a520adc564e787bc78d53803b09c3c35adf762f1266b9b01fa_1280.jpg",
+      "credit": "Pixabay / pasja1000"
+    },
+    {
+      "url": "https://pixabay.com/get/g0dd256392c540aa989763504a4393675b3296926d56d659fcbda5a80105b638553ce7ede2a5ddea7c1c6c026359bb92db4686785dee87fe792b6bf5a5c358e59_1280.jpg",
+      "credit": "Pixabay / Juuud28"
+    },
+    {
+      "url": "https://pixabay.com/get/g8dd3238c3a66f753e9feb648861ce660407ce6511774f716d7c805942df1bd00442f89c5fa82b065eb801f0de09a2f4a092d8821785168fba6b14a3888ecbd6e_1280.jpg",
+      "credit": "Pixabay / rottonara"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e5c1ab8cace0b3111862709368afbd32cd9d6d4e435de36a6c1924adc3f52b1e8be6a61f4a6866fd24b90692d6b49bab06b7fbe72cbf607df89529e14406996_1280.jpg",
+      "credit": "Pixabay / pasja1000"
+    },
+    {
+      "url": "https://pixabay.com/get/gcbcfe31a7ff98abe340f45c4a188863737153422474ae4f0949498577bf5bd570e0c6079b7336c02d2c74f3f54d99938c5061e41e33da2592e69dd7d6a3fa713_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://pixabay.com/get/g63036a5abb13552cf8c4d53fe702b0885ccb4dbaecb0c03bfc724a19333cfdac377cf98b65b470dd41a0009f2d22321c1e5cb51bc9c6bb55ea32163ca1c560b8_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g59262d99df8097bb32f05f667cba8382e90a4eb671bd64495bd48e4532fe23049b4ea66ac3b1845617427121d8901b127c8bb7f7027a0cc393052c18a2e5c349_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g006ab4e2c034827a0dd52981565d0732a39c699633e684be4e6762af69964590f38cedd7300c454ddf70610ad267bb35feb66cce2bd69922f239dd274b45c1d2_1280.jpg",
+      "credit": "Pixabay / Felix-Mittermeier"
+    },
+    {
+      "url": "https://pixabay.com/get/ga2bcd17ed804ad0b7eb7351829781a9334d1969f29934e8b5b6bdb1105da6d26df492a69d986f77f4b80e1ad3c2b925902321165eff0b286896bb7d72d8397fb_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g92c69a0a010f91585811670f1f32f1e8f7456896b00f95604238983aa03e38e07f334f71df155692ded01fe0ce26d15fdeaf4da93f12c6737203257a70986017_1280.jpg",
+      "credit": "Pixabay / JGrandgagnage"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20tourist%20in%20his%2030s%20with%20a%20backpack%20and%20sunglasses%20walking%20alone%20down%20a%20busy%20Athens%20street%2C%20ignoring%20a%20group%20of%20loud%20Israeli%20tourists%20waving%20at%20him%20in%20the%20background%2C%20he%20looks%20straight%20into%20the%20camera%20with%20a%20calm%20expression%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20tourist%20in%20his%2030s%20with%20a%20backpack%20and%20sunglasses%20walking%20alone%20down%20a%20busy%20Athens%20street%2C%20ignoring%20a%20group%20of%20loud%20Israeli%20tourists%20waving%20at%20him%20in%20the%20background%2C%20he%20looks%20straight%20into%20the%20camera%20with%20a%20calm%20expression%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20tourist%20in%20his%2030s%20with%20a%20backpack%20and%20sunglasses%20walking%20alone%20down%20a%20busy%20Athens%20street%2C%20ignoring%20a%20group%20of%20loud%20Israeli%20tourists%20waving%20at%20him%20in%20the%20background%2C%20he%20looks%20straight%20into%20the%20camera%20with%20a%20calm%20expression%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Surprising_Media",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-68-v1.jpg",
+  "tg_message_ids": [
+    1393,
+    1394,
+    1400
+  ],
+  "active_message_id": 1393,
+  "kb": 4
 }

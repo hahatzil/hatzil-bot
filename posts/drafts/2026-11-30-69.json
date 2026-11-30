@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-69",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T00:05:00+02:00",
   "section": "צרכנות",
   "headline": "חברת סלולר הודיעה על מבצע ללקוחות קיימים; הלקוחות הקיימים ביקשו לראות את זה בכתב",
@@ -11,5 +11,82 @@
     "old man phone"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "a man in his 50s holding a mobile phone to his ear with one hand and a printed contract in the other, squinting suspiciously straight into the camera, sitting on a sofa at home"
+  "ai_prompt": "a man in his 50s holding a mobile phone to his ear with one hand and a printed contract in the other, squinting suspiciously straight into the camera, sitting on a sofa at home",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc6b1b140e85f730ee6b5662cb21a0ffdaca36b90688a1fd27b048b00ee85baf11a9c96e25bbf81fec4f64d8de243ec62b9be16b6dd32580bfdb1366b573d308b_1280.jpg",
+      "credit": "Pixabay / michael_schueller"
+    },
+    {
+      "url": "https://pixabay.com/get/g95dedfa0c5ef3d652a14233bb6c45e5af66c2bd0ae31bca0311d1884d79ddef9af103871f664ef5fd8f7a2d5384f748f859ac67e083a8a2db6ce57f6d51b2283_1280.jpg",
+      "credit": "Pixabay / Rodrigo_SalomonHC"
+    },
+    {
+      "url": "https://pixabay.com/get/gb07d51a8047e58b5dbb6d42e5632835d393414e5efb00ec6c0f5b8668103be596b065e83655882550f317dfbbd9e447d0708cad1b60c97c6e4e5ee67c4226ea2_1280.jpg",
+      "credit": "Pixabay / Tuan86"
+    },
+    {
+      "url": "https://pixabay.com/get/g1534e97a9c687686f59afa4d65892379ea35b13fa34d49839951d28cd9c42766cf05d4db2fa3e59c19020e67cb080765c2393a1aaa3c4d3a34c0698d973af341_1280.jpg",
+      "credit": "Pixabay / VinzentWeinbeer"
+    },
+    {
+      "url": "https://pixabay.com/get/g9c526d8456109061f9465e62a973e2481cf277f2a27c84b671944c2e51301de1ad6fe207db463bd26bed5b956b721e86163f8eada018e2fb77b0890a386a1e98_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g27874a352924aeaa002708da7f32d4c80690f4911c3b76387bb7a5da4202a6bdd54dbcdc53f94a6c3abdf6ce989f07bb4ebf9c9a17399eb3c37c97a20432a960_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g880ed0b8d943f5f33cd007e4dcd895b593f3568cc9f3d2027d27192f86ee4749e0e6304a9357e50155235d5590df7f25d45f4147c9f8c467ba2b8b3688522cb0_1280.jpg",
+      "credit": "Pixabay / FunkyFocus"
+    },
+    {
+      "url": "https://pixabay.com/get/g541c3422f702286a3246644b8d15cc1c31f7f7e357673fb28dfd5ed2da9731fcf3294f6b1ee647bd9dbfe12e51da8a529ed40c32852c9af052af2970628dbfe7_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/g9ab48dba305a3f1b996125d56ddf2f9178438a8c654a6d52fe7cac1730b1cf2725c0cc5af5e76a98527d768290cac960465bc1c55913bc3420fe6c1c154b6a05_1280.jpg",
+      "credit": "Pixabay / iggii"
+    },
+    {
+      "url": "https://pixabay.com/get/gad4820f5cf67c9628a91432e4e689826e4e43b754824989317a075495555135a8507bcf6f7e44da8b661006a8826777c3cf397461d7c58944233cccd6e5fb556_1280.jpg",
+      "credit": "Pixabay / Mimzy"
+    },
+    {
+      "url": "https://pixabay.com/get/g2e582688fc7abb0fa36b595261fcf94c4cd6559ae1f7df8788562fb99024a2ac481b096ca002cbd92edba6bca58d47aa2ea4f2a505a9510b37be9ffd759f5201_1280.jpg",
+      "credit": "Pixabay / realtor-go"
+    },
+    {
+      "url": "https://pixabay.com/get/g646a0f3b8d8273c099dc2f866442793b1b3a596eaa99f0ec0b22061f2bf3b2f156c50eb252f9e1bb47fa5e22591ae297d7b9892d245188c260007184c1d5bed5_1280.jpg",
+      "credit": "Pixabay / Icsilviu"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20man%20in%20his%2050s%20holding%20a%20mobile%20phone%20to%20his%20ear%20with%20one%20hand%20and%20a%20printed%20contract%20in%20the%20other%2C%20squinting%20suspiciously%20straight%20into%20the%20camera%2C%20sitting%20on%20a%20sofa%20at%20home%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20man%20in%20his%2050s%20holding%20a%20mobile%20phone%20to%20his%20ear%20with%20one%20hand%20and%20a%20printed%20contract%20in%20the%20other%2C%20squinting%20suspiciously%20straight%20into%20the%20camera%2C%20sitting%20on%20a%20sofa%20at%20home%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20man%20in%20his%2050s%20holding%20a%20mobile%20phone%20to%20his%20ear%20with%20one%20hand%20and%20a%20printed%20contract%20in%20the%20other%2C%20squinting%20suspiciously%20straight%20into%20the%20camera%2C%20sitting%20on%20a%20sofa%20at%20home%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / michael_schueller",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-69-v1.jpg",
+  "tg_message_ids": [
+    1401,
+    1402,
+    1408
+  ],
+  "active_message_id": 1401,
+  "kb": 4
 }

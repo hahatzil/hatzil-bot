@@ -1,6 +1,6 @@
 {
   "id": "2026-11-30-67",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T00:05:00+02:00",
   "section": "טכנולוגיה",
   "headline": "סקר: 31% מהישראלים אומרים \"תודה\" לצ'אטבוט; 4% מתנצלים כשהם עונים לו באיחור",
@@ -11,5 +11,82 @@
     "woman computer home"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "an Israeli woman in her 40s sitting at a kitchen table in front of a laptop, hands together in an apologetic gesture toward the screen, looking straight into the camera with an embarrassed smile"
+  "ai_prompt": "an Israeli woman in her 40s sitting at a kitchen table in front of a laptop, hands together in an apologetic gesture toward the screen, looking straight into the camera with an embarrassed smile",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g94e9257f8d481005abdd13f06984713eb6a08bf73f09181aa0a58840f5d22be042f361f9950772dfb58cd29cc5196c2d51750e043dbdeeaa3c1ba253deb4d25e_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g97d6889d8a042e38f233b4555c7aabbba857a4200953ce0e45131069af31aa4cf5c32e3a81f60b504f4e29ce37e5409feba93ef3c05dd8c8c72511d6cadd29e4_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga65d8477fd5e24719ad96d5b99e738934f6d0d9fe7df3d270c8a31b19e1830a6ed468e1549509554208c9a36ab4250828e540e17b81590941687fecbb332a666_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://pixabay.com/get/g21b933d9e0ebb6e4aff8e3a82bd8ac307ec8e76c578ee1e89eee4bf2cb173f579b22a40c3dd0ed45d4ce5e771eff2af83a3176cd944f3cd1fae2c0607d328d63_1280.jpg",
+      "credit": "Pixabay / OmarMedinaFilms"
+    },
+    {
+      "url": "https://pixabay.com/get/gd20aa8e5393f2f3faf7c78c42af89c352f01d6f984eea59478c247d9e935110779990cf035c68f255dca49f0f43da4e5faeeaaf300620cfc5377628b09bd27db_1280.jpg",
+      "credit": "Pixabay / Engin_Akyurt"
+    },
+    {
+      "url": "https://pixabay.com/get/gb46c26b7a5ed2584f0ed4a78e79b5549995c408b05a8e65ee18af5e16f346b1bd5e0cba715aa6e9cda5bebeb985e623a53226b6c035a4ff8ee60b6d3fb7b9799_1280.jpg",
+      "credit": "Pixabay / Engin_Akyurt"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a0796463695c40770561e42fab541a10ea67212e6e76b62ab4e56f7355f35c428a90dbfd9ccd242ba5a17960b6e70834d2c02e3f559dbad48d549065cb5f31d_1280.jpg",
+      "credit": "Pixabay / 8212733"
+    },
+    {
+      "url": "https://pixabay.com/get/g0aa30b60dd3d33e34f02237b54075ca30de78b47337d1cfe8ac630d409c8d4212fdea47be602b0ff2af38a433de11afb65eb46a516c85ef6e0a7ec8f41bfcf00_1280.jpg",
+      "credit": "Pixabay / Engin_Akyurt"
+    },
+    {
+      "url": "https://pixabay.com/get/gbaf47a7a2639fa6367e8ebf09188aa1d12bd59a84e684459438da6a3bd1b84fd30f60b460114a8cd62b89a4bc5649a45e211ce3ede1ecbf32c079be22748f1e8_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://pixabay.com/get/g58d8f3a0ea07b2a4245c768bdd9a274f0409589887d6a02f637d446ff40335dd95a45c33cc95d17673f28c3e0e9d925285bd50df3e22519e2ffe0ee133a33789_1280.jpg",
+      "credit": "Pixabay / DigitalMarketingAgency"
+    },
+    {
+      "url": "https://pixabay.com/get/g1437bf96e7ecf21e821184b3dee799d0748d4457e03e5498a6d02eec648e052a15a51d4c6362c6babea9b015e78e3908f9ea3b4c16feb43686c1384198f0b4ca_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/gb98b0fe1cb16f63885589059f76558c7b814236bb3dbc5ada609cb16610168c6f49162e3a31fc4c84c9dae7d1fa0019dde6a7ed3e1e5f2f458b9f9d694b7a61b_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20woman%20in%20her%2040s%20sitting%20at%20a%20kitchen%20table%20in%20front%20of%20a%20laptop%2C%20hands%20together%20in%20an%20apologetic%20gesture%20toward%20the%20screen%2C%20looking%20straight%20into%20the%20camera%20with%20an%20embarrassed%20smile%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20woman%20in%20her%2040s%20sitting%20at%20a%20kitchen%20table%20in%20front%20of%20a%20laptop%2C%20hands%20together%20in%20an%20apologetic%20gesture%20toward%20the%20screen%2C%20looking%20straight%20into%20the%20camera%20with%20an%20embarrassed%20smile%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20woman%20in%20her%2040s%20sitting%20at%20a%20kitchen%20table%20in%20front%20of%20a%20laptop%2C%20hands%20together%20in%20an%20apologetic%20gesture%20toward%20the%20screen%2C%20looking%20straight%20into%20the%20camera%20with%20an%20embarrassed%20smile%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / sasint",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-67-v1.jpg",
+  "tg_message_ids": [
+    1385,
+    1386,
+    1392
+  ],
+  "active_message_id": 1385,
+  "kb": 4
 }
