@@ -55,7 +55,7 @@ def make_version(d, new_image=None, reuse_source=False):
     src.write_bytes(img)
     v = d.get("version", 0) + 1
     rel = f"media/{d['id']}-v{v}.jpg"
-    if d.get("layout") in ("collage", "social"):
+    if d.get("layout") in ("collage", "social", "tv", "clip", "listing", "fridge"):
         cut = None
         if d["layout"] == "collage" and d.get("cutout_prompt"):
             cpath = config.MEDIA / "src" / f"{d['id']}-cutout.png"
@@ -264,6 +264,18 @@ def gemini_prompt(d):
         frame = ("Composition: this is only a BACKGROUND photo. A phone screen / social post will cover the upper "
                  "two thirds and red headline strips the lower third, so keep the scene simple and readable around "
                  "the edges, no main subject in the center, background a bit plain. Portrait 4:5.")
+    elif d.get("layout") == "tv":
+        frame = ("Composition: this is a frame of a TV news broadcast: wide 4:3 shot, the lower quarter will be covered "
+                 "by a news banner and ticker, so keep faces in the upper two thirds. Landscape 4:3.")
+    elif d.get("layout") == "clip":
+        frame = ("Composition: a newspaper photo that will be printed small in black and white: one clear subject, "
+                 "simple background, high contrast. Landscape 16:9.")
+    elif d.get("layout") == "listing":
+        frame = ("Composition: an amateur photo for a second-hand classified ad, taken at home by the seller, the item "
+                 "in the center, a bit of the seller's room around it. Landscape 16:9.")
+    elif d.get("layout") == "fridge":
+        frame = ("Composition: a family snapshot that will be printed as a polaroid: square, people centered, "
+                 "looking at the camera. Square 1:1.")
     elif d.get("layout") == "collage":
         frame = ("Composition: dramatic wide background scene, empty middle area where an object will be pasted, "
                  "darker bottom third for a headline. Portrait 4:5.")
