@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-43",
+  "status": "new",
+  "created": "2026-11-30T16:20:00+02:00",
+  "story_url": "",
+  "headline": "מלצר בתל אביב שאל \"הכול בסדר?\" ונשאר לשמוע את התשובה; הסועדים נבהלו וביקשו חשבון",
+  "caption": "האירוע התרחש במסעדה ברחוב דיזנגוף, כשהמלצר עצר ליד שולחן 7 באמצע הביס, שאל את השאלה, ולא זז. \"עשר שניות הוא עמד שם ומסתכל עלינו,\" סיפר רון לוי, 42, מגבעתיים. \"אמרתי 'מעולה', והוא שאל 'בטוח?' אשתי התחילה לבכות.\" בעל המסעדה מסר כי המלצר חדש בעבודה, וכי \"זה יעבור לו\".",
+  "section": "אוכל",
+  "visual_brief": "מלצר עומד ליד שולחן, הסועדים מסתכלים עליו בפה מלא",
+  "image_queries": [
+    "waiter restaurant table",
+    "couple dinner restaurant",
+    "waiter standing"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a busy Tel Aviv restaurant, a waiter standing very still beside a table looking attentively at a couple who are frozen mid-bite with their mouths full and alarmed eyes, warm restaurant lighting, press photo",
+  "reel": true,
+  "music": "drama"
+}

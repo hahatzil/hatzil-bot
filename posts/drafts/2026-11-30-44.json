@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-44",
+  "status": "new",
+  "created": "2026-11-30T16:20:00+02:00",
+  "story_url": "",
+  "headline": "שכן מקומה 2 החזיר מקדחה ששאל לפני שנה; ועד הבית כינס ישיבת חירום",
+  "caption": "המקדחה הוחזרה ביום ראשון בערב, עם כל המקדחים, באריזה המקורית ועם סוללה טעונה. \"פתחתי את הדלת וחשבתי שזו טעות,\" סיפרה הבעלים, רחל גולן, 58, מהקומה הרביעית ברחוב סוקולוב בהרצליה. \"שאלתי אותו אם הוא עובר דירה או חולה במשהו. הוא אמר שלא.\" ועד הבית מסר כי הוא \"עוקב אחרי ההתפתחויות\", ושוקל להחזיר לשכן את האופניים שלקח ממנו ב-2019.",
+  "section": "שכונה",
+  "visual_brief": "מקדחה באריזה מונחת על שטיח הכניסה לדירה",
+  "image_queries": [
+    "power drill box",
+    "apartment door mat",
+    "neighbors talking hallway"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a power drill in its original case neatly placed on a doormat in an Israeli apartment building stairwell, an older woman peeking out of her half-open door at it with total disbelief, fluorescent stairwell light, press photo",
+  "reel": true,
+  "music": "comedy"
+}

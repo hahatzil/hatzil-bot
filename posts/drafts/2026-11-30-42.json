@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-42",
+  "status": "new",
+  "created": "2026-11-30T16:20:00+02:00",
+  "story_url": "",
+  "headline": "מנהל בתל אביב כתב לעובדים מייל עם בינה מלאכותית; העובדים ביקשו מהבינה המלאכותית לסכם אותו",
+  "caption": "המייל, בן 1,100 מילים, נשלח לכל 40 עובדי החברה תחת הכותרת \"כמה מחשבות לקראת 2027\". לפי בדיקה פנימית, אף עובד לא קרא אותו, אבל כולם קיבלו סיכום של שלוש נקודות. \"הסיכום אמר שצריך להתייעל,\" סיפרה מאיה פרידמן, 34, מנהלת מוצר. \"אז ביקשתי מהבינה המלאכותית לענות לו שאני מסכימה. הוא ביקש מהבינה המלאכותית לסכם את התשובות.\"",
+  "section": "הייטק",
+  "visual_brief": "עובדת במשרד מסתכלת במסך עם מייל ארוך מאוד, ליד חלון צ'אט קטן",
+  "image_queries": [
+    "office email laptop",
+    "bored office worker",
+    "long document screen"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a Tel Aviv tech office, a young woman at her desk looking at a laptop screen with an extremely long email scrolling down, next to it a small chat window with three bullet points, her coffee untouched, a manager visible typing in a glass office behind her, press photo",
+  "reel": true,
+  "music": "lofi"
+}
