@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-32",
+  "status": "new",
+  "created": "2026-11-30T13:55:00+02:00",
+  "story_url": "https://www.i24news.co.il/news/real-time-news/houthis-down-saudi-drone-eastern-yemen",
+  "headline": "לקראת המערכת החורפית מחר בלילה, עיריית תל אביב פרסמה את מפת ההצפות המתוכננות",
+  "caption": "השירות המטאורולוגי צופה כי מערכת חורפית ראשונה תגיע מחר בלילה, ועיריית תל אביב פרסמה כבר היום את רשימת הרחובות שיוצפו, לפי סדר הגעת המים. לדברי גורם בעירייה, ההצפה ברחוב אבן גבירול תתחיל ב-23:40 ותימשך כמו בכל שנה עד אמצע ינואר. \"תושבים שירצו להצטרף לסיור מודרך בקיאקים יכולים להירשם באפליקציה,\" הוסיף.",
+  "section": "מזג אוויר",
+  "visual_brief": "רחוב עירוני מוצף, מכונית עם מים עד הגלגלים",
+  "image_queries": [
+    "flooded street city",
+    "rain umbrella street",
+    "car flood water"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a flooded Tel Aviv boulevard at night in heavy rain, water up to the car wheels, a city worker in a yellow raincoat calmly placing a printed sign that reads nothing, people paddling a kayak past a bus stop, street lights reflecting, press photo",
+  "reel": true,
+  "music": "comedy"
+}

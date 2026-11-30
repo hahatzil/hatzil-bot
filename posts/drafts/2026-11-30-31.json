@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-31",
+  "status": "new",
+  "created": "2026-11-30T13:55:00+02:00",
+  "story_url": "https://www.walla.co.il/news/breaking-news/383963790",
+  "headline": "טראמפ: ישראל לא צריכה לתקוף באיראן לפני שתושבע ממשלה חדשה; טהרן הציעה לתווך במשא ומתן הקואליציוני",
+  "caption": "לפי דיווח באקסיוס, הנשיא האמריקאי אמר כי ישראל לא צריכה לתקוף באיראן לפני השבעת ממשלה חדשה. שעות ספורות אחר כך הודיעה טהרן כי היא מוכנה לשלוח משלחת של מגשרים לירושלים, \"לכמה זמן שיידרש\". לדברי גורם מדיני, המשלחת כבר ביקשה מקום במלון לשמונה חודשים, עם אפשרות להארכה.",
+  "section": "מדיני",
+  "visual_brief": "שולחן ישיבות ריק עם דגלים, כוסות מים ותיקייה עבה",
+  "image_queries": [
+    "empty negotiation table",
+    "conference room flags",
+    "hotel corridor suitcases"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a long hotel conference table set for coalition negotiations with water bottles and thick folders, at the far end three men in suits with suitcases checking in as if planning a very long stay, warm hotel lighting, press photo, faces not identifiable",
+  "reel": true,
+  "music": "news"
+}
