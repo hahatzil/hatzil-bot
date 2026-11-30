@@ -1,0 +1,38 @@
+<!doctype html><html lang="he"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css">
+<style>
+/* "cheap camera" story: a new snapshot per sentence, shutter flash between them, orange date stamp, caption card */
+body{background:#111}
+#photos .ph{position:absolute;inset:0;background:center/cover no-repeat #555;opacity:0;transform-origin:50% 40%}
+#white{position:absolute;inset:0;background:#fff;opacity:0}
+#stamp{position:absolute;right:70px;bottom:150px;direction:ltr;font:700 50px 'Courier New',monospace;color:#ff8a1f;text-shadow:0 0 6px rgba(255,120,0,.8),2px 2px 0 rgba(0,0,0,.35);letter-spacing:4px;opacity:.92}
+#cap{position:absolute;left:70px;right:70px;top:1180px;background:#fff;border-right:16px solid #410a39;padding:30px 44px 34px;box-shadow:0 18px 40px rgba(0,0,0,.35);opacity:0}
+#cap span{display:block;font:700 62px/1.22 Rubik;color:#410a39;text-wrap:balance}
+#logo{position:absolute;left:0;right:0;top:110px;margin:auto;height:56px;opacity:.95}
+</style></head><body>
+<div id="photos"></div><div id="white"></div>
+<img id="logo" src="../logo_white.png">
+<div id="cap"><span></span></div>
+<div id="stamp"></div>
+<script src="../lib.js"></script><script src="../scenes.js"></script>
+<script>
+const photos = buildPhotos($('#photos'));
+const d = new Date(); $('#stamp').textContent = `${String(d.getDate()).padStart(2, '0')} ${String(d.getMonth() + 1).padStart(2, '0')} '${String(d.getFullYear()).slice(2)}`;
+window.DURATION = CUTS[CUTS.length - 1] + 0.5;
+window.SFX = CUTS.slice(0, -1).map(c => ({t: c, type: 'click'})).concat(CUTS.slice(0, -1).map(c => ({t: c + 0.35, type: 'pop'})));
+let shown = -1;
+window.seek = t => {
+  const k = sceneAt(t), local = t - CUTS[k];
+  photos.forEach((p, i) => {
+    p.style.opacity = i === k ? 1 : 0;
+    // a little handheld drift, different per photo
+    p.style.transform = `scale(${1.06 + 0.02 * local}) translate(${Math.sin(local * 1.3 + i) * 6}px, ${Math.cos(local + i) * 5}px) rotate(${(i % 2 ? -0.5 : 0.5)}deg)`;
+  });
+  $('#white').style.opacity = Math.max(0, 1 - local / 0.16);     // shutter flash on every cut
+  const cap = $('#cap');
+  if (shown !== k) { cap.firstChild.textContent = REEL.scenes[k].text; shown = k; }
+  const p = prog(local, 0.3, 0.28);
+  cap.style.opacity = p > 0 ? 1 : 0;
+  cap.style.transform = `translateY(${(1 - easeOutBack(p)) * 60}px) rotate(${k % 2 ? 0.8 : -0.8}deg)`;
+};
+</script></body></html>
