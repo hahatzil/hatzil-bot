@@ -3,3 +3,4 @@ playwright>=1.45
 rembg[cpu]>=2.0.50
 imageio-ffmpeg>=0.5
 pillow>=10
+numpy>=1.24

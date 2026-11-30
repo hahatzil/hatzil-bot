@@ -4,7 +4,7 @@
 2. Telegram updates -> publish / next image / reject / edit headline / edit caption / own photo.
 """
 import requests
-from . import config, store, images, render, telegram, instagram, reel
+from . import config, store, images, render, telegram, instagram, reel, scene_reel
 
 WARNINGS = []
 
@@ -323,6 +323,12 @@ def process_new():
                 store.save(d)
                 sent += 1
                 continue
+            if d.get("scenes") and not d.get("reel_file"):   # reel from the editor's photos, one per sentence
+                ask_scenes(d)
+                d["status"] = "needs_scenes"
+                store.save(d)
+                sent += 1
+                continue
             if d.get("carousel") and not d.get("slides"):
                 build_carousel(d)
             if d.get("slides"):
@@ -362,6 +368,56 @@ def process_new():
             WARNINGS.append(f"draft {d.get('id')}: {str(e)[:300]}")
     if sent:
         telegram.send(f"{sent} טיוטות חדשות מחכות לך.\n\n{HELP}")
+
+
+def ask_scenes(d):
+    """Scene reel: one Gemini prompt per sentence; the editor replies to each with the photo."""
+    n = len(d["scenes"])
+    mid = telegram.send(f"🎬 רילז בהכנה:\n{d['headline']}\n\n"
+                        f"צריך {n} תמונות, אחת לכל משפט. העתק כל פרומפט ל-Gemini (הכול באותו צ'אט, כדי שהדמויות "
+                        "יישארו אותן דמויות) ושלח את התמונה כ-Reply לפרומפט שלה. כשכל התמונות יגיעו, אשלח את הרילז. "
+                        "אפשר גם להחליף תמונה אחר כך: Reply לפרומפט עם תמונה אחרת.")["message_id"]
+    d["active_message_id"] = mid
+    d.setdefault("tg_message_ids", []).append(mid)
+    d["scene_prompts"], d["scene_images"] = {}, d.get("scene_images", {})
+    for i, sc in enumerate(d["scenes"]):
+        pm = telegram.send_code(f"📸 תמונה {i + 1}/{n}: {sc['text']}", scene_reel.scene_prompt(d, i), reply_to=mid)
+        d["scene_prompts"][str(pm)] = i
+        d["tg_message_ids"].append(pm)
+
+
+def add_scene_image(d, reply_mid, raw):
+    from PIL import Image
+    import io
+    i = d.get("scene_prompts", {}).get(str(reply_mid))
+    imgs = d.setdefault("scene_images", {})
+    missing = [k for k in range(len(d["scenes"])) if str(k) not in imgs]
+    if i is None:   # a reply to the intro message (e.g. an album): fill the next empty slot
+        if not missing:
+            telegram.send("כבר יש את כל התמונות. כדי להחליף אחת, שלח Reply לפרומפט שלה.", reply_to=reply_mid)
+            return
+        i = missing[0]
+    rel = f"media/src/{d['id']}-s{i}.jpg"
+    (config.ROOT / rel).parent.mkdir(parents=True, exist_ok=True)
+    Image.open(io.BytesIO(raw)).convert("RGB").save(config.ROOT / rel, "JPEG", quality=90)
+    imgs[str(i)] = rel
+    missing = [k for k in range(len(d["scenes"])) if str(k) not in imgs]
+    if missing:
+        telegram.send(f"✔ תמונה {i + 1} התקבלה. חסרות עוד {len(missing)}: "
+                      + ", ".join(str(k + 1) for k in missing), reply_to=reply_mid)
+        return
+    telegram.send("✔ כל התמונות כאן. מרכיב את הרילז, זה לוקח דקה-שתיים…", reply_to=reply_mid)
+    try:
+        rel = f"media/formats/{d['id']}-reel.mp4"
+        scene_reel.render(d, rel)
+        d["reel_file"] = rel
+        d.setdefault("image_credit", "Gemini")
+        make_reel(d)
+        d["active_message_id"] = d["reel_video"]["msg"]
+        d["status"], d["kb"] = "sent", KEYBOARD_VERSION
+    except Exception as e:
+        WARNINGS.append(f"scene reel {d['id']}: {str(e)[:300]}")
+        telegram.send(f"שגיאה בהרכבת הרילז:\n{str(e)[:300]}", reply_to=reply_mid)
 
 
 def reel_sources(d):
@@ -554,6 +610,17 @@ def on_message(msg):
         return
     old_mid = d.get("active_message_id")
     text = (msg.get("text") or "").strip()
+    if d.get("scenes") and (not d.get("reel_file") or str(reply["message_id"]) in d.get("scene_prompts", {})):
+        sdoc = msg.get("document") or {}
+        sfile = (msg["photo"][-1]["file_id"] if msg.get("photo")
+                 else sdoc.get("file_id") if sdoc.get("mime_type", "").startswith("image/") else None)
+        if sfile:
+            add_scene_image(d, reply["message_id"], telegram.download_photo(sfile))
+            store.save(d)
+            return
+        if not d.get("reel_file"):
+            telegram.send("לרילז הזה צריך רק תמונות: שלח תמונה כ-Reply לפרומפט שלה.", reply_to=reply["message_id"])
+            return
     field = d.get("edit_prompts", {}).get(str(reply["message_id"]))
     if field == "caption" and text:
         d["caption"] = text
