@@ -561,7 +561,7 @@ def on_message(msg):
         telegram.send("הטקסט עודכן ✔ זה מה שיעלה לאינסטגרם מתחת לפוסט.", reply_to=old_mid)
         return
     if text.strip(" .!") in ("פרסם", "לפרסם", "תפרסם", "✅"):
-        publish_reel(d, None) if d.get("reel_file") else publish(d, None)
+        publish(d, None)
         if d["status"] in ("published", "approved_manual") and old_mid:
             telegram.clear_buttons(old_mid)
         store.save(d)
