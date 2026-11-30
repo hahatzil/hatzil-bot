@@ -1,7 +1,7 @@
 {
   "id": "2026-11-30-63",
   "section": "תרבות",
-  "status": "new",
+  "status": "sent",
   "created": "2026-11-30T23:40:00+02:00",
   "needs_ai_image": false,
   "headline": "ליא קניג, 97, הוכרה כשחקנית הפעילה המבוגרת בעולם; שחקנים בני 30 בתל אביב עדיין מחכים לאודישן הראשון",
@@ -12,5 +12,82 @@
     "young waiter portrait",
     "cafe worker smiling"
   ],
-  "ai_prompt": "a young Israeli man about 30 wearing a cafe apron, holding up his own professional headshot photo next to his face, standing behind a cafe counter and looking straight into the camera with a hopeful tired smile"
+  "ai_prompt": "a young Israeli man about 30 wearing a cafe apron, holding up his own professional headshot photo next to his face, standing behind a cafe counter and looking straight into the camera with a hopeful tired smile",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g02518232e2236f31ba298de77a1de78541f003b36c9648bb2631ea33fdc9fbff3ce1d2f5411eb6b5581b4c6baee8325142a88cdca372e1cb63e3df39ed7ae2f5_1280.jpg",
+      "credit": "Pixabay / gedsarts"
+    },
+    {
+      "url": "https://pixabay.com/get/gf45693ae741c25f05f08c3de1c28bf75e222df15ed60edf93783fc038eb19a6789925f94b35b01203d8fb6dc80e7d437163909042a90f03433652670c926a988_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gdfb8f234859b4eb47e03a273f43aa6063a879283b7c73d0c5336bbcdf79b1ebe66a467080f46b17ae581933d87153052d0c09ecd79cf548c5ecf898910e4d750_1280.jpg",
+      "credit": "Pixabay / LuckyLife11"
+    },
+    {
+      "url": "https://pixabay.com/get/gabf93d4802d0986eef9b977feda3e6972dc1484bc5acb95f1d5c4c23253c9c5419cf017aa3a200893ebaba07857ab7ce99d578500b1ff8042a2db667cad987aa_1280.jpg",
+      "credit": "Pixabay / tathanhtuan"
+    },
+    {
+      "url": "https://pixabay.com/get/g05eec5b954325ac3f6af54c7abd8b6d7f46222060aa7df3472f6ab2f6ce78df182a3ec81736037ef0f55c76e908b3949df93232a9928c92f635fdde2a5e9a9cc_1280.jpg",
+      "credit": "Pixabay / Life-Of-Pix"
+    },
+    {
+      "url": "https://pixabay.com/get/gc12492ea44a2481387d0f62e23743ac13c0a0ed30f9dfc607c5beff493671b71363db13bee9703f681a729f41efdee535694fe520d24327d244a5b04a058e82b_1280.jpg",
+      "credit": "Pixabay / TruongDinhAnh"
+    },
+    {
+      "url": "https://pixabay.com/get/gd23d7857196daf95945f438de357088cbcca2f530818a51364d4e623f67aea71dea876500a7c7a41540d89c26ac50027ebb926afc38fff28759c276627e5d0d0_1280.jpg",
+      "credit": "Pixabay / LollipopPhotographyUK"
+    },
+    {
+      "url": "https://pixabay.com/get/g40230235ed1c33443a5a646430d052d2c22819d19c481b01863744e77170e5199b722170eacfeafab2304bb742ea83df714ded6237f1308f4696563685cbc5d6_1280.jpg",
+      "credit": "Pixabay / Winsker"
+    },
+    {
+      "url": "https://pixabay.com/get/gcbd6c7b0a8a9741adc233230bfe9aafc7bf6911db71644fdda501be4d5caf69782e75d2b0861e21ecda112b5152fe3de6ae6541e795929f909b93f73b938cd6b_1280.jpg",
+      "credit": "Pixabay / CUONG_ART"
+    },
+    {
+      "url": "https://pixabay.com/get/gabd03c4317698b15d387bd8e47628113a183e54e3e382626ee796a92f4bce967c61a8adcb41758ea77aadcbee9df60b1c80297a7332aab827855a5545cf02d8a_1280.jpg",
+      "credit": "Pixabay / sweetlouise"
+    },
+    {
+      "url": "https://pixabay.com/get/g9c65824694d91337ec5ee48257005f09a6572a37dab6b1a80b82d5209c7f2e17ddfcf0e5351a339b2a01625bb7efca058e27ebee2857c594abb08d781499612a_1280.jpg",
+      "credit": "Pixabay / guvo59"
+    },
+    {
+      "url": "https://pixabay.com/get/g9449860a0cb580592c5994c34d61674c6ac90efd708c1400697326be045929c898dd76b18c2d1720f1150d48f3a8dbfffddb9063d4e46b65f4b11858ab418171_1280.jpg",
+      "credit": "Pixabay / melancholiaphotography"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20man%20about%2030%20wearing%20a%20cafe%20apron%2C%20holding%20up%20his%20own%20professional%20headshot%20photo%20next%20to%20his%20face%2C%20standing%20behind%20a%20cafe%20counter%20and%20looking%20straight%20into%20the%20camera%20with%20a%20hopeful%20tired%20smile%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20man%20about%2030%20wearing%20a%20cafe%20apron%2C%20holding%20up%20his%20own%20professional%20headshot%20photo%20next%20to%20his%20face%2C%20standing%20behind%20a%20cafe%20counter%20and%20looking%20straight%20into%20the%20camera%20with%20a%20hopeful%20tired%20smile%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20man%20about%2030%20wearing%20a%20cafe%20apron%2C%20holding%20up%20his%20own%20professional%20headshot%20photo%20next%20to%20his%20face%2C%20standing%20behind%20a%20cafe%20counter%20and%20looking%20straight%20into%20the%20camera%20with%20a%20hopeful%20tired%20smile%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / gedsarts",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-11-30-63-v1.jpg",
+  "tg_message_ids": [
+    1353,
+    1354,
+    1360
+  ],
+  "active_message_id": 1353,
+  "kb": 4
 }
