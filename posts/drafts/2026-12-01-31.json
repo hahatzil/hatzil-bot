@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-31",
+  "status": "new",
+  "created": "2026-12-01T19:25:00+02:00",
+  "story_url": "",
+  "headline": "מחקר: לכל ישראלי שלישי יש פודקאסט; לכל ישראלי עשירי יש מאזין",
+  "caption": "מחקר: לכל ישראלי שלישי יש פודקאסט; לכל ישראלי עשירי יש מאזין",
+  "section": "תרבות",
+  "visual_brief": "שני גברים עם אוזניות מול מיקרופונים בחדר קטן, מביטים למצלמה ברצינות",
+  "image_queries": [
+    "podcast two men",
+    "home studio microphones",
+    "men headphones talking"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Two serious Israeli men in their 30s wearing big headphones in a tiny spare bedroom, speaking into professional microphones next to a ring light and a drying rack of laundry, both looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+}

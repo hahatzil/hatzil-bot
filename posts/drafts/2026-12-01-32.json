@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-32",
+  "status": "new",
+  "created": "2026-12-01T19:25:00+02:00",
+  "story_url": "",
+  "headline": "ראש העיר הכריז על מהפכה תחבורתית; בשלב הראשון ייצבע פס לבן",
+  "caption": "ראש העיר הציג היום (שלישי) בכנס חגיגי את \"המהפכה התחבורתית הגדולה בתולדות העיר\", בהשקעה של 1.2 מיליארד שקל עד 2040. לדברי העירייה, השלב הראשון יכלול צביעה של פס לבן באורך 80 מטר ברחוב הרצל, \"בכפוף לאישור התקציב\". בכנס הוצגה הדמיה של רכבת מרחפת, גשר זכוכית ושלושה רחפנים. \"אנחנו מתחילים מהבסיס,\" אמר מהנדס העיר. \"הצבע כבר הוזמן.\"",
+  "section": "עירוני",
+  "visual_brief": "פועל צובע פס לבן בכביש, מביט למצלמה, טקס עם סרט ובלונים ברקע",
+  "image_queries": [
+    "road painting worker",
+    "ribbon cutting ceremony",
+    "painting road line"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "An Israeli municipal worker in an orange vest kneeling on an asphalt road with a small paint roller beside one short white line, a ribbon-cutting ceremony with balloons and officials in suits behind him, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+}
