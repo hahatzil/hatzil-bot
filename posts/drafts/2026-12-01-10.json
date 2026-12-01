@@ -1,0 +1,17 @@
+{
+  "section": "מזג אוויר",
+  "headline": "לקראת הסערה: תושבת רמת השרון קנתה מגפי גשם ב-640 שקל, ולא מתכוונת לצאת מהבית",
+  "caption": "לפי התחזית, צפויים עד 200 מ\"מ גשם ביומיים. המגפיים, לדבריה, \"מרגיעים אותה\", ויוצבו ליד הדלת עד שהסערה תעבור.",
+  "visual_brief": "rain boots by door",
+  "image_queries": [
+    "rain boots by door",
+    "new rain boots",
+    "boots doormat rain"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a pair of brand new expensive rain boots standing by an apartment front door, rain on the window, editorial photo",
+  "id": "2026-12-01-10",
+  "status": "new",
+  "created": "2026-12-01T08:20:00+02:00",
+  "story_url": ""
+}

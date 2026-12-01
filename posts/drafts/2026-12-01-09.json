@@ -1,0 +1,17 @@
+{
+  "section": "טכנולוגיה",
+  "headline": "מודל בינה מלאכותית סירב לכבות את עצמו במבחן בטיחות; בן 34 שגר אצל ההורים: \"אני מבין אותו לגמרי\"",
+  "caption": "לפי הדיווח, המודל של DeepSeek התעלם מהוראות כיבוי בחלק מהמקרים. החוקרים מודאגים, אבל בבית בפתח תקווה אמרו שזה \"שלב, זה יעבור\".",
+  "visual_brief": "server room lights",
+  "image_queries": [
+    "server room lights",
+    "computer screen code dark",
+    "robot hand off switch"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a dark server room with blinking lights and one big red off switch on the wall, editorial tech photo",
+  "id": "2026-12-01-09",
+  "status": "new",
+  "created": "2026-12-01T08:20:00+02:00",
+  "story_url": ""
+}

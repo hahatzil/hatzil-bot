@@ -1,0 +1,17 @@
+{
+  "section": "פוליטיקה",
+  "headline": "נתניהו ביקש מאייזנקוט הסכמה לתקוף באיראן; אייזנקוט הסכים, בתנאי שזה ייחשב לו כחודש הראשון ברוטציה",
+  "caption": "לפי הדיווחים, נתניהו פנה לאייזנקוט וביקש את הסכמתו לפעולה. אייזנקוט השיב שהמודיעין לא מצדיק פעולה דחופה, ובסביבתו הוסיפו שאם כבר מקבלים החלטות של ראש ממשלה, \"שזה לפחות ייספר\".",
+  "visual_brief": "war room table maps",
+  "image_queries": [
+    "war room table maps",
+    "situation room empty",
+    "military briefing room"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an empty military briefing room with a large table, maps and screens, editorial news photo",
+  "id": "2026-12-01-07",
+  "status": "new",
+  "created": "2026-12-01T08:20:00+02:00",
+  "story_url": ""
+}
