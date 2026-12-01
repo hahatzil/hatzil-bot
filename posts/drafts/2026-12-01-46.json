@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-01-46",
+  "status": "new",
+  "created": "2026-12-01T21:45:00+02:00",
+  "story_url": "https://www.fox10tv.com/2026/10/16/gta-6-locks-nov-19-release-date-after-delays/",
+  "section": "משפחה",
+  "reel_style": "news",
+  "reel_tag": "נתניה",
+  "music": "news",
+  "headline": "12 ימים אחרי ש-GTA 6 יצא, נער מנתניה יצא מהחדר; הוא נעצר כשניסה לברוח עם הניידת",
+  "caption": "נער בן 16 מנתניה יצא אתמול (שלישי) מחדרו לראשונה מאז ש-GTA 6 יצא ב-19 בנובמבר. לדברי השכנים, הוא ירד לרחוב, ניגש לרכב חונה ופתח את הדלת \"כאילו זה הדבר הכי טבעי בעולם\". כשהגיעה ניידת, הנער קפץ לתוכה ונסע איתה 40 מטר עד שנתקע בפח ירוק. \"הוא כל הזמן שאל איפה הצבעייה,\" אמר אחד השוטרים. אמו מסרה שהוא \"ילד טוב, רק לא יצא הרבה\".",
+  "cast_en": "The teen (same boy in every image): about 16, tall and pale, messy hair, oversized grey hoodie, headphones around his neck. No video game logos or game art anywhere.",
+  "reel_ticker": [],
+  "scenes": [
+    {
+      "text": "מבזק: 12 ימים אחרי ש-GTA 6 יצא, נער בן 16 מנתניה יצא מהחדר",
+      "prompt": "the teen standing in the doorway of his dark messy bedroom full of energy-drink cans and a glowing monitor, stepping into a bright hallway, squinting at the light, looking straight into the camera"
+    },
+    {
+      "text": "הוא ירד לרחוב ופתח את הדלת של אוטו זר",
+      "prompt": "the teen on an ordinary Netanya residential street opening the door of a stranger's parked old family car as if it were his, looking straight into the camera completely casual, a shocked neighbor on a balcony behind"
+    },
+    {
+      "text": "הוא נעצר כשניסה לברוח עם הניידת",
+      "prompt": "the teen sitting in the driver's seat of an Israeli police patrol car with its lights on, stuck against a green dumpster, two police officers at the open door, everyone looking straight into the camera"
+    }
+  ],
+  "needs_ai_image": false,
+  "image_queries": [],
+  "visual_brief": "מבזק עם 3 תמונות",
+  "ai_prompt": "",
+  "editor_note": "גרסה חדשה של מבזק הנער, עם GTA 6 (יצא ב-19.11). מחליפה את 44."
+}
