@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-46",
-  "status": "new",
+  "status": "needs_scenes",
   "created": "2026-12-01T21:45:00+02:00",
   "story_url": "https://www.fox10tv.com/2026/10/16/gta-6-locks-nov-19-release-date-after-delays/",
   "section": "משפחה",
@@ -29,5 +29,18 @@
   "image_queries": [],
   "visual_brief": "מבזק עם 3 תמונות",
   "ai_prompt": "",
-  "editor_note": "גרסה חדשה של מבזק הנער, עם GTA 6 (יצא ב-19.11). מחליפה את 44."
+  "editor_note": "גרסה חדשה של מבזק הנער, עם GTA 6 (יצא ב-19.11). מחליפה את 44.",
+  "active_message_id": 1728,
+  "tg_message_ids": [
+    1728,
+    1729,
+    1730,
+    1731
+  ],
+  "scene_prompts": {
+    "1729": 0,
+    "1730": 1,
+    "1731": 2
+  },
+  "scene_images": {}
 }
