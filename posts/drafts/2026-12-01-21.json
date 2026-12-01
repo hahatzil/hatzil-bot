@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-21",
+  "status": "new",
+  "created": "2026-12-01T17:45:00+02:00",
+  "story_url": "https://www.timesofisrael.com/liveblog-december-1-2026/",
+  "headline": "לראשונה מזכ\"לית האו\"ם עשויה להיות יהודייה; במשרד החוץ כבר מנסחים את הגינוי",
+  "caption": "במרוץ למזכירות הכללית של האו\"ם מובילות שתי מועמדות, ואם תיבחר המועמדת מקוסטה ריקה, היא תהיה המזכ\"לית היהודייה הראשונה בתולדות הארגון. בירושלים התבשרו על כך הבוקר, ובמשרד החוץ הוקם צוות מיוחד. \"אנחנו עוד לא יודעים מה היא תגיד,\" אמר גורם בכיר במשרד, \"אבל הכנו שלוש גרסאות, כדי שלא יתפסו אותנו לא מוכנים.\"\nלדברי הגורם, הגרסה המועדפת כבר כוללת את המילים \"שערורייה\", \"מביש\" ו\"לא נשכח\". נשאר רק להחליט אם להשאיר בה מקום לשם שלה.",
+  "section": "חוץ",
+  "visual_brief": "פקיד בחליפה ליד שולחן עם דגל ישראל, מקליד ומביט למצלמה ברצינות",
+  "image_queries": [
+    "diplomat office desk",
+    "man typing serious",
+    "israeli flag office"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A serious middle-aged Israeli foreign-ministry clerk in a grey suit at a cramped government office desk with a small Israeli flag, typing on an old computer, three printed drafts stamped with red marker beside him, looking up straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+}
