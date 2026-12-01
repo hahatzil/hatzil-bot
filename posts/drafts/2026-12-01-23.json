@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-23",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T17:55:00+02:00",
   "story_url": "",
   "headline": "סקר: 94% מהנהגים בישראל מגדירים את עצמם \"מעל הממוצע\"; משרד התחבורה שוקל לבטל את הממוצע",
@@ -13,5 +13,80 @@
     "man thumbs up car"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A smug Israeli man in his late 30s in sunglasses leaning on his badly dented car in a small garage, mechanic in the background, giving a confident thumbs up and smiling straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A smug Israeli man in his late 30s in sunglasses leaning on his badly dented car in a small garage, mechanic in the background, giving a confident thumbs up and smiling straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g1bbc9fef516de0d1d53452ecbcc85808f137507bb13b8aafcc3ef69c5b78a3536e0999c98850314de1838182a8da5b58afe31efb27076e1d4f0982106c6a903d_1280.jpg",
+      "credit": "Pixabay / ahmetyuksek"
+    },
+    {
+      "url": "https://pixabay.com/get/g65d27d504f73ba651308beb56bd2f94ea08386991191f3ffd2bb034cb9a6b4040752f0d9c3e21a825bcb09b39da1b21aea91222a152398c961a545b021187a97_1280.jpg",
+      "credit": "Pixabay / geraldoswald62"
+    },
+    {
+      "url": "https://pixabay.com/get/g11444425ea657b06a4436f48205b1c5df50ab0d46cc741ecbb7703a57887044bee13e67d413aeb0fd2e4fcec043c308405d065418b3cde93e108f167a2eb38a1_1280.jpg",
+      "credit": "Pixabay / SAVA86"
+    },
+    {
+      "url": "https://pixabay.com/get/g4cfd827f917cd77ff35129472a139268b4ae7b892ea83c018c51d845ef25ae6d732425fc1d225adf0e9840d860676db158cdfc7933084eefe311b0aa0d7c1a67_1280.jpg",
+      "credit": "Pixabay / u_ipw3e48m9c"
+    },
+    {
+      "url": "https://pixabay.com/get/gb6794fcad1b26d0e30e604d5a94832cd394db0c579b0f910664696addad19b193d640866a5fdaa5eddcaa6c1766c37ed4ef215895816612cd2726bd8a0b3334b_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/g98d87c97cf1f5a81a8eeff86b2bd14899d5f28638c8c3eb45f9a5cb09c5aab88d0c4bcfb00f52b4104278d7ae385620937e2dc528a97145bf6c0ac0441476dd4_1280.jpg",
+      "credit": "Pixabay / leopoldboettcher"
+    },
+    {
+      "url": "https://pixabay.com/get/g9eaa72102cf5936d374eb023bc6ac11022bad37466a11fdba79a933420174d2860afa69f6a50ff6f63fc531a75eb0ce48b6439df338dea849e9338ca5cf237ac_1280.jpg",
+      "credit": "Pixabay / Anilsharma26"
+    },
+    {
+      "url": "https://pixabay.com/get/g45099f69e1ef871c29867f33ab53b721970a443c8e996f56b3f8531471cd6fca596a4f2169abafaed27576db6e8cc40f1639f0a7d51f8405efd0beb83ba4a88e_1280.jpg",
+      "credit": "Pixabay / Rohwedder"
+    },
+    {
+      "url": "https://pixabay.com/get/g98958fa7ac602884823b549054ea582c05c6b73e8568e4f054771fae0ce2ecedd5b713aa4ec2080d0853fe8bfe8526965ed988c588d4a27232a33df72b86ae4e_1280.jpg",
+      "credit": "Pixabay / cordallman"
+    },
+    {
+      "url": "https://pixabay.com/get/g90588abe63313cfae52a40ab936de13d7154c6506363e22f8151d32562146efdb30e4b2dd8d2371858cfbc3ead7c6abb1ee060c243be31ab9fb3b8a22baa8777_1280.jpg",
+      "credit": "Pixabay / hongquan7749"
+    },
+    {
+      "url": "https://pixabay.com/get/gaea47de8e16c75057213e9ab419bacc2b7e8706c69a92ab8843ed51851080314f0a580b9dd0d38258f8f42459aeeb41ad322b8ba0509ad597154355ed35c9369_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8fec14cb39c30f2d4171f19781fb5bdd945ed3d0dea4f2de433a52e8e49f5afd0434db0f5a75919090aa710b0a5b47bd59d63cfc0e345d92685c0fc4ff76ba72_1280.jpg",
+      "credit": "Pixabay / donking55"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20smug%20Israeli%20man%20in%20his%20late%2030s%20in%20sunglasses%20leaning%20on%20his%20badly%20dented%20car%20in%20a%20small%20garage%2C%20mechanic%20in%20the%20background%2C%20giving%20a%20confident%20thumbs%20up%20and%20smiling%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20smug%20Israeli%20man%20in%20his%20late%2030s%20in%20sunglasses%20leaning%20on%20his%20badly%20dented%20car%20in%20a%20small%20garage%2C%20mechanic%20in%20the%20background%2C%20giving%20a%20confident%20thumbs%20up%20and%20smiling%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20smug%20Israeli%20man%20in%20his%20late%2030s%20in%20sunglasses%20leaning%20on%20his%20badly%20dented%20car%20in%20a%20small%20garage%2C%20mechanic%20in%20the%20background%2C%20giving%20a%20confident%20thumbs%20up%20and%20smiling%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ahmetyuksek",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-23-v1.jpg",
+  "tg_message_ids": [
+    1570
+  ],
+  "active_message_id": 1570,
+  "kb": 4
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-22",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T17:55:00+02:00",
   "story_url": "",
   "headline": "ערוצי החדשות עדכנו את ההגדרה של \"מבזק\": מידע שלא נאמר בשידור ב-12 הדקות האחרונות",
@@ -13,5 +13,82 @@
     "living room television"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An elderly Israeli man in a worn armchair in a dim living room, the TV glowing with a red breaking-news banner behind him, remote clutched in his hand, turning to look straight at the camera with a tense, confused expression. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "An elderly Israeli man in a worn armchair in a dim living room, the TV glowing with a red breaking-news banner behind him, remote clutched in his hand, turning to look straight at the camera with a tense, confused expression. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g2cc6607a04a9e2b96713fcf302ec091a844c6f4203aeb177a6de3ee2b33af3429972813abb4cd5f7c1c66308f33da2fc54ec5599a26a44a20bd6d246fd8c1bb2_1280.jpg",
+      "credit": "Pixabay / Anfesamo"
+    },
+    {
+      "url": "https://pixabay.com/get/ged1d5b8d12731842b1dd1b6cf26a590624eaa778d946b6705203c4c4dc1ad0c9e4b4f8601b49b3a51cb7f964615d8e25035b81b44fdbb2a9d54944b4497c67df_1280.jpg",
+      "credit": "Pixabay / lannyboy89"
+    },
+    {
+      "url": "https://pixabay.com/get/g05cbd896f93a2dfba95b6355c0e6170b65662d00a741021357c61fb2f6c2f27ce2e269985d03e6509e217e308f47ccdd769b03338e10b306deaca55e57724b27_1280.jpg",
+      "credit": "Pixabay / newhouse"
+    },
+    {
+      "url": "https://pixabay.com/get/g05fc9bc831ae8ba05f116e1929a285bf8478a03d95542b9dd3a0ac736cb8e0f6c03d07e3f9ccc469d3ddf5e88306eb6f6b0ccb6b5f3ba2713c1742ce2cefd389_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g9044bc64ac31cdd474b4e4e1600ffca3d1a9c6171614ab09718e06d385e5eb1bb9a8b74ee20797a54f65c93b6f6c8a139a64589e3f25fe818d6208b2dbc317a5_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g924302fbc43e2e27c034a46379caf08a6433f4d605ab38cc294bf37231ad57d030fb8e3bbfaf81c8225aa43b97a29f3626533dbcf7f159b596bdb28193b44b2a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd9134066308e2609f7a45226da5bab173a0d9ef9f7cc6ab140ca59fb00d0de7ef2bae8a2cc8f171ad8629cf3cf2efb137a500c722abeb2eb99fc5590f99d9571_1280.jpg",
+      "credit": "Pixabay / anncapictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g994b88529af7ee01138ed45b5cdb8439e8f5789949dd5340a050d5ae642be340d9c46f135cfca0199a1e01bd0c271fa418ff21689f8580d40108cb20c8066808_1280.jpg",
+      "credit": "Pixabay / VinnyCiro"
+    },
+    {
+      "url": "https://pixabay.com/get/g5f197ef81bd69ea51c955f7e8a74fa035c9d1da559112bbc272be3b47f29f3c1877e73b8fb47e2fb01b2a42cf8b21f84f61452139569fb3460237e4c47469f75_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/gef0d37e1ba3d497a20322fa951a6c6a8706132983591dde585d2035aa51aad811e70513e9865af32278ba360a123f884a999bf07fc5d472e3bf0d7ad2fd9669a_1280.jpg",
+      "credit": "Pixabay / Yummymoon"
+    },
+    {
+      "url": "https://pixabay.com/get/g618d6b7ceb63dd90deba76eb3643a62f8ef2c1e5705a1f7711b72aca5cb105cd6501f224004d60e5116e61b39659908305fab2f12e371a90a55f446f1f6b1c76_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g323b81dd73673dcfdad247b6a7087a78ced1d86f64659d3c1e2251775ff3570c224058aae5528273df84075956d46234ac825b24a596b15528d324bb1de13fe8_1280.jpg",
+      "credit": "Pixabay / diegodiezperez123"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20elderly%20Israeli%20man%20in%20a%20worn%20armchair%20in%20a%20dim%20living%20room%2C%20the%20TV%20glowing%20with%20a%20red%20breaking-news%20banner%20behind%20him%2C%20remote%20clutched%20in%20his%20hand%2C%20turning%20to%20look%20straight%20at%20the%20camera%20with%20a%20tense%2C%20confused%20expression.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20elderly%20Israeli%20man%20in%20a%20worn%20armchair%20in%20a%20dim%20living%20room%2C%20the%20TV%20glowing%20with%20a%20red%20breaking-news%20banner%20behind%20him%2C%20remote%20clutched%20in%20his%20hand%2C%20turning%20to%20look%20straight%20at%20the%20camera%20with%20a%20tense%2C%20confused%20expression.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20elderly%20Israeli%20man%20in%20a%20worn%20armchair%20in%20a%20dim%20living%20room%2C%20the%20TV%20glowing%20with%20a%20red%20breaking-news%20banner%20behind%20him%2C%20remote%20clutched%20in%20his%20hand%2C%20turning%20to%20look%20straight%20at%20the%20camera%20with%20a%20tense%2C%20confused%20expression.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Anfesamo",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-22-v1.jpg",
+  "tg_message_ids": [
+    1562,
+    1563,
+    1569
+  ],
+  "active_message_id": 1562,
+  "kb": 4
 }
