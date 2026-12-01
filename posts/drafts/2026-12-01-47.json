@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-47",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T00:15:00+02:00",
   "story_url": "",
   "headline": "רשת שיווק הוזילה מלפפונים ב-12 אגורות והשיקה קמפיין בפריים טיים",
@@ -13,5 +13,82 @@
     "vegetable promotion"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A grinning Israeli man in a shiny suit in a supermarket aisle holding up a single cucumber like a trophy toward the camera, a cheap promotional banner and balloons behind him, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A grinning Israeli man in a shiny suit in a supermarket aisle holding up a single cucumber like a trophy toward the camera, a cheap promotional banner and balloons behind him, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ga5d7021fa6ae2a0c0d8a14b91628b2ffe19f46fee6da3d966952105f7e316a2b3225af2241ed84b3f2080de2490918108f1053148d4439ff180102762b4522f0_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/gf62d708efaa4738c2c9786f8cc6a6992bbcda9bae1c8e3a21ca0cc930a1d08d0532a4f982643ec7a79956f229f8a8fcf8f83504825b0980fc631666971ceb37a_1280.jpg",
+      "credit": "Pixabay / nghi123mt"
+    },
+    {
+      "url": "https://pixabay.com/get/g07f1c166bec17e5a83fcec9f497dab201288d29cf5889a389d0d97e7d354e8608f316869120064d8d5cdfba6e466f841d66cc8baffe162124d9f400ba7654773_1280.jpg",
+      "credit": "Pixabay / klimkin"
+    },
+    {
+      "url": "https://pixabay.com/get/g1c4da19e47f6de12c0f47f2289b54c35c70deea16d6350cbe9364be453143ed5d4c63db4aad5a7566ca5ff5a07cee09369eb336ed569329ccf5f7809dc705c44_1280.jpg",
+      "credit": "Pixabay / CHENA"
+    },
+    {
+      "url": "https://pixabay.com/get/gf2dc8ce21a871a447cf1f6810e484cc72b2f31fce1b4a019de53853d6db5f70a62b79371060743eda96bfee456677e782f705ffc2ac2b5a7e712e73adbbf5352_1280.jpg",
+      "credit": "Pixabay / ElasticComputeFarm"
+    },
+    {
+      "url": "https://pixabay.com/get/g51f023e658c8a8caded4818c75c3c84414201549b6c551872458c1b40618900c5d629e8b1ce0830481cb0e6e54944d4dfd1b8f0e49fd128d6f667263b49747ca_1280.jpg",
+      "credit": "Pixabay / jackmac34"
+    },
+    {
+      "url": "https://pixabay.com/get/ga20810e3270c699cd736119dabbe36b62be3a785fa5e9e9748741b31514edc89b3ac3395d383dd6be39d3000ccf14770fbe5c4754668da58f5c93575e812fca5_1280.jpg",
+      "credit": "Pixabay / RHDUCEJO"
+    },
+    {
+      "url": "https://pixabay.com/get/ga8e1d753cdf209a2ae45503725ddf7d2c294c285aa40159d4a0b82edaccd20e4c94b4ea9b8f31b2c6e6cd72b60f605d4700e61f312ccdf695725c5497064498a_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g8a80a23fef78eef2bed8bcb3c457d882641a090f8814a67d7d452e54d10b27fac786aeab7c6e63f3343c5cfdccd5db271d8b4f51e23ad3b453b0a422138fe934_1280.jpg",
+      "credit": "Pixabay / Desertrose7"
+    },
+    {
+      "url": "https://pixabay.com/get/gff8ee27f063485a19968cd388a5d4d991c92c10ec6091905ea01c6cfd9df3aa0ca1078160df7c5e2626a719cdd2691d38ca1e6beb5cc75ff4b5a7bb6352d9266_1280.jpg",
+      "credit": "Pixabay / nhuhang9261"
+    },
+    {
+      "url": "https://pixabay.com/get/gb376352a84f0e88a1acf3f75d3e235f827fae6337802d133cb01b8b05dbd6ffd493c82b0ff1e64b5087dbb11f8c43a11fc7253b5713a8b1b7ad4733ebc4e8da8_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g2df2367d7146ac961ecfe2176e34cb4162d09af092a92e067d1d7ca5139c7ffd686fe95bd44f429f0e68d18ace37b0e3bc853a5ea3877ed931531bd580063f53_1280.jpg",
+      "credit": "Pixabay / Couleur"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20grinning%20Israeli%20man%20in%20a%20shiny%20suit%20in%20a%20supermarket%20aisle%20holding%20up%20a%20single%20cucumber%20like%20a%20trophy%20toward%20the%20camera%2C%20a%20cheap%20promotional%20banner%20and%20balloons%20behind%20him%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20grinning%20Israeli%20man%20in%20a%20shiny%20suit%20in%20a%20supermarket%20aisle%20holding%20up%20a%20single%20cucumber%20like%20a%20trophy%20toward%20the%20camera%2C%20a%20cheap%20promotional%20banner%20and%20balloons%20behind%20him%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20grinning%20Israeli%20man%20in%20a%20shiny%20suit%20in%20a%20supermarket%20aisle%20holding%20up%20a%20single%20cucumber%20like%20a%20trophy%20toward%20the%20camera%2C%20a%20cheap%20promotional%20banner%20and%20balloons%20behind%20him%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / birgl",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-47-v1.jpg",
+  "tg_message_ids": [
+    1733,
+    1734,
+    1740
+  ],
+  "active_message_id": 1733,
+  "kb": 4
 }

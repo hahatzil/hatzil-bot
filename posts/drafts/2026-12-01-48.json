@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-48",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T00:15:00+02:00",
   "story_url": "",
   "headline": "אפליקציית הודעות השיקה כפתור \"ראיתי, לא אענה\"; 4 מיליון ישראלים כבר משתמשים בו",
@@ -13,5 +13,82 @@
     "relaxed woman sofa"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A relaxed young Israeli woman lying on a sofa holding her smartphone, the screen buzzing with notifications, smiling serenely straight at the camera, a cup of tea beside her. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A relaxed young Israeli woman lying on a sofa holding her smartphone, the screen buzzing with notifications, smiling serenely straight at the camera, a cup of tea beside her. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g27fe48b81031bd7a461b5a0f7946198fc621b1543e552d0c719c7e1e25a8c65a8e3069f6706af25978810ce312430190e5bf89eef9d243853c103cb0476fc3e0_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/gcc023e4403ccb74a99315978cd0672e2f2bdc746e3b3f2e4d94b469259ad57a542f039d8dc15ed55a82abf4828319b7be495183b1b82b43c56dd83ab5bdb0cd1_1280.jpg",
+      "credit": "Pixabay / VinzentWeinbeer"
+    },
+    {
+      "url": "https://pixabay.com/get/gd380e218be181936050496e3f3b92ee349ba4580de68a097099b50d1e1023bee87a5fb66141772d24a5e700ce81c5813ca1ad430c14dea2149dc1bfd9c583f39_1280.jpg",
+      "credit": "Pixabay / thisismyurl"
+    },
+    {
+      "url": "https://pixabay.com/get/g69db1d9dca965eb2b822b036f9fcc297498994c12ced1fb33b09705a818938729a4018bf0212a9a8f5ebc5a6ae3dba964c4a7d723adaa265c2044a0a98801b18_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/ge4ec32776ee3a09e7167c49b42f5928052d2d2864ee85853238daf1fb6847329ab703aec0d39e9661f20032fbb5bade5b3212e0143aa2c670a335ccb3811e046_1280.jpg",
+      "credit": "Pixabay / wilkernet"
+    },
+    {
+      "url": "https://pixabay.com/get/gc413671840d04a99013ed96d43029fffab05f7f3062f282d2ee2c5bfe8921df5e560c83f693055e2308c40bff2f9e5d20403fd866bc2ee20c9465f9bf59f4670_1280.jpg",
+      "credit": "Pixabay / Mark_Mook_Fotografie"
+    },
+    {
+      "url": "https://pixabay.com/get/gacdeef57976f1b887ef3b5bd121d0b5a9812793ba466103325a8f0de408738c404d8e094cd17a077135c23a9869c7b0f3a0408f6f0e94925622676e79188ac4f_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://pixabay.com/get/ga714882c3c6231173abc331215a09295b6829c94cc93cfc7a05b0afe18713136efed666ce8e43dda86fa2ed3c3d2bf1f13fbbd812f32adcab9c470ea43688174_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g141981209dd6842bc586ceca81ed4756a41f8393caa3ae2ff5c743b0e02d23fa09409ffc112deac293eda6ed4534519d_1280.jpg",
+      "credit": "Pixabay / holdosi"
+    },
+    {
+      "url": "https://pixabay.com/get/gb3ae6bde37b926f164f9b3647483e8c7f7405d794fcccf758e5ec17b2747c9c68239d297f4de3c7895733c6154b32c50b8f95cdd13afac9926e8ac443891efdc_1280.jpg",
+      "credit": "Pixabay / wilkernet"
+    },
+    {
+      "url": "https://pixabay.com/get/gba4943058956642afc5a5bc17387971c822b745d2cf1816bd6bd78456069448b91a8a27adb956b49ba52e77f74e50c7667c39619c2d935a1bbf47c2f3dcc300e_1280.jpg",
+      "credit": "Pixabay / sewuparistudio"
+    },
+    {
+      "url": "https://pixabay.com/get/gf3a3caf52e6c23ce839b8a2eaa11baca988cc28818303d01f7b4cf5cebfa17330a3cfe879b861579ba5a40f542ef117092d800d08e98ae0bdb262aea8c6666cb_1280.jpg",
+      "credit": "Pixabay / tookapic"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20relaxed%20young%20Israeli%20woman%20lying%20on%20a%20sofa%20holding%20her%20smartphone%2C%20the%20screen%20buzzing%20with%20notifications%2C%20smiling%20serenely%20straight%20at%20the%20camera%2C%20a%20cup%20of%20tea%20beside%20her.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20relaxed%20young%20Israeli%20woman%20lying%20on%20a%20sofa%20holding%20her%20smartphone%2C%20the%20screen%20buzzing%20with%20notifications%2C%20smiling%20serenely%20straight%20at%20the%20camera%2C%20a%20cup%20of%20tea%20beside%20her.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20relaxed%20young%20Israeli%20woman%20lying%20on%20a%20sofa%20holding%20her%20smartphone%2C%20the%20screen%20buzzing%20with%20notifications%2C%20smiling%20serenely%20straight%20at%20the%20camera%2C%20a%20cup%20of%20tea%20beside%20her.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / JESHOOTS-com",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-48-v1.jpg",
+  "tg_message_ids": [
+    1741,
+    1742,
+    1748
+  ],
+  "active_message_id": 1741,
+  "kb": 4
 }

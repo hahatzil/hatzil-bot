@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-51",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T00:15:00+02:00",
   "story_url": "",
   "headline": "ישראלי הדליק את המזגן על חימום; החשבון הגיע לפני שהחדר התחמם",
@@ -13,5 +13,82 @@
     "electricity bill shock"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli man in his 40s wrapped in a blanket on a sofa, holding an air-conditioner remote in one hand and an electricity bill in the other, looking straight at the camera in shock, his breath faintly visible. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "An Israeli man in his 40s wrapped in a blanket on a sofa, holding an air-conditioner remote in one hand and an electricity bill in the other, looking straight at the camera in shock, his breath faintly visible. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g72504030b42a89de8f907afb4c4f708526f281203553d5d7a99de5f67e09735d22d329c5222b11329794ebd0dbfb073992b65958c240443e7469622fc7961e0c_1280.jpg",
+      "credit": "Pixabay / WebTechExperts"
+    },
+    {
+      "url": "https://pixabay.com/get/ge63c655ca56515822bb9ab62625947123d54710c9e71cc8d667a2ef022f94b47ec62de5a188e65c3ccea3e5af954d4bbd1074eb0d0551caf779f88e7e0f6d262_1280.jpg",
+      "credit": "Pixabay / ATDSPHOTO"
+    },
+    {
+      "url": "https://pixabay.com/get/g8541bcf18aebccf6ae23d02b9a9f091b55689b77e19f9787eebe62ea137b9d164920b5f39c099d28cbab2b79577b25e71cc34de04e8369ac8837fb8be2546c43_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/gedd9baa5f4e7b1a748d1fb5ced635a60034bb80e76a123fddfa2b1ae44dd308d4c273f17be2e885623bbbf8403e6ede0920d1d9f2a0ba0d96b5be3b8cc09333d_1280.jpg",
+      "credit": "Pixabay / 23555986"
+    },
+    {
+      "url": "https://pixabay.com/get/g722defedffa54003534424138292bf94103c8a3f3d147e1e1a23b5196c978e60ac74e26443a634ba6928ad87b158978ed581af032ffa93bc759669e730f62a0c_1280.jpg",
+      "credit": "Pixabay / alllessandro_"
+    },
+    {
+      "url": "https://pixabay.com/get/g578ff9ca351ac9d9af0db142de4168975c9fb8fa07de36548c2fe374748610093cf1766f1b378985e4a45003b64c47bedea71fb9ac89936b201f9d7fa2423a0c_1280.jpg",
+      "credit": "Pixabay / MountainDweller"
+    },
+    {
+      "url": "https://pixabay.com/get/g065b3d8fb35880d7772cf48544f33338107af1d9a7a505886da5816c44a438c22249e3f8007936776cb2424ecded48b6fdd24419471ef6256d5a3e2d4298ee02_1280.jpg",
+      "credit": "Pixabay / peterweideman"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd62ba8d1e03f91a9f436b76cfd522d591457f05b858f5dce4a89eb84f9765902f320a1ab11bb86c533993fde43c1cf0b6cc0e12333e10641fb535a31af9eff2_1280.jpg",
+      "credit": "Pixabay / LeoEspina"
+    },
+    {
+      "url": "https://pixabay.com/get/gda7768c77a31752245302bb3a7b16b23ea62b141b5d31593733a1b2320928315bb1136e02d4d9e0e9975665dbf94ec2428739ec4ea0b218deb88012081a28cb2_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g506318eec6848579c7740a509b34718709beeca275040b24a8ec43756737514c7ccd0fb6e6685a85920098f3b5982a83edc9ec2499740c7acbd261eb8b47783d_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g71882ab22fc6b9c473568c604ee4fcc0ecaadaa41f2535e83efbd8799620ad7b7e21cd8437816683e26a1b8e6453db4b732db700911eaf4d5a69f4ba6be634eb_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/gcc7f54b17cf9a9c7285de726207f923e4d8f83394392b75fb7397741c376f78279e2e36f2f7883e4ff9ca352195883d9ffaa93232a63160b1d4725574c62a58c_1280.jpg",
+      "credit": "Pixabay / guvo59"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%2040s%20wrapped%20in%20a%20blanket%20on%20a%20sofa%2C%20holding%20an%20air-conditioner%20remote%20in%20one%20hand%20and%20an%20electricity%20bill%20in%20the%20other%2C%20looking%20straight%20at%20the%20camera%20in%20shock%2C%20his%20breath%20faintly%20visible.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%2040s%20wrapped%20in%20a%20blanket%20on%20a%20sofa%2C%20holding%20an%20air-conditioner%20remote%20in%20one%20hand%20and%20an%20electricity%20bill%20in%20the%20other%2C%20looking%20straight%20at%20the%20camera%20in%20shock%2C%20his%20breath%20faintly%20visible.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%2040s%20wrapped%20in%20a%20blanket%20on%20a%20sofa%2C%20holding%20an%20air-conditioner%20remote%20in%20one%20hand%20and%20an%20electricity%20bill%20in%20the%20other%2C%20looking%20straight%20at%20the%20camera%20in%20shock%2C%20his%20breath%20faintly%20visible.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / WebTechExperts",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-51-v1.jpg",
+  "tg_message_ids": [
+    1766,
+    1767,
+    1773
+  ],
+  "active_message_id": 1766,
+  "kb": 4
 }

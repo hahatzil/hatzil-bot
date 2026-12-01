@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-49",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T00:15:00+02:00",
   "story_url": "",
   "headline": "סדרה ישראלית חדשה לא עוסקת ביחידה מובחרת; בחברות הסטרימינג לא הבינו את הפיץ'",
@@ -13,5 +13,82 @@
     "tv producers table"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A frustrated Israeli screenwriter in her 40s sitting at a glossy meeting table holding a printed script, three producers in black t-shirts across from her, she looks straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A frustrated Israeli screenwriter in her 40s sitting at a glossy meeting table holding a printed script, three producers in black t-shirts across from her, she looks straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g921834bcfbe5b8b913043de6aeb45c190735372712323824daa0e2d24d8e643dee488cf11ee85cdc17565c967e3068a8d909e6c4e31f0040a00e81ef93c0c096_1280.jpg",
+      "credit": "Pixabay / kinkate"
+    },
+    {
+      "url": "https://pixabay.com/get/ga0dd6d265c37a9148b25209ac040530fce0b151bd2e8d5e9aee8e1c5b08424c056ebf727420581b0b481aff9266911dd511f35f22d67c3229cbbf5c58309b55d_1280.jpg",
+      "credit": "Pixabay / Cozendo"
+    },
+    {
+      "url": "https://pixabay.com/get/g9505d7a90b8c47c41c8e9307576463026ae64163868d08a935d5ea29b801404adce0f570d7b9bf6efb17a9dcb198278227945399f2b69c453b9971f0bcd7f237_1280.jpg",
+      "credit": "Pixabay / newhouse"
+    },
+    {
+      "url": "https://pixabay.com/get/g3f089dd4a97284bbc922a73aa1d2a5d8be2e512abd795eefb5808752e6b0eb0ab3e8e0f49b20f88953e8bb0d4750291cee5b7fa6614b2644f7bad87618257d18_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb3f256b0f777413fd5b33d4fc56f3c572c2ec6b89fe7274bf854fc17d826ff0d6e17ff2611595868f315905d518c284efd944553c7808f1f5994269c8ebeeae_1280.jpg",
+      "credit": "Pixabay / Sdbtyyy"
+    },
+    {
+      "url": "https://pixabay.com/get/gacbfe9377e6cfa1d0ee0d97a4caed30eec3f007929bd8766b8180c300ae9586e17501e98c201a16657772b5f606d188e677de9c4a3b8dde5d204e00d8f129ad3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g89e9734c1f72dca036c545f54e7ceef74f29b7e39028d22d8b3b417f04ebb211f41def6b7d5c893a2ec035b46bef0bd72e8643292f7885a7e9b838d2c30611f1_1280.jpg",
+      "credit": "Pixabay / lukasbieri"
+    },
+    {
+      "url": "https://pixabay.com/get/ge1d3a7a002183ca513f21a61dc98e643157ca27af2b0b7350e3b59ea0a532b6b0487a68a7f222958404c0868954e7447cff5db88c001ec9193e4ec02f85ff6f1_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g177577d9c3f3437ffe20a1213be4f534167003546817e1b7f74b149cb159b09c99246f78a8652e704d4a8ba0bef119a796ddd7a26bb10556baaa6834fbcb8ebb_1280.jpg",
+      "credit": "Pixabay / castleguard"
+    },
+    {
+      "url": "https://pixabay.com/get/gf956eb4dbe98797c4f11f48d63b30b9d717bb63528815e8a1df2ad75d5b10f5974543449def0dbca84254de0021618475aab1f37bc40c8454db3bc35efb5d369_1280.jpg",
+      "credit": "Pixabay / RobinHiggins"
+    },
+    {
+      "url": "https://pixabay.com/get/g974f715a8c566c4a68c9a94d06810bc599a3bac87d944a959e6df34f03606b98d84ea0ad3c804c7e851e412903ef815f07f01ad61c9516e00d49e2ed2c5a2d3f_1280.jpg",
+      "credit": "Pixabay / adamr"
+    },
+    {
+      "url": "https://pixabay.com/get/g76f70273717b141024bb60f9e251f09c702ee15989f3a34b0de4320c488b95e1c1db100f5178a43b86eae731121fa06fe62c8e305479287a58367887c6c1576a_1280.jpg",
+      "credit": "Pixabay / Desertrose7"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20frustrated%20Israeli%20screenwriter%20in%20her%2040s%20sitting%20at%20a%20glossy%20meeting%20table%20holding%20a%20printed%20script%2C%20three%20producers%20in%20black%20t-shirts%20across%20from%20her%2C%20she%20looks%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20frustrated%20Israeli%20screenwriter%20in%20her%2040s%20sitting%20at%20a%20glossy%20meeting%20table%20holding%20a%20printed%20script%2C%20three%20producers%20in%20black%20t-shirts%20across%20from%20her%2C%20she%20looks%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20frustrated%20Israeli%20screenwriter%20in%20her%2040s%20sitting%20at%20a%20glossy%20meeting%20table%20holding%20a%20printed%20script%2C%20three%20producers%20in%20black%20t-shirts%20across%20from%20her%2C%20she%20looks%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / kinkate",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-49-v1.jpg",
+  "tg_message_ids": [
+    1749,
+    1750,
+    1756
+  ],
+  "active_message_id": 1749,
+  "kb": 4
 }
