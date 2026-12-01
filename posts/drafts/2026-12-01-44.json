@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-44",
-  "status": "new",
+  "status": "needs_scenes",
   "created": "2026-12-01T21:40:00+02:00",
   "story_url": "",
   "section": "משפחה",
@@ -29,5 +29,18 @@
   "image_queries": [],
   "visual_brief": "מבזק עם 3 תמונות",
   "ai_prompt": "",
-  "editor_note": "מבזק, בלי טקסט רץ למטה. 3 פרומפטים, תמונה לכל משפט."
+  "editor_note": "מבזק, בלי טקסט רץ למטה. 3 פרומפטים, תמונה לכל משפט.",
+  "active_message_id": 1719,
+  "tg_message_ids": [
+    1719,
+    1720,
+    1721,
+    1722
+  ],
+  "scene_prompts": {
+    "1720": 0,
+    "1721": 1,
+    "1722": 2
+  },
+  "scene_images": {}
 }

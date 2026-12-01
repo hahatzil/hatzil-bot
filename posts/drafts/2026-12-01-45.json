@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-45",
-  "status": "new",
+  "status": "needs_scenes",
   "created": "2026-12-01T21:40:00+02:00",
   "story_url": "",
   "section": "תחבורה",
@@ -29,5 +29,18 @@
   "image_queries": [],
   "visual_brief": "מבזק עם 3 תמונות",
   "ai_prompt": "",
-  "editor_note": "מבזק, בלי טקסט רץ למטה. 3 פרומפטים, תמונה לכל משפט."
+  "editor_note": "מבזק, בלי טקסט רץ למטה. 3 פרומפטים, תמונה לכל משפט.",
+  "active_message_id": 1723,
+  "tg_message_ids": [
+    1723,
+    1724,
+    1725,
+    1726
+  ],
+  "scene_prompts": {
+    "1724": 0,
+    "1725": 1,
+    "1726": 2
+  },
+  "scene_images": {}
 }
