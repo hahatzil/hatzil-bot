@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T07:44:00+02:00",
   "story_url": "https://www.israelhayom.co.il/business/consumers/article/21916102",
   "headline": "יצרן מזון החזיר מהמדפים שיפודי עוף קפואים שנמצא בהם דג; בחברה הבהירו שזו הפעם הראשונה שנמצאה בהם חיה כלשהי",
@@ -13,5 +13,33 @@
     "freezer supermarket"
   ],
   "needs_ai_image": true,
-  "ai_prompt": "An Israeli man in his kitchen holding up a frozen chicken skewer with a small whole fish clearly stuck in the middle, staring at the camera with a puzzled face, open freezer behind him, harsh kitchen light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "An Israeli man in his kitchen holding up a frozen chicken skewer with a small whole fish clearly stuck in the middle, staring at the camera with a puzzled face, open freezer behind him, harsh kitchen light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%20kitchen%20holding%20up%20a%20frozen%20chicken%20skewer%20with%20a%20small%20whole%20fish%20clearly%20stuck%20in%20the%20middle%2C%20staring%20at%20the%20camera%20with%20a%20puzzled%20face%2C%20open%20freezer%20behind%20him%2C%20harsh%20kitchen%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%20kitchen%20holding%20up%20a%20frozen%20chicken%20skewer%20with%20a%20small%20whole%20fish%20clearly%20stuck%20in%20the%20middle%2C%20staring%20at%20the%20camera%20with%20a%20puzzled%20face%2C%20open%20freezer%20behind%20him%2C%20harsh%20kitchen%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%20kitchen%20holding%20up%20a%20frozen%20chicken%20skewer%20with%20a%20small%20whole%20fish%20clearly%20stuck%20in%20the%20middle%2C%20staring%20at%20the%20camera%20with%20a%20puzzled%20face%2C%20open%20freezer%20behind%20him%2C%20harsh%20kitchen%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "AI",
+  "ai_image": true,
+  "version": 1,
+  "media": "media/2026-12-01-04-v1.jpg",
+  "tg_message_ids": [
+    1428,
+    1429
+  ],
+  "active_message_id": 1428,
+  "kb": 4
 }

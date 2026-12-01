@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T07:41:00+02:00",
   "story_url": "https://www.israelhayom.co.il/business/consumers/article/21963822",
   "headline": "סקר: 18% מהישראלים שינו את הצבעתם בעקבות תוכן שיצרה בינה מלאכותית; 6% הצביעו למועמד שלא קיים",
@@ -13,5 +13,82 @@
     "excited woman remote"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A middle-aged Israeli woman in her living room proudly holding a paper ballot and pointing at a TV screen showing a glowing, too-perfect politician at a podium, looking at the camera with a satisfied smile, evening lamp light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A middle-aged Israeli woman in her living room proudly holding a paper ballot and pointing at a TV screen showing a glowing, too-perfect politician at a podium, looking at the camera with a satisfied smile, evening lamp light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g6c0a8d30b83923cf2bf727ac905fd47d593353186ba1a11492a6559b4cfe250f0a721891ed36684248c009bd8b72e12ea17034bccd8af9810133d223714e2991_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/g380e187b01a7384561549e6c261d2e25fc012c9f6b273da622d6bf350857e909b622172c4e627502a7f6d38efdc362ebb98643da1a6109a3ce932fc9eb2f34d0_1280.png",
+      "credit": "Pixabay / 8385"
+    },
+    {
+      "url": "https://pixabay.com/get/g2a0c83d811a40763e1ebe7fe68895a2d93489e8d5e87ff093a8e3ea0d6bff29b80f8abd6ed2ff7027325e87c539de901d974bd6444b1e7157dbead206924459d_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/g4467bd6883cd5f820526ba79088c7b07dd24112f8828c26187e2311e88b8f3007a8f1f1b5ce972a02d18d3f58e7696430b2b2d8452d105bb485027173918a059_1280.jpg",
+      "credit": "Pixabay / yousafbhutta"
+    },
+    {
+      "url": "https://pixabay.com/get/g6b7d9b797d783d6ff7a4f46f1a2dc68214d7219a10c9ef5489eea2c549af204967664c31bd3be46e7a539cda9fb9c296d23579536c346f4f68e83e47a4f3cc2c_1280.jpg",
+      "credit": "Pixabay / planet_fox"
+    },
+    {
+      "url": "https://pixabay.com/get/g4ffa7d0de0eea4dc410551f1bb22ff8a3b19c80028fa7a6ef4d519fa0d030e89309b00ef96ac6fb5aaeee6ae681eff1fa1a28b232a20f3080267360bdaff299b_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/geca9a8e2ed753e90f25b8d813757b2de28964873f0cfbb15102cd3453b950526012507dc326a7a0280c2d5b42553e2425ac17f7e62f1a048cde9cf512cc15c0c_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/ga1a7908d4cc73033dd2d224498d3f2b9395ba00fe063f252c83fd249bf9cf59494e64a52789c0385e9f2c80f1c46333211d9f344713e2dbc5c365ec50f54e45b_1280.jpg",
+      "credit": "Pixabay / blickpixel"
+    },
+    {
+      "url": "https://pixabay.com/get/gadccffba234e21ba1a1688820b20738fc40bd8264887ae6c533e9fb12f979d8fdb17f1f173b040f7c308f101ead1b537c20a5445fed8743f57b0ab57708c6727_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc9049f64ad09617cf4c78da991bec3b2b3c2d6affbe39774dfa008d9c3e82b4c0a9a18f1d23ca5abe9a675040fa3b28641e93b34bce6502a00a399ac04bd563c_1280.jpg",
+      "credit": "Pixabay / yousafbhutta"
+    },
+    {
+      "url": "https://pixabay.com/get/gfa3765b99b363c5e4c59538c7a2463b93629aaa9ae5264681713c296294ddd5c58e8f15fb744e0be800a8a5ea2122904f23fca2bdac215ec3ed18720877a2bd3_1280.jpg",
+      "credit": "Pixabay / OrnaW"
+    },
+    {
+      "url": "https://pixabay.com/get/g81612b694092bb8a0dde9411014c6a2645e760870921f641fd857d68dd553c7421e9899d88f7618ed41bb796255b2ef4185650e97fd494d37d8fd6a68b2275a1_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20woman%20in%20her%20living%20room%20proudly%20holding%20a%20paper%20ballot%20and%20pointing%20at%20a%20TV%20screen%20showing%20a%20glowing%2C%20too-perfect%20politician%20at%20a%20podium%2C%20looking%20at%20the%20camera%20with%20a%20satisfied%20smile%2C%20evening%20lamp%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20woman%20in%20her%20living%20room%20proudly%20holding%20a%20paper%20ballot%20and%20pointing%20at%20a%20TV%20screen%20showing%20a%20glowing%2C%20too-perfect%20politician%20at%20a%20podium%2C%20looking%20at%20the%20camera%20with%20a%20satisfied%20smile%2C%20evening%20lamp%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20woman%20in%20her%20living%20room%20proudly%20holding%20a%20paper%20ballot%20and%20pointing%20at%20a%20TV%20screen%20showing%20a%20glowing%2C%20too-perfect%20politician%20at%20a%20podium%2C%20looking%20at%20the%20camera%20with%20a%20satisfied%20smile%2C%20evening%20lamp%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Tumisu",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-01-v1.jpg",
+  "tg_message_ids": [
+    1410,
+    1411,
+    1417
+  ],
+  "active_message_id": 1410,
+  "kb": 4
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T07:46:00+02:00",
   "story_url": "",
   "headline": "מחקר: משפחה ישראלית ממוצעת מבלה 31 שעות בשנה בחיפוש אחרי השלט של המזגן; ב-40% מהמקרים הוא היה ביד של אבא",
@@ -13,5 +13,82 @@
     "family searching couch"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli family in a turned-over living room, mother and two kids lifting couch cushions, while the father sits calmly on the sofa holding the air conditioner remote without noticing, everyone looking at the camera, winter evening, ceiling light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "An Israeli family in a turned-over living room, mother and two kids lifting couch cushions, while the father sits calmly on the sofa holding the air conditioner remote without noticing, everyone looking at the camera, winter evening, ceiling light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge2722446a3468c9a8e0ac4904e310ad97a9a7c024842e3e7afc13d68216d614e272736074fd1b89b36e134cd1b9c7e946fb2ed3c2114517636e594ee281b9bdd_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd3a5b3e54dda72662486ae7aae817f7002c13ec018950c264bfe826c5f4acfb00cd2a6ce43297e83ece7e9adc5c9dce199b0d19aa1bcde669cd5ca5e017f8f18_1280.jpg",
+      "credit": "Pixabay / iluminoto"
+    },
+    {
+      "url": "https://pixabay.com/get/gc4e0c4346196b15c4f773ffbd5b74ab4e0f8b63cf047b6ddb52ca6108897071cef0faf012705a0b7fc7fa5be7a492fdcc4778ce7fac7392a941d97b8e9165d79_1280.jpg",
+      "credit": "Pixabay / 5688709"
+    },
+    {
+      "url": "https://pixabay.com/get/gb21c6324ca2cac9279dfbce9bab34e350ae2d4051c3d989ce9f04f38bb1c6d403e73e7893a0ccab5686ee1a37da213478a59fcc6a4dac034b5e02752fc754e95_1280.jpg",
+      "credit": "Pixabay / Monoar_CGI_Artist"
+    },
+    {
+      "url": "https://pixabay.com/get/g737faa9ed9a0ea8b7a26cff17b4ba855e747aabc8c7948b314156021e041047249b434d26a2073a6067326d4da6bff8cf9b9f30a382189a12a2e2b8bda768ed1_1280.jpg",
+      "credit": "Pixabay / ds_30"
+    },
+    {
+      "url": "https://pixabay.com/get/g90cd5e8e1cc050dc5db0d3403bc75ef26e4739cb7e95b9215d86a24990ca95e88d7d341e6904d495e5f690e81bfdb8a5a259c6c3650aba1a242ab549d4375b72_1280.jpg",
+      "credit": "Pixabay / thisismyurl"
+    },
+    {
+      "url": "https://pixabay.com/get/g6d8c0cbe634cb31c1df8ce0e18bdd11f34151f394dc85e64208438dd951b0cf98f1f5524125ae1221aa48141014a2e637d7ec1aafe3f2bb0e863e79593b991f6_1280.jpg",
+      "credit": "Pixabay / jeanvdmeulen"
+    },
+    {
+      "url": "https://pixabay.com/get/g243586237fc68907d7d11200f832a46a203d4dbb7ea8ad8d2993deeb1c38966467d969d3b952f03142954271c2beadab35aeec9df71c30145634470421f802e6_1280.jpg",
+      "credit": "Pixabay / WebTechExperts"
+    },
+    {
+      "url": "https://pixabay.com/get/gf1eda3e8e2f27dcdfb8e34d9e2315caec0b8a6aceabba831748dbd60b778865931954591530005b88d0431156922ce65e0cd587db6d14884b6224518ad115c4f_1280.jpg",
+      "credit": "Pixabay / thisismyurl"
+    },
+    {
+      "url": "https://pixabay.com/get/g9b050066883a20e93999a372d88372bfab7b4579ee3d64fd2d0dbb39a1500331ff13c56371dd30a9c1284d595d5177da7e5db860bdaaecde06354d09fd104a75_1280.jpg",
+      "credit": "Pixabay / user32212"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a6c921802e4be5f7c4f5b130b2007eabafb27c25d8cda0487f6b405079da91071e122390a65dff0dd8419c61806af82031ba99f73906fad07eea81193debe85_1280.jpg",
+      "credit": "Pixabay / 23555986"
+    },
+    {
+      "url": "https://pixabay.com/get/g91205fa8c19f6c265ac8b6e672aaf64945db06be608c7c1a2f76ca26e415974be51ba1cad815a8248c98b0da5ab362e2_1280.jpg",
+      "credit": "Pixabay / holdosi"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20family%20in%20a%20turned-over%20living%20room%2C%20mother%20and%20two%20kids%20lifting%20couch%20cushions%2C%20while%20the%20father%20sits%20calmly%20on%20the%20sofa%20holding%20the%20air%20conditioner%20remote%20without%20noticing%2C%20everyone%20looking%20at%20the%20camera%2C%20winter%20evening%2C%20ceiling%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20family%20in%20a%20turned-over%20living%20room%2C%20mother%20and%20two%20kids%20lifting%20couch%20cushions%2C%20while%20the%20father%20sits%20calmly%20on%20the%20sofa%20holding%20the%20air%20conditioner%20remote%20without%20noticing%2C%20everyone%20looking%20at%20the%20camera%2C%20winter%20evening%2C%20ceiling%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20family%20in%20a%20turned-over%20living%20room%2C%20mother%20and%20two%20kids%20lifting%20couch%20cushions%2C%20while%20the%20father%20sits%20calmly%20on%20the%20sofa%20holding%20the%20air%20conditioner%20remote%20without%20noticing%2C%20everyone%20looking%20at%20the%20camera%2C%20winter%20evening%2C%20ceiling%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-06-v1.jpg",
+  "tg_message_ids": [
+    1432,
+    1433,
+    1439
+  ],
+  "active_message_id": 1432,
+  "kb": 4
 }

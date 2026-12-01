@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T07:45:00+02:00",
   "story_url": "https://www.israelhayom.co.il/business/article/21954511",
   "headline": "בעקבות זינוק של 60% בכמות החבילות נפתח בנתב\"ג מסוף מיוחד לחבילות; נוסעים ניסו להיכנס בתוך קרטון",
@@ -13,5 +13,33 @@
     "man inside box"
   ],
   "needs_ai_image": true,
-  "ai_prompt": "A 47-year-old Israeli man sitting inside a large cardboard box wrapped in red-and-white packing tape on an airport parcel conveyor belt, only his head and shoulders sticking out, looking at the camera hopefully, airport hall fluorescent light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A 47-year-old Israeli man sitting inside a large cardboard box wrapped in red-and-white packing tape on an airport parcel conveyor belt, only his head and shoulders sticking out, looking at the camera hopefully, airport hall fluorescent light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2047-year-old%20Israeli%20man%20sitting%20inside%20a%20large%20cardboard%20box%20wrapped%20in%20red-and-white%20packing%20tape%20on%20an%20airport%20parcel%20conveyor%20belt%2C%20only%20his%20head%20and%20shoulders%20sticking%20out%2C%20looking%20at%20the%20camera%20hopefully%2C%20airport%20hall%20fluorescent%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2047-year-old%20Israeli%20man%20sitting%20inside%20a%20large%20cardboard%20box%20wrapped%20in%20red-and-white%20packing%20tape%20on%20an%20airport%20parcel%20conveyor%20belt%2C%20only%20his%20head%20and%20shoulders%20sticking%20out%2C%20looking%20at%20the%20camera%20hopefully%2C%20airport%20hall%20fluorescent%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2047-year-old%20Israeli%20man%20sitting%20inside%20a%20large%20cardboard%20box%20wrapped%20in%20red-and-white%20packing%20tape%20on%20an%20airport%20parcel%20conveyor%20belt%2C%20only%20his%20head%20and%20shoulders%20sticking%20out%2C%20looking%20at%20the%20camera%20hopefully%2C%20airport%20hall%20fluorescent%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 2,
+  "image_credit": "AI",
+  "ai_image": true,
+  "version": 1,
+  "media": "media/2026-12-01-05-v1.jpg",
+  "tg_message_ids": [
+    1430,
+    1431
+  ],
+  "active_message_id": 1430,
+  "kb": 4
 }

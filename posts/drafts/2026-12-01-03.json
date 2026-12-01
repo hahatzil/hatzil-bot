@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T07:43:00+02:00",
   "story_url": "https://www.israelhayom.co.il/business/consumers/article/21937078",
   "headline": "על רקע ירידה ברווחים, רשת שיווק גדולה תחזור ללוגו הישן; לקוחות שאלו אם אפשר גם את המחירים הישנים",
@@ -13,5 +13,82 @@
     "cucumbers price tag"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A 60-year-old Israeli woman at a supermarket checkout holding a very long receipt in one hand and a bag of cucumbers in the other, looking at the camera in disbelief, fluorescent supermarket lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A 60-year-old Israeli woman at a supermarket checkout holding a very long receipt in one hand and a bag of cucumbers in the other, looking at the camera in disbelief, fluorescent supermarket lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g33ba94d69554b0e7d4fc2549ffff4b1aa34c47e0592ffaa097af550cd5f8a6a3a265acf4ac659d4dff48fc495e2a747c151e82252ea376e16d8f7090b4f1aca4_1280.jpg",
+      "credit": "Pixabay / whitedaemon"
+    },
+    {
+      "url": "https://pixabay.com/get/gf923b7ce3ac8cb43828ab9bcb30f18973936c15aaea0d75359fdf6d0a0e087c5793841e16a7a845c13f395f68b9a2c9a238bdd0c7496a0e1738a17ca4174e87b_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g304cb41d27681ac59d315655ec538207893d40deb602e070e13b9f420a2f5355682e7fb518a768a7657936fc8430dab4bd39430669d94540399420201ef09d5f_1280.jpg",
+      "credit": "Pixabay / janfried"
+    },
+    {
+      "url": "https://pixabay.com/get/g48dc5b6e764b5e58d4ab042e6adac9e477e6fd856444652d39c4bde8a48ce366013bcb2e55f1a87353256c371b5bd57b1c16829fb5744f2c2de8754f52e2e47b_1280.jpg",
+      "credit": "Pixabay / AS_Photography"
+    },
+    {
+      "url": "https://pixabay.com/get/gb57988c431968f4584f457498fdedbb44bdd82e62c98a8b63d83c6c86692b72d2a858b5419b6fc1a8b0bd3eae1378779674b69618eb9178c1badbdde803fed8d_1280.jpg",
+      "credit": "Pixabay / ccipeggy"
+    },
+    {
+      "url": "https://pixabay.com/get/ge5d3b37e409a593b26f9fc8961a14c3144484f85b4427110c15c6973801dd1ddebbb7196726b20dfaec5106f3fb7e68499babfd60bea2fd5da17b44a76be7fce_1280.jpg",
+      "credit": "Pixabay / analogicus"
+    },
+    {
+      "url": "https://pixabay.com/get/g5cf2ebceb1a1f519c23ac621404946adb175188f2a9c78cd264c31da3f5b6b996ac3f5c4cc33f3b8f18b642b1ced75016f32e2fa34f2d0beb2dd076ee07d04fd_1280.jpg",
+      "credit": "Pixabay / JerzyGórecki"
+    },
+    {
+      "url": "https://pixabay.com/get/g744ed90148ab6a9135ab6198ffd0f739b63630ec84233bbc5da3ae408af53a8b15d246f24e26d2a24cadfecce449fcb1144958a94fa5cd0d477ed11825a50a74_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g97fc8d315f5e80acbdcc80dd77a022218edf6c8824445ad525b50697a786d82ff88f7a8d8e6769973b87e687dfc02a5f2699e4074b6bf2bd37385bb27c658124_1280.jpg",
+      "credit": "Pixabay / BRRT"
+    },
+    {
+      "url": "https://pixabay.com/get/g92aa18aa1d8e9d8769a0dc0c915f271ca499824b93be7bcc976d9bc517a9f40925a1f6fd731210fa9ec5c49af07932e2f39d02e0923ec8cdac3960ecef18db30_1280.jpg",
+      "credit": "Pixabay / JalalSheikh21"
+    },
+    {
+      "url": "https://pixabay.com/get/ge27555e00db93a9445fc213e24e1469d1a670b4dabbc421e3d6ac60f402b13d44a54de23af1e3bf20c8d43834164094fa31bd18e024337af6fd31bda7562d2e2_1280.jpg",
+      "credit": "Pixabay / Feygrace"
+    },
+    {
+      "url": "https://pixabay.com/get/gae07ac1b523ffe3aa058b23919b9c91bee3eedcfc3ff14131e5130c2a852b3b1b68f8fe3458418bac95abfb313e78113f7948142c89dd8340c714db410ac73a2_1280.jpg",
+      "credit": "Pixabay / BRRT"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2060-year-old%20Israeli%20woman%20at%20a%20supermarket%20checkout%20holding%20a%20very%20long%20receipt%20in%20one%20hand%20and%20a%20bag%20of%20cucumbers%20in%20the%20other%2C%20looking%20at%20the%20camera%20in%20disbelief%2C%20fluorescent%20supermarket%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2060-year-old%20Israeli%20woman%20at%20a%20supermarket%20checkout%20holding%20a%20very%20long%20receipt%20in%20one%20hand%20and%20a%20bag%20of%20cucumbers%20in%20the%20other%2C%20looking%20at%20the%20camera%20in%20disbelief%2C%20fluorescent%20supermarket%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2060-year-old%20Israeli%20woman%20at%20a%20supermarket%20checkout%20holding%20a%20very%20long%20receipt%20in%20one%20hand%20and%20a%20bag%20of%20cucumbers%20in%20the%20other%2C%20looking%20at%20the%20camera%20in%20disbelief%2C%20fluorescent%20supermarket%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / whitedaemon",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-03-v1.jpg",
+  "tg_message_ids": [
+    1420,
+    1421,
+    1427
+  ],
+  "active_message_id": 1420,
+  "kb": 4
 }
