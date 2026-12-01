@@ -563,6 +563,12 @@ def on_callback(cb):
         manual_reel(d, cb["id"])
         telegram.clear_buttons((d.get("reel_video") or {}).get("msg"))
         telegram.clear_buttons(old_mid)
+    elif action == "pub" and d.get("publish_as_reel"):   # the editor asked for this post to go out as a reel
+        if not d.get("reel_video"):
+            make_reel(d, send_preview=False)
+        publish_reel(d, cb["id"])
+        if d["status"] in ("published", "approved_manual"):
+            telegram.clear_buttons(old_mid)
     elif action == "pub":
         publish(d, cb["id"])
         if d["status"] in ("published", "approved_manual"):
