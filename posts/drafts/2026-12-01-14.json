@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-14",
+  "status": "new",
+  "created": "2026-12-01T16:24:00+02:00",
+  "story_url": "https://www.israelhayom.co.il/business/article/21928682",
+  "headline": "הדולר בשיא של יותר משנה; ישראלים שתכננו חופשה בניו יורק טסים לאילת ויצלמו את המלון מזווית של מנהטן",
+  "caption": "על רקע זינוק שער הדולר לשיא של יותר משנה, סוכנויות נסיעות מדווחות היום (שלישי) על גל ביטולים של חופשות בארצות הברית ועל ביקוש חסר תקדים לחבילה חדשה: \"ניו יורק באילת\". החבילה כוללת שלושה לילות במלון בטיילת, נקודת צילום מסומנת שממנה רואים רק את הקומות העליונות, ומדריך שמסביר איך לחתוך את ההרים מהתמונה. \"מהזווית הנכונה אף אחד לא יודע את ההבדל,\" אמרה סיגל נחום, 41, מראש העין. \"עמדנו על המרפסת, הרמתי את הטלפון גבוה, ואמא שלי כבר שאלה אם קר שם.\"\nלדברי נחום, בעלה, שי, 43, הלך רחוק יותר: קנה בייגלה בקיוסק, התלונן בקול רם על המחירים והתעקש לנסוע ברחבי העיר רק במונית צהובה. \"בסוף שילמנו על המונית יותר ממה שהיינו משלמים על הטיסה,\" סיפרה. \"אבל לפחות בדולרים לא שילמנו.\"",
+  "section": "כלכלה",
+  "visual_brief": "זוג על מרפסת מלון מצלם סלפי, ברקע מגדלים חלקיים והרים בקצה",
+  "image_queries": [
+    "couple hotel balcony",
+    "tourist taking selfie",
+    "dollar bills"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "An Israeli couple in their 40s on a hotel balcony in a desert resort town, the wife holding a phone high for a selfie, the husband wearing an I-love-NY-style cap and holding a pretzel, both looking at the camera with forced smiles, bright afternoon sun. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}
