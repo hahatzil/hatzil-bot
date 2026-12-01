@@ -80,15 +80,16 @@
     }
   ],
   "image_index": 0,
-  "image_credit": "Pixabay / tvpco",
+  "image_credit": "user",
   "ai_image": false,
-  "version": 1,
-  "media": "media/2026-12-01-31-v1.jpg",
+  "version": 2,
+  "media": "media/2026-12-01-31-v2.jpg",
   "tg_message_ids": [
     1635,
     1636,
-    1642
+    1642,
+    1661
   ],
-  "active_message_id": 1635,
+  "active_message_id": 1661,
   "kb": 4
 }
