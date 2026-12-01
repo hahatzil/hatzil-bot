@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-15",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T16:25:00+02:00",
   "story_url": "",
   "headline": "במסיבת החנוכה של חברת הייטק ברמת החייל חולקו 40 סופגניות ל-140 עובדים; ההנהלה הקימה ועדת חלוקה",
@@ -13,5 +13,82 @@
     "cutting donut knife"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A crowd of Israeli office workers in hoodies crowding around a single tray with a few jelly donuts in an open-space tech office, a manager with a clipboard cutting one donut in half with a knife, everyone looking at the camera, harsh overhead office lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A crowd of Israeli office workers in hoodies crowding around a single tray with a few jelly donuts in an open-space tech office, a manager with a clipboard cutting one donut in half with a knife, everyone looking at the camera, harsh overhead office lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gacefefcf1e816cf48ad40f1d9f58657f1757eec5d1656dc0da5b912819d2e08cd9fe6519a571697752ca9c66b62c276e944c49707ddea7091d69c9e7c088c886_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/gbe8ccbb337be030569af6325188ba10bb0f44387a21b989301b76cabd4e43d7ab91436a3c37c5fd72ab56d92fe5889cafcb759e8b869c38fd356e7320d5a853e_1280.jpg",
+      "credit": "Pixabay / tobiaswahl"
+    },
+    {
+      "url": "https://pixabay.com/get/gb3e651e50e5058f9fb4811235e7f9d46f7a65042b6da204f8cc088150b06cc6cec45b54beb6a35cc95321b01930841fec63633c55a02c55b20be2090bd4576e7_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g6e6e1496665009f82a1d66d6ea147c13f51d2cb1f5e5c7878ba32895d6d9ff352eba829bb711f53922e6637840c7d10104e3adece4031478591ddfc4ce7a8de2_1280.jpg",
+      "credit": "Pixabay / imazite"
+    },
+    {
+      "url": "https://pixabay.com/get/g0c193e7aefd369eec4566c12682381d5dbe9e491ec1ad56738565e7820ab5009ad09f54d6b0b1354d2271b30974e97519543915ffbd9a69363e02388b0124940_1280.jpg",
+      "credit": "Pixabay / IqbalStock"
+    },
+    {
+      "url": "https://pixabay.com/get/g66801301fc545c354c911cc794d8da700189c20e9b008a39fe0f8e28149f2832e113c24f8ba6046ec814bfcf8b6b334bf1fb2a2ff9dfaa3f4e58a04ddf38a25c_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g29c845802db8c1bf762e458969869161dfbce6e93e5140f975fdaa12a6758ee7ccf042203ac261b96f630839c0498bdaf1ad74e9012d03b1431586fb6408cfcb_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5b62fa3e19ae0da2716f050b004379dbad9aadf58aefa97be41f8ca522fe1ea5c218c8d2d7d9a5060b0db0fb87d33d08f3d541c2a21f577015f12c31650f92a6_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g93a261f69c59dfff01b34ace30f27fe78758afa7ccf92e8c5b91ae666c326793648ac44ca5a16db8ca9a7a058fa6a1de1f6ea51f2553f96cf17b14a689b1ccc1_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g6488761fd233a6c1ac3e384cedc60a0230590bdf32d9a39e20ccdc41c123ebd535e0077de9d44859ab432de4a719763ede114ebc010890e975dfafe80482b7f6_1280.jpg",
+      "credit": "Pixabay / AJEL"
+    },
+    {
+      "url": "https://pixabay.com/get/g3160ca97d2dfbd963e23167dd199399933574ef549820e3c85295ba9cb7a9815af834cebc7e70742377c64793b0d4634d55d67134951875f05c47cfb5772914f_1280.jpg",
+      "credit": "Pixabay / RonaldCandonga"
+    },
+    {
+      "url": "https://pixabay.com/get/gf0585a3b9f94eddcf8fabdb44d0d73b819a1b8c9f7c2187f873493b06d3fc1e0a6a8c8c7e5f5000cda1a9ac6d89cd613d524ce81fdbc63ff6ae584ac733580d8_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20crowd%20of%20Israeli%20office%20workers%20in%20hoodies%20crowding%20around%20a%20single%20tray%20with%20a%20few%20jelly%20donuts%20in%20an%20open-space%20tech%20office%2C%20a%20manager%20with%20a%20clipboard%20cutting%20one%20donut%20in%20half%20with%20a%20knife%2C%20everyone%20looking%20at%20the%20camera%2C%20harsh%20overhead%20office%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20crowd%20of%20Israeli%20office%20workers%20in%20hoodies%20crowding%20around%20a%20single%20tray%20with%20a%20few%20jelly%20donuts%20in%20an%20open-space%20tech%20office%2C%20a%20manager%20with%20a%20clipboard%20cutting%20one%20donut%20in%20half%20with%20a%20knife%2C%20everyone%20looking%20at%20the%20camera%2C%20harsh%20overhead%20office%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20crowd%20of%20Israeli%20office%20workers%20in%20hoodies%20crowding%20around%20a%20single%20tray%20with%20a%20few%20jelly%20donuts%20in%20an%20open-space%20tech%20office%2C%20a%20manager%20with%20a%20clipboard%20cutting%20one%20donut%20in%20half%20with%20a%20knife%2C%20everyone%20looking%20at%20the%20camera%2C%20harsh%20overhead%20office%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / RyanMcGuire",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-15-v1.jpg",
+  "tg_message_ids": [
+    1504,
+    1505,
+    1511
+  ],
+  "active_message_id": 1504,
+  "kb": 4
 }

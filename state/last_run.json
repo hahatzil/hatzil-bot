@@ -14,7 +14,11 @@
   "result": "ok",
   "offset": 591262455,
   "warnings": [
-    "telegram updates: none"
+    "telegram updates: none",
+    "alternatives 2026-12-01-13: 5/5 images downloaded",
+    "alternatives 2026-12-01-14: 5/5 images downloaded",
+    "alternatives 2026-12-01-14: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "alternatives 2026-12-01-15: 5/5 images downloaded"
   ],
-  "time": "2026-12-01T13:53:02.647282Z"
+  "time": "2026-12-01T14:32:39.029448Z"
 }

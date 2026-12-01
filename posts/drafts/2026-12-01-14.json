@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-14",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T16:24:00+02:00",
   "story_url": "https://www.israelhayom.co.il/business/article/21928682",
   "headline": "הדולר בשיא של יותר משנה; ישראלים שתכננו חופשה בניו יורק טסים לאילת ויצלמו את המלון מזווית של מנהטן",
@@ -13,5 +13,80 @@
     "dollar bills"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli couple in their 40s on a hotel balcony in a desert resort town, the wife holding a phone high for a selfie, the husband wearing an I-love-NY-style cap and holding a pretzel, both looking at the camera with forced smiles, bright afternoon sun. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "An Israeli couple in their 40s on a hotel balcony in a desert resort town, the wife holding a phone high for a selfie, the husband wearing an I-love-NY-style cap and holding a pretzel, both looking at the camera with forced smiles, bright afternoon sun. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8abb18d6b92a6529c8d6bb51e3d908a84b15e195fffbf780c3ae8ed74a7a411550b5fe738318fe5bf379aa5496d57880d70b8287e3e67362dd7ee70d11a4facf_1280.jpg",
+      "credit": "Pixabay / ChiemSeherin"
+    },
+    {
+      "url": "https://pixabay.com/get/g503ebb099e0ce74567c8134718cd13231eea6a334c8178c6a9b599b56835afc0ead2e832fea68c0d175f3f0d260988c8f13319ada0bb51a46f95780408696d36_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/gf1420c7d2aa3c15710a946ed4a5fb054427149e5339c25cd54be1032b3d9c55d47924d681135c9276e5c4b7560689af512e703d56c236a6493b0a5b21b362460_1280.jpg",
+      "credit": "Pixabay / qimono"
+    },
+    {
+      "url": "https://pixabay.com/get/g6aece1f3afd288119639d68d9cb4a92b698d35f38a8fba3c23f81ec63daece7c0bb604032b5a84ba4bfc9bf84563cfe53af1e7b590595b4c518ab8e945d7ab04_1280.jpg",
+      "credit": "Pixabay / dpaolaphoto"
+    },
+    {
+      "url": "https://pixabay.com/get/g4a530a0b77767912fcfd79a5122e8640cddaf7d661d6d4a63503004ba2627dfb75844805c358e54bd32e7387dfc0f05b0ea89acda58d3e027a3bbf26317b11aa_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/ga293745195d9024524341125998d6311bc34c899327bae90c5008e687400de2d323b20a321b2c2c4bfcd45dae62940c75613047105a98e1b9f2daa3c5efabdd0_1280.jpg",
+      "credit": "Pixabay / Maklay62"
+    },
+    {
+      "url": "https://pixabay.com/get/g2df53b204292859a7fb963a56789b8848dc5307c4554b262bfb07524e55542be77c5a092f0eeac1516670e9a9e2d3e688197d28f68369dd56dd79e19818b95e9_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/gb3f92339c2c50b57a3f487545c0af4c5499312af0bc6181cdf4b1bce5c9ec109d0db19ca5e2df0e73a44690df761314ca31d00e57899c66cc81058c38702ab03_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/g763ad657ccd4c86b80d1c0352172185a58c5b08822b5c16bc3cff57531cf4ff5ac14cf05cff10c481364b92f84a954b0_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g8d344c28c9adb9d4c02d3835a114c12a6493246c526d02bd00078a42f0fdcd84c1ff56feadaadabb796a091fc9a980269bdc313e5a7fab8f2d961a40bcc6601b_1280.jpg",
+      "credit": "Pixabay / Pix-Off"
+    },
+    {
+      "url": "https://pixabay.com/get/gbe7fd07ef4d2b5e41b5ff1900517bf70a22617714d50ec22b01b640727a7e15434a0f4adbbcc244542763bfce4dc66f8e77251828eafec59d7f547207555c8a4_1280.jpg",
+      "credit": "Pixabay / IqbalStock"
+    },
+    {
+      "url": "https://pixabay.com/get/gb7f60a8bcb36145f22ba06d86b8a8f4957b1f3f1f1295b694f3cec7f88389ee31513bd0aa429280e32cfb095bcc723212d219fc3f2a0c072b237b5c93bbf3fdc_1280.png",
+      "credit": "Pixabay / PublicDomainPNG"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20couple%20in%20their%2040s%20on%20a%20hotel%20balcony%20in%20a%20desert%20resort%20town%2C%20the%20wife%20holding%20a%20phone%20high%20for%20a%20selfie%2C%20the%20husband%20wearing%20an%20I-love-NY-style%20cap%20and%20holding%20a%20pretzel%2C%20both%20looking%20at%20the%20camera%20with%20forced%20smiles%2C%20bright%20afternoon%20sun.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20couple%20in%20their%2040s%20on%20a%20hotel%20balcony%20in%20a%20desert%20resort%20town%2C%20the%20wife%20holding%20a%20phone%20high%20for%20a%20selfie%2C%20the%20husband%20wearing%20an%20I-love-NY-style%20cap%20and%20holding%20a%20pretzel%2C%20both%20looking%20at%20the%20camera%20with%20forced%20smiles%2C%20bright%20afternoon%20sun.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20couple%20in%20their%2040s%20on%20a%20hotel%20balcony%20in%20a%20desert%20resort%20town%2C%20the%20wife%20holding%20a%20phone%20high%20for%20a%20selfie%2C%20the%20husband%20wearing%20an%20I-love-NY-style%20cap%20and%20holding%20a%20pretzel%2C%20both%20looking%20at%20the%20camera%20with%20forced%20smiles%2C%20bright%20afternoon%20sun.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ChiemSeherin",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-14-v1.jpg",
+  "tg_message_ids": [
+    1497
+  ],
+  "active_message_id": 1497,
+  "kb": 4
 }
