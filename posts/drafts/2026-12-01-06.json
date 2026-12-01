@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-06",
+  "status": "new",
+  "created": "2026-12-01T07:46:00+02:00",
+  "story_url": "",
+  "headline": "מחקר: משפחה ישראלית ממוצעת מבלה 31 שעות בשנה בחיפוש אחרי השלט של המזגן; ב-40% מהמקרים הוא היה ביד של אבא",
+  "caption": "כך עולה ממחקר שפרסם היום (שלישי) מכון לחקר משק הבית, שעקב במשך שנה אחרי 1,200 משפחות. לפי הנתונים, החיפוש מגיע לשיאו בתחילת החורף, כשמתברר שאיש לא ראה את השלט מאז ספטמבר. \"ראינו משפחות שהפכו את הסלון שלוש פעמים, הזעיקו את השכנים ופתחו קבוצת וואטסאפ ייעודית,\" אמר ראש צוות המחקר, ד\"ר גיל רוזנטל, 49. \"בסוף אבא קם מהספה, והשלט היה מתחתיו. בכל פעם הוא היה בהלם אמיתי.\"\nעוד נמצא כי 22% מהמשפחות מחזיקות שלט חלופי שגם הוא אבד, ו-9% כבר ויתרו והתרגלו לחיות עם מזגן שתקוע על 16 מעלות. \"אנחנו בסדר, יש לנו שמיכות,\" אמרה שירה לוי, 38, מאשדוד. \"הילדים כבר לא זוכרים איך זה לחיות ב-24.\"",
+  "section": "משפחה",
+  "visual_brief": "משפחה מחפשת בסלון הפוך, ואבא יושב על הספה עם השלט ביד",
+  "image_queries": [
+    "messy living room",
+    "air conditioner remote",
+    "family searching couch"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "An Israeli family in a turned-over living room, mother and two kids lifting couch cushions, while the father sits calmly on the sofa holding the air conditioner remote without noticing, everyone looking at the camera, winter evening, ceiling light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

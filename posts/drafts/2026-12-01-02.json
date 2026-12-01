@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-02",
+  "status": "new",
+  "created": "2026-12-01T07:42:00+02:00",
+  "story_url": "https://www.israelhayom.co.il/business/article/21948923",
+  "headline": "לראשונה בישראל הוצב רובוט באתר בנייה במרכז; אחרי יומיים הודיע לרוכשים שהדירה תהיה מוכנה \"עוד חודשיים\"",
+  "caption": "חברת בנייה הודיעה היום (שלישי) כי הציבה רובוט בנייה ראשון באתר בבת ים, כחלק מהניסיון להתמודד עם המחסור של כ-30 אלף עובדים בענף. לדברי החברה, הרובוט מסוגל לבנות קיר בתוך 40 דקות, לעבוד 24 שעות ביממה ו\"ללמוד את התרבות המקומית במהירות מרשימה\". \"ביום הראשון הוא בנה שלוש קומות,\" סיפר מנהל העבודה, אבי שטרית, 56. \"ביום השני הוא כבר לא ענה לטלפונים של הרוכשים, וביום השלישי ביקש מקדמה.\"\nרוכשת דירה בפרויקט, ענבל חזן, 33, סיפרה כי הרובוט אישר לה בהודעה כתובה שהמפתחות יימסרו \"אחרי החגים\", בלי לציין איזה חגים. בחברה אמרו כי הם מרוצים מהתוצאות ומתכננים להציב עשרה רובוטים נוספים. אחד מהם כבר הוכשר לתפקיד בודק בית, ובסבב הניסיון סימן את כל הליקויים כתקינים.",
+  "section": "נדל\"ן",
+  "visual_brief": "רובוט תעשייתי באתר בנייה ליד זוג צעיר מתוסכל שמחזיק תוכנית דירה",
+  "image_queries": [
+    "construction site robot",
+    "frustrated young couple",
+    "unfinished apartment building"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "A clunky humanoid construction robot in a yellow hard hat standing in an unfinished concrete apartment, next to a frustrated young Israeli couple holding a floor plan, all looking at the camera, dusty midday light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

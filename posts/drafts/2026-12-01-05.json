@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-05",
+  "status": "new",
+  "created": "2026-12-01T07:45:00+02:00",
+  "story_url": "https://www.israelhayom.co.il/business/article/21954511",
+  "headline": "בעקבות זינוק של 60% בכמות החבילות נפתח בנתב\"ג מסוף מיוחד לחבילות; נוסעים ניסו להיכנס בתוך קרטון",
+  "caption": "רשות שדות התעופה הודיעה היום (שלישי) כי על רקע עלייה של 60% בכמות החבילות שמגיעות לישראל, ייפתח בנתב\"ג מסוף ייעודי לחבילות בלבד, עם מסלול בידוק מהיר, מיזוג מלא ועובדים שהוכשרו \"לטפל בכל פריט ברגישות\". בתוך שעות דווח על נוסעים שניסו להיכנס למסוף ארוזים בקרטונים. \"עמדתי שלוש שעות בתור לבידוק, ומהצד ראיתי קופסה מאתר סיני עוברת בלי שאף אחד שאל אותה כלום,\" סיפר יוסי דהן, 47, מקריית גת. \"קניתי קרטון, כתבתי עליו 'שביר' ונכנסתי.\"\nלדברי דהן, הוא הצליח להגיע עד המסוע לפני שנעצר, \"וגם זה רק כי לא היה לי מספר מעקב\". גורם ברשות שדות התעופה אמר כי המקרה ייבדק, וכי ייתכן שבעתיד יוצע לנוסעים מסלול מהיר בתשלום, בתנאי שמשקלם עד שני קילו והם מגיעים מסין.",
+  "section": "תחבורה",
+  "visual_brief": "גבר יושב בתוך קרטון גדול על מסוע בשדה תעופה, עם מדבקת 'שביר'",
+  "image_queries": [
+    "cardboard box conveyor",
+    "airport security line",
+    "man inside box"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "A 47-year-old Israeli man sitting inside a large cardboard box wrapped in red-and-white packing tape on an airport parcel conveyor belt, only his head and shoulders sticking out, looking at the camera hopefully, airport hall fluorescent light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-03",
+  "status": "new",
+  "created": "2026-12-01T07:43:00+02:00",
+  "story_url": "https://www.israelhayom.co.il/business/consumers/article/21937078",
+  "headline": "על רקע ירידה ברווחים, רשת שיווק גדולה תחזור ללוגו הישן; לקוחות שאלו אם אפשר גם את המחירים הישנים",
+  "caption": "רשת שיווק גדולה הודיעה כי תחזור למיתוג שליווה אותה לפני כעשור, על רקע ירידה ברווח הנקי ובהכנסות. לדברי הרשת, המהלך נועד \"להחזיר ללקוחות את התחושה של פעם\". \"אמרו לנו שהלקוחות מתגעגעים לימים ההם,\" אמר גורם בכיר ברשת. \"בדקנו למה בדיוק הם מתגעגעים, והחלטנו להתחיל מהדבר הכי זול: הלוגו.\"\nבסניף בחולון התקבלה ההודעה בהתרגשות מאופקת. \"ראיתי את השלט הישן ולרגע הרגשתי שוב בת 25,\" סיפרה הלקוחה רינה אוחיון, 61. \"ואז הגעתי לקופה ושילמתי 38 שקל על קילו מלפפונים.\" ברשת הבהירו כי בעתיד ישקלו להחזיר גם את השקיות הישנות, שיימכרו ב-4 שקלים ליחידה כפריט אספנות.",
+  "section": "צרכנות",
+  "visual_brief": "אישה מבוגרת בקופה של סופרמרקט מסתכלת בהלם על הקבלה הארוכה",
+  "image_queries": [
+    "shocked woman receipt",
+    "supermarket checkout",
+    "cucumbers price tag"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A 60-year-old Israeli woman at a supermarket checkout holding a very long receipt in one hand and a bag of cucumbers in the other, looking at the camera in disbelief, fluorescent supermarket lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-01",
+  "status": "new",
+  "created": "2026-12-01T07:41:00+02:00",
+  "story_url": "https://www.israelhayom.co.il/business/consumers/article/21963822",
+  "headline": "סקר: 18% מהישראלים שינו את הצבעתם בעקבות תוכן שיצרה בינה מלאכותית; 6% הצביעו למועמד שלא קיים",
+  "caption": "כך עולה מסקר שפורסם היום (שלישי), שבדק את השפעת הבינה המלאכותית על הבחירות האחרונות. לפי הנתונים, כמעט אחד מכל חמישה מצביעים שינה את דעתו אחרי שצפה בסרטון, בתמונה או בנאום שנוצרו באמצעות AI, ו-6% מהנשאלים הצביעו למועמד שאינו קיים במציאות, אך \"הציג חזון ברור ודיבר לגובה העיניים\". \"הוא היה היחיד שענה על השאלות בעימות,\" אמרה מיכל ברגר, 44, מנתניה. \"כל השאר רק צעקו אחד על השני. לא ידעתי שזה בגלל שהם אמיתיים.\"\nלפי עורכי הסקר, המועמד הבדוי קיבל את הציון הגבוה ביותר במדד האמינות, ו-71% מתומכיו אמרו שיצביעו לו שוב גם אחרי שהתברר להם שנוצר במחשב. גורם במפלגה גדולה אמר כי המפלגה כבר בוחנת אפשרות לשריין לו מקום ריאלי ברשימה, \"בעיקר כי הוא הראשון שלא ביקש תיק\".",
+  "section": "פוליטיקה",
+  "visual_brief": "אישה בגיל העמידה בסלון מצביעה בהתלהבות על מסך טלוויזיה, מחזיקה פתק הצבעה",
+  "image_queries": [
+    "woman watching tv",
+    "ballot box vote",
+    "excited woman remote"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A middle-aged Israeli woman in her living room proudly holding a paper ballot and pointing at a TV screen showing a glowing, too-perfect politician at a podium, looking at the camera with a satisfied smile, evening lamp light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}
