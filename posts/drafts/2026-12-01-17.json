@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-17",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T17:45:00+02:00",
   "story_url": "https://www.mivzaklive.co.il/archives/1015712",
   "headline": "המועצה הארצית אישרה תוכנית להפחתת הטמנת הפסולת עד 2050; התוכנית הקודמת אותרה באתר ההטמנה ברותם",
@@ -13,5 +13,82 @@
     "dirty binder documents"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A tired Israeli landfill worker in a dusty reflective vest standing on a mountain of garbage, holding up a thick stained government binder toward the camera, a bulldozer and seagulls behind him, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A tired Israeli landfill worker in a dusty reflective vest standing on a mountain of garbage, holding up a thick stained government binder toward the camera, a bulldozer and seagulls behind him, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7401a0264a80d623c48f872a93b78aef61d1dc7c752d19d2393e569e3169c2c1e2a41c8fb1274270630348efbeebff3494ec2ea24ae823c88c8c0962845093d6_1280.jpg",
+      "credit": "Pixabay / 19661338"
+    },
+    {
+      "url": "https://pixabay.com/get/gca55e02fb6db061b80bc8b07c6bb97455d449ae7329b7aa0d0e0a576124f17d905484f91e6a01c81fa5a4c225a14f127080f508b091f49e7de8619d95ece42c2_1280.jpg",
+      "credit": "Pixabay / Xtrodinary"
+    },
+    {
+      "url": "https://pixabay.com/get/g6b300c3cab65d42463c922057c59b8daaa04b2890ecad091a3bdd191862cb550b79fc5634cf9ec331ac8c3676ee6e53712ac68c82c1af9bdc59d051746c590ca_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g166faf0b7223cc13f688e557b6ad12b48cf7680361c6fb52b6a7e54ccacf988ae57daf2fece04e85ee4d65ab3ae592050734e08ee30dc556d3af6cc78c0517b3_1280.png",
+      "credit": "Pixabay / hosnysalah"
+    },
+    {
+      "url": "https://pixabay.com/get/g2773b9e5a06d054b850fb963f15cafb6a8a6f9949f2ac57e057bc0cf93a9f14e66b8097f756766431af454b514e411c6_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g125dd3ba105fcd03027aca4f693d1e00310a14c14ed0c19c151f6780c4a1ef07d0c3f69e6aa56e335b32412edc30dd6b489a08a5514a791570acbcd2e1930f23_1280.jpg",
+      "credit": "Pixabay / Juergen_Sieber"
+    },
+    {
+      "url": "https://pixabay.com/get/gb955497be6f8586f0a9b81fc13edc90dc0105c765cd9b6b89c5b9c3411199b808bc17f79fe4fe7dbca0d1f9637f63d5768c37aedd9ce2adee3e9fc74db17553b_1280.jpg",
+      "credit": "Pixabay / Mumtahina01"
+    },
+    {
+      "url": "https://pixabay.com/get/gdb136d989d124901366829bb06d9ed1d8fe0b331caf4971b7710e099ca968fed3e194165341edd31fcb5175e77e9afb6cd2a8dab94b138a817770df3eddc60b7_1280.jpg",
+      "credit": "Pixabay / Prylarer"
+    },
+    {
+      "url": "https://pixabay.com/get/g2fc2a37439a23d0700d9693f8a45cb2d12d13c34f76e3438f72c90cea84e1bb1ab5a3622384b9360304912d6aeef8522a3e87c728576a4eb9ff6118f31aacfd4_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g86221b1a93ce2eee6359cbf738e5589d0a6f073195e3dda9f2dc04b338a09dbbb28449065cb76b77555da67160b0a1dbf83cfc80d2982a476ee18dbf385daeb0_1280.jpg",
+      "credit": "Pixabay / Mumtahina01"
+    },
+    {
+      "url": "https://pixabay.com/get/g53efb23c5e99e7ecfe8b17876d47b1009899920371b94b74a1502ddebda4207e4e5d1f3a87d98cb458439a64c5cbaa34ea3093862c4c146727457b9dac689f9e_1280.jpg",
+      "credit": "Pixabay / prvideotv"
+    },
+    {
+      "url": "https://pixabay.com/get/ge7013468e16f7f6662c6df9fbc9a147338091c2a93540c67649bcd3ca49d7b7fa35afc64e83e10a4ce9ec78dadce8d887ad3c191a62ac25385a17dfb990f3530_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20landfill%20worker%20in%20a%20dusty%20reflective%20vest%20standing%20on%20a%20mountain%20of%20garbage%2C%20holding%20up%20a%20thick%20stained%20government%20binder%20toward%20the%20camera%2C%20a%20bulldozer%20and%20seagulls%20behind%20him%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20landfill%20worker%20in%20a%20dusty%20reflective%20vest%20standing%20on%20a%20mountain%20of%20garbage%2C%20holding%20up%20a%20thick%20stained%20government%20binder%20toward%20the%20camera%2C%20a%20bulldozer%20and%20seagulls%20behind%20him%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20landfill%20worker%20in%20a%20dusty%20reflective%20vest%20standing%20on%20a%20mountain%20of%20garbage%2C%20holding%20up%20a%20thick%20stained%20government%20binder%20toward%20the%20camera%2C%20a%20bulldozer%20and%20seagulls%20behind%20him%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 19661338",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-17-v1.jpg",
+  "tg_message_ids": [
+    1521,
+    1522,
+    1528
+  ],
+  "active_message_id": 1521,
+  "kb": 4
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-16",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T17:45:00+02:00",
   "story_url": "https://www.zman.co.il/newsletter/2026-12-01/",
   "headline": "\"סלופגנדה\", תעמולת זבל של בינה מלאכותית, נבחרה למילת השנה; דודה מפתח תקווה כבר שלחה לקבוצה סרטון של האפיפיור מכריז על הזכייה",
@@ -13,5 +13,82 @@
     "grandma phone sofa"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A proud Israeli woman in her 60s with dyed red hair sitting on a floral living-room sofa, holding her smartphone up toward the camera to show a video, beaming and looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A proud Israeli woman in her 60s with dyed red hair sitting on a floral living-room sofa, holding her smartphone up toward the camera to show a video, beaming and looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc9b4e480fcfd25899ae88334ca9dd81881b6df7441d13db14bf98e2eaca5c7cefd16eb5aebfb4c4793158a6f4c8dfe5119dd559bd464510fb1a4a7d08baa54a8_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g703ff23aae8158da9a189610fc9ce36177331dbad8d95989f18dc879cd92f96abb083beb30ec1f9743c74a8c4eb4d569595732ee1a7ffc0ebd56c1bb59f6a333_1280.jpg",
+      "credit": "Pixabay / zhuwei06191973"
+    },
+    {
+      "url": "https://pixabay.com/get/g882b9f5a4f14d248a47d673053210a58524a672c83f84c488b6e928588125073c74898448e748a6b9ce5b5e09701537b9e9b3023fadd55356bb5accc13bb7eec_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g6c020ea3b3e251894f9a34f2ed7eff80e6695690c8bea8a431b2527dcf44aa49b8de6e1c91971afffe8e66f48cb3f303f07f21a5ab1a760602727ec31703c1e1_1280.jpg",
+      "credit": "Pixabay / sweetlouise"
+    },
+    {
+      "url": "https://pixabay.com/get/gc80e46f855ed0d0ebd479d9af7a8417731e4fdfda63f93fb1b892009dd80b5811848d7c449cc0817e1f3052cddf8691ef869587e393cb0d413c70f895c9ba7a4_1280.jpg",
+      "credit": "Pixabay / pasja1000"
+    },
+    {
+      "url": "https://pixabay.com/get/gc26653120cf2a1280497d9c61a1c7dce450a2d5b0c09657d7081dfaf9a7f983d01a34cbc167cc8d292b0b554e16c6d83cfaa04a2f057ac8fb47f15e3e95d1885_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g4ab7eaeaf36b3b5efcb85ef509c80875803931f2b94695bfe6c60922b7a844a2ef589abccd2df79ca9ff0f228ce2cfbd7b1f174383368c0d5f9f6d4cc415b86e_1280.jpg",
+      "credit": "Pixabay / sewuparistudio"
+    },
+    {
+      "url": "https://pixabay.com/get/g7c1936e0ee9d93a0f5638105617700f95167e68f9f0573bb41522e0d405b5a5534902be6bf618a276f7a4875626e10395523d1d1a318559a0ca0380eebbb6242_1280.jpg",
+      "credit": "Pixabay / 13107714"
+    },
+    {
+      "url": "https://pixabay.com/get/gb2030eec1e5b595486d57a3edb17b76c8426e673911a435a5dbb962065f987ad420fcce4a10b999f4bf1885fd42d7c0bc49219845dd9b96efc18abb1169a7670_1280.jpg",
+      "credit": "Pixabay / tranmautritam"
+    },
+    {
+      "url": "https://pixabay.com/get/g0695e0e7adf5731d5262c6a5bb0a6dfcad122ec0aa129ffae4cfa9c3205a4db9448dbfb3d7e09754f168fd2e6150cedb9a6b303d3a24bd3c2a850b206dbf28e1_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/gf10134580c297f74dd8d61039a1cd5825038a8fd08ca06ea54c0bb7c036ec7e8b7bc10c35d8a0d21936a4f35f945607d7e84bb5da45037f73d7ddb0e7113fa25_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g6132139b7cfebb103fea4532e0851d4932612d8e87354d14c9ad1c3992001c369ee0ae9aa1f30c1af5d62bfece595395f371db4e14039fb5b7f0667f381b5905_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%20Israeli%20woman%20in%20her%2060s%20with%20dyed%20red%20hair%20sitting%20on%20a%20floral%20living-room%20sofa%2C%20holding%20her%20smartphone%20up%20toward%20the%20camera%20to%20show%20a%20video%2C%20beaming%20and%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%20Israeli%20woman%20in%20her%2060s%20with%20dyed%20red%20hair%20sitting%20on%20a%20floral%20living-room%20sofa%2C%20holding%20her%20smartphone%20up%20toward%20the%20camera%20to%20show%20a%20video%2C%20beaming%20and%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%20Israeli%20woman%20in%20her%2060s%20with%20dyed%20red%20hair%20sitting%20on%20a%20floral%20living-room%20sofa%2C%20holding%20her%20smartphone%20up%20toward%20the%20camera%20to%20show%20a%20video%2C%20beaming%20and%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / JESHOOTS-com",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-16-v1.jpg",
+  "tg_message_ids": [
+    1513,
+    1514,
+    1520
+  ],
+  "active_message_id": 1513,
+  "kb": 4
 }

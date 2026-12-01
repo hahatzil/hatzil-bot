@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-21",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T17:45:00+02:00",
   "story_url": "https://www.timesofisrael.com/liveblog-december-1-2026/",
   "headline": "לראשונה מזכ\"לית האו\"ם עשויה להיות יהודייה; במשרד החוץ כבר מנסחים את הגינוי",
@@ -13,5 +13,82 @@
     "israeli flag office"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A serious middle-aged Israeli foreign-ministry clerk in a grey suit at a cramped government office desk with a small Israeli flag, typing on an old computer, three printed drafts stamped with red marker beside him, looking up straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A serious middle-aged Israeli foreign-ministry clerk in a grey suit at a cramped government office desk with a small Israeli flag, typing on an old computer, three printed drafts stamped with red marker beside him, looking up straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g16ef8f1a426bacd95fa83c732916e1d2d49e4c536128b970e5f0e226998fd9487876bbc9580edcfcda2c920c7c42718555b03ba1d93bc4f68ebbf4216f29bce8_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/g1222f643497fe9b01efdde05cb6679cb8347c249e10372d3aada9ea2767ccf1298c2b67b3f05a4695b78bd5c8576892ce72052722c920c5f1065c36bcc0e4aab_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://pixabay.com/get/gbccc33f8821a32660157ab8d93cfd084714a7f453a42363194850a676f6a30a4c691a5a0541ce0420a1765a61e211f9d1723476f7c94b96bd625326d75b9aec2_1280.jpg",
+      "credit": "Pixabay / 12659751"
+    },
+    {
+      "url": "https://pixabay.com/get/gc8efc201b38d2b1bd8888d37a7af5a1d11949fe407e01d6ca02ced60a32439a3a802380712beef3eac64373f78e259d9dc0653a9c0228473cbc12a0b16a43e77_1280.jpg",
+      "credit": "Pixabay / martinvorel_com"
+    },
+    {
+      "url": "https://pixabay.com/get/g3cebbd09d16bf45f997a2c09b0ff0966f739372f3e06a3c38150520e7b58c930d376869390461595b2e42e0b317ae1853ed22c9dfee49b456b6310ea0bec99c7_1280.jpg",
+      "credit": "Pixabay / googles"
+    },
+    {
+      "url": "https://pixabay.com/get/g95616c3fa6bdaac68d73bea2b99ac9b13e756a8f133b52fe5be76668c942b50a64f74e1c57d77a681193ddb12a7b13cd15af117776ec87a5f4e769ac1ade28d2_1280.jpg",
+      "credit": "Pixabay / QI_Jeffrey"
+    },
+    {
+      "url": "https://pixabay.com/get/g113f1357bfd9369ccc83aee3b2cd869e456e58c638cfba095608e6fdcf180811133b06eaf3717cad66d95f670a8c06344381c4a67c9624b092166d1ef3604d4e_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/geca34b4de709a573a9824a4317cc613b9abf1baeedbec9ade81df853384160d1c4720c3a73a8022f52edf9b16c005ad4b9b25f92f1562eded6a390eb26545f4e_1280.jpg",
+      "credit": "Pixabay / muratkalenderoglu"
+    },
+    {
+      "url": "https://pixabay.com/get/g12aa0bd6b41f07e788787c20c201e917286a248689117d065b089146dd8b75f99ed384f81ec00294f688173c2721bda32c6151f3dc8a10578addffb63c48c43d_1280.jpg",
+      "credit": "Pixabay / edu_castro27"
+    },
+    {
+      "url": "https://pixabay.com/get/gbf0fcdd5ca5a6ad224b7e8b9982145fa51304e04a72d92d423949edeafcfb2c51e4a3516d34fbcead3a30e4bd4d64ae6990ffd3751b35bf9c0c4f63536adc80d_1280.jpg",
+      "credit": "Pixabay / LUM3N"
+    },
+    {
+      "url": "https://pixabay.com/get/g9c90608b007fc0d6daf40636088a92ed5b1170a16b5bd5712c53a3ce878f82b28dc72475e86d51727b0f478d23156e13ab0c8556086755519094392583ea90c4_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g804476dc2db893c10fb69fa470cd3ad59b07b597f3fd1ec50ff4decf231df2c290940f3898e8afb3a77bd83a65862877_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20serious%20middle-aged%20Israeli%20foreign-ministry%20clerk%20in%20a%20grey%20suit%20at%20a%20cramped%20government%20office%20desk%20with%20a%20small%20Israeli%20flag%2C%20typing%20on%20an%20old%20computer%2C%20three%20printed%20drafts%20stamped%20with%20red%20marker%20beside%20him%2C%20looking%20up%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20serious%20middle-aged%20Israeli%20foreign-ministry%20clerk%20in%20a%20grey%20suit%20at%20a%20cramped%20government%20office%20desk%20with%20a%20small%20Israeli%20flag%2C%20typing%20on%20an%20old%20computer%2C%20three%20printed%20drafts%20stamped%20with%20red%20marker%20beside%20him%2C%20looking%20up%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20serious%20middle-aged%20Israeli%20foreign-ministry%20clerk%20in%20a%20grey%20suit%20at%20a%20cramped%20government%20office%20desk%20with%20a%20small%20Israeli%20flag%2C%20typing%20on%20an%20old%20computer%2C%20three%20printed%20drafts%20stamped%20with%20red%20marker%20beside%20him%2C%20looking%20up%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Firmbee",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-21-v1.jpg",
+  "tg_message_ids": [
+    1553,
+    1554,
+    1560
+  ],
+  "active_message_id": 1553,
+  "kb": 4
 }

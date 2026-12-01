@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-18",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T17:45:00+02:00",
   "story_url": "",
   "headline": "מורה מכפר סבא ביקשה מההורים להפסיק לעשות לילדים את שיעורי הבית; ההורים ביקשו הארכה",
@@ -13,5 +13,82 @@
     "school notebooks crayons"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An exhausted Israeli mother and father at a kitchen table late at night, surrounded by children's notebooks, glue and crayons, the father holding a half-finished poster, both looking up at the camera with dark circles under their eyes. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "An exhausted Israeli mother and father at a kitchen table late at night, surrounded by children's notebooks, glue and crayons, the father holding a half-finished poster, both looking up at the camera with dark circles under their eyes. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g6116b8481d7d6888565dc8f6b1e8b3ef5cc294611428655a7f9ea32d9b5a3c613703930a884d9e82cf81a109b270d668cc8c63f2903a84a6711d23b11bd1e58f_1280.jpg",
+      "credit": "Pixabay / finelightarts"
+    },
+    {
+      "url": "https://pixabay.com/get/gd2c33b0885b4f233935910d1fe4c0c75f1ad64d789f308d506b4b18767edbd8aaa49eeacc83e3dcb45bcc2ebf026be29ec32cb716854a5415c38eed0010c8c52_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g300ccbb02d0b2433e75271f688d4a3c5dff971ba71ef18542fdbab7e045fa6fefb4ff13771b60c071fb1df798db307699dadd432573ab8726eff97c039578880_1280.jpg",
+      "credit": "Pixabay / adonyig"
+    },
+    {
+      "url": "https://pixabay.com/get/g2fff604a8c44604f13af16b6ca910f1dac3379ac266dc5540a8821bb2d522c90fac4f3a3a76db7afac5cc0db1b135760346b89b51fed00ead6321ec8d978dd2a_1280.jpg",
+      "credit": "Pixabay / ddimitrova"
+    },
+    {
+      "url": "https://pixabay.com/get/g28bcb83100052893539403ce055d8c0c254de7e32ab614925e5f2856a1054d3e898a47902acfc4bf8447ae559fae86e0871ad0ac3044ba2b95a6df3cac4f468b_1280.jpg",
+      "credit": "Pixabay / guanjie123"
+    },
+    {
+      "url": "https://pixabay.com/get/g494dda25a6e74c4a4dcb151b49e9b80ac7b24828a5bd01bb78311d2b6be1793d7dfd0033df9dbd93dd944752f84ef1f6e61f600bcd567f916d3b69e29b0b73e6_1280.jpg",
+      "credit": "Pixabay / adonyig"
+    },
+    {
+      "url": "https://pixabay.com/get/g372be13f8d471838d846083ecfa1c1ff8218fd46ec89dadf8aee3cda8f5400588bc2f84f48b4c82f1259b60b00f7d2338e80b94663c2a3bcb52201a2b2be7279_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g64e58441922c7831ca3cf2fafbe4d083e31bd4bd5e935e480dd802ad99d49d82cac89ed9401557d01ada722208b816e11cd335db6cc40778381e11242660900d_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g21780e6e77484f1639aed9c28b578c8cab7750f34da088530ee0cbf176b42020e6c3c56bccf4e03482495608895e8fe7ddb66b799d4048626b3b69e81b51407d_1280.jpg",
+      "credit": "Pixabay / adonyig"
+    },
+    {
+      "url": "https://pixabay.com/get/g397efb925dcd682bfed2e47a98fed874fa3ed0c8525b3a8a131a60d882c36f58e1a1fe67af2c3305ac7fb029d4d538bc89967b016ec7ee1a0113d734835b9179_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g0a8095ff8ff781ffc8e16fb848138a3e945693114f3dc3d05e356a74c70d016adf5f357504a8653699bd7fb8719d46c9fad99b4f674eebfcdea10f55f5fdd44f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g29a3eee9dbf1e1d8629589131c3448b53167e5e75af71eb9b859f08d9c9b5895d405f75c597e0978f49466d970fc08b0cfccadb10b3169e070ca8a22df7645e5_1280.jpg",
+      "credit": "Pixabay / adonyig"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20exhausted%20Israeli%20mother%20and%20father%20at%20a%20kitchen%20table%20late%20at%20night%2C%20surrounded%20by%20children%27s%20notebooks%2C%20glue%20and%20crayons%2C%20the%20father%20holding%20a%20half-finished%20poster%2C%20both%20looking%20up%20at%20the%20camera%20with%20dark%20circles%20under%20their%20eyes.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20exhausted%20Israeli%20mother%20and%20father%20at%20a%20kitchen%20table%20late%20at%20night%2C%20surrounded%20by%20children%27s%20notebooks%2C%20glue%20and%20crayons%2C%20the%20father%20holding%20a%20half-finished%20poster%2C%20both%20looking%20up%20at%20the%20camera%20with%20dark%20circles%20under%20their%20eyes.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20exhausted%20Israeli%20mother%20and%20father%20at%20a%20kitchen%20table%20late%20at%20night%2C%20surrounded%20by%20children%27s%20notebooks%2C%20glue%20and%20crayons%2C%20the%20father%20holding%20a%20half-finished%20poster%2C%20both%20looking%20up%20at%20the%20camera%20with%20dark%20circles%20under%20their%20eyes.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / finelightarts",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-18-v1.jpg",
+  "tg_message_ids": [
+    1529,
+    1530,
+    1536
+  ],
+  "active_message_id": 1529,
+  "kb": 4
 }
