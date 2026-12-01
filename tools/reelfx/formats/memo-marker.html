@@ -1,0 +1,37 @@
+<!doctype html><html lang="he"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../base.css"><link rel="stylesheet" href="paper.css">
+<style>
+#head{position:absolute;top:110px;left:50px;right:50px;background:#d40000;color:#fff;font-family:'Rubik';font-weight:900;font-size:76px;line-height:1.15;padding:26px 40px;text-align:center;opacity:0;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+#memo{position:absolute;left:80px;top:560px;width:920px;height:1180px;background:#fbfaf6;color:#1b1b1b;padding:60px 70px;font-family:'Heebo';font-size:48px;line-height:1.6;box-shadow:0 30px 70px rgba(0,0,0,.6);transform:rotate(-1.5deg);opacity:0}
+#memo .top{display:flex;justify-content:space-between;font-size:28px;color:#666;border-bottom:2px solid #ccc;padding-bottom:16px;margin-bottom:30px}
+#memo p{margin-bottom:22px}
+.hm{padding:0 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#ring{position:absolute;pointer-events:none;overflow:visible}
+</style></head><body><div id="table"></div>
+<div id="head">חברת הייטק פיטרה 300 עובדים כדי "לשים את האנשים במרכז"</div>
+<div id="memo"><div class="top"><span>מאת: ההנהלה</span><span>06:40</span></div>
+<p>לכל העובדים,</p>
+<p>כחלק מהאסטרטגיה החדשה, החלטנו<br><span class="hm" id="h1">לשים את האנשים במרכז</span>.</p>
+<p>לכן, החל מהיום,<br><span class="hm" id="h2">300 עובדים לא יגיעו למשרד</span>.</p>
+<p>כך יהיה<br><span class="hm" id="h3">הרבה יותר מקום במרכז</span>.</p>
+<p>אנחנו גאים להיות <span id="fam">משפחה</span>.</p>
+<p>באהבה,<br>ההנהלה</p>
+<p style="font-size:34px;color:#444">נ.ב. הפוף בפינת החוסן<br><span class="hm" id="h4">מיועד לעובד אחד בכל פעם.</span></p>
+<svg id="ring"><ellipse fill="none" stroke="#d40000" stroke-width="7" stroke-linecap="round"/></svg>
+</div><img id="wm" src="../logo_white.png">
+<script src="../lib.js"></script><script>
+window.DURATION=12;
+const HL=[['#h1',2.2,'rgba(255,220,0,.85)'],['#h2',4.0,'rgba(255,220,0,.85)'],['#h3',5.8,'rgba(255,140,170,.7)'],['#h4',9.4,'rgba(120,230,140,.7)']];
+window.SFX=[{t:0,type:'sting'},{t:0.9,type:'whoosh'},...HL.map(h=>({t:h[1],type:'click'})),{t:7.6,type:'pop2'}];
+let R=null;
+window.seek=t=>{
+ pop($('#head'),t,0.05,0.35,0.7); slide($('#memo'),t,0.9,0.5,0,400); $('#memo').style.transform+=' rotate(-1.5deg)';
+ HL.forEach(([s,t0,c])=>{const p=easeOut(prog(t,t0,0.6))*100;$(s).style.background=`linear-gradient(270deg,${c} ${p}%,transparent ${p}%)`;});
+ const svg=$('#ring'),e=svg.firstElementChild;
+ if(!R){const m=$('#memo'),f=$('#fam');const mx=f.offsetLeft,my=f.offsetTop;R=[mx-24,my-6,f.offsetWidth+48,f.offsetHeight+12];
+  svg.setAttribute('style',`left:${R[0]}px;top:${R[1]}px;width:${R[2]}px;height:${R[3]}px`);
+  e.setAttribute('cx',R[2]/2);e.setAttribute('cy',R[3]/2);e.setAttribute('rx',R[2]/2);e.setAttribute('ry',R[3]/2);}
+ const L=Math.PI*(R[2]+R[3])/2*1.05;e.setAttribute('stroke-dasharray',L);e.setAttribute('stroke-dashoffset',L*(1-easeOut(prog(t,7.6,0.6))));
+ $('#table').style.transform=`scale(${1+0.01*t})`;
+};
+</script></body></html>

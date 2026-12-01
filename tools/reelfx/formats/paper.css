@@ -1,0 +1,16 @@
+#table{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,#5a4636 0%,#2b2019 60%,#140f0b 100%)}
+.paper{position:absolute;left:90px;top:330px;width:900px;height:1240px;background:#f2ede0;color:#151515;
+ box-shadow:0 30px 70px rgba(0,0,0,.6),inset 0 0 120px rgba(120,100,60,.18);padding:46px 54px;overflow:hidden;transform-origin:50% 50%;opacity:0}
+.paper:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.018) 0 2px,transparent 2px 5px);pointer-events:none}
+.mast{font-family:'Frank Ruhl Libre',serif;font-weight:900;font-size:120px;text-align:center;line-height:1;letter-spacing:2px}
+.dl{display:flex;justify-content:space-between;border-top:4px solid #151515;border-bottom:1.5px solid #151515;margin-top:14px;padding:8px 2px;font-family:'Heebo';font-weight:700;font-size:26px}
+.hl{font-family:'Rubik';font-weight:900;font-size:104px;line-height:1.08;margin-top:40px;text-align:center}
+.sub{font-family:'Rubik';font-weight:500;font-size:50px;line-height:1.25;margin-top:26px;text-align:center;color:#222}
+.cols{display:flex;gap:30px;margin-top:40px;border-top:1.5px solid #151515;padding-top:22px}
+.cols div{flex:1;font-family:'Frank Ruhl Libre',serif;font-size:23px;line-height:1.45;color:#3a3a3a;text-align:justify;height:420px;overflow:hidden}
+.mark{background:linear-gradient(90deg,transparent 0,transparent 0);padding:0 6px}
+#wm{position:absolute;left:50px;bottom:60px;width:150px;opacity:.85}
+
+.big{font-size:150px}
+.punch{font-weight:800;font-size:66px;color:#111}
+#lab{position:absolute;top:150px;left:0;right:0;text-align:center;font-family:'Rubik';font-weight:900;font-size:78px;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.7)}
