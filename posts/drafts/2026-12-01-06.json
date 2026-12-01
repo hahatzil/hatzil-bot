@@ -87,8 +87,15 @@
   "tg_message_ids": [
     1432,
     1433,
-    1439
+    1439,
+    1488
   ],
   "active_message_id": 1432,
-  "kb": 4
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-01-06-r1.mp4",
+    "track": "news-bulletin.mp3",
+    "msg": 1488
+  }
 }
