@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-54",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T01:30:00+02:00",
   "story_url": "",
   "headline": "לקראת הסערה, תושבת רמת גן פתחה מטרייה ושחררה עש מ-2023",
@@ -13,5 +13,81 @@
     "moth flying"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli woman in her 50s on a rainy Ramat Gan sidewalk opening an old umbrella, a single moth flying out of it toward the camera, her face startled, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text."
+  "ai_prompt": "An Israeli woman in her 50s on a rainy Ramat Gan sidewalk opening an old umbrella, a single moth flying out of it toward the camera, her face startled, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g20db2db6734d660eced0639c7cd2542958ad9b6485e2236d65914c7cb60cf266969975426de64d8208c6e8e010d0d72217732f76b16c017b09e01202601b7d70_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g8614c63e3357f509c7ee7c3c10b085f0f84990804379248e86852c517e6be7c5ce5a8c48da952c5289c152b8e392abb0988542de72c66832a4803dbbfe033e4d_1280.jpg",
+      "credit": "Pixabay / WolfBlur"
+    },
+    {
+      "url": "https://pixabay.com/get/g80d8fcfa5469a6de67b2c3529cc8fe5811ee7688c2544fae90836590e8b8774986e1697a784e03278bbe363554c83a9c735d5c9ada9772913c44e2e80ec6a1f1_1280.jpg",
+      "credit": "Pixabay / jggrz"
+    },
+    {
+      "url": "https://pixabay.com/get/gacae0aec982fb4d28d15de4667c595c23b901684122391e7b0cfb363ff3d11af385cfd07fdf5392e9e5a641e959deb6983fc503e7be26f86a4aa5772bfd32dac_1280.jpg",
+      "credit": "Pixabay / jonleong64"
+    },
+    {
+      "url": "https://pixabay.com/get/gb5a1e09d474189c08b014cca8727ec0427479dc4783a211ca063dd913553c8b26364b6e9696f8d41471c67e1d95ee99d8d53847acd1365d53c6868b2aa401dc8_1280.jpg",
+      "credit": "Pixabay / MemoryCatcher"
+    },
+    {
+      "url": "https://pixabay.com/get/g19c029e9e2fa240cf2d1dd4f5bbd402fe9a431c1d1e6ed0ea9543d69c6f1404381da122dc0a14c5dd465c800ab2367b740f965404e4723370bab265ebd5b195f_1280.jpg",
+      "credit": "Pixabay / diegartenprofis"
+    },
+    {
+      "url": "https://pixabay.com/get/ga14b6111f2d9b58f6e71882c45003cfda3b4b46be4b187ed48cb8f8bfd74c6ede0d0da5fe8a7e2175419edd6628d6c5a42329071e3c22d862c951df7f53a5b8f_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g6940f67cb701a86dcf526bb37ab8c0142a41c19926cbf09e0ddc84d65e3cc71792b8371c488b43e702330566bf7c1d0d5bcf0acaa1d78351563a5f9448e9b73a_1280.jpg",
+      "credit": "Pixabay / inkflo"
+    },
+    {
+      "url": "https://pixabay.com/get/gc0ca38fac0524b5a9983c932a57d625bd35bb0ca7545898021d049343e1e4f406440428be5a6bc96f1f346483e3c4d36754320c68dcfe485bb750f4b8b103035_1280.jpg",
+      "credit": "Pixabay / diegartenprofis"
+    },
+    {
+      "url": "https://pixabay.com/get/g9ce96b1b55702ce732aabf8daa3ea670eee37b85aa81fcade0ad6c38f0ddcd9c3047cd184833af0a78852feceba709de32ae2d3ab7fc371c417ea8acf6d75fc5_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd9cc04f4b1abf74d79dec98f106dd724890d4521bc2e6bbfc0b58c21e86d7bcad3d42579ca4b70b7110c61d4105264ccdb9399a21af377c160aabfb8bc6d5c9c_1280.jpg",
+      "credit": "Pixabay / pcdazero"
+    },
+    {
+      "url": "https://pixabay.com/get/ge09405ca897a821ae0b87a4f3405dc76f93f18707dbae0bf605c13cabf67d70c72a41100e4da1641fc18a2a6810c34e14803e8b0d8ca8e36db00ed67cb4e434f_1280.jpg",
+      "credit": "Pixabay / diegartenprofis"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20woman%20in%20her%2050s%20on%20a%20rainy%20Ramat%20Gan%20sidewalk%20opening%20an%20old%20umbrella%2C%20a%20single%20moth%20flying%20out%20of%20it%20toward%20the%20camera%2C%20her%20face%20startled%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20woman%20in%20her%2050s%20on%20a%20rainy%20Ramat%20Gan%20sidewalk%20opening%20an%20old%20umbrella%2C%20a%20single%20moth%20flying%20out%20of%20it%20toward%20the%20camera%2C%20her%20face%20startled%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20woman%20in%20her%2050s%20on%20a%20rainy%20Ramat%20Gan%20sidewalk%20opening%20an%20old%20umbrella%2C%20a%20single%20moth%20flying%20out%20of%20it%20toward%20the%20camera%2C%20her%20face%20startled%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Sunriseforever",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-54-v1.jpg",
+  "tg_message_ids": [
+    1788,
+    1789
+  ],
+  "active_message_id": 1788,
+  "kb": 4
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-53",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T01:30:00+02:00",
   "story_url": "https://www.zman.co.il/newsletter/2026-12-01/",
   "headline": "בן גביר הגיע להפגנה מול הכנסת ופיזר אותה בעצמו",
@@ -13,5 +13,81 @@
     "police officer stage"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A burly Israeli riot police officer in a helmet holding a megaphone at a night protest outside a government building, flags and a small stage behind him, looking straight at the camera with a puzzled expression. Not a real person. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text."
+  "ai_prompt": "A burly Israeli riot police officer in a helmet holding a megaphone at a night protest outside a government building, flags and a small stage behind him, looking straight at the camera with a puzzled expression. Not a real person. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8a13b1e6113c3b41f937581982b3c13dc9ec78f4bb8a7df9eb7ee5f82776eefcead059c35258695b761987c1baeba823d4b8fff2d5e0e5f68cab4f57971556d6_1280.jpg",
+      "credit": "Pixabay / metaliza01"
+    },
+    {
+      "url": "https://pixabay.com/get/g3fb2c93850f2ede45de710d9160790c92749f1cdc1996e4ec906f4636811c1a664855a2b5869f3b154f08e82cc3e212f52a7e046a99586e23efd65d6d2287098_1280.jpg",
+      "credit": "Pixabay / ottawagraphics"
+    },
+    {
+      "url": "https://pixabay.com/get/g1ede070a5780b7c4d1ad4d3a971cdebd9b2592623bdf7ad405d523de7319355ff5eaf9d6597efc70c6165eaf101cda0cdc2037fe89dfce1d06a37b79f81d083b_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g3b3e755dbaaec7f08a718294fdfa230a43a076f1a5a411a117b88b178a2a3f0493b70578e98ddadd06ea47594d83a306843dae9c359e4b33895bf09219b00253_1280.jpg",
+      "credit": "Pixabay / planet_fox"
+    },
+    {
+      "url": "https://pixabay.com/get/ga3a8eca5350d7ae90c6f49343460a662e3629b7048f967ac344b6f1fb03d21cf6d226b5114721219a1ac18f43ec52cb773f95430f63777319d743ef8ac4de83e_1280.jpg",
+      "credit": "Pixabay / ottawagraphics"
+    },
+    {
+      "url": "https://pixabay.com/get/g00ccff4825c80fa218bdc9b41b950ab38385e1251e9eb2b01efd4f77a2b53e4e8ad535373b4fc53681b65fa68aba2a4f31d5d5dd76ff144c8bcac77e0462b63d_1280.png",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gd27237f34f93d5d34ad894cf028f8277d865e0f433b93d9ebde262e505cc30f19b9c8f5b5e369e51a32cae728576bd5a2cd0a18e2fc7b7f2dbba71b93964dd6a_1280.jpg",
+      "credit": "Pixabay / parameciorecords"
+    },
+    {
+      "url": "https://pixabay.com/get/g63d1a88487668f5fff367888ea21e0510542156bc16784eb75a55f619c546eeb7826b0ab0c325056f452c8fe38a8bffe01c3b3e084cc6fd13befa3df9f23d95e_1280.jpg",
+      "credit": "Pixabay / ottawagraphics"
+    },
+    {
+      "url": "https://pixabay.com/get/g60aca6c6e5d80695ff6f12d38c03fff30cffb355e1af29c1cfeba95134f310d339977043e9612aeb43a5db9cd7d0129b33f8005acfd1a9e29e855c06b5fe4373_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb5088463d154d93346dd14acdf49ab52d46d9b7915bc7547fa624d773b9dbe4a45b14cf3a9a9a3ae19f2e991658c3df4c39b46870d67290fa636a83a6d554e1_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g08c0dffcd4625d03229a3a2280f5885adaec553ab031f20538abbbfcdc4e5cc94d7a50cea388a9b3fb0cb3e9b910c0162814e873a73785bfb232954167a38f2e_1280.jpg",
+      "credit": "Pixabay / mjr-liszka"
+    },
+    {
+      "url": "https://pixabay.com/get/g075a7b96d1069f550e26383fe84462ceb4e28ae4c228ce4dcee5e4b3f3bb6f6435ad11caf7a2c31e57cd18110750189ea48c89f7c72061eb0e6cebe71e4b54e3_1280.jpg",
+      "credit": "Pixabay / fudowakira0"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20burly%20Israeli%20riot%20police%20officer%20in%20a%20helmet%20holding%20a%20megaphone%20at%20a%20night%20protest%20outside%20a%20government%20building%2C%20flags%20and%20a%20small%20stage%20behind%20him%2C%20looking%20straight%20at%20the%20camera%20with%20a%20puzzled%20expression.%20Not%20a%20real%20person.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20burly%20Israeli%20riot%20police%20officer%20in%20a%20helmet%20holding%20a%20megaphone%20at%20a%20night%20protest%20outside%20a%20government%20building%2C%20flags%20and%20a%20small%20stage%20behind%20him%2C%20looking%20straight%20at%20the%20camera%20with%20a%20puzzled%20expression.%20Not%20a%20real%20person.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20burly%20Israeli%20riot%20police%20officer%20in%20a%20helmet%20holding%20a%20megaphone%20at%20a%20night%20protest%20outside%20a%20government%20building%2C%20flags%20and%20a%20small%20stage%20behind%20him%2C%20looking%20straight%20at%20the%20camera%20with%20a%20puzzled%20expression.%20Not%20a%20real%20person.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / metaliza01",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-53-v1.jpg",
+  "tg_message_ids": [
+    1786,
+    1787
+  ],
+  "active_message_id": 1786,
+  "kb": 4
 }

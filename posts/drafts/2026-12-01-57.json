@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-57",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T01:30:00+02:00",
   "story_url": "",
   "headline": "פעוט בן שנתיים מהרצליה גייס 4 מיליון דולר בסבב סיד",
@@ -13,5 +13,81 @@
     "baby business"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A two-year-old Israeli toddler in a tiny hoodie sitting at the head of a glass boardroom table with a laptop, three serious venture capitalists in vests listening to him, the toddler looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text."
+  "ai_prompt": "A two-year-old Israeli toddler in a tiny hoodie sitting at the head of a glass boardroom table with a laptop, three serious venture capitalists in vests listening to him, the toddler looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gcb86a41a0997654e367f8013ac2a1163231f7dd072e9f6cb7c0bcf2ca78e7f2cca8ca565e2c1db1e823a523c4e325c67a6a89b0fef1a44075305b480afbbbcd3_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gb12e7ddff2c11a94e8b9aef90f736de5a7208f72da2dd9e54adc6e54e8889c6311125848c3bdcbb96a08327278674248a7645a8a0fe9657e89974ef55b7f9965_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g765146bf28fb5995e36860206ad89a60175a86bb7a7256407e96fe93986496f412f71e46d7a87c13091c9f61f2e3e72492e2b0be85e9de5c794d009ac1f7949a_1280.jpg",
+      "credit": "Pixabay / daravisuals"
+    },
+    {
+      "url": "https://pixabay.com/get/gc15ce30746ecd9b958aa849b00da7b21ebb77188d5e4d66dc29b147110b2751a9af6fa1222515e1f75845aeadce696e7b9c3cefda9b8a0c0f5a99d353550b03e_1280.jpg",
+      "credit": "Pixabay / finelightarts"
+    },
+    {
+      "url": "https://pixabay.com/get/g4467020e1584d56a2ea834bb23452ee151cbf3e65650dfb17cdf47fe87d4c8c3c0f9e3a2f37ee3bba290552c584bfe3315ee9434c12bc2e26a05c6a46d7e59f3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g3b0ab19ec9cddd2363fa42c1a1363aa20af74261876c6faa80ae1753445e5b34f70c4ce38aadf940676b3f6f03609a62d055de40b87260bda8328b351d0688db_1280.jpg",
+      "credit": "Pixabay / Courtany"
+    },
+    {
+      "url": "https://pixabay.com/get/gf4caddfff03cce9e1d1f4996991187e82b89fbb05590e61910f01d3d181acf9594b73d0fde8024788edb5c1c55f4806e_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/gab087f9eeb8f96e39c64ba0b5c295a6fb18181627594bba6c5dd37f5066ea65f9396399f9d443cdb084821edd5a5172da6eaacbc23ca80d9eeb3c07b0f8b64c3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g478ec19722cbbc5586bfdddbb2fbca61abf78ec380bfce67129e8e021808ce3bcf88bff803084cabc34e6327a94f1fe0b8c83ddd353c6cd9677175ccaf2b4ac7_1280.jpg",
+      "credit": "Pixabay / Greyerbaby"
+    },
+    {
+      "url": "https://pixabay.com/get/g75318939ca46c0af0ba8b5ad50db3388cca719cf496fc5f7a28e330cfb40b99f3e8d69fcaa03fcd717540dce9526fdf025dbf29270941d82a52db7ffe2237d62_1280.jpg",
+      "credit": "Pixabay / LuidmilaKot"
+    },
+    {
+      "url": "https://pixabay.com/get/g96607ed1057ac89c7e83a40eaffa395c7cc910597751bba078b7baa5a5d970a8eee06ae302543ca8c0800bd6f9f9a7707239e0b8674f8bdec2bd92b7a41cedcc_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8eeafbcc6d30769e89069c517052af3c49258e87bdc7577e82bebf3a76b6af7df6f4eb0b870c72441497a8b8db29d08271c9062ee6d0475a94163c8aafe5250d_1280.jpg",
+      "credit": "Pixabay / kelin"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20two-year-old%20Israeli%20toddler%20in%20a%20tiny%20hoodie%20sitting%20at%20the%20head%20of%20a%20glass%20boardroom%20table%20with%20a%20laptop%2C%20three%20serious%20venture%20capitalists%20in%20vests%20listening%20to%20him%2C%20the%20toddler%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20two-year-old%20Israeli%20toddler%20in%20a%20tiny%20hoodie%20sitting%20at%20the%20head%20of%20a%20glass%20boardroom%20table%20with%20a%20laptop%2C%20three%20serious%20venture%20capitalists%20in%20vests%20listening%20to%20him%2C%20the%20toddler%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20two-year-old%20Israeli%20toddler%20in%20a%20tiny%20hoodie%20sitting%20at%20the%20head%20of%20a%20glass%20boardroom%20table%20with%20a%20laptop%2C%20three%20serious%20venture%20capitalists%20in%20vests%20listening%20to%20him%2C%20the%20toddler%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StartupStockPhotos",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-57-v1.jpg",
+  "tg_message_ids": [
+    1794,
+    1795
+  ],
+  "active_message_id": 1794,
+  "kb": 4
 }

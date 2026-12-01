@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-55",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T01:30:00+02:00",
   "story_url": "",
   "headline": "אבא מראשון לציון העביר את השלט בצעד חד צדדי",
@@ -13,5 +13,81 @@
     "man holding remote"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A middle-aged Israeli father on a living-room sofa solemnly handing a TV remote to his adult son like a signing ceremony, the rest of the family watching in awe, everyone looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text."
+  "ai_prompt": "A middle-aged Israeli father on a living-room sofa solemnly handing a TV remote to his adult son like a signing ceremony, the rest of the family watching in awe, everyone looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g99ba28d970000fd98c8f1d23201dc0342407ba06c475b9ad0cd0240fcfee3ca2a3517d8cf1cded951473c373d65d2582079eb7b21b30d8884e94308f329cee8c_1280.jpg",
+      "credit": "Pixabay / ljcor"
+    },
+    {
+      "url": "https://pixabay.com/get/g04dd8a1585006a791baaefb2891321fc9d5e51854ed2837dd211b164c8c199c7d2e7c6c7b653ae57058d1f06c00f2e5407bfeb5d98ee4c8c866df2b6ffa6a9f4_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g5b6a7b680648eef24a4319abf62db1d515c5b664b4ad857686812cd655b03a0ee1841fc5b86297eecf40252e67a6aa404c2518b63ed4dc2aae82f63ff377dfc4_1280.jpg",
+      "credit": "Pixabay / hosnysalah"
+    },
+    {
+      "url": "https://pixabay.com/get/gb628c8392b7b7e7166d7ffb69921feed66cb146b961f3c19af66c91af0f21d79aa169fa1a604f968c47fc35d23f178680788a7f572f3f0f0e0f73f7a0003b761_1280.jpg",
+      "credit": "Pixabay / RitaE"
+    },
+    {
+      "url": "https://pixabay.com/get/ga50d5b2ac906feeb4070bcb18d25c976c32612e5385097e9bf68d14f7bfa41a32fc649cb83be2c1b333bf2a3bea971b5db49e5e4cd84570660e79b5d30dd21c0_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g852a0646ce0bd10ab56e033fe3e9b3784ab16bcc8edfad68c386e5b1bb0b4bcdaa65b8536ba8bab4f96c0d68893844237638379165e5ffa1e9913a377bd763ff_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/ged0426ee4b035f62482c3d641725f9db7b94f7ac22d558cacb4adf188f8d61c45b08a382ff6641af468ef1049346af104b034b7d56121e520689ec3a2b360af9_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g751f48df7b9f671bda8a68176a5a1a9561eae842d2d29ad78460ab30a20bede7403d59fd23c223cd43ba60a893c9c35c5a67b90cbddd66ef809807d5064dbbb0_1280.jpg",
+      "credit": "Pixabay / mojzagrebinfo"
+    },
+    {
+      "url": "https://pixabay.com/get/gdd4c213f980ae33b6b967504e63f618387b5a175dc9ca17f186a2701dd4a87a330f5feb46756fdc52c2d064df037e6eeb45be2b27e4ee605d440816ba5e3ab44_1280.jpg",
+      "credit": "Pixabay / makieni777"
+    },
+    {
+      "url": "https://pixabay.com/get/g34796191c3706de9c0aceafb23441ca48ef5f571ced0364404f84d3d12cc2c34a7de24af0dc3d994d294599ad2a1cb71e4306aee0d36e2e0093bfeb7f5b4f359_1280.jpg",
+      "credit": "Pixabay / s05prodpresidente"
+    },
+    {
+      "url": "https://pixabay.com/get/ga2f33c6171fabecb607b7185c2d2b719a4be970d3965d93f9ae6b313240171771d1ef72bcad3d6e3568af8eb8f677f37986045cf544456a00357521a734e9342_1280.png",
+      "credit": "Pixabay / astralpixel"
+    },
+    {
+      "url": "https://pixabay.com/get/g36b5c7d2118ec4e91d9742cd7d7022a138248f2d101c910dcf7496780a8b9434096d6bb77c594de0bd124f733f0a260907181350e6cf0aa3301a25fa4a44fb56_1280.jpg",
+      "credit": "Pixabay / CHENA"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20father%20on%20a%20living-room%20sofa%20solemnly%20handing%20a%20TV%20remote%20to%20his%20adult%20son%20like%20a%20signing%20ceremony%2C%20the%20rest%20of%20the%20family%20watching%20in%20awe%2C%20everyone%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20father%20on%20a%20living-room%20sofa%20solemnly%20handing%20a%20TV%20remote%20to%20his%20adult%20son%20like%20a%20signing%20ceremony%2C%20the%20rest%20of%20the%20family%20watching%20in%20awe%2C%20everyone%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20father%20on%20a%20living-room%20sofa%20solemnly%20handing%20a%20TV%20remote%20to%20his%20adult%20son%20like%20a%20signing%20ceremony%2C%20the%20rest%20of%20the%20family%20watching%20in%20awe%2C%20everyone%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ljcor",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-55-v1.jpg",
+  "tg_message_ids": [
+    1790,
+    1791
+  ],
+  "active_message_id": 1790,
+  "kb": 4
 }

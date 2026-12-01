@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-56",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T01:30:00+02:00",
   "story_url": "",
   "headline": "חתול נבחר ליו\"ר ועד הבית בפתח תקווה",
@@ -13,5 +13,81 @@
     "residents meeting chairs"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A scruffy ginger stray cat sitting at the head of a plastic table in an Israeli apartment building lobby during a residents' meeting, residents on plastic chairs around it, one resident looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text."
+  "ai_prompt": "A scruffy ginger stray cat sitting at the head of a plastic table in an Israeli apartment building lobby during a residents' meeting, residents on plastic chairs around it, one resident looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g170f783daeae9183a79eb97808b0212973946a1c1293d6e268af6035499958a3dffd2a616d2b51a49290c73ae927a139cc3561a75545f1a64810b0798d982b54_1280.jpg",
+      "credit": "Pixabay / DariuszSankowski"
+    },
+    {
+      "url": "https://pixabay.com/get/g1648055f2240847748ef92699306e636dcd1659670335f834aadf5f83e67c7479b406ce7f6f1c19dbcfcf09e35d451e30d11eb5b5ada2671717cf69e2bd0c788_1280.jpg",
+      "credit": "Pixabay / albayrakgergitavan"
+    },
+    {
+      "url": "https://pixabay.com/get/gd7ea21bc22595c4f71257ce7b59731412dd2319b003584c066fd17e6db4efe4499ec2d8f13366897c1639445f766f7b6cf72c4871a873206cad96dd6a4a2308d_1280.jpg",
+      "credit": "Pixabay / jhenning"
+    },
+    {
+      "url": "https://pixabay.com/get/g124514f77f145fc4e48de58fde61856b5dc3b2d0f3e49b75e1af38f2292435b195f233fd54f534298c7c146d3de0b6d9f7c08ba56b7620720c3caee9f570e6be_1280.jpg",
+      "credit": "Pixabay / Kadres"
+    },
+    {
+      "url": "https://pixabay.com/get/g48cf342c02a3e442d8bfd0e0e43d667e67f1f0684616d883faa736a8a96195078fc27633af3d5e1f0cc9578e7794e4811165a3a22dba4c6a24eedf1b36a95552_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/gee18c6ac48f42950c741954c510cbeb2e581e77415c74d346e5f745bb18cdbb42e869abd9f1ddd1f3eabdeb2143d06f82d927593f8ab3ae0bca4c1fa73f3f548_1280.jpg",
+      "credit": "Pixabay / crystal710"
+    },
+    {
+      "url": "https://pixabay.com/get/g3f4682d69fff89a9f9fe05afb9f90ec4bedb29550562429c6c9f096b1b6a84d78caa87b6611dc8e219c912d0f05e474861f05d0b311a3dcce211cb523d0a3190_1280.jpg",
+      "credit": "Pixabay / felix_w"
+    },
+    {
+      "url": "https://pixabay.com/get/gd11bf306336f1f510ee179c72df087f76a220b0899df4038857c29b8674bae5afc0c7c8b3fa728a6dbac237a6fa8e53fd3b59dd3eca90bf825e0a3284182de12_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd3db4b0b17e987a13dd44ba50b14e41f62508f8596c76add5cc4f92b1813a4440e619b27b34cc7e19806f197e1871964d14a86525c9d819c27bf0ba4739045c_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb0fbfe89edc57e5debc6684b5108a985dedc1302ec60ba16dcc6038eeb6ee352901a282975bb784e3c213024a8b99171a593ec2c5dedde9c581c0355e3959ee_1280.jpg",
+      "credit": "Pixabay / webandi"
+    },
+    {
+      "url": "https://pixabay.com/get/gaa7de5f7283c17a98546cd8cc7c8ebf9766ade38d9e06b1d37757b933a153e7a2eea0b79af0a7c7b18119c92cb754e14a9134d6011ba4039892125f6afba437a_1280.jpg",
+      "credit": "Pixabay / viarami"
+    },
+    {
+      "url": "https://pixabay.com/get/gfbe7045241b17ef4f690fa6e47380e5f24ba3551e934a2587fa25fa2ed424b66f1dcba3c19cab40e08abe39d48bf1a40d09a0aebafbbf78a95474f7219e7514f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20scruffy%20ginger%20stray%20cat%20sitting%20at%20the%20head%20of%20a%20plastic%20table%20in%20an%20Israeli%20apartment%20building%20lobby%20during%20a%20residents%27%20meeting%2C%20residents%20on%20plastic%20chairs%20around%20it%2C%20one%20resident%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20scruffy%20ginger%20stray%20cat%20sitting%20at%20the%20head%20of%20a%20plastic%20table%20in%20an%20Israeli%20apartment%20building%20lobby%20during%20a%20residents%27%20meeting%2C%20residents%20on%20plastic%20chairs%20around%20it%2C%20one%20resident%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20scruffy%20ginger%20stray%20cat%20sitting%20at%20the%20head%20of%20a%20plastic%20table%20in%20an%20Israeli%20apartment%20building%20lobby%20during%20a%20residents%27%20meeting%2C%20residents%20on%20plastic%20chairs%20around%20it%2C%20one%20resident%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / DariuszSankowski",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-56-v1.jpg",
+  "tg_message_ids": [
+    1792,
+    1793
+  ],
+  "active_message_id": 1792,
+  "kb": 4
 }
