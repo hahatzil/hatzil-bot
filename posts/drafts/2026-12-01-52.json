@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-52",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T00:20:00+02:00",
   "story_url": "https://www.fox10tv.com/2026/10/16/gta-6-locks-nov-19-release-date-after-delays/",
   "headline": "12 ימים אחרי שיצא GTA 6, נער בן 16 מנתניה יצא מהחדר",
@@ -13,5 +13,82 @@
     "messy dark bedroom"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A pale, tall 16-year-old Israeli boy in an oversized grey hoodie with headphones around his neck, standing in the doorway of his dark messy bedroom full of energy-drink cans and a glowing monitor, stepping into a bright hallway, squinting at the light, looking straight at the camera. No video game logos or game art. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, no text, no real people."
+  "ai_prompt": "A pale, tall 16-year-old Israeli boy in an oversized grey hoodie with headphones around his neck, standing in the doorway of his dark messy bedroom full of energy-drink cans and a glowing monitor, stepping into a bright hallway, squinting at the light, looking straight at the camera. No video game logos or game art. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g9c6baeb202f1c98de06705295c0c5404519b74e30670193e357349cec15f72c268236328b65ea25c6a7d92da0936150fdbf8104709f40f070e5704b5fe7db7be_1280.jpg",
+      "credit": "Pixabay / WOKANDAPIX"
+    },
+    {
+      "url": "https://pixabay.com/get/gdfd1b0d7a68181de9477c9923995310270fb03d87864b220d115a2d09954bfd44746b0b9bedb307ea9ba0f0d3a37d9ef1d4994a2d95d4600ae95d09f32811f0f_1280.jpg",
+      "credit": "Pixabay / sweetlouise"
+    },
+    {
+      "url": "https://pixabay.com/get/g85b61e6e889a0eaf020ea0514879c244cc1e5db8aa386b0177278e300a2a9adee4c57a7866053ef636e5908fb8a2769c4e43c9d370fd4cbbfa1537046a761133_1280.jpg",
+      "credit": "Pixabay / Erik_Lucatero"
+    },
+    {
+      "url": "https://pixabay.com/get/gf96f9730f782549dd3d1f0c99e4a5e05bc551b37f77550e0b9524ebfeaed1e87edad0d3244402f02cd350483983d79dc8c697705a42710e6b5416f8aa3f3c0a4_1280.jpg",
+      "credit": "Pixabay / ottawagraphics"
+    },
+    {
+      "url": "https://pixabay.com/get/gbfce7a7c904864ce2fbbb2943c7fc547633133ef6c7407ed889528fd2963ca4e32dd15035c96ca8edfe347fa55441daa7f7a09b07865e4114d5c74db350eb719_1280.jpg",
+      "credit": "Pixabay / vikkibilan"
+    },
+    {
+      "url": "https://pixabay.com/get/gd5dc1e7e526987a4e4677f64793c6c2e3ee0e1e517dd5b3acfb86179a2ec6880c4de0a07e8140bcdb367842f4e379586c53387643988b32aa265e71e2b34715a_1280.jpg",
+      "credit": "Pixabay / ELG21"
+    },
+    {
+      "url": "https://pixabay.com/get/g997c8448de86f1d741e9f901c54ba4877c6e49447d1e033be5f2fb66a644b67b14f589a3e1be046da3744e72c4938c84a9ebbcb484d8a9478bdf6a1110d9baa1_1280.jpg",
+      "credit": "Pixabay / Erik_Lucatero"
+    },
+    {
+      "url": "https://pixabay.com/get/gc88a44853061e9d0e3ede4d4df0505b9a0ff59c50a0bdb6d627c2b9c9a715090214b05e5fdc0356255a08393a121fbf22ed5f5ddd2e15f32e89c16cf7ab1ce38_1280.jpg",
+      "credit": "Pixabay / alandsmann"
+    },
+    {
+      "url": "https://pixabay.com/get/g88c29c4546d0dff230afc9cda104fb259a4b519005efef9b6de7fd3e1df7701f81d038a6b88d91d75e74d556f0b1c5d597106d354cc17ceb18b3699d5ba45471_1280.jpg",
+      "credit": "Pixabay / EliFrancis"
+    },
+    {
+      "url": "https://pixabay.com/get/g264286ecaa6a3e7d4b5c28783d59a981480c152f738d4c418433ee76ac287afbcaecb5376cc454feae20c190f14a4b335a0d156bb8c38f4b8b67c82c9490907f_1280.jpg",
+      "credit": "Pixabay / sweetlouise"
+    },
+    {
+      "url": "https://pixabay.com/get/gef1964bcf0b42537133d555f7e1f6b138fe57fe6a3796b282da64f50e4f8e13bb078f8c60f688b80e49713fc81d0bce43b86a0f3a70291284dccc2af3d14de37_1280.jpg",
+      "credit": "Pixabay / ptksgc"
+    },
+    {
+      "url": "https://pixabay.com/get/g68ed25842a37f460cfce4e4c19561c075f6cafe666777c873957fb64554ee8609da80099a1029d53db9e15103dba76f17285da1fc57281c5d56fab38ea9a30ee_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20pale%2C%20tall%2016-year-old%20Israeli%20boy%20in%20an%20oversized%20grey%20hoodie%20with%20headphones%20around%20his%20neck%2C%20standing%20in%20the%20doorway%20of%20his%20dark%20messy%20bedroom%20full%20of%20energy-drink%20cans%20and%20a%20glowing%20monitor%2C%20stepping%20into%20a%20bright%20hallway%2C%20squinting%20at%20the%20light%2C%20looking%20straight%20at%20the%20camera.%20No%20video%20game%20logos%20or%20game%20art.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20pale%2C%20tall%2016-year-old%20Israeli%20boy%20in%20an%20oversized%20grey%20hoodie%20with%20headphones%20around%20his%20neck%2C%20standing%20in%20the%20doorway%20of%20his%20dark%20messy%20bedroom%20full%20of%20energy-drink%20cans%20and%20a%20glowing%20monitor%2C%20stepping%20into%20a%20bright%20hallway%2C%20squinting%20at%20the%20light%2C%20looking%20straight%20at%20the%20camera.%20No%20video%20game%20logos%20or%20game%20art.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20pale%2C%20tall%2016-year-old%20Israeli%20boy%20in%20an%20oversized%20grey%20hoodie%20with%20headphones%20around%20his%20neck%2C%20standing%20in%20the%20doorway%20of%20his%20dark%20messy%20bedroom%20full%20of%20energy-drink%20cans%20and%20a%20glowing%20monitor%2C%20stepping%20into%20a%20bright%20hallway%2C%20squinting%20at%20the%20light%2C%20looking%20straight%20at%20the%20camera.%20No%20video%20game%20logos%20or%20game%20art.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / WOKANDAPIX",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-52-v1.jpg",
+  "tg_message_ids": [
+    1775,
+    1776,
+    1782
+  ],
+  "active_message_id": 1775,
+  "kb": 4
 }
