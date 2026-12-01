@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-37",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T19:35:00+02:00",
   "story_url": "",
   "headline": "הטייס ביקש להישאר במקומות עד עצירה מלאה; 211 נוסעים קמו לשמוע טוב יותר",
@@ -13,5 +13,82 @@
     "overhead bin luggage"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A crowd of Israeli passengers standing crammed in a narrow airplane aisle right after landing, pulling bags from overhead bins, one man in front turning to look straight at the camera, seatbelt signs still lit. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A crowd of Israeli passengers standing crammed in a narrow airplane aisle right after landing, pulling bags from overhead bins, one man in front turning to look straight at the camera, seatbelt signs still lit. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g814423f0d73c6ad78b7b5970948101f6e9f295b62c863f669a40052fa11041eb78926f5379b5e55c0e6cfff9d8b8f0f661226556965d1ad4b3cbdcfa7a1175bb_1280.jpg",
+      "credit": "Pixabay / gunthersimmermacher"
+    },
+    {
+      "url": "https://pixabay.com/get/g4cdf9311f2a53d0d024d4760cc8c1bec4793f6277fa28fcc7e29177a76a79bee4999c4be31ee595b9dcf63d73f3e6915b864f469fdb345567acb43c2aa31561b_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gaffaa5efd5ad3367b60a9fc22802ebb834bc4688096d6e1bffaf6fa897fe7f6d7ed3360e1fe449a4a7feca2b96eaadfa_1280.jpg",
+      "credit": "Pixabay / Hans"
+    },
+    {
+      "url": "https://pixabay.com/get/g7e83b82259dd969481cd80386c87dc8c13dbc6dc22502500c224af5e7fc5e7435ababb3ea4928837d6e45eeeb393388c1c8c77bb8f48e4e25b3dcabc2c3bc0a4_1280.jpg",
+      "credit": "Pixabay / Rattakarn_"
+    },
+    {
+      "url": "https://pixabay.com/get/gd04f69f114b9efa4974bddf38b180c531f2eb892a3d01363838ecfdb31afa202af7dca444c4042e8b2b5abc8e5eaf6201f2a0b7ab12a8315285f136f27ccc926_1280.jpg",
+      "credit": "Pixabay / StuBaileyPhoto"
+    },
+    {
+      "url": "https://pixabay.com/get/g2a6fc2f5100778e06d9d7ef4f594bbaf7f18e0cfb9481b0d486db63dbfe42959e2ef0b2a6ad965f7b4d9cb993315f233770730caa6ce867ea86a4fa505ff836f_1280.jpg",
+      "credit": "Pixabay / ngaxplr"
+    },
+    {
+      "url": "https://pixabay.com/get/g552dd601800750ccbfbfdd3d0f35f6be722d16a130f30d7c149ad4c66bec0a191a2dd196362a295c489445aa2e2826c2bad9b2341c4c72cc9aadef0758ea485d_1280.jpg",
+      "credit": "Pixabay / Rattakarn_"
+    },
+    {
+      "url": "https://pixabay.com/get/g1893ad9cae4987336f90bc40cb26994fd1cdf80ad84b63470d1f95303ba7f4850c56d5ad01b36c87d537d34e0eeced398560cd624140fc52c9a6bdc7e122ef67_1280.jpg",
+      "credit": "Pixabay / OrnaW"
+    },
+    {
+      "url": "https://pixabay.com/get/g9b0388ea838703a0b12aed0483450674820d4616b3459c0f5aea23955d1fa6c93e2d0082b04ba7153aa0749c7997ec4aadbe56bcfaec38fbe9877499bb0248e0_1280.jpg",
+      "credit": "Pixabay / juno1412"
+    },
+    {
+      "url": "https://pixabay.com/get/gff2bc6f4584d466ca9e9e31c5e5551fc6a79a96383176665c0fb53a8bcd61d33bcb7078736602801c6c594271c5b0a3136346896d73c574aa3f493c320a85510_1280.jpg",
+      "credit": "Pixabay / taehoon411"
+    },
+    {
+      "url": "https://pixabay.com/get/g2c852421decbe0e3e2449b71ebe4104bbaaed7bba925e268ff9fce9bafbed0c3b60ef6068a35ca3cce7488b57f87ba8c3985d34e5dd009c224720af6b25f2232_1280.jpg",
+      "credit": "Pixabay / juno1412"
+    },
+    {
+      "url": "https://pixabay.com/get/gde4a883ef25794f1ca26acf415e71d07a26e6804f5c62d2db14f1cacd448b9fbc322bb6ff07f6b0f743283125ce9ba0cdd86b7a10750b2aea4c5ea8bf48674d7_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20crowd%20of%20Israeli%20passengers%20standing%20crammed%20in%20a%20narrow%20airplane%20aisle%20right%20after%20landing%2C%20pulling%20bags%20from%20overhead%20bins%2C%20one%20man%20in%20front%20turning%20to%20look%20straight%20at%20the%20camera%2C%20seatbelt%20signs%20still%20lit.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20crowd%20of%20Israeli%20passengers%20standing%20crammed%20in%20a%20narrow%20airplane%20aisle%20right%20after%20landing%2C%20pulling%20bags%20from%20overhead%20bins%2C%20one%20man%20in%20front%20turning%20to%20look%20straight%20at%20the%20camera%2C%20seatbelt%20signs%20still%20lit.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20crowd%20of%20Israeli%20passengers%20standing%20crammed%20in%20a%20narrow%20airplane%20aisle%20right%20after%20landing%2C%20pulling%20bags%20from%20overhead%20bins%2C%20one%20man%20in%20front%20turning%20to%20look%20straight%20at%20the%20camera%2C%20seatbelt%20signs%20still%20lit.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / gunthersimmermacher",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-37-v1.jpg",
+  "tg_message_ids": [
+    1687,
+    1688,
+    1694
+  ],
+  "active_message_id": 1687,
+  "kb": 4
 }

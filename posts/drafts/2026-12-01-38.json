@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-38",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T19:35:00+02:00",
   "story_url": "",
   "headline": "משפיענית שיתפה את שגרת הבוקר ה\"פשוטה\" שלה: 4 שעות ו-17 מוצרים",
@@ -13,5 +13,82 @@
     "influencer bathrobe"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A young Israeli lifestyle influencer in a white bathrobe in a spotless designer kitchen, holding a green smoothie, surrounded by rows of skincare bottles, smiling straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A young Israeli lifestyle influencer in a white bathrobe in a spotless designer kitchen, holding a green smoothie, surrounded by rows of skincare bottles, smiling straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ga15daf6b7c0ff4d8c2f6e0247fcb2ebd2ebed940152b541765120ed760b7a34aba06f628c0171e56002a8f6dc718ebb90b6e8a33ee004504899256a627b81111_1280.jpg",
+      "credit": "Pixabay / freestocks-photos"
+    },
+    {
+      "url": "https://pixabay.com/get/g3a248cd8d53d4874d0a9fd791e33c99a4cdd2cd9bd56ae00a94ff71c5ed345666f76828e3b8799098a237e2586de30c201b428b574db81ca8b99113e248042de_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/gdc003ba9bb0307e83bf4e67bfc5216348d780c12ec10c17d4cd71400d3e2673400dfdec0db280f1ff4966e9bc437c13ffbf7a995ca15eb1d6b7c0e2bb4960b4d_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/g39a54b680e350c6b48830acd730072b5dfd3376e87d4138ad8ac4cb8f17d7112cc02f7eb7258bce3dca83913e508def432556e14a88ba2256da151f762b373ef_1280.jpg",
+      "credit": "Pixabay / HakimSantoso"
+    },
+    {
+      "url": "https://pixabay.com/get/g4fb6776371117918afac73401d1e598d2f01edf1cbf2a7a8523bd984378c09bce154bb8d9dfdfbe32249f08af7a9f28e5772dc23b32d9e9952478a4c88416183_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g15ec6a84a641974706583d449487021862096ed5d031602eb92d8fb9921519727a19eafa7f09d4dc9924db1de179ec8e213cf11218e70787b6766a31754e3897_1280.png",
+      "credit": "Pixabay / SaMaDa_"
+    },
+    {
+      "url": "https://pixabay.com/get/gc428ffb77c984850db325a85ba6fcf37c652333042eb9b994fc8f02ac70bdbde8babd85b3dd33f6115de353072a35a8946714ad9120ee10f24d99955fe1a6ee5_1280.jpg",
+      "credit": "Pixabay / N-Y-C"
+    },
+    {
+      "url": "https://pixabay.com/get/ge8105d496028dccabc194b45035ccd29f44f595beb8311b1850cf6a7350db0b16ae2885f1e4b85969848e889748883a404508004d3ee09ee3a4226e1a5cd1753_1280.jpg",
+      "credit": "Pixabay / fancycrave1"
+    },
+    {
+      "url": "https://pixabay.com/get/gcdf29e4d1af9041d5f9570b9e8880d4e0cd9f5b5d44ceb967c02ef3a6dd49ec9b28ce8234d8eb011dd2c3096be2251be28aa2cddfb46c1d90c6132cbd0762352_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://pixabay.com/get/gbf9095270c0b126ea8df99e859a1f9ba37565acbdb8db1f5b067d725ab0a3da555478e32515d36f39eebd9eb10118c210edf2c9835142f403ef0b4da74336362_1280.jpg",
+      "credit": "Pixabay / freestocks-photos"
+    },
+    {
+      "url": "https://pixabay.com/get/ga2e806aba5456320d7e7a3fe2b24176edf49c6f70f17cc1f11ef45e093a50d1fc7e2dd0635d4b756f765f979b4f1e1700a7eea0773b1460a94ed8989cd24c758_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/gba2fdf13a71da59279340e5ea224fb196b1a83ef7161dd4616a5223493c4331e3bb23aee53c89050afb72c4920d406b813a17ab89ad988d2cdb0c19a4642d025_1280.jpg",
+      "credit": "Pixabay / whitesession"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20young%20Israeli%20lifestyle%20influencer%20in%20a%20white%20bathrobe%20in%20a%20spotless%20designer%20kitchen%2C%20holding%20a%20green%20smoothie%2C%20surrounded%20by%20rows%20of%20skincare%20bottles%2C%20smiling%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20young%20Israeli%20lifestyle%20influencer%20in%20a%20white%20bathrobe%20in%20a%20spotless%20designer%20kitchen%2C%20holding%20a%20green%20smoothie%2C%20surrounded%20by%20rows%20of%20skincare%20bottles%2C%20smiling%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20young%20Israeli%20lifestyle%20influencer%20in%20a%20white%20bathrobe%20in%20a%20spotless%20designer%20kitchen%2C%20holding%20a%20green%20smoothie%2C%20surrounded%20by%20rows%20of%20skincare%20bottles%2C%20smiling%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / freestocks-photos",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-38-v1.jpg",
+  "tg_message_ids": [
+    1695,
+    1696,
+    1702
+  ],
+  "active_message_id": 1695,
+  "kb": 4
 }

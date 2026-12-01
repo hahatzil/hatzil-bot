@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-36",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T19:35:00+02:00",
   "story_url": "",
   "headline": "מסעדה בתל אביב הגישה מנה שמשביעה; המבקר קרא לזה \"פרובוקציה\"",
@@ -13,5 +13,82 @@
     "proud chef restaurant"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A proud Israeli chef with tattoos in a black apron in a minimalist designer restaurant, holding out a huge plate of schnitzel and mashed potatoes toward the camera, smiling straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A proud Israeli chef with tattoos in a black apron in a minimalist designer restaurant, holding out a huge plate of schnitzel and mashed potatoes toward the camera, smiling straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g02d49ca5e69983e0387bfc9dba1c80081fda60cf0a03d92504927d3816b05636fed938fd25df5d8017a259c2f096a5c84657765039cc9c562d1504bb5829124c_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8537e91fa7572134e4d8c7f99fcf2e72e869cbd784cfec1810f0068bcb90a7878e7fbafae0af4670ffafc682fee2355b05b11f20e10f346af1574e0e9356c8af_1280.jpg",
+      "credit": "Pixabay / Bru-nO"
+    },
+    {
+      "url": "https://pixabay.com/get/g84bca1b731db6db7919f24f83d9e78e1b8e21b1563a51c13fd0842a6b54f53ca2086a618618e36b702d00cfeb90c6556e0d28c523e1bda161566c730f809ed04_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gab9f5174327a75fd00b4ad539915e9f00fe54b7fbff530a2e43bf1ca17d95c78498044a4c4600aea53a04ff96d123ccd144a8754bb836cd176812b961b6d99e9_1280.jpg",
+      "credit": "Pixabay / guillermomuro00"
+    },
+    {
+      "url": "https://pixabay.com/get/gcf5ccc00fd1382565ee27b8ec66db2921a0de46dcb1035bbe30a7b8f5e6adda9538e5b856b66beeb8fc62f8976709317daffa14dd54143aabfc466a582bad3e6_1280.jpg",
+      "credit": "Pixabay / miriangil"
+    },
+    {
+      "url": "https://pixabay.com/get/g56d6c0898bab6b110997fe622ccd5582e833518e99501473f67e4ed42208065df894fb7918df249cefc55f61f4032f7628b42d0e0468a6679bc95903ac2beb6f_1280.jpg",
+      "credit": "Pixabay / binmassam"
+    },
+    {
+      "url": "https://pixabay.com/get/gcefc12a5ea55d8a8aadb2d644bd0dfe4c03b86d16c60edcc6cc60f3346a7e70e673dcdeb9e4995d266738341cc0f8686c4375f2f16e6ad35513c682bef6e2674_1280.jpg",
+      "credit": "Pixabay / 1035352"
+    },
+    {
+      "url": "https://pixabay.com/get/g063824d60e0313dc4b5892ce2e44f8e188352efdc1b615e6063cfc8528373da7f370605b84ba93589a72df3b0b7f4b6dff5a44a9d76c21f0a6d7e08fe3a154aa_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g639b95eb1f7091f5a8a9cfac2a3f2e68b3d6b9a1f6f230cbece65caea2c4cf01d50775a19f209f35b85ef9a025340dbfb26408dd081706c76058d4e36d015414_1280.jpg",
+      "credit": "Pixabay / guillermomuro00"
+    },
+    {
+      "url": "https://pixabay.com/get/g48172f3fc3677faf84cc82431d9b8d7b8bb4ddd1376b911919973b3ae685bce6e3d2a1d643baf1b41483c0730d2701f23a1ce748da34401bd1075d2d57eee4f9_1280.jpg",
+      "credit": "Pixabay / 752910"
+    },
+    {
+      "url": "https://pixabay.com/get/gb0c4c64897916ba8148d37f8c0b7ee3e57cba2ff8e8f1677fbe0c27d71b2cbdfe122872470bcb8b2de4cedf9dfd79e8e82231019999b85d91cfc2c83ee8af378_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/gbfea25960666745f674f164514bc5090b33d1d5d9117b5392a87701ec289cc63e6d96f12158b289accef6ff9ef96118bb1b81812c8911cb3ee6c3e9c9d10ab60_1280.jpg",
+      "credit": "Pixabay / 1035352"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%20Israeli%20chef%20with%20tattoos%20in%20a%20black%20apron%20in%20a%20minimalist%20designer%20restaurant%2C%20holding%20out%20a%20huge%20plate%20of%20schnitzel%20and%20mashed%20potatoes%20toward%20the%20camera%2C%20smiling%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%20Israeli%20chef%20with%20tattoos%20in%20a%20black%20apron%20in%20a%20minimalist%20designer%20restaurant%2C%20holding%20out%20a%20huge%20plate%20of%20schnitzel%20and%20mashed%20potatoes%20toward%20the%20camera%2C%20smiling%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%20Israeli%20chef%20with%20tattoos%20in%20a%20black%20apron%20in%20a%20minimalist%20designer%20restaurant%2C%20holding%20out%20a%20huge%20plate%20of%20schnitzel%20and%20mashed%20potatoes%20toward%20the%20camera%2C%20smiling%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-36-v1.jpg",
+  "tg_message_ids": [
+    1679,
+    1680,
+    1686
+  ],
+  "active_message_id": 1679,
+  "kb": 4
 }
