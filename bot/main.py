@@ -368,7 +368,7 @@ def process_new():
                         "🎨 לתמונה ריאליסטית: העתק את הפרומפט לאפליקציית Gemini, "
                         "ושלח את התמונה שיצאה כ-Reply לפוסט.", gemini_prompt(d), reply_to=d.get("active_message_id"))
                     d.setdefault("tg_message_ids", []).append(pmid)
-                send_alternatives(d)
+                # no album of alternative images: Yair 1.12 asked for only the post's own image (🔄 still swaps)
                 store.save(d)
             except Exception as e:
                 print("alternatives failed", d.get("id"), e)
