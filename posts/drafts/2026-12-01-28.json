@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-28",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T18:05:00+02:00",
   "story_url": "",
   "headline": "עובד שביקש העלאה קיבל במקום תואר חדש: \"מנהל של עצמו\"",
@@ -13,5 +13,82 @@
     "cubicle worker"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli office worker in his 30s at a grey cubicle holding up a fresh business card, forcing an awkward proud smile straight at the camera, flickering fluorescent lights. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "An Israeli office worker in his 30s at a grey cubicle holding up a fresh business card, forcing an awkward proud smile straight at the camera, flickering fluorescent lights. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g454ae1bcfa3eed1a6cf417120c3a5ea26405406d243fd93a4d7c04b811053c4b8c7cc45954b152c4e6f73c56b5be87616f10795e7523c4330e6c275e1ff6e639_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/g8625e27fcbaab88293435634b8dcb2807ae1877d3ce71431d3d56b6d59c06b960037d327800ee29c33387e64143c1e645d2bc2a84055d5e4e8488bc05ce5f38a_1280.jpg",
+      "credit": "Pixabay / This_is_Engineering"
+    },
+    {
+      "url": "https://pixabay.com/get/g1dd128360c332b56709b31a70987c9874489b01b7c14c6c681d7ef173ab638f5c6e32192d0848a2e4d12b65be21d133253557c2b6220288327676a97e139ee96_1280.jpg",
+      "credit": "Pixabay / bernal1"
+    },
+    {
+      "url": "https://pixabay.com/get/gf2b84684b6b13cfd9dcccf25be44e7a19500fade5aff12a52d59b831a3cfe86e5a97e646f1eafdb7b70c6e3f85912347aceb147fe468119210d8c83e31e7a9eb_1280.jpg",
+      "credit": "Pixabay / DigitalMarketingAgency"
+    },
+    {
+      "url": "https://pixabay.com/get/gaf75cdfa4b6c126fe65f2dec815e9217479a2a5bb296129c64682a6222b7c469bff7d489f2aaf9b0683feece9d6f55c6a2891428b90a517c3e65a0073c1a3f7d_1280.jpg",
+      "credit": "Pixabay / kirill_makes_pics"
+    },
+    {
+      "url": "https://pixabay.com/get/ge2be22fcd4bcc6fc933c6f6ea03d692f6b76d55d433f96cc3e564b856a50906459c12d3c45260bc69483f7b43ac1ffa112424196c26310d8b0989534fb35b72c_1280.png",
+      "credit": "Pixabay / dhatchina"
+    },
+    {
+      "url": "https://pixabay.com/get/g4fbd48b09448a132e4bcc12eb87466131774d1bd475ee79aeaf8eb1c13e88aa5b86fdb51be4d75296e74708bf33bf6e0465d8565094100af91e4e61b88342c0d_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gd691a31ef0e0aa7e8cfc853517dc7b1deaadd524e0ca3e6464b74c19e0551e716094c015ec5441fafd6e9bc54201d142f1b4ba38d52a3d1730aed5fcb63acb58_1280.jpg",
+      "credit": "Pixabay / FotografieLink"
+    },
+    {
+      "url": "https://pixabay.com/get/gf457c551fe36e903025e6b49087235b7aec306f9d030f452dc42eb57a21b955f2ec366349face403218965b2e898f25fe7a40881990cfff0a02ee5899e16be49_1280.jpg",
+      "credit": "Pixabay / Derks24"
+    },
+    {
+      "url": "https://pixabay.com/get/g85027f66aac3694c49d2f774070de31091133c199bc744d5e3b8d8b96e1281774530c75febd2cbaaea325ad7079af891eaf941c4fb6cb2c14db350a2b59db49d_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g8d5aec4eb5c2469da6b83b6ed9262ead39c900a650bf3622d6a7ce398063cf60985d0b520d9eb4c5853a3705441e28aad5ba84eb9d6a6c848cb22796ab968bdf_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g4d971a804aab0c8d6c15af0c455291492e26b50190e34cb1e4c2cc55f67b1ea842b0c68f05ee3e2f33e1cf1b4701fe2307aa5aef2f002d9824cf850fb68c5bac_1280.jpg",
+      "credit": "Pixabay / careofchinmoy"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20office%20worker%20in%20his%2030s%20at%20a%20grey%20cubicle%20holding%20up%20a%20fresh%20business%20card%2C%20forcing%20an%20awkward%20proud%20smile%20straight%20at%20the%20camera%2C%20flickering%20fluorescent%20lights.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20office%20worker%20in%20his%2030s%20at%20a%20grey%20cubicle%20holding%20up%20a%20fresh%20business%20card%2C%20forcing%20an%20awkward%20proud%20smile%20straight%20at%20the%20camera%2C%20flickering%20fluorescent%20lights.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20office%20worker%20in%20his%2030s%20at%20a%20grey%20cubicle%20holding%20up%20a%20fresh%20business%20card%2C%20forcing%20an%20awkward%20proud%20smile%20straight%20at%20the%20camera%2C%20flickering%20fluorescent%20lights.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Peggy_Marco",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-28-v1.jpg",
+  "tg_message_ids": [
+    1607,
+    1608,
+    1614
+  ],
+  "active_message_id": 1607,
+  "kb": 4
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-27",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T18:05:00+02:00",
   "story_url": "",
   "headline": "השר לקח אחריות מלאה; בלשכתו לא פירטו על מה",
@@ -13,5 +13,82 @@
     "press conference"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A serious Israeli politician in a dark suit behind a podium crowded with microphones, hand on his heart, looking solemnly straight at the camera, plain blue curtain behind. Not a real person. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A serious Israeli politician in a dark suit behind a podium crowded with microphones, hand on his heart, looking solemnly straight at the camera, plain blue curtain behind. Not a real person. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g714e67991e5f90637f7ad623ae3558e7b074e58a2dc5db9b2815d1c8a3831e1c2e8c0f8f5ef4b30944941af11062fe13f6d6f7ed8c4045bbbee90f6e9b143c1a_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gb901bad78cd56eb5fb69858271a2aeadbbb4a246a72af345ce33d2dffa4077aefa2e7304e732db3f3996598b331bc74d6a0003d244e706b2fbbb36fae6a20f7d_1280.jpg",
+      "credit": "Pixabay / WikiImages"
+    },
+    {
+      "url": "https://pixabay.com/get/g7c258063344b8d630d659db0f21ebe65d3fcc4e8824a51592946c1378afc0d8f35b6856fa7df8005646b345ee12313f34aed796203dff91e32f11f658eb5d953_1280.jpg",
+      "credit": "Pixabay / DimitroSevastopol"
+    },
+    {
+      "url": "https://pixabay.com/get/g69268180a934a7d19bfe6142a296146d69c17197541572b9838d743aa1970f15ea81410a9ab75e583ba36cbf8eeeaf6937a368a6892427728653808cde5c7298_1280.jpg",
+      "credit": "Pixabay / 271277"
+    },
+    {
+      "url": "https://pixabay.com/get/g07c53257f46c33d421701ef992c78881fbd3d12143099d4671f937dd4ada8a9856e6bc5a7dc0e13409216be818367d42_1280.jpg",
+      "credit": "Pixabay / WikiImages"
+    },
+    {
+      "url": "https://pixabay.com/get/gb43a0f24b5873a1b68333f2a157803e8504cd5fb307a5421e7bcd83a969cdf7fe317866e637dad52a0920ab915aaac3a6d89461eb0c14ef39dfecdd37943ce49_1280.jpg",
+      "credit": "Pixabay / AndyLeungHK"
+    },
+    {
+      "url": "https://pixabay.com/get/gcca3f5a602eb195ba73505309b4a83e2f134b1ebcb9d7a1a7535f1dade4f0c12733f510eefa50015203c71bf34eec2491061fa9eddbdaad8183b4a067d974eee_1280.jpg",
+      "credit": "Pixabay / DimitroSevastopol"
+    },
+    {
+      "url": "https://pixabay.com/get/g6a22c088f221cacdbe1b4a8e0b1de15cbfae11e788901ba10569ac2ec937c54ab3bfef3880e3b7d01ec3242b480d9f6c1110f641043c8a2ba979c4ccb4810c7d_1280.jpg",
+      "credit": "Pixabay / fsHH"
+    },
+    {
+      "url": "https://pixabay.com/get/gbb4f87e82f15a6f1404a5fd65fba2431081ce61ab36589265b72b16029477595360706f2354e7d78e459b3dad66a33929e154949521ef2c6813fb459c2a2fd45_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gda3e9a936651e5c0efefbd565ae84f05f0e898c76ac394d8a68dd6bcc938516ca527a3a8631a20f3de8533574dbd1124a29155d346896decb78878e183a938c0_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://pixabay.com/get/g07503fadc40f44686413ff969169dec7996e477b6ec4589b854951b458300610ef266f6da3a80f83925315d1abcb4198183d7a78155d16a4a66b8f0afe8e480b_1280.jpg",
+      "credit": "Pixabay / vjkombajn"
+    },
+    {
+      "url": "https://pixabay.com/get/g481d510a4e65389cbc766545d97f0d4c10d8667b904fea0bd8f9b5420bc2a2d54792b1d295513cfb45318e8130d4951d_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20serious%20Israeli%20politician%20in%20a%20dark%20suit%20behind%20a%20podium%20crowded%20with%20microphones%2C%20hand%20on%20his%20heart%2C%20looking%20solemnly%20straight%20at%20the%20camera%2C%20plain%20blue%20curtain%20behind.%20Not%20a%20real%20person.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20serious%20Israeli%20politician%20in%20a%20dark%20suit%20behind%20a%20podium%20crowded%20with%20microphones%2C%20hand%20on%20his%20heart%2C%20looking%20solemnly%20straight%20at%20the%20camera%2C%20plain%20blue%20curtain%20behind.%20Not%20a%20real%20person.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20serious%20Israeli%20politician%20in%20a%20dark%20suit%20behind%20a%20podium%20crowded%20with%20microphones%2C%20hand%20on%20his%20heart%2C%20looking%20solemnly%20straight%20at%20the%20camera%2C%20plain%20blue%20curtain%20behind.%20Not%20a%20real%20person.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / geralt",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-27-v1.jpg",
+  "tg_message_ids": [
+    1599,
+    1600,
+    1606
+  ],
+  "active_message_id": 1599,
+  "kb": 4
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-24",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T18:05:00+02:00",
   "story_url": "",
   "headline": "המשטרה תפיק לקחים; הם יאוחסנו עם הלקחים הקודמים",
@@ -13,5 +13,82 @@
     "old files storage"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A bored Israeli storeroom clerk in his late 50s in a police-blue sweater standing in a dim, endless warehouse aisle packed floor to ceiling with dusty binders, holding one more binder, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A bored Israeli storeroom clerk in his late 50s in a police-blue sweater standing in a dim, endless warehouse aisle packed floor to ceiling with dusty binders, holding one more binder, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g5269dde0100ff32bf35e90aa24fdba8a87b99a224e7376a850bb6dc5c6ccdc4ea2194510e1fc3f6ed3c7bcd5c6f5f2a11716d6c75fa54b2fe6849e3b7f82621c_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g088ab4241a249e26410c7380002870c2ed27311d2a0e8177de622c2e38173bd4284cc03a0a10106bc8b73d4f1f3f3587_1280.jpg",
+      "credit": "Pixabay / WikiImages"
+    },
+    {
+      "url": "https://pixabay.com/get/g5c5904441ace378e19525fe2bfb177735050adb28658ea1270ee330694ea2874ffacff3a3d716acc07dc74cf4a4c0d8db33f542ed7a7c2eeb27bf8822adf1c79_1280.jpg",
+      "credit": "Pixabay / Tomasz_Mikolajczyk"
+    },
+    {
+      "url": "https://pixabay.com/get/g8846343b5736ee2b57507f90ac4deb197915e9640b1f885fa0bc7bd3894ff10ba153ef75d589e434e8fb4c8524e9d15acdcaac8fa96eb8e22dbd870337e0a381_1280.jpg",
+      "credit": "Pixabay / theglassdesk"
+    },
+    {
+      "url": "https://pixabay.com/get/g4316be82945891be5d15f1f7ddebc96f67c927e9ea103e4e3b9a5bd135452c445284a7fd5a19e2212c42928e709855186210e72b228c6dae24a551291f52acd9_1280.jpg",
+      "credit": "Pixabay / ninocare"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb765941c64b9f9dfb35de533c301577c1e087c94877dbc0655fbdabba308c1219de4f5174564013c462a894a0fdb5aabbc2759441c40b922afa521a412c7715_1280.jpg",
+      "credit": "Pixabay / Tomasz_Mikolajczyk"
+    },
+    {
+      "url": "https://pixabay.com/get/g93764704e2b18f50950681ee7cdb11822701999b0d35fc4faf0c56965b1723ffae3eb9dff2272eb56ef9bd2b0a0eddae8e5f73264ffb766f9f985157a3551aaf_1280.jpg",
+      "credit": "Pixabay / annmariephotography"
+    },
+    {
+      "url": "https://pixabay.com/get/g292b81b38c622c634637d9195b234d28a7f8c0087e5cace5bed79c8c6b976517cce6ade10055da2f49b87f8ede4811582c57430de38a8e4c938c8002a12952a1_1280.jpg",
+      "credit": "Pixabay / cocoparisienne"
+    },
+    {
+      "url": "https://pixabay.com/get/g210c79f56c802de4cb39d48c31b7b101aed6d522ad3dcbd3a2aa0ef6c82e1e9000e109cb4b6e4cc83e54f27b16ee40bc493d01b4e3c774fdb731866b0119dce6_1280.jpg",
+      "credit": "Pixabay / Tomasz_Mikolajczyk"
+    },
+    {
+      "url": "https://pixabay.com/get/gaca0b8fe4868a4164bb320704a38a451400ad13f1d8690eb6ddee604fc6977b2a0958d134af979a05e59ca577ed874ddd7bc136ceeeb3a10be3e7625ad1949f3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5193a2caf0e0cdc5de9820f98e40f075826b11b86d8c6f39a57df00bdeda0c84df6fd6d9ed4a643f03a6b727fd62df35dc3a262f16af3ffab8f8155079393cc0_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g63a86d0ddcabf653f7cca11623d7499648c099e894472b40f236f30706c58e4b4a83f9fcce6e87514cc30aa6fd777fc8e61998586541ff8a65ef5064409be9ad_1280.jpg",
+      "credit": "Pixabay / HauiM2"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20bored%20Israeli%20storeroom%20clerk%20in%20his%20late%2050s%20in%20a%20police-blue%20sweater%20standing%20in%20a%20dim%2C%20endless%20warehouse%20aisle%20packed%20floor%20to%20ceiling%20with%20dusty%20binders%2C%20holding%20one%20more%20binder%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20bored%20Israeli%20storeroom%20clerk%20in%20his%20late%2050s%20in%20a%20police-blue%20sweater%20standing%20in%20a%20dim%2C%20endless%20warehouse%20aisle%20packed%20floor%20to%20ceiling%20with%20dusty%20binders%2C%20holding%20one%20more%20binder%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20bored%20Israeli%20storeroom%20clerk%20in%20his%20late%2050s%20in%20a%20police-blue%20sweater%20standing%20in%20a%20dim%2C%20endless%20warehouse%20aisle%20packed%20floor%20to%20ceiling%20with%20dusty%20binders%2C%20holding%20one%20more%20binder%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-24-v1.jpg",
+  "tg_message_ids": [
+    1575,
+    1576,
+    1582
+  ],
+  "active_message_id": 1575,
+  "kb": 4
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-25",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T18:05:00+02:00",
   "story_url": "",
   "headline": "תושב מודיעין קנה אופניים ב-14 אלף שקל כדי לחסוך בדלק",
@@ -13,5 +13,82 @@
     "proud cyclist car"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A proud Israeli man in his mid-40s in a tight, brand-new lycra cycling outfit and helmet, standing next to an expensive road bike strapped to the roof of a family car in a suburban parking lot, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A proud Israeli man in his mid-40s in a tight, brand-new lycra cycling outfit and helmet, standing next to an expensive road bike strapped to the roof of a family car in a suburban parking lot, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc1ca06c1bb69ade414cb3453f600f6370957a38063786f93157b74bc49336a3a6ccff67216e88a29ee205b6169125ebc91d0c379704938aa9bb48999e3818b32_1280.jpg",
+      "credit": "Pixabay / isakarakus"
+    },
+    {
+      "url": "https://pixabay.com/get/g833b3468de61044f9ab8c27abd32da21ff20f58350a3c88d84798f95769276795e854647154e1a8e0c680ac5aeaa15379860cdf24ddc429bd481b0c4d0f9240b_1280.jpg",
+      "credit": "Pixabay / bedrck"
+    },
+    {
+      "url": "https://pixabay.com/get/g8dd2971acb939f6c693237ff8ea917a20d2a463bcfd82d86f015b92fb2e4efc16db6050e1a8d371a14bd99f76db98bcc786fdc01338da237a881075fbf09f1b1_1280.jpg",
+      "credit": "Pixabay / 16692474"
+    },
+    {
+      "url": "https://pixabay.com/get/g3a969ed6e76a1170c7ba7cfa73f5918088d26df753479ec774afa366bfdbcf46cb52155618acfb5639fc49aad7b7bc625f8d4f48cd4ab40580fdbeed38260616_1280.jpg",
+      "credit": "Pixabay / dayanshjain"
+    },
+    {
+      "url": "https://pixabay.com/get/g3a1bb656e859c979b6424851d878e0ef134b58286bbed92ebe837e0b2c473653f16f1636a84e638041f8fb8c67f3d711ae72d6b6e0a0910b22d13fe7278e59f8_1280.jpg",
+      "credit": "Pixabay / 3194556"
+    },
+    {
+      "url": "https://pixabay.com/get/gd8648fe2f94bd8966872a209ca90b35f16db713acfd545da9bbbea5b9c9c8d45f0bae4dd650e3cce085be737885f7b6e2f4c8c4c994627127f8b76fa430f4bf8_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g88973016653489808a5e1da27221b004b65bd0d267be40b391c361f537cbe002d837c4e2b8381f8dae76c70de67f3849a6bd1a8e4f35755a7d06afaf226d3f88_1280.jpg",
+      "credit": "Pixabay / MabelAmber"
+    },
+    {
+      "url": "https://pixabay.com/get/g094f0b268ce84f2a50dfb77222e5d0d58fa10a434012b7d731b9db781bf1d5ff2cd69143cf2881b5b1310cbe0821ce9aee4a21c76ccf035526869348a8c5f141_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g473e495c63a2e9595e615ea451e4b3c5e8a66c1bff0a7885773aa814b05b41a628928dab54ebd91fd3757443e3497d1102bcbadd64eb3553688d74b81b004135_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/gb89d91e96542893216c5519ce43014457603c5fb7661aa147b41b3b7f28fad3a57f03ad2612655a4cf3812454525be94c96b43c4941a3d8abcaabfe18a1769b5_1280.jpg",
+      "credit": "Pixabay / renategranade0"
+    },
+    {
+      "url": "https://pixabay.com/get/g875dfa8c8bec0bf72481540eaa527448326258bb2a1c21cb78e359cfc0be9539928122ae89324db11e2e5b4496bc5e51a3e823ddecf3b031c502ecd7be45491f_1280.jpg",
+      "credit": "Pixabay / CHENA"
+    },
+    {
+      "url": "https://pixabay.com/get/g0293c919cc85bb8439bbb596921a67b87986f08d1173249ac0aad1e4e8213bf2eab6e0e9259a8e24610623ee0b922816df81e9d0d738b417ff9153d4183819b9_1280.jpg",
+      "credit": "Pixabay / renategranade0"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%20Israeli%20man%20in%20his%20mid-40s%20in%20a%20tight%2C%20brand-new%20lycra%20cycling%20outfit%20and%20helmet%2C%20standing%20next%20to%20an%20expensive%20road%20bike%20strapped%20to%20the%20roof%20of%20a%20family%20car%20in%20a%20suburban%20parking%20lot%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%20Israeli%20man%20in%20his%20mid-40s%20in%20a%20tight%2C%20brand-new%20lycra%20cycling%20outfit%20and%20helmet%2C%20standing%20next%20to%20an%20expensive%20road%20bike%20strapped%20to%20the%20roof%20of%20a%20family%20car%20in%20a%20suburban%20parking%20lot%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%20Israeli%20man%20in%20his%20mid-40s%20in%20a%20tight%2C%20brand-new%20lycra%20cycling%20outfit%20and%20helmet%2C%20standing%20next%20to%20an%20expensive%20road%20bike%20strapped%20to%20the%20roof%20of%20a%20family%20car%20in%20a%20suburban%20parking%20lot%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / isakarakus",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-25-v1.jpg",
+  "tg_message_ids": [
+    1583,
+    1584,
+    1590
+  ],
+  "active_message_id": 1583,
+  "kb": 4
 }

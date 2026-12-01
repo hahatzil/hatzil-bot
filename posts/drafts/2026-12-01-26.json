@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-26",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T18:05:00+02:00",
   "story_url": "",
   "headline": "סטארט-אפ גייס 30 מיליון דולר לאפליקציה שמזכירה לפתוח אותה",
@@ -13,5 +13,82 @@
     "man holding smartphone"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A smug young Israeli startup founder in a black hoodie in a trendy open-space office, holding up a smartphone showing a single notification bubble, grinning straight at the camera, beanbags behind him. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A smug young Israeli startup founder in a black hoodie in a trendy open-space office, holding up a smartphone showing a single notification bubble, grinning straight at the camera, beanbags behind him. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gacaa9c87fb4c40e73cfd2f04a95e18fcc11013fa93fe2f783e6c2268904fff399a0314a5ff3e89bb0f42aff3980a05be29caa8663e1315ae6bf2b5d1e2c7413c_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gdfea212902e81e4d967a684ff761fd47fc8652baceef729a20de4ca1da1cb2f42e95d1ffa226e07ff0243b5fa3045455e0f04aebb06c91dcc1c0192ac0db1293_1280.jpg",
+      "credit": "Pixabay / RobinHiggins"
+    },
+    {
+      "url": "https://pixabay.com/get/gd779243652fb33ca285fe7e0bb4004a50a233b4b9da7554cc15f98a9f531c5db39f16560be4b5e650e2e12106de64c1ffd5f05b2b548c54ca6019efd39a2926b_1280.jpg",
+      "credit": "Pixabay / Mohamed_hassan"
+    },
+    {
+      "url": "https://pixabay.com/get/g3264aad549055be784a5ab38efd284555f6276ff2c52df47909826d3e0afe059d1e091c6957d49f7961a6fa58377964123fbfc98ee40a05637232d9b6634e122_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g3f69193f67ce9226e6ddbef03f5ce5092cc92cf1003662dcdc77a9be29d55a278a95485d3e24c27d8ed0af552cadfb739d981ede153d2f87cc80d48b451270ef_1280.jpg",
+      "credit": "Pixabay / fh_media"
+    },
+    {
+      "url": "https://pixabay.com/get/g12cba397e75f5171735d06668da8917c606a29f3ea32cff42738bf6e43ce366399b1f82a47bfe5bd829af79a759265c1f24e2764cd039602951c39aebd34d2b2_1280.jpg",
+      "credit": "Pixabay / Mimzy"
+    },
+    {
+      "url": "https://pixabay.com/get/gd59417821a20c0fba068d6cc73ffdca640c0bdc01a5937143635db97801a35836842b651b5456861ca4c21f639c6b2b3b09dd069624beb92a0a98dbf4e66a470_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g05b0fabd40feee9f5afb573d376f375448cbb6cad02471f248b0f201a2e933d477f2b8a35bddab4fd6194283a7faaa10d4cdb8fced75f976073a5f85975de13b_1280.jpg",
+      "credit": "Pixabay / Olubaju_Ayomide"
+    },
+    {
+      "url": "https://pixabay.com/get/g4b284a2602084554e3f80dedd1e757adba4ea3f65f151fd393ef3729a08d78704ec94d92200f42131d346d99183a11b1b6217663f4cd6f88452d05f8cb3b29b7_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://pixabay.com/get/g02b0eb5be9e25a1ab6bda51ca0631c6222a5ccb2fa5d8dd679ec06bb9d04abeb8c93b42ee898922f31ccac40e4c61771f1a77fe46280c67cc3b8f589864e2088_1280.jpg",
+      "credit": "Pixabay / fh_media"
+    },
+    {
+      "url": "https://pixabay.com/get/gba436109a71df52ce4b4f3113bd21ff73b50432c23090660d22d213c6d936baba947f321f8e42f9a7d00552472fe2c27b52f9b37fd960395f4a7aa6c915ef2eb_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gbfe923884629e7e6aacf246755f1ec0b34f94b34587c5c4d84f914cdfafa1edf2ea7c006f3e24049adb3514beb69c07fc395b62b024872e5fb2d32571f7c73cb_1280.jpg",
+      "credit": "Pixabay / Myriams-Fotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20smug%20young%20Israeli%20startup%20founder%20in%20a%20black%20hoodie%20in%20a%20trendy%20open-space%20office%2C%20holding%20up%20a%20smartphone%20showing%20a%20single%20notification%20bubble%2C%20grinning%20straight%20at%20the%20camera%2C%20beanbags%20behind%20him.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20smug%20young%20Israeli%20startup%20founder%20in%20a%20black%20hoodie%20in%20a%20trendy%20open-space%20office%2C%20holding%20up%20a%20smartphone%20showing%20a%20single%20notification%20bubble%2C%20grinning%20straight%20at%20the%20camera%2C%20beanbags%20behind%20him.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20smug%20young%20Israeli%20startup%20founder%20in%20a%20black%20hoodie%20in%20a%20trendy%20open-space%20office%2C%20holding%20up%20a%20smartphone%20showing%20a%20single%20notification%20bubble%2C%20grinning%20straight%20at%20the%20camera%2C%20beanbags%20behind%20him.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StartupStockPhotos",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-26-v1.jpg",
+  "tg_message_ids": [
+    1591,
+    1592,
+    1598
+  ],
+  "active_message_id": 1591,
+  "kb": 4
 }
