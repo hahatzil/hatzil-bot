@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-52",
-  "status": "sent",
+  "status": "published",
   "created": "2026-12-02T00:20:00+02:00",
   "story_url": "https://www.fox10tv.com/2026/10/16/gta-6-locks-nov-19-release-date-after-delays/",
   "headline": "12 ימים אחרי שיצא GTA 6, נער בן 16 מנתניה יצא מהחדר",
@@ -93,5 +93,12 @@
   "active_message_id": 1785,
   "kb": 4,
   "publish_as_reel": true,
-  "music": "comedy"
+  "music": "comedy",
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-01-52-r1.mp4",
+    "track": "comedy-pizzicato.mp3"
+  },
+  "ig_post_id": "18390300496237624",
+  "published_as": "reel"
 }
