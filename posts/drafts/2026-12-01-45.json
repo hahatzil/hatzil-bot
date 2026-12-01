@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-01-45",
+  "status": "new",
+  "created": "2026-12-01T21:40:00+02:00",
+  "story_url": "",
+  "section": "תחבורה",
+  "reel_style": "news",
+  "reel_tag": "כביש 4",
+  "music": "news",
+  "headline": "נהג בכביש 4 איתת לפני שעבר נתיב; הוא עוכב לבדיקת סמים",
+  "caption": "נהג בן 47 מרחובות הפעיל אתמול (שלישי) את האיתות בכביש 4 לפני שעבר מהנתיב האמצעי לשמאלי, ועורר בהלה בקרב הנהגים סביבו. ארבעה נהגים עצרו בשוליים. \"באתי לעבור אותו מימין כרגיל, ופתאום אור מהבהב,\" סיפר אחד מהם. במשטרת התנועה הבהירו כי בדיקת הסמים יצאה שלילית, אך הנהג יוזמן לשיחת בירור.",
+  "cast_en": "The driver (same man in every image): about 47, neat short grey hair, light blue button-down shirt, very calm polite face, small silver family car.",
+  "reel_ticker": [],
+  "scenes": [
+    {
+      "text": "מבזק: נהג בכביש 4 איתת לפני שעבר נתיב",
+      "prompt": "the driver at the wheel of his small car on an Israeli highway, hand on the turn-signal stalk, looking straight into the camera calmly and politely"
+    },
+    {
+      "text": "ארבעה נהגים עצרו בשוליים בהלם",
+      "prompt": "four Israeli drivers standing next to their cars on a highway shoulder, staring straight into the camera in disbelief, one with hands on his head"
+    },
+    {
+      "text": "הוא עוכב לבדיקת סמים",
+      "prompt": "a traffic police officer in a reflective vest holding a drug-test kit next to the driver at the roadside by a patrol car, the driver looking straight into the camera innocently"
+    }
+  ],
+  "needs_ai_image": false,
+  "image_queries": [],
+  "visual_brief": "מבזק עם 3 תמונות",
+  "ai_prompt": "",
+  "editor_note": "מבזק, בלי טקסט רץ למטה. 3 פרומפטים, תמונה לכל משפט."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-01-44",
+  "status": "new",
+  "created": "2026-12-01T21:40:00+02:00",
+  "story_url": "",
+  "section": "משפחה",
+  "reel_style": "news",
+  "reel_tag": "נתניה",
+  "music": "news",
+  "headline": "נער בן 16 מנתניה יצא מהחדר שלו; אביו לא זיהה אותו והזמין משטרה",
+  "caption": "נער בן 16 מנתניה יצא אתמול (שלישי) בשעה 19:40 מחדרו, לראשונה מאז אוגוסט, ואמר \"היי\" לאמו. אביו, שלא זיהה אותו, הזעיק משטרה. \"הוא היה גבוה יותר ממה שזכרתי,\" אמר האב. השוטרים זיהו את הנער לפי קפוצ'ון שמופיע בתמונה המשפחתית מ-2023.",
+  "cast_en": "The teen (same boy in every image): about 16, tall and pale, messy hair, oversized grey hoodie, headphones around his neck. His father: about 50, glasses, white undershirt. His mother: about 48, dark curly hair.",
+  "reel_ticker": [],
+  "scenes": [
+    {
+      "text": "מבזק: נער בן 16 מנתניה יצא מהחדר שלו",
+      "prompt": "the teen standing in the doorway of his dark messy bedroom into a bright hallway, squinting at the light, looking straight into the camera, half-confused"
+    },
+    {
+      "text": "הוא אמר \"היי\" לאמא שלו",
+      "prompt": "the mother in a small Israeli kitchen frozen in shock, a plate slipping from her hand, other hand over her mouth, looking straight into the camera, the teen standing behind her"
+    },
+    {
+      "text": "אבא שלו לא זיהה אותו והזמין משטרה",
+      "prompt": "two Israeli police officers at the apartment front door next to the teen, the father pointing at the teen suspiciously, everyone looking straight into the camera"
+    }
+  ],
+  "needs_ai_image": false,
+  "image_queries": [],
+  "visual_brief": "מבזק עם 3 תמונות",
+  "ai_prompt": "",
+  "editor_note": "מבזק, בלי טקסט רץ למטה. 3 פרומפטים, תמונה לכל משפט."
+}
