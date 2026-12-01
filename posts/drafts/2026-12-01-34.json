@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-34",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T19:35:00+02:00",
   "story_url": "",
   "headline": "חברת הייטק פיטרה 300 עובדים כדי \"לשים את האנשים במרכז\"",
@@ -13,5 +13,82 @@
     "sad employee leaving"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli tech employee in a company hoodie standing outside a glass office building holding a cardboard box with a mug and a plant, a colorful company banner behind him, looking straight at the camera with a stunned smile. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "An Israeli tech employee in a company hoodie standing outside a glass office building holding a cardboard box with a mug and a plant, a colorful company banner behind him, looking straight at the camera with a stunned smile. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8780f310636b37c8385ef415cd25aefd5ac5377b3414348d5e7208afcde6cc2f28e82addf61864af706bdbfbdd3c936d2f9456e5265f17d968551978d4a960a2_1280.jpg",
+      "credit": "Pixabay / image4you"
+    },
+    {
+      "url": "https://pixabay.com/get/g64ea99ffbeb5bc0b26cce6fdf1eecdc363444194751ccef13cc22d8b93dc2c0a3588f0f0fd535e8ccfe8a4afc0df0a3d10736adad87aa7f22efb1e4af30f8e0c_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/g66618e06c444c550effa6ffc7ca805abd6ea5078628520f60193ae30ffe261cd6f3a1d06b46e73977e9bfb1912c4e176357ffc0cd3fac89a3521322840809967_1280.jpg",
+      "credit": "Pixabay / kirill_makes_pics"
+    },
+    {
+      "url": "https://pixabay.com/get/ge0671bd0a2ef8b72a029b2426e492e4e60fbc6857c145c98b345d742cf033feee9324fbb98b384dea04c98826ad5aa1eb89d840428e4f6165291e87ddb939779_1280.jpg",
+      "credit": "Pixabay / blickpixel"
+    },
+    {
+      "url": "https://pixabay.com/get/g18c4978d1d8acd401cc11f6cbe6a62b924b7b2e06d7ae87445b8fd0e4b1b6a6741ffb85a6c5290d5e76075f3cd67b560330048d5e3f81bd29363c6f1eba81803_1280.jpg",
+      "credit": "Pixabay / LubosHouska"
+    },
+    {
+      "url": "https://pixabay.com/get/g80e426d51c64cfacdabe48c81c6c642d170fa09e8c551dbdd202ffad61832bf8db1b95ff84d23228d8f73caa2b4b3f8c8267128252b2f9e6a72a0947c1471c0b_1280.jpg",
+      "credit": "Pixabay / This_is_Engineering"
+    },
+    {
+      "url": "https://pixabay.com/get/g4d28eed777cdbdc44dc70eefb81f8ee11aec6d00dc7afff423991538e1c70e69c22922a9ef604a478473532a16bbbcd3c5a18796cbfaf075ecc605c5498d9729_1280.jpg",
+      "credit": "Pixabay / blickpixel"
+    },
+    {
+      "url": "https://pixabay.com/get/gfc1599147f5447e93e7341dca559eb2c2941ca27f3e0ec8ecc77bb1a4988c3a26ea1ec605f0af9098150106b19a900e0ee33fba9e9fcbc2f121b388c8c416003_1280.jpg",
+      "credit": "Pixabay / MustangJoe"
+    },
+    {
+      "url": "https://pixabay.com/get/g30cbd64307d372c685825735f8130fa4140440ff00a144c14550adc68b42bef9fdd627c56d7db66c8d6e78f64463ed711af6bd025df43b04463cbba3f09c0aed_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gbbe9dc5c2fdf24584025e327d0846a0ff015727258d04369d71cc89eb8cd0fa6eb65b742315a6dfa5ec57095082807bbdd0b3349f54eb22ce59d8dba9d4d6e3a_1280.jpg",
+      "credit": "Pixabay / Bellahu123"
+    },
+    {
+      "url": "https://pixabay.com/get/g4bcd9653280bb89c5550d5abc130710cead3b1519295d6a3810ffff4ed77a887cdbbfc2b36f368924072c4ea63b2e09ecd646890113733393f1d74b0672d0a5c_1280.jpg",
+      "credit": "Pixabay / DAVID_UNDERLAND"
+    },
+    {
+      "url": "https://pixabay.com/get/gd3992212d5b8291a193bc6bd9342bbfd8e12083168f29de536643f2f99267d6b5ac093f2a3d80dd7696021d5681164533393af356150653c9ededa80b1dd4ed7_1280.jpg",
+      "credit": "Pixabay / daha3131053"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20tech%20employee%20in%20a%20company%20hoodie%20standing%20outside%20a%20glass%20office%20building%20holding%20a%20cardboard%20box%20with%20a%20mug%20and%20a%20plant%2C%20a%20colorful%20company%20banner%20behind%20him%2C%20looking%20straight%20at%20the%20camera%20with%20a%20stunned%20smile.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20tech%20employee%20in%20a%20company%20hoodie%20standing%20outside%20a%20glass%20office%20building%20holding%20a%20cardboard%20box%20with%20a%20mug%20and%20a%20plant%2C%20a%20colorful%20company%20banner%20behind%20him%2C%20looking%20straight%20at%20the%20camera%20with%20a%20stunned%20smile.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20tech%20employee%20in%20a%20company%20hoodie%20standing%20outside%20a%20glass%20office%20building%20holding%20a%20cardboard%20box%20with%20a%20mug%20and%20a%20plant%2C%20a%20colorful%20company%20banner%20behind%20him%2C%20looking%20straight%20at%20the%20camera%20with%20a%20stunned%20smile.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / image4you",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-34-v1.jpg",
+  "tg_message_ids": [
+    1663,
+    1664,
+    1670
+  ],
+  "active_message_id": 1663,
+  "kb": 4
 }

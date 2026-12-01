@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-35",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T19:35:00+02:00",
   "story_url": "",
   "headline": "משרד התחבורה ביטל טופס מיותר; הביטול יתבצע באמצעות טופס",
@@ -13,5 +13,82 @@
     "woman stack papers"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A cheerful Israeli government clerk in her 50s behind a scratched service counter with a ticket number display, proudly holding up a thick stack of forms toward the camera, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A cheerful Israeli government clerk in her 50s behind a scratched service counter with a ticket number display, proudly holding up a thick stack of forms toward the camera, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g6e731f0825bbcafebd4bc492bcc4782d302dee6065482064a871d9c227c9468208ec1c9ff20038a266576e06bc356638d093538195105f3ebb1cc25bbd81441c_1280.jpg",
+      "credit": "Pixabay / Felix-Mittermeier"
+    },
+    {
+      "url": "https://pixabay.com/get/gb3b65fc7ef8fd59bd54db0923e3d68b83eae507fe212b3a7be05160f52fc973c4be3787334d6c324977f138a5c15ed1e21da83b4ad2e3b0d96a9ee410f349a55_1280.jpg",
+      "credit": "Pixabay / JerzyGórecki"
+    },
+    {
+      "url": "https://pixabay.com/get/g85e5d2bd469c3345cc13314bbac9d04bf3269ed9a9d3b37ca7ae9cbd8e2357b6f5fa2e9a115dfc56495bd2df9f7276646efeaedbf26bcaaf97eee3a9419052fd_1280.jpg",
+      "credit": "Pixabay / cocoparisienne"
+    },
+    {
+      "url": "https://pixabay.com/get/g5d4252a36ea14549b4db8cc113277db12b4d20efd5e6835f00f1fcede29b1ab1ec8a95ef88b3eec863352b06c7b69177d49145a87921469e6d729735d71cec1f_1280.jpg",
+      "credit": "Pixabay / LoboStudioHamburg"
+    },
+    {
+      "url": "https://pixabay.com/get/g6b65abe02bbd40f68b33bab356ae9e0305062a6f6743b332e32ea0697f47c22f5f1096fcba94e46d579d37265b063a21029d14dcfec347463c5c25584e4d8f61_1280.jpg",
+      "credit": "Pixabay / Geisteskerker"
+    },
+    {
+      "url": "https://pixabay.com/get/g3e76f3e26c65b1ee650784c9c2c3290a54d07c2e1484ba6b08ef15199769ba9a6d3dbc064f7a334768b07b5c52661b5ed937528157b96de1e5111e867c5eb904_1280.jpg",
+      "credit": "Pixabay / Prosident004"
+    },
+    {
+      "url": "https://pixabay.com/get/g10feb618b71017a4e090c087ea522023af6af202b0391c5fd536b7e0a903f3932d5780f225f2e66d51130ed73f215a2c9f053346092c54c6e48f8834a07c4862_1280.jpg",
+      "credit": "Pixabay / AymaneJed"
+    },
+    {
+      "url": "https://pixabay.com/get/g080eb566d94fc13bb815d3896893dc55ad34bb0f9dd4949c5ccfc845bce2acab9837597ab94656a81858a5eed5eb3113c082c3c38d1c93ade9d5d8c19a60aa91_1280.jpg",
+      "credit": "Pixabay / Krissie"
+    },
+    {
+      "url": "https://pixabay.com/get/gac0a751d294f5a357b56ebb09d6b4bf26b6d87ab0ff0a41cb6497796752b8346d25f791e8e9fdb789cb107adc9fdcb96c689fd6859996ccc19609d53825492a6_1280.jpg",
+      "credit": "Pixabay / streetwindy"
+    },
+    {
+      "url": "https://pixabay.com/get/gb7a00dcc8f65a7604ee925be136c1636886d7bb2590e0bb55e9d160841f27874ebf192d16a0be295145e6ce63e870f5531754ba9622fe268eaef483a1aca2374_1280.jpg",
+      "credit": "Pixabay / rdelarosa0"
+    },
+    {
+      "url": "https://pixabay.com/get/g43637937ac4f56a3b7fa6457ec0797778bd957828420494efcd53535194ab60df648523005f0fed1ca4b62510d6d14553e525774c021fe62490a19f2783e424c_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g8ab29bfa6a1ff02ed260f835f1f66d411dc141d1d3f553a856ee7e6381b953baa3fff1781b0db8e0ace1254e4eae5022e99aae6714b5b8c40bd52440f69aab70_1280.jpg",
+      "credit": "Pixabay / papazachariasa"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20cheerful%20Israeli%20government%20clerk%20in%20her%2050s%20behind%20a%20scratched%20service%20counter%20with%20a%20ticket%20number%20display%2C%20proudly%20holding%20up%20a%20thick%20stack%20of%20forms%20toward%20the%20camera%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20cheerful%20Israeli%20government%20clerk%20in%20her%2050s%20behind%20a%20scratched%20service%20counter%20with%20a%20ticket%20number%20display%2C%20proudly%20holding%20up%20a%20thick%20stack%20of%20forms%20toward%20the%20camera%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20cheerful%20Israeli%20government%20clerk%20in%20her%2050s%20behind%20a%20scratched%20service%20counter%20with%20a%20ticket%20number%20display%2C%20proudly%20holding%20up%20a%20thick%20stack%20of%20forms%20toward%20the%20camera%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Felix-Mittermeier",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-35-v1.jpg",
+  "tg_message_ids": [
+    1671,
+    1672,
+    1678
+  ],
+  "active_message_id": 1671,
+  "kb": 4
 }
