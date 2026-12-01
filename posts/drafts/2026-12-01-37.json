@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-37",
+  "status": "new",
+  "created": "2026-12-01T19:35:00+02:00",
+  "story_url": "",
+  "headline": "הטייס ביקש להישאר במקומות עד עצירה מלאה; 211 נוסעים קמו לשמוע טוב יותר",
+  "caption": "הטייס ביקש להישאר במקומות עד עצירה מלאה; 211 נוסעים קמו לשמוע טוב יותר",
+  "section": "תעופה",
+  "visual_brief": "נוסעים עומדים במעבר המטוס עם מזוודות, מביטים למצלמה",
+  "image_queries": [
+    "passengers standing airplane",
+    "airplane aisle crowd",
+    "overhead bin luggage"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A crowd of Israeli passengers standing crammed in a narrow airplane aisle right after landing, pulling bags from overhead bins, one man in front turning to look straight at the camera, seatbelt signs still lit. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+}

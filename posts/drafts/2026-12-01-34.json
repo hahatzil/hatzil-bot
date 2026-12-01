@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-34",
+  "status": "new",
+  "created": "2026-12-01T19:35:00+02:00",
+  "story_url": "",
+  "headline": "חברת הייטק פיטרה 300 עובדים כדי \"לשים את האנשים במרכז\"",
+  "caption": "חברת סייבר מהרצליה הודיעה היום (שלישי) על פיטורי 300 עובדים, כשליש מהחברה, במסגרת אסטרטגיה חדשה שמטרתה \"לשים את האנשים במרכז\". לדברי החברה, אחרי הפיטורים \"יש הרבה יותר מקום במרכז\". המכתב לעובדים נשלח בשעה 06:40 וחתום \"באהבה, משפחת החברה\". בצהריים הודיעה ההנהלה על הקמת \"פינת חוסן\" עם פוף אחד, ועל כך שהמנכ\"ל ייקח הפחתה סמלית של 3% בשכר, החל מ-2028.",
+  "section": "הייטק",
+  "visual_brief": "עובד מחזיק ארגז קרטון ופוף צבעוני ליד משרד הייטק, מביט למצלמה",
+  "image_queries": [
+    "laid off worker box",
+    "office beanbag",
+    "sad employee leaving"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "An Israeli tech employee in a company hoodie standing outside a glass office building holding a cardboard box with a mug and a plant, a colorful company banner behind him, looking straight at the camera with a stunned smile. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+}

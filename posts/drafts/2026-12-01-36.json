@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-36",
+  "status": "new",
+  "created": "2026-12-01T19:35:00+02:00",
+  "story_url": "",
+  "headline": "מסעדה בתל אביב הגישה מנה שמשביעה; המבקר קרא לזה \"פרובוקציה\"",
+  "caption": "מסעדת שף בנמל תל אביב הגישה השבוע לסועדים מנה עיקרית בגודל שהספיק לאדם בוגר, ועוררה סערה בקרב מבקרי האוכל. \"הצלחת הייתה מלאה, לא היה עליה קצף, ולא היה צריך להסביר לי מה אני אוכל,\" כתב מבקר מוביל. \"זה גובל בפרובוקציה.\" לפי המסעדה, מדובר בשניצל עם פירה ב-58 שקל. \"רצינו לנסות משהו נועז,\" אמר השף, ניב אשכנזי, 39. \"בפעם הבאה אולי אפילו נגיש לחם בלי לבקש.\"",
+  "section": "אוכל",
+  "visual_brief": "שף עם צלחת שניצל ופירה ענקית מחייך למצלמה במסעדה מעוצבת",
+  "image_queries": [
+    "chef big plate",
+    "schnitzel mashed potatoes",
+    "proud chef restaurant"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A proud Israeli chef with tattoos in a black apron in a minimalist designer restaurant, holding out a huge plate of schnitzel and mashed potatoes toward the camera, smiling straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+}
