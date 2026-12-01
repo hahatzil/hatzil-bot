@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-01-43",
+  "status": "new",
+  "created": "2026-12-01T21:35:00+02:00",
+  "story_url": "",
+  "section": "אוכל",
+  "reel_style": "news",
+  "reel_tag": "תל אביב",
+  "music": "news",
+  "headline": "מאפייה בתל אביב השיקה סופגנייה בלי פיסטוק, בלי לוטוס ובלי זהב; רק ריבה, ב-42 שקל",
+  "caption": "לקראת חנוכה הציגה מאפיית בוטיק בצפון תל אביב את \"הקלאסית\", סופגנייה עם ריבת תות ואבקת סוכר, ב-42 שקל. \"רצינו לחזור לשורשים,\" אמר הקונדיטור, איתי שגיא, 37. \"זה היה הכי נועז שעשינו.\" עד הצהריים נמכרו 600 יחידות, ונפתחה רשימת המתנה למהדורה מוגבלת עם אבקת סוכר משני הצדדים.",
+  "cast_en": "The baker (same man in every image): about 37, short beard, white baker's jacket, black cap.",
+  "reel_ticker": [],
+  "scenes": [
+    {
+      "text": "מבזק: מאפייה בתל אביב השיקה סופגנייה חדשה",
+      "prompt": "the baker in a trendy minimalist bakery presenting one plain jam doughnut on a small velvet cushion with both hands, looking straight into the camera with great pride"
+    },
+    {
+      "text": "בלי פיסטוק, בלי לוטוס ובלי עלי זהב",
+      "prompt": "a bakery display case full of extravagant gourmet doughnuts with gold leaf, pistachio cream and cookie toppings, and one plain sugar-dusted doughnut in the center on a pedestal, the baker behind the case looking straight into the camera"
+    },
+    {
+      "text": "רק ריבה. 42 שקל",
+      "prompt": "a young Israeli couple at the bakery counter holding up one plain jam doughnut and a receipt, looking straight into the camera thrilled, the baker smiling behind them"
+    }
+  ],
+  "needs_ai_image": false,
+  "image_queries": [],
+  "visual_brief": "מבזק עם 3 תמונות",
+  "ai_prompt": "",
+  "editor_note": "מבזק חדש, בלי הטקסט הרץ למטה. הבוט שולח 3 פרומפטים, תמונה לכל משפט."
+}

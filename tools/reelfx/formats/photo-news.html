@@ -25,6 +25,7 @@ body{background:#000}
 <script>
 const photos = buildPhotos($('#photos'));
 $('#lower .tag').textContent = REEL.tag || 'מבזק';
+if (!(REEL.ticker || []).length) { $('#ticker').style.display = 'none'; $('#lower').style.bottom = '170px'; }   // no ticker: Yair 1.12, the text at the bottom was unreadable
 { const one = (REEL.ticker || []).map(x => x.replace(/</g, '&lt;')).join(' &nbsp;•&nbsp; ') + ' &nbsp;•&nbsp; '; $('.run').innerHTML = one + one + one; }
 const FLASH = 1.3;                       // red "מבזק" over the first photo, then the sentences start
 const T0 = FLASH;

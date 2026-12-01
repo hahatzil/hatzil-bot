@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-01-42",
+  "status": "new",
+  "created": "2026-12-01T21:35:00+02:00",
+  "story_url": "",
+  "section": "צרכנות",
+  "reel_style": "news",
+  "reel_tag": "גבעתיים",
+  "music": "news",
+  "headline": "לקראת הסערה: תושב גבעתיים קנה 14 כיכרות לחם; הגשם צפוי להיפסק מחר ב-11:00",
+  "caption": "לקראת המערכת החורפית התרוקנו אמש (שלישי) מדפי הלחם בסופרמרקט ברחוב כצנלסון בגבעתיים. אחד הקונים, ערן מזרחי, 44, יצא מהסניף עם 14 כיכרות לחם ותשעה ליטר חלב. \"אף אחד לא יודע כמה זמן זה יימשך,\" אמר. לפי השירות המטאורולוגי, הגשם צפוי להיפסק מחר ב-11:00.",
+  "cast_en": "The shopper (same man in every image): about 44, balding, grey fleece jacket, jeans, very serious face.",
+  "reel_ticker": [],
+  "scenes": [
+    {
+      "text": "מבזק: לקראת הסערה, המדפים בסופר בגבעתיים התרוקנו",
+      "prompt": "completely empty bread shelves in a small Israeli supermarket, a young store worker in a uniform vest standing in front of them looking straight into the camera in shock"
+    },
+    {
+      "text": "תושב קנה 14 כיכרות לחם ו-9 ליטר חלב",
+      "prompt": "the shopper at a supermarket checkout, his arms overflowing with loaves of bread and milk cartons, looking straight into the camera with a grim, determined face"
+    },
+    {
+      "text": "התחזית: הגשם ייפסק מחר ב-11:00",
+      "prompt": "the shopper standing in his small apartment kitchen next to a tall pile of bread loaves and milk cartons on the table, bright sunshine coming through the window behind him, looking straight into the camera"
+    }
+  ],
+  "needs_ai_image": false,
+  "image_queries": [],
+  "visual_brief": "מבזק עם 3 תמונות",
+  "ai_prompt": "",
+  "editor_note": "מבזק חדש, בלי הטקסט הרץ למטה. הבוט שולח 3 פרומפטים, תמונה לכל משפט."
+}
