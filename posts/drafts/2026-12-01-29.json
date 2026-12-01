@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-29",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T19:25:00+02:00",
   "story_url": "",
   "headline": "הנהלת הקבוצה הביעה אמון מלא במאמן; הוא כבר ארז את המשרד",
@@ -13,5 +13,82 @@
     "sad football coach"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A resigned Israeli football coach in a club tracksuit walking out of a small stadium carrying a cardboard box with a whistle, a potted plant and a framed photo, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "A resigned Israeli football coach in a club tracksuit walking out of a small stadium carrying a cardboard box with a whistle, a potted plant and a framed photo, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ga6a01ed38870c5016b63ae8611fbf75dd20a6856f951812c8ed4ee695b221f79e89d0a3ff76f1932dd5795b00544f8c70c6a95beceb5da23d79a864b832bd0b6_1280.jpg",
+      "credit": "Pixabay / SyauqiFillah"
+    },
+    {
+      "url": "https://pixabay.com/get/gd06b38159ef8a8ff7c978d6e641639526e0a2ff2db68e595bcea6c8e86bce8108795045143ddddd3f9b2aab715f92463bb1af6a511fa9bd27aeb559b4d00f97f_1280.jpg",
+      "credit": "Pixabay / yogendras31"
+    },
+    {
+      "url": "https://pixabay.com/get/gacf7e9f733857f9d07a4b390a2ced285eea1209f68bdaf8fd04d6d1e4f4590f0423d0219101eefd148ac0990c48b43eddf6224bedff4ad3c94ebfb35056e6056_1280.jpg",
+      "credit": "Pixabay / luvmybry"
+    },
+    {
+      "url": "https://pixabay.com/get/g46782ec32d8cd5518af9b347975a4a4b60ad460db1184289b7fa222bd451737a010d8f9911f1a24ccd21cba2259b33385cc462d4cc6c08d762ca9dcba967e876_1280.jpg",
+      "credit": "Pixabay / datn"
+    },
+    {
+      "url": "https://pixabay.com/get/g9b3d4ebc07f6de1f26c3f2d0bb41a952d10411e6271cda540ef2c3051b067f11412aa9e04e28754a357a1a4e60d4f417415991497d9831319be10e1709d375ed_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/ga42c22085fc8eec998dacd430212a86cb8ac2de61427c11b86bed456a63bf48358b686df32a2d9bda77219fd2267a7316c7da752f74172c794a5edffb84e2c6c_1280.jpg",
+      "credit": "Pixabay / derJani"
+    },
+    {
+      "url": "https://pixabay.com/get/gc598d369ada97bca903aa50169807067ef9cf591de565ad18131df1e0c432e863941ec1fac6d222d6c9ee5c77f367153125be3f4ad6b3dde1f425186ddebfca6_1280.png",
+      "credit": "Pixabay / dhatchina"
+    },
+    {
+      "url": "https://pixabay.com/get/gc565f043af5c5d57dc94c768ccbde7b32ec4c6745e41ce26d6872c342d8997d26fafa1d670da29e4b67ec3a5f072e800c8f58fb943ef6057017445c9f31f4d0c_1280.jpg",
+      "credit": "Pixabay / 3093594"
+    },
+    {
+      "url": "https://pixabay.com/get/g87c9c544cef45569c32ccad7949dea602a889bed7e2ac8ed9bb0bdcbd13e6039d3bba0f169fa09b512792c1b4a0651f1ff434241a3955dff51e560fa86bbb800_1280.jpg",
+      "credit": "Pixabay / LukaszWyrwik"
+    },
+    {
+      "url": "https://pixabay.com/get/g65602103de095f171e454ea055b409cbac9571bd31bcb6f9ccacbc1a88b8c99f7d62887d9215ccbde1a597e67ec1dec3b5d5b05133af6a355c3d5cd19f6d3da4_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/gdb1dc13d6848f22ea0961f5cf5228b839160386e8d3d426b57a12f63bb89a5e040380476cb30f5c249f39ba07033c923da7b8f2b573bce2f03ace1de5c3e551a_1280.jpg",
+      "credit": "Pixabay / wgbieber"
+    },
+    {
+      "url": "https://pixabay.com/get/g825cea59549656eda894038dec6706bf74b3a3e92a76f927cebe11689229d83dc9051e351ea4bb4f3d00ba38480ff719356202f83ffdf011372426df786929d3_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20resigned%20Israeli%20football%20coach%20in%20a%20club%20tracksuit%20walking%20out%20of%20a%20small%20stadium%20carrying%20a%20cardboard%20box%20with%20a%20whistle%2C%20a%20potted%20plant%20and%20a%20framed%20photo%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20resigned%20Israeli%20football%20coach%20in%20a%20club%20tracksuit%20walking%20out%20of%20a%20small%20stadium%20carrying%20a%20cardboard%20box%20with%20a%20whistle%2C%20a%20potted%20plant%20and%20a%20framed%20photo%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20resigned%20Israeli%20football%20coach%20in%20a%20club%20tracksuit%20walking%20out%20of%20a%20small%20stadium%20carrying%20a%20cardboard%20box%20with%20a%20whistle%2C%20a%20potted%20plant%20and%20a%20framed%20photo%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / SyauqiFillah",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-29-v1.jpg",
+  "tg_message_ids": [
+    1619,
+    1620,
+    1626
+  ],
+  "active_message_id": 1619,
+  "kb": 4
 }

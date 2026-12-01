@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-33",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T19:25:00+02:00",
   "story_url": "",
   "headline": "אמא מבת ים הודיעה שהיא \"לא כועסת\"; המשפחה ארזה תיק חירום",
@@ -13,5 +13,82 @@
     "angry mom smiling"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli mother in her early 60s sitting very upright at her kitchen table with arms crossed, a full pot on the stove behind her, giving a tight, too-calm smile straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "An Israeli mother in her early 60s sitting very upright at her kitchen table with arms crossed, a full pot on the stove behind her, giving a tight, too-calm smile straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g1990c2c8f22dcc6f8d7f1ec7110a194eb0008d8dec416adecdb5f071865da77d6860ce071075c738f537978d4b8830ece9fe4dea9f254926dd706e4c2c4777ca_1280.jpg",
+      "credit": "Pixabay / Photoshoot4You"
+    },
+    {
+      "url": "https://pixabay.com/get/g775991d2edfcf0d8cd4a9294db14ea7a30f2a32f8f94782b2ec4f5dadeebb26b61a7fcb4bd3d9714d7f2e17d20b8780a039b41d08625e40b749a1eb0678f5bac_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://pixabay.com/get/g61f7d748c2c73190fefe25576a8ef585151338243efef05e93cf99427262d1c604c8ba9704dee5c13c7e5cf2ae927efaae28ed8e85027640c5b1113eea8e1069_1280.jpg",
+      "credit": "Pixabay / Jupilu"
+    },
+    {
+      "url": "https://pixabay.com/get/g2bcd62bbfe928232df7ddba9aa76fba626ebc7593b8ad08b937adb1c1ed9adcbe698eae99c3a808beafd9d6c376d9064cf8e1a6aef17e696ff040940a2780ebb_1280.jpg",
+      "credit": "Pixabay / JerzyGórecki"
+    },
+    {
+      "url": "https://pixabay.com/get/g2c80d583c6d643f98b946ede9d118a460d70a24c8bb74de0bf880dd838e97ec2065f36a3ca8e165989908643d3c7dbc0ba043eedae06143665f26632f82dbbf4_1280.jpg",
+      "credit": "Pixabay / Finn-b"
+    },
+    {
+      "url": "https://pixabay.com/get/g38556c182a6cf6ab4443c7a0b0fd97358759929dab4c4792c46de97cf4980f5046ae3661bcc611b3354255744201e06b651c6a5c3968120b44e61466f080ab61_1280.jpg",
+      "credit": "Pixabay / neildodhia"
+    },
+    {
+      "url": "https://pixabay.com/get/ge3f642eca91555b75d26d66379743beadda6c42daf7d80f943fe503f6b75eb5b301a9405f03f535c7c7515e493ed575aaa89728b64aabd9820b35bd64f7b2e19_1280.jpg",
+      "credit": "Pixabay / Schäferle"
+    },
+    {
+      "url": "https://pixabay.com/get/ge381f85584a5166fa6bbcee0f4d69eb4da9cda578bd66d8738c9adf71f993a2e6dbf14e4b4fcaf8b679720a1bd8efa33b2eb40e0c6759d9c911aa3a79a77a5a1_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g115560c7e52250a990e9598b8137f979f62055a37425f12c1723ef15e2b9167417c0ec9db3edfbca8e19cd0cc1a4d44f40cf5630fa170232588a18998e87d005_1280.jpg",
+      "credit": "Pixabay / AbsolutVision"
+    },
+    {
+      "url": "https://pixabay.com/get/g49a1b38bd21d0cb911c8e46aecdbc74e552ef8767a4a5da26ede42eb39deb8a70a2d86da07993fb89b05b1934bf6be613e2845067c13dff466f6319fb77a6d82_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd28489def94ce0a2334ba62d6a33361b395c53d9ab6a7a0c40ea6feaf3ce2028aad7912a872e908c4101507f2b23c35b4ee752e6a5c086a2b2b84b45d24931a_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/g262a9dcfad88a046e333f750c4b12769fe04f76a1531951788bdadff3065f1ac60ff91ec3f873922b092b91d73c362d1b7a8835b49387865abccfefb6e196a08_1280.jpg",
+      "credit": "Pixabay / serrano1004"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20mother%20in%20her%20early%2060s%20sitting%20very%20upright%20at%20her%20kitchen%20table%20with%20arms%20crossed%2C%20a%20full%20pot%20on%20the%20stove%20behind%20her%2C%20giving%20a%20tight%2C%20too-calm%20smile%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20mother%20in%20her%20early%2060s%20sitting%20very%20upright%20at%20her%20kitchen%20table%20with%20arms%20crossed%2C%20a%20full%20pot%20on%20the%20stove%20behind%20her%2C%20giving%20a%20tight%2C%20too-calm%20smile%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20mother%20in%20her%20early%2060s%20sitting%20very%20upright%20at%20her%20kitchen%20table%20with%20arms%20crossed%2C%20a%20full%20pot%20on%20the%20stove%20behind%20her%2C%20giving%20a%20tight%2C%20too-calm%20smile%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Photoshoot4You",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-33-v1.jpg",
+  "tg_message_ids": [
+    1651,
+    1652,
+    1658
+  ],
+  "active_message_id": 1651,
+  "kb": 4
 }

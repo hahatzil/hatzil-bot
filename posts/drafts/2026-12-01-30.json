@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-30",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T19:25:00+02:00",
   "story_url": "",
   "headline": "חדר כושר בפתח תקווה אישר ביטול מנוי בתוך 14 חודשים בלבד",
@@ -13,5 +13,82 @@
     "gym reception desk"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An exhausted Israeli man in his 30s standing at a gym reception desk holding a tall stack of forms and a stamped envelope, a cheerful receptionist behind him, looking straight at the camera with dead eyes. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "An exhausted Israeli man in his 30s standing at a gym reception desk holding a tall stack of forms and a stamped envelope, a cheerful receptionist behind him, looking straight at the camera with dead eyes. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g773446b4ee39e359cde50a288809c614e1244038e50be3946ba6f356224ce76e4a4cd2350cf4b192779c8e5679d1efe9d6d9f62ec050f39bdf3c00f2b53f5eba_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g0af28f98837a7ab11790db25d80af6d484ad5a64cbac729c3451e78fe69348582ff050ed230056dcad92b43c67c87da03a7e1649b1adc4415c9d8182bbe045a6_1280.jpg",
+      "credit": "Pixabay / F1Digitals"
+    },
+    {
+      "url": "https://pixabay.com/get/gcd21ed97392323f022f37a291a2104b4282f983d211feb8d6f9b008698ee28fb7fc28ef7077ee0af54936bb312e463a1517c8f5ddff9308615c7c96082dd50f3_1280.jpg",
+      "credit": "Pixabay / Rodrigo_SalomonHC"
+    },
+    {
+      "url": "https://pixabay.com/get/g842da7146d85dac2e60469c0c83334b599c2a04b35fae49a4a77a8392cc615e7635a3f08ddf4364dfeef05db1385dea6dd05f78e9b246294b2e6d791412f3f6e_1280.jpg",
+      "credit": "Pixabay / 5132824"
+    },
+    {
+      "url": "https://pixabay.com/get/g96a16f150b81fc92922f53d8a8329431b2b0e216abd4d24dde5502293d7d502aba898287d49a05b0082bca60911839af80108268a33d0ab4c608c149d9c98f57_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g21bd81a754cacc8334413b1c9c1a443cf5d59c7a93a883d13b0db1fef70039240bca8d89296da3a04966daf473c48c527617cb3fe6130744f130bd6e46547b18_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/gc529fd1d6c84ad07fd8625dbc295d74f6c967780dfc15394d53a5a91c4f5902ed580673dd7fc685fa08add3720bd331f16d5699676dd579c63a396c186f002d1_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gcadd209062404b84ebc515b9f150558e0070d1fbcb3b6dc9229067847abf0a58488090af801b8dca5fb97f3387ed72aaa58073d879f6979724ed477cf821c954_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://pixabay.com/get/gdd5f3c5a3c5e94f61b638131f996510692d81c44dbdedd479c37dcf690db2180dbb4cbe9b688f9dc48297bf5b0e78ffbb197dd33947acc623e3e4aae9b36c172_1280.jpg",
+      "credit": "Pixabay / AS_Photography"
+    },
+    {
+      "url": "https://pixabay.com/get/gcfb9f56cc8673a6a8c14890210563bf9e09b41f8aee2df74f552d6bea8745df06c889a725b3b74fc17798fa96324c9db2fe9b320cd0cd2949fbb46d8d37880b3_1280.jpg",
+      "credit": "Pixabay / lukaszdylka"
+    },
+    {
+      "url": "https://pixabay.com/get/gf8215741b44f84e3ee2282022e3f36f9cc02c7b8dd0fecee77f0d1a4b2ff9056c1d1ab790307407cf6af3ed8486494175b6c7cd80a60916dfd9b55b5f16d632d_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gca199e18f39fbc6f426ee538721e71ec249d3afcb88879d668b974bc25e25729a615eaa51d902a7a9d9eb912dc36f17a248fe4685a010f9d51e2a6268d262f17_1280.jpg",
+      "credit": "Pixabay / Rodrigo_SalomonHC"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20exhausted%20Israeli%20man%20in%20his%2030s%20standing%20at%20a%20gym%20reception%20desk%20holding%20a%20tall%20stack%20of%20forms%20and%20a%20stamped%20envelope%2C%20a%20cheerful%20receptionist%20behind%20him%2C%20looking%20straight%20at%20the%20camera%20with%20dead%20eyes.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20exhausted%20Israeli%20man%20in%20his%2030s%20standing%20at%20a%20gym%20reception%20desk%20holding%20a%20tall%20stack%20of%20forms%20and%20a%20stamped%20envelope%2C%20a%20cheerful%20receptionist%20behind%20him%2C%20looking%20straight%20at%20the%20camera%20with%20dead%20eyes.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20exhausted%20Israeli%20man%20in%20his%2030s%20standing%20at%20a%20gym%20reception%20desk%20holding%20a%20tall%20stack%20of%20forms%20and%20a%20stamped%20envelope%2C%20a%20cheerful%20receptionist%20behind%20him%2C%20looking%20straight%20at%20the%20camera%20with%20dead%20eyes.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StockSnap",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-30-v1.jpg",
+  "tg_message_ids": [
+    1627,
+    1628,
+    1634
+  ],
+  "active_message_id": 1627,
+  "kb": 4
 }

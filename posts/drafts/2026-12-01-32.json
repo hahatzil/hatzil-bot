@@ -1,6 +1,6 @@
 {
   "id": "2026-12-01-32",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T19:25:00+02:00",
   "story_url": "",
   "headline": "ראש העיר הכריז על מהפכה תחבורתית; בשלב הראשון ייצבע פס לבן",
@@ -13,5 +13,82 @@
     "painting road line"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli municipal worker in an orange vest kneeling on an asphalt road with a small paint roller beside one short white line, a ribbon-cutting ceremony with balloons and officials in suits behind him, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+  "ai_prompt": "An Israeli municipal worker in an orange vest kneeling on an asphalt road with a small paint roller beside one short white line, a ribbon-cutting ceremony with balloons and officials in suits behind him, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g70de0e6b3f4a5ed8defeb421394463648fc76eddfa3b9e6ad1b7aafdba0f12fd8c1d186eb20e66d3e9127cd161ea4bd12ad76568903753608806116252e9f788_1280.jpg",
+      "credit": "Pixabay / luan_aqua"
+    },
+    {
+      "url": "https://pixabay.com/get/g154d8e215e75a910308dca60ca3222badedc7bc7d56e1c0559fd47a7ed1380ba2d22deba7208415b6005e8abccbb2ca9ecd713fef6aaf66757fefaeb24339194_1280.jpg",
+      "credit": "Pixabay / mcmike"
+    },
+    {
+      "url": "https://pixabay.com/get/g1703c742412a9c7483a29877c150025f2fa7150453ec5572fa015ac8238bf6504cda6ab7d17f6f9db4e382fa8c3f5e83a6d185f7129eed56e12fb527bc5c6b73_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://pixabay.com/get/g0fa3667e0426d1f4be7c6ce2d1291b03140d97e1a787044687f8e997a3449b4a9d76f5ce21f3ea67070fd855cf665edec4ffd83e682a1364f4f3f7b569749e03_1280.jpg",
+      "credit": "Pixabay / jwasharapol"
+    },
+    {
+      "url": "https://pixabay.com/get/g674815dca288543c45d4b9a0915ff1c1c5c040bfd036c271b9ea3b764bfedee632e5a64e3614c6bdd66cc04d2aa786dd8df5c68d46edff438506476dee19949d_1280.jpg",
+      "credit": "Pixabay / AlarconAudiovisual"
+    },
+    {
+      "url": "https://pixabay.com/get/g5a32aaff369ab3f1bfe3832953a89b6b867a1309989ec344a5738e2190c9a0aef3825932af8e9b2a5cc065b49d4cf9ae416921dd12b73afddc76313724a8a846_1280.jpg",
+      "credit": "Pixabay / 422737"
+    },
+    {
+      "url": "https://pixabay.com/get/g377e059b6566b44a682c7995d2b4067498416aeaf0a47c4a8075fc33d22b1afa6b78e9778417c71b1b9c8400e1723920236ccd4cfb177c27340cabc47f57e9d0_1280.jpg",
+      "credit": "Pixabay / OlinEJ"
+    },
+    {
+      "url": "https://pixabay.com/get/g8313fa31ae76606f43f10700ff31c6482b5625c5fb8616486675bad503b1bfcb64d4a233aafdf07b67828d947f5598752e183d8cc6a6385abb2654169cff3cc4_1280.jpg",
+      "credit": "Pixabay / mapricor"
+    },
+    {
+      "url": "https://pixabay.com/get/gbaf95c95126943babd712053fcfab2d2446f8ae043c228973a9e9c53a8e90a95690169284b8d61f52b239660bcea49aa03e02124fdbf35bec8ba97cabe43b343_1280.jpg",
+      "credit": "Pixabay / gangphoto34420"
+    },
+    {
+      "url": "https://pixabay.com/get/g645ed117ed5b1b0fea0e830c19b5d5df1cea5ecc8fba09f4f5b3e83f9a15a74b6e457e621dfd63ce2e54c87cbbb77205d464833d8862a79cab605f62da5694d1_1280.jpg",
+      "credit": "Pixabay / athree23"
+    },
+    {
+      "url": "https://pixabay.com/get/g27b70ff823868b748eb56b65970f7301d529ba61aa726b5ac614a0a1854928d67f1850b5f36c78a80a63e7cae9f91037c4128b8bbb9bdcc92e2a56823e64621b_1280.jpg",
+      "credit": "Pixabay / Jdexter"
+    },
+    {
+      "url": "https://pixabay.com/get/g14632dede48eedf6e18ba18042fb108662f705728d2e56f54b451cd8e13afb6addf4407363bd8d5b3f84d94cf25949939a1e68a14e791b1fa527197d8357483c_1280.jpg",
+      "credit": "Pixabay / 422737"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20municipal%20worker%20in%20an%20orange%20vest%20kneeling%20on%20an%20asphalt%20road%20with%20a%20small%20paint%20roller%20beside%20one%20short%20white%20line%2C%20a%20ribbon-cutting%20ceremony%20with%20balloons%20and%20officials%20in%20suits%20behind%20him%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20municipal%20worker%20in%20an%20orange%20vest%20kneeling%20on%20an%20asphalt%20road%20with%20a%20small%20paint%20roller%20beside%20one%20short%20white%20line%2C%20a%20ribbon-cutting%20ceremony%20with%20balloons%20and%20officials%20in%20suits%20behind%20him%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20municipal%20worker%20in%20an%20orange%20vest%20kneeling%20on%20an%20asphalt%20road%20with%20a%20small%20paint%20roller%20beside%20one%20short%20white%20line%2C%20a%20ribbon-cutting%20ceremony%20with%20balloons%20and%20officials%20in%20suits%20behind%20him%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20staged%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20looking%20straight%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / luan_aqua",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-32-v1.jpg",
+  "tg_message_ids": [
+    1643,
+    1644,
+    1650
+  ],
+  "active_message_id": 1643,
+  "kb": 4
 }
