@@ -50,7 +50,84 @@
   ],
   "ai_prompt": "a rainy apartment window with blurred city lights behind it, raindrops on glass, no people",
   "id": "2026-12-01-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gaaa2422b92712c0cf2bbcaefc3ab969d976127f2f13b835cecf6dc6923be973b7d5520017185fa46f56d6f5148dace33b69f67f9060d3f81a61b292b64b32412_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc0fa2f0784f24e5066eebafe7a379bd870838f38ccdc3eaf19246e114c1241ea794d5a15ce66962a3e79d8accdcb1eece5a76fe195f9217a689467215df0cc23_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga88b1c2668963b3039614b4b15e11e30e039edb94138a0d0457b74d365af6d0c219b37f646ef9112f6e977b12fc612ff2933d9768abb759c1028f89bd1dda534_1280.jpg",
+      "credit": "Pixabay / Pix-Off"
+    },
+    {
+      "url": "https://pixabay.com/get/ged844feeb464b4045b60ff463eb05346c11aa700f3b79ffdff12fc8328870852024a7bdbf07bfed85c2a6725332d3c01a24e57a9777a0ea618a241ff6c003c74_1280.jpg",
+      "credit": "Pixabay / Olichel"
+    },
+    {
+      "url": "https://pixabay.com/get/gc705faf36f68fde17376a655c7e71a7b53f487acf2862a8a6742e02ac562803baedf24bdb76ff9b6c2f57d14f840c776f1528c094775902bb591d5d1137216cb_1280.jpg",
+      "credit": "Pixabay / hasogr"
+    },
+    {
+      "url": "https://pixabay.com/get/g8fd7e97248473d0de57288b9e4b9a7ac59dd451e098858e1c7648f4ed39af78652e233c9225eddf984f2d5fc834acc6dafe3f99ba129893da4aa383392c8c788_1280.jpg",
+      "credit": "Pixabay / bobrov69"
+    },
+    {
+      "url": "https://pixabay.com/get/g1af07966c49d9aa505f5abb82ccb4d0ae4ef050ef3c15397fe772ddddb1d530d7b939b942af467bcf50d52942cd15f3d472e31ca937d3205c8e7f1f729d06f61_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g8ff3f00496633110735daad5020b93ab25ff949fd7913a02dd46373a569fc80828a00b1ab85c5113692afff50b854c8a52a4167fecc32d7baa528f5929b38aa0_1280.jpg",
+      "credit": "Pixabay / cskkkk"
+    },
+    {
+      "url": "https://pixabay.com/get/ge62a98cd0c0aab4e5ee722be5fd36a6a8903e5b34937984bf1deaea48ddea3ce45f7d657407e53242a8fb6d7ef7a9deafbd7977bdb86e559af7e151b32d0050f_1280.jpg",
+      "credit": "Pixabay / rliessum"
+    },
+    {
+      "url": "https://pixabay.com/get/g0b8c8046fd623868a681cc981c9ef7937755e1765f97536b5f8eb70ce30245844d82825a0b167b8f994e86285b40a24509240e82a821efb6d12481527f6c3a5b_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gd65af3aa29aa2a1a42ae15c558423ea737929e431eede003cf5e61c8829f5011372cb0c64e1a0576bac3d61367231cfb151db04a05d609fe9e9905b5824eb10c_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ge49e7f4a7b0894866bb48e46d115b5aa0b65884670cd82f8839c1b97b9bc1c8c1714af8b9e111b87b8baa4f8103cc6a33ec8a80fa0c51f90ace3ecdfbc76c077_1280.jpg",
+      "credit": "Pixabay / 495756"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20rainy%20apartment%20window%20with%20blurred%20city%20lights%20behind%20it%2C%20raindrops%20on%20glass%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20rainy%20apartment%20window%20with%20blurred%20city%20lights%20behind%20it%2C%20raindrops%20on%20glass%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20rainy%20apartment%20window%20with%20blurred%20city%20lights%20behind%20it%2C%20raindrops%20on%20glass%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-11-v1.jpg",
+  "tg_message_ids": [
+    1473,
+    1474,
+    1480
+  ],
+  "active_message_id": 1473,
+  "kb": 4
 }

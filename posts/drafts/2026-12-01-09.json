@@ -11,7 +11,84 @@
   "needs_ai_image": false,
   "ai_prompt": "a dark server room with blinking lights and one big red off switch on the wall, editorial tech photo",
   "id": "2026-12-01-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gccf6a8d8c7b85bf2a5b685f66feb71808fd8198e221a3b099964ad4e4588cfcddd06f46a5af899174f07708cd7d89bb56550fc5c9bd310f516f9d5526f2c496e_1280.jpg",
+      "credit": "Pixabay / Schäferle"
+    },
+    {
+      "url": "https://pixabay.com/get/g4a83b02e048e32a8de6c635fd3f5d00f0e92985fa34dcbeb8b3c83eb95ed142818a9b1e5e0e76cf4966a68a218a8b3bfc000497676d41fb1392b7e8942ce6ced_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga8ce3f3018cfa52faba15c6d54bc3be725eb97f0eaa83399e121682c74f02b29b19adc5a65b8eab4449e43db7ba4eb309228cf9855271ede44cdb8d0526cf7fc_1280.jpg",
+      "credit": "Pixabay / 422737"
+    },
+    {
+      "url": "https://pixabay.com/get/g7adbf2a31bb03694f54afeb04d11f93f0537c1127882541a3ceac3bad7696382fe44e42077259ef2ba09ec06a7d639a598835f73738baa7611e5672d42459ec9_1280.jpg",
+      "credit": "Pixabay / 11287688"
+    },
+    {
+      "url": "https://pixabay.com/get/g28a3ccdf1d00fa8a2d92353673c42ff85121e490482160a78a2f1276a0b6388bbb0725524aaba6cc4a6c3a196ecdc073b8339099c41319c92d65751089a917b4_1280.png",
+      "credit": "Pixabay / Boskampi"
+    },
+    {
+      "url": "https://pixabay.com/get/gb55ce0c4a0c05724e5135ed7a7aeb70d93e4ff011099c7b128c8ec507bdbe064d4f14bf699b5bd992a76a1a1369d600d897c47078ac1b20dd0d4654af9f34b32_1280.jpg",
+      "credit": "Pixabay / Deniz_Turgut"
+    },
+    {
+      "url": "https://pixabay.com/get/gc1c44cb3b8159031c3c05ba3694d4a8f69fd60d77a44821a66c509adbbbbf3bd64a3521c8b95e65c5595ab70ee0ba0d4ca5385aebebcd75d880d77504edc1bf9_1280.jpg",
+      "credit": "Pixabay / u_bc2fqtvsus"
+    },
+    {
+      "url": "https://pixabay.com/get/ge3e097aa3a1a8327c4edc3e988012550b58eed53956d52fc863731d1a4258e40fce520f3d25000fe919aeea8d0aa47e12aad53a3b17815c6d2b3d25fdfdb3e54_1280.jpg",
+      "credit": "Pixabay / iAmMrRob"
+    },
+    {
+      "url": "https://pixabay.com/get/g019ebb3d7859878f5273c544a1e87539d2f0f382522e569050de3bc4cbd174717619d678c950c4c7b9e033f541000f6414ffb7869d1314b41022e637c899902b_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g94a72814c2deeea171f2553f442ffcdc695bbd6f384b969d2a8459ccfd8722c6be55ec1559b76ced6d2650f1eda97e7e2da512c1a0158a2c4e66e6331f0a0c09_1280.jpg",
+      "credit": "Pixabay / Yng_saad"
+    },
+    {
+      "url": "https://pixabay.com/get/gbc7bfdff61867a637d096edd201c862a7bdee5860447de944cb83ea196689bc66860d9276e7d2c7bb9ba8ad45b25652c86ad6349ab88b5aa21088c3e2d7d4a12_1280.jpg",
+      "credit": "Pixabay / doki7"
+    },
+    {
+      "url": "https://pixabay.com/get/g19e27354c0a89c7707daa8f61ba5ac8affe047451b52500f15d37809e59e4bf6714596e1b134115e5d742f2adb22aec7c6d0069368d4fb4d8060d48ef6b6fced_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20dark%20server%20room%20with%20blinking%20lights%20and%20one%20big%20red%20off%20switch%20on%20the%20wall%2C%20editorial%20tech%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20dark%20server%20room%20with%20blinking%20lights%20and%20one%20big%20red%20off%20switch%20on%20the%20wall%2C%20editorial%20tech%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20dark%20server%20room%20with%20blinking%20lights%20and%20one%20big%20red%20off%20switch%20on%20the%20wall%2C%20editorial%20tech%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Schäferle",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-09-v1.jpg",
+  "tg_message_ids": [
+    1457,
+    1458,
+    1464
+  ],
+  "active_message_id": 1457,
+  "kb": 4
 }

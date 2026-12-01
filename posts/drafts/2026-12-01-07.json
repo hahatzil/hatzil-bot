@@ -11,7 +11,84 @@
   "needs_ai_image": false,
   "ai_prompt": "an empty military briefing room with a large table, maps and screens, editorial news photo",
   "id": "2026-12-01-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf423d1c8442c47e00fb6adc0261bbf0aaa558af9367a34e469e06f4499938309e35153a572afba742502fbbd4e2bc697f47b276432cad823b2cc7e91b20eee6b_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g1079cbda4336dc4102e0b994e8453c688eb65ff2596785da710268ea42fa82a45c2b11abb977ba8ab888da2ed0318e8e7a0af34c12bb21c59fb40819bb9d58a3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga142e22e95aea47a4a1d6df246b9eb24f79379eb059921828928c6c56e5525930471fff629adf780f9bc4360a7222b65b8242999820b2734c7bb5a0410258eb5_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g3f5ad5ad6685e54918caa25486e58bca67304bf1bde935266e8a20bc3df85a2ba4943eb56fd07a1153a2f9564f9a0bc8dad3c4ce9ea5fcb779cb33a21614b05b_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g00176f123ea5fd8a6f12d53ef69bbf2550b5a7e4e6d8701299de4308943a6612f6396b154eef2263c887edb4c2f2da279cc36c159f0f69a1e85846dd8c5d81f5_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g826eac95afad3b649d3aa13780f4782742015392225eef4ace1096a41cd61f8ddb01d3a9dac301e8d6b8c5782665c3e0ddbb4a91255118e8ae4c83251882c647_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gba2e7b4bf773fad74a363609ab3f0f920d54a8f1b767c6e1edfc68c483503de87d6509d0d69058761af5d5a7d0084d68cf234c8de3c124d73a16c2093646734c_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g655a45e9046ec9199bc17b5cc57d24a6554dd655a3fbf7fd8963832e55cea40f3c7c84b6aa19631be3173729f688c8ed3d6d517441d23005d23d6f2e38a2f8c6_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5cefeb8c1e9c883b50e01381c64537ff3dd9bca0a1c902e9c6352785dda9f948fc49db15df35f151f6d25d160714218b6df3ab75423d2c6f933c3564b2128817_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g1597fbcd90eb261278c3ae28db2604746d042c2a909eb7bab2e3c91a1e1f161a10666298512bac8c11b4e821665832d1712441b9e6f51f627c0c27962c947140_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gae368c8ca0897480d9c5537462a62c653c5ba2ffcfebcc9ce5033f7bd7b101c88775aa75c8f62addf9dbcd6982ff040384dcef3734b663ab870bf0a4ecfb222e_1280.jpg",
+      "credit": "Pixabay / RandyJost"
+    },
+    {
+      "url": "https://pixabay.com/get/g05a6149e78bdbf4fb371cec3e233161b624c26742e50fee24e391a694885a96f3068babb2a95889a51885bbc56ab93fde757e39ddd743566e109fab5a8e30bc3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20military%20briefing%20room%20with%20a%20large%20table%2C%20maps%20and%20screens%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20military%20briefing%20room%20with%20a%20large%20table%2C%20maps%20and%20screens%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20military%20briefing%20room%20with%20a%20large%20table%2C%20maps%20and%20screens%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-07-v1.jpg",
+  "tg_message_ids": [
+    1441,
+    1442,
+    1448
+  ],
+  "active_message_id": 1441,
+  "kb": 4
 }

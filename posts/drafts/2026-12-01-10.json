@@ -11,7 +11,84 @@
   "needs_ai_image": false,
   "ai_prompt": "a pair of brand new expensive rain boots standing by an apartment front door, rain on the window, editorial photo",
   "id": "2026-12-01-10",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ga95e7f0fb953314dea7503ac8367b6fa41eeb58f27afb3ccc8e094ccd5b6f0835ac31469da1db717107a9766eb5a63da1fbb80e6f0b682ec9afcae3e79f279ca_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/gefdf6c80bb24bd5bf9cce4e501c38f5af2643ea629eea36a8645897d60127efd9983227ab07a7c81e4d8520433d84aa1afc1bbe7113e0b1abec8f0fc25814aa3_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/gb6239ecfd1cc15b3373706487dfd336d995d4b4bf69097bbc354c31179b1c5c23a86e742bb88ce5f7be2569c22459c5bf19e4ef233341e140794ed15ff3f5946_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/gc18e87a14c69df5a0fac7ee3c264dc2045e366854f6cd320857386985feddd6781bdc8fbc80940ca9e8a3ce45949af768cc814d8f643484e7890404cd8d6d5d4_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g3e4d658bb6cd3698a7b74ac6dd329738040717285646d77079865177e53d46ab0f2ba06fc4662962ef1cbace99d9aa832f38ac96cfbfabab6b6500ccea5f629e_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/ged248508623639a7cfdaad05c2284fbf653d5aeae1b7f8f757db65f8f3bc773e451a9fe9cadaa2b74b53d0571023e32f7642a7fa953830335cc839b0ba5fbbff_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/gc18f783a2da6035defd2be05171651b90c77241e06e989e6918484d2e76861e452b298254254d2a329dde8543b26943e39f8e96b6d355322309240f83387a1d3_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g2379be2c92dd2be1ac2e4f5d93abc7e23b2bd06056a1801541b472cda30de4344a7a8ab9a313329d0016a9c88acb0a9e79dd6684f9ca7d53a7e6fa2e22160780_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g3f2f2f48efe75245ceae0e5ea53dc81378fee86d4557f7203d5522fd49d4c951c9a975c45401c812b8e7b113f42cab5f246f7ba9f59c0f4ace2547f522079ad9_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g2e8f83d2ea76bec14883140349d52cf0600d5ed555b0b219654c919b49463d2636b97111d34b7f751fff055120bae64ee35499c342beb4adaaec96a9e6f9aba4_1280.jpg",
+      "credit": "Pixabay / OnzeCreativitijd"
+    },
+    {
+      "url": "https://pixabay.com/get/g07bc9751cfe14b80511afc53cea294cf622090e59d6c5b36778b24cd40f8c32299cbc4067ea6e48680bdecb41a0841e23932b928d0d7a114483e65b359f29ef6_1280.jpg",
+      "credit": "Pixabay / OnzeCreativitijd"
+    },
+    {
+      "url": "https://pixabay.com/get/g4b24677ac15f7175eed4386e35743e229bc716f034ff4e1a07d3099c3f9e398f4a66702f832cdeda66c8b105fd136a654fbb3344af12a4484fba5b98b9d2bdb2_1280.jpg",
+      "credit": "Pixabay / OnzeCreativitijd"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20pair%20of%20brand%20new%20expensive%20rain%20boots%20standing%20by%20an%20apartment%20front%20door%2C%20rain%20on%20the%20window%2C%20editorial%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20pair%20of%20brand%20new%20expensive%20rain%20boots%20standing%20by%20an%20apartment%20front%20door%2C%20rain%20on%20the%20window%2C%20editorial%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20pair%20of%20brand%20new%20expensive%20rain%20boots%20standing%20by%20an%20apartment%20front%20door%2C%20rain%20on%20the%20window%2C%20editorial%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / JillWellington",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-10-v1.jpg",
+  "tg_message_ids": [
+    1465,
+    1466,
+    1472
+  ],
+  "active_message_id": 1465,
+  "kb": 4
 }

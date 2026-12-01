@@ -11,7 +11,84 @@
   "needs_ai_image": false,
   "ai_prompt": "a wild boar standing at the top of old stone stairs in a Haifa neighborhood at dusk, editorial news photo",
   "id": "2026-12-01-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-01T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge3824336d89931deb7ceb1b58b6d8c6b4753e4953aa5f5e472ccf57db2bfd6261dfa62e0efa3e89b1dcd583838bde3ddb2715a7e0dd3945e264db723229578c3_1280.jpg",
+      "credit": "Pixabay / Paul_Henri"
+    },
+    {
+      "url": "https://pixabay.com/get/g36fa2d77ff8e937e303549f1108ef4b6587fb0c4e763e126e94adcea55a2c0b877e71e7ebdef8d1bb2d25527d9fa73d67f54efd5bce1caf22c324fb1cfb1726c_1280.jpg",
+      "credit": "Pixabay / Paul_Henri"
+    },
+    {
+      "url": "https://pixabay.com/get/g5802c509a5437bcd027c5bd9aff4975737bc7522dbe9e5847f70bf14ed44e0c1a6b7fbcc53cead26fafd232dea08796e200b5357031f502936010c9a66474644_1280.jpg",
+      "credit": "Pixabay / Paul_Henri"
+    },
+    {
+      "url": "https://pixabay.com/get/gf2262ebd19d9e8d70928c054ede61cba48874c114f368a3e3e4016b7f74c885e5cad8b7f04e2b13e1e60b56a27886e86b8b21062745fe278db49ea3e9d737030_1280.jpg",
+      "credit": "Pixabay / cocoparisienne"
+    },
+    {
+      "url": "https://pixabay.com/get/g5931b8c53b18bc20fa025b48257e3054ec06d565a7802f93897aba58e1453315d6556c12ad0bd7918f50bbbde5ea6448a9bec86eb029c32ad389c2aed6144f3f_1280.jpg",
+      "credit": "Pixabay / cocoparisienne"
+    },
+    {
+      "url": "https://pixabay.com/get/g33fefd82d4561481717864b4931c4149411008b68f2329de1795dd87bffe528628e9cebf10d100155cba0b4ff86fa796b24d4975b8a90bf75484357ba9463b25_1280.jpg",
+      "credit": "Pixabay / cocoparisienne"
+    },
+    {
+      "url": "https://pixabay.com/get/g7143f6c6dd5d3a4a7fda2bb00844b7ea52eafbbd4535e40e49bd87cd714ac6b49f5cffbb33c1996b6a5e05899840fb886183d47c799e7b17f2834aaf2b751da6_1280.jpg",
+      "credit": "Pixabay / ambquinn"
+    },
+    {
+      "url": "https://pixabay.com/get/g993ce965d37f1e18aca813456f796a7568345cb924e54c5148c05d83e4ed4ee3d21f6eec090e13547848ee5ef30e06286ed0b3876d4753b3c106ac0e541b84ba_1280.jpg",
+      "credit": "Pixabay / ambquinn"
+    },
+    {
+      "url": "https://pixabay.com/get/gf023556e9da227f1d11ffe300a2e43a5ac13d73faef8897f157f0d17dc398f5617ad2d0de3c992c52c2d68c7d876980791615acf907d35080fc996b7d83a983f_1280.jpg",
+      "credit": "Pixabay / Wolfgang_Hasselmann"
+    },
+    {
+      "url": "https://pixabay.com/get/g2b9656b27c8f6e56a77f9ec3fb58bd6b10424a875fbba3043ad95ed896e0a959fe6200ce809272ed48125ad71030a9db6a3fd6fd581498981ef813e2b6557753_1280.jpg",
+      "credit": "Pixabay / Mikewildadventure"
+    },
+    {
+      "url": "https://pixabay.com/get/g8e2650674afe3803d41f808e6c51866de719c4c6f5016506ee590f6a3567f10ac72043dca81e9400489e92f8962709dac86f0ba5d85e8e9a86ef2a99e3d52edb_1280.jpg",
+      "credit": "Pixabay / Mikewildadventure"
+    },
+    {
+      "url": "https://pixabay.com/get/g0a5f5f8203ce3bad94a63625eae66889d8621e9b66e6e90f7bb58f331071f2237ec58096a35f6ef32fd59fd4ce8ec96e_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20wild%20boar%20standing%20at%20the%20top%20of%20old%20stone%20stairs%20in%20a%20Haifa%20neighborhood%20at%20dusk%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20wild%20boar%20standing%20at%20the%20top%20of%20old%20stone%20stairs%20in%20a%20Haifa%20neighborhood%20at%20dusk%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20wild%20boar%20standing%20at%20the%20top%20of%20old%20stone%20stairs%20in%20a%20Haifa%20neighborhood%20at%20dusk%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Paul_Henri",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-01-08-v1.jpg",
+  "tg_message_ids": [
+    1449,
+    1450,
+    1456
+  ],
+  "active_message_id": 1449,
+  "kb": 4
 }
