@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-27",
+  "status": "new",
+  "created": "2026-12-01T18:05:00+02:00",
+  "story_url": "",
+  "headline": "השר לקח אחריות מלאה; בלשכתו לא פירטו על מה",
+  "caption": "השר הודיע אמש (שני) בהצהרה מצולמת כי הוא \"לוקח אחריות מלאה, ללא סייג\". בלשכתו סירבו לפרט על מה. \"האחריות היא כללית,\" נמסר. \"היא חלה על דברים שקרו, ועל דברים שעוד לא קרו.\" לדברי ד\"ר רונית קדם, חוקרת מדיניות ציבורית, 52, מדובר בשיא: \"עד היום שרים לקחו אחריות על משהו ולא שילמו מחיר. כאן הוא לקח על כלום, אז הוא לא יכול להתפטר בגלל זה.\"",
+  "section": "פוליטיקה",
+  "visual_brief": "פוליטיקאי בחליפה מאחורי פודיום עם מיקרופונים, מביט למצלמה ברצינות",
+  "image_queries": [
+    "politician podium microphones",
+    "serious man suit speech",
+    "press conference"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A serious Israeli politician in a dark suit behind a podium crowded with microphones, hand on his heart, looking solemnly straight at the camera, plain blue curtain behind. Not a real person. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+}

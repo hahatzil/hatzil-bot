@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-24",
+  "status": "new",
+  "created": "2026-12-01T18:05:00+02:00",
+  "story_url": "",
+  "headline": "המשטרה תפיק לקחים; הם יאוחסנו עם הלקחים הקודמים",
+  "caption": "במשטרת ישראל הודיעו היום (שלישי) כי \"יופקו לקחים\" מהאירוע האחרון. לפי גורם במטה הארצי, הלקחים יתויקו במחסן הלקחים ברמלה, לצד כ-3,400 קלסרים מאירועים קודמים. \"המחסן מאורגן לפי שנים, ובשנים האחרונות לפי מדפים,\" אמר. מנהל המחסן, שמעון אלמליח, 58, סיפר כי מעולם לא התבקש להוציא משם קלסר. \"פעם אחת מישהו נכנס,\" סיפר, \"אבל הוא חיפש שירותים.\"",
+  "section": "משטרה",
+  "visual_brief": "מחסנאי במחסן מלא קלסרים, מביט למצלמה",
+  "image_queries": [
+    "warehouse binders shelves",
+    "archive clerk",
+    "old files storage"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A bored Israeli storeroom clerk in his late 50s in a police-blue sweater standing in a dim, endless warehouse aisle packed floor to ceiling with dusty binders, holding one more binder, looking straight at the camera. Cheap staged stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, looking straight at the camera, no text, no real people."
+}
