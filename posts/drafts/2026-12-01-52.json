@@ -80,15 +80,16 @@
     }
   ],
   "image_index": 0,
-  "image_credit": "Pixabay / WOKANDAPIX",
+  "image_credit": "user",
   "ai_image": false,
-  "version": 1,
-  "media": "media/2026-12-01-52-v1.jpg",
+  "version": 2,
+  "media": "media/2026-12-01-52-v2.jpg",
   "tg_message_ids": [
     1775,
     1776,
-    1782
+    1782,
+    1785
   ],
-  "active_message_id": 1775,
+  "active_message_id": 1785,
   "kb": 4
 }
