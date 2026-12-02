@@ -80,14 +80,15 @@
     }
   ],
   "image_index": 0,
-  "image_credit": "Pixabay / sabinevanerp",
+  "image_credit": "user",
   "ai_image": false,
-  "version": 1,
-  "media": "media/2026-12-02-04-v1.jpg",
+  "version": 2,
+  "media": "media/2026-12-02-04-v2.jpg",
   "tg_message_ids": [
     1806,
-    1807
+    1807,
+    1831
   ],
-  "active_message_id": 1806,
+  "active_message_id": 1831,
   "kb": 4
 }
