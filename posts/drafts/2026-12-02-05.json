@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-02-05",
+  "status": "new",
+  "created": "2026-12-02T07:45:00+02:00",
+  "story_url": "",
+  "headline": "תושב רעננה שחזר משבוע בטוקיו הודיע שמעכשיו הוא \"אדם שקט ומנומס\"; ההודעה נמסרה בצעקה מהמרפסת",
+  "caption": "תושב רעננה שחזר אמש (שלישי) מחופשה של שבוע ביפן הודיע למשפחתו ולשכניו כי \"משהו בו השתנה לתמיד\", וכי מעתה הוא מתכוון לחיות \"בשקט, בסדר ובכבוד לזולת\". \"שם אף אחד לא צופר, אף אחד לא נדחף, ואנשים משתחווים לך בסופר,\" אמר יואב כהן, 44, כשהוא עומד על המרפסת בקומה הרביעית וצועק לעבר הבניין ממול. \"אתם שומעים אותי? זה שינה לי את החיים!\"\nלדברי בני המשפחה, השינוי ניכר כבר מהרגע הראשון: כהן חלץ נעליים בכניסה, קיפל מגבת לצורת ברבור והשתחווה לשליח. עם זאת, בדרך משדה התעופה הוא צפר 31 פעמים, ובבוקר עקף בתור במאפייה אישה בת 70 כדי לספר לה על התרבות היפנית. \"הוא אומר שבטוקיו הרכבת מגיעה בדיוק בזמן,\" סיפרה אשתו. \"יש לו תמונה של השלט עם השעה, והוא מראה אותה לכולם כמו תמונה של הנכדים.\"",
+  "section": "חיים",
+  "visual_brief": "גבר בגיל העמידה צועק בידיים פרושות ממרפסת של בניין מגורים, עם חולצת טי עם כיתוב יפני ומקלות אכילה בכיס",
+  "image_queries": [
+    "man shouting balcony",
+    "apartment building balcony",
+    "tourist souvenir chopsticks"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A sunburned middle-aged Israeli man on the balcony of a plain apartment building, wearing a souvenir t-shirt with a red sun and a pair of chopsticks in his shirt pocket, shouting with arms spread wide while looking at the camera, a neighbor watching from the next balcony, overcast daylight. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

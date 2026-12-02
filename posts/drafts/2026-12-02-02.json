@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-02-02",
+  "status": "new",
+  "created": "2026-12-02T07:42:00+02:00",
+  "story_url": "https://en.globes.co.il/en/article-israeli-startups-raised-over-900m-in-november-1001565774",
+  "headline": "סטארט-אפ ישראלי גייס 58 מיליון דולר לבינה מלאכותית שכותבת ספרים; כעת הוא מגייס לפיתוח בינה מלאכותית שתקרא אותם",
+  "caption": "סטארט-אפ ישראלי הודיע היום (רביעי) כי השלים סבב גיוס של 58 מיליון דולר לפיתוח מערכת בינה מלאכותית שכותבת ומוציאה לאור ספרים באופן אוטומטי, בקצב של כ-300 כותרים ביום. ההודעה מצטרפת לנתונים שפורסמו השבוע, לפיהם גייסו חברות ההייטק הישראליות יותר מ-900 מיליון דולר בנובמבר בלבד. \"הבעיה של עולם הספרים תמיד הייתה צוואר הבקבוק בצד של הכתיבה,\" אמר המנכ\"ל והמייסד, ניר גולדברג, 36. \"פתרנו אותו. עכשיו יש לנו צוואר בקבוק חדש: בני אדם.\"\nלדברי גולדברג, עד היום הוציאה המערכת לאור 41 אלף ספרים, שנקראו בסך הכול על ידי 11 אנשים, רובם עובדי החברה שהתבקשו לבדוק שגיאות. המוצר הבא כבר בפיתוח: בינה מלאכותית שתקרא את הספרים, תכתוב עליהם ביקורות ותמליץ עליהם לבינה מלאכותית אחרת. \"בסוף התהליך האדם פשוט יניח את הספר על המדף בסלון,\" הסביר. \"שזה, בכל מקרה, מה שהוא עשה גם קודם.\"",
+  "section": "הייטק",
+  "visual_brief": "איש מבולבל עומד מול ערימת ספרים ענקית עד התקרה במחסן, מחזיק ספר אחד ביד",
+  "image_queries": [
+    "huge book pile",
+    "confused man books",
+    "warehouse shelves books"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A confused Israeli man in his thirties wearing a startup hoodie standing in a warehouse in front of a towering pile of identical new books reaching the ceiling, holding one open book and looking at the camera bewildered, fluorescent warehouse light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

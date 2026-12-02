@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-02-03",
+  "status": "new",
+  "created": "2026-12-02T07:43:00+02:00",
+  "story_url": "https://www.thejc.com/news/israel/nvidia-to-supply-more-than-200-000-ai-chips-in-israel-by-2030-uvumfgti",
+  "headline": "אנבידיה תציב בישראל 200 אלף שבבים עד 2030; חברת החשמל ביקשה מהציבור לא להדליק את הדוד בזמן שהמודל חושב",
+  "caption": "בעקבות ההודעה על הקמת מפעלי בינה מלאכותית בישראל, שבהם יפעלו יותר מ-200 אלף שבבים של אנבידיה עד סוף העשור, פרסמה היום (רביעי) חברת החשמל הנחיות חדשות לצריכת חשמל ביתית. לפי ההנחיות, משקי בית מתבקשים להימנע מהפעלת הדוד, המזגן ומייבש הכביסה בשעות שבהן \"מתבצע אימון של מודל\". \"אנחנו לא מבקשים מאנשים לוותר על מים חמים,\" אמר גורם בכיר בחברה. \"רק לתאם. כשהמודל מסיים לחשוב, אפשר להתקלח.\"\nלצורך כך תושק אפליקציה ייעודית, שתתריע לתושבים בכל פעם שמשתמש כלשהו בעולם שואל צ'אטבוט שאלה מורכבת. בחברה מעריכים כי בשעות השיא ייאלצו משפחות לבחור בין חימום הבית לבין יצירת תמונות של חתולים בסגנון אנימה בארה\"ב. \"בסוף זה עניין של סדרי עדיפויות לאומיים,\" הוסיף הגורם. \"וכרגע החתולים מובילים.\"",
+  "section": "צרכנות",
+  "visual_brief": "משפחה עטופה בשמיכות בסלון חשוך, מסתכלת על טלפון שמציג התראה, דוד שמש ומתג כבוי ברקע",
+  "image_queries": [
+    "family under blankets",
+    "cold living room",
+    "boiler switch off"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "An Israeli family of four huddled under wool blankets on a sofa in a dim cold living room, the father holding up his phone to the camera as if showing an alert, everyone looking at the camera with resigned faces, a single lamp on. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}
