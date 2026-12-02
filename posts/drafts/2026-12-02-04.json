@@ -87,8 +87,15 @@
   "tg_message_ids": [
     1806,
     1807,
-    1831
+    1831,
+    1832
   ],
   "active_message_id": 1831,
-  "kb": 4
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-02-04-r1.mp4",
+    "track": "lofi-chill.mp3",
+    "msg": 1832
+  }
 }
