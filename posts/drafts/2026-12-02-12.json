@@ -1,0 +1,17 @@
+{
+  "section": "צרכנות",
+  "headline": "קופאית בחולון נתנה לתושב עודף מדויק בלי שביקש; הוא לא ישן מאז",
+  "caption": "לדבריו, הוא ספר את העודף שלוש פעמים, ואז פעם רביעית בבית. \"משהו פה לא בסדר\", אמר. הסופר מסר שזו \"תקלה חד פעמית\".",
+  "visual_brief": "coins in hand cashier",
+  "image_queries": [
+    "coins in hand cashier",
+    "supermarket checkout cashier",
+    "change coins palm"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a close-up of a man's open palm holding exact change coins at a supermarket checkout, suspicious mood, editorial photo",
+  "id": "2026-12-02-12",
+  "status": "new",
+  "created": "2026-12-02T08:20:00+02:00",
+  "story_url": ""
+}

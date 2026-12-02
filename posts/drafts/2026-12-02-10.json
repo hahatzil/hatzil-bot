@@ -1,0 +1,51 @@
+{
+  "layout": "social",
+  "section": "מזג אוויר",
+  "headline": "האיילון עלול להציף הלילה; צוות הכביש כבר בקבוצה, ומישהו ראה שם ברווז",
+  "banners": [
+    "האיילון עלול להציף הלילה.",
+    "צוות הכביש כבר בקבוצה,",
+    "ומישהו ראה שם ברווז."
+  ],
+  "social": {
+    "style": "chat",
+    "name": "משמרת לילה כביש 20 🚧",
+    "subtitle": "אבי, מורן, ג'קי, את",
+    "messages": [
+      {
+        "name": "אבי",
+        "text": "מישהו יכול לבדוק אם האיילון כבר עלה?",
+        "time": "02:14",
+        "color": "#b0552b"
+      },
+      {
+        "name": "מורן",
+        "text": "אני על הגשר. יש פה ברווז",
+        "time": "02:16",
+        "color": "#7a3b9f"
+      },
+      {
+        "name": "ג'קי",
+        "text": "זה לא ברווז זאת מאזדה",
+        "time": "02:17",
+        "color": "#2f6f9f"
+      },
+      {
+        "me": true,
+        "text": "תרשמו לה דוח, היא בנתיב תחבורה ציבורית",
+        "time": "02:18"
+      }
+    ]
+  },
+  "caption": "לפי התחזית, עד 200 מ\"מ גשם צפויים לרדת בגוש דן ובשרון בתוך יומיים, וקיים חשש להצפת נחלי איילון וירקון. צוותי התחזוקה תוגברו. הברווז בבדיקה.",
+  "image_queries": [
+    "flooded highway night rain",
+    "highway rain night lights",
+    "flooded road cars night"
+  ],
+  "ai_prompt": "a wide urban highway at night in heavy rain, water pooling on the lanes, blurred car lights, no people",
+  "id": "2026-12-02-10",
+  "status": "new",
+  "created": "2026-12-02T08:20:00+02:00",
+  "story_url": ""
+}

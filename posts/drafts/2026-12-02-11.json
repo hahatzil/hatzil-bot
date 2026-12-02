@@ -1,0 +1,31 @@
+{
+  "section": "צרכנות",
+  "headline": "הזמנת אוכל יצאה לדרך לפני שעה, באמצע הסערה. איפה השליח:",
+  "caption": "לפי האפליקציה, השליח \"כמעט אצלך\" כבר 52 דקות. בחברה ביקשו מהלקוחות סבלנות, ובעיקר לא להסתכל על המפה.",
+  "carousel": [
+    {
+      "text": "הזמנת אוכל יצאה לדרך לפני שעה, באמצע הסערה. איפה השליח:",
+      "query": "delivery scooter rain night"
+    },
+    {
+      "text": "ביפו",
+      "query": "rainy street night city"
+    },
+    {
+      "text": "חזר לרגע למסעדה, לא ברור למה",
+      "query": "restaurant door rain"
+    },
+    {
+      "text": "לפי האפליקציה הוא בתוך הים",
+      "query": "stormy sea night"
+    },
+    {
+      "text": "האוכל הגיע. ההזמנה של השכן.",
+      "query": "food delivery bag door"
+    }
+  ],
+  "id": "2026-12-02-11",
+  "status": "new",
+  "created": "2026-12-02T08:20:00+02:00",
+  "story_url": ""
+}
