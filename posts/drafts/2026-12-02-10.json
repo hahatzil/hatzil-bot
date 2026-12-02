@@ -45,7 +45,83 @@
   ],
   "ai_prompt": "a wide urban highway at night in heavy rain, water pooling on the lanes, blurred car lights, no people",
   "id": "2026-12-02-10",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g71c6b9e2bab7ae11c281ca2d0c86cbd950ae55073ef70dfeabf47122042fe88683ca73ec3b6528526f7a94418d4e045350249fabfbaf0b77b364ff16f909913e_1280.jpg",
+      "credit": "Pixabay / rieracanler"
+    },
+    {
+      "url": "https://pixabay.com/get/g00a23e0a087b35f734efed0b9ba7833505e9aa05f3b87cd93d0c5e1ba1f5e5b1e432ff2410d6dbcda1199089e8f759ec071407a6dbb58d4ef26d833a94f83f0e_1280.jpg",
+      "credit": "Pixabay / rieracanler"
+    },
+    {
+      "url": "https://pixabay.com/get/g9b27b487be0b7f78aadd157364aae830a66073156a3d3d746f567844781a76888c6e8ebaa6b15728394f64dab7838e59ff2d57719a3413a7dc23857ade15a332_1280.jpg",
+      "credit": "Pixabay / adege"
+    },
+    {
+      "url": "https://pixabay.com/get/g7c0cfed98e4d52530e76f9bbbad2b57146664960a71a399e58263746be705389e057750a086800b0b5dc8705ae475d225529e8880f1a35fc4ed735ea05ff0153_1280.jpg",
+      "credit": "Pixabay / BMeyendriesch"
+    },
+    {
+      "url": "https://pixabay.com/get/g46d46ad86027ff0a1e651df50a6b910a767b85d39f87f46b01a118d9473541c1a1f36ad240e95a5295e23e6aa1100be3e9d208ec44f9a58ffbd579c33040db50_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g9b6b4616b928f5b47748bc6c517b1654404ce0c79e9143fa664dd3c871d08891e58546cdc3b0ea946055747f0e3ffb571e53af8d0a89e10c83f1c4595ddb2287_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gafe7b845556dbca49914f201c99c27faa1e4b5a2c5b3d46479846e15bc0485f20c26f29e2b75d16eb604c942dc90744bb5aad4e0e922e59256318032447bcfe4_1280.jpg",
+      "credit": "Pixabay / real-napster"
+    },
+    {
+      "url": "https://pixabay.com/get/g013efaad4c648293e9847c511190bcdb5865a934ac37ac83495b1e6cf875e1f7f291ae24ce7d83125021ca20a39e7019497b46599e03366a6385fd6c1e767afd_1280.jpg",
+      "credit": "Pixabay / jonbonsilver"
+    },
+    {
+      "url": "https://pixabay.com/get/g3942701e35071acc10cdb75a85d11cc93c6046341f25590513d5f9a7db9805d258b52661325904dab34ac0de2335cbed6981145daadd55fbf41fa92f3fb05460_1280.jpg",
+      "credit": "Pixabay / Squishycollars"
+    },
+    {
+      "url": "https://pixabay.com/get/gc35ae8d41125764c170f3c4760c28f09c9920416f358d89a3db33b9a50282be4a3b02c455e6fd6b961c273b70dea162e295f018ba999eea563539bc7b020c09a_1280.jpg",
+      "credit": "Pixabay / jonbonsilver"
+    },
+    {
+      "url": "https://pixabay.com/get/gec6a9e51fa85b5066668620b332cdf68f87e0b6d1650ebda41177dcffaab2a0c6b5214e7227f14b79fa52ae0644f50b8a16d8ddc0ac90f5e736172df33570884_1280.jpg",
+      "credit": "Pixabay / csliaw"
+    },
+    {
+      "url": "https://pixabay.com/get/g7333f05029e7d4fe31fe1cec4e4cb9b024423e724c2384d6d74c9f81f1543fd5175a75db9b54d246cd328fb14a8c8310b55bd49eb568318e982259721b08cf72_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20wide%20urban%20highway%20at%20night%20in%20heavy%20rain%2C%20water%20pooling%20on%20the%20lanes%2C%20blurred%20car%20lights%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20wide%20urban%20highway%20at%20night%20in%20heavy%20rain%2C%20water%20pooling%20on%20the%20lanes%2C%20blurred%20car%20lights%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20wide%20urban%20highway%20at%20night%20in%20heavy%20rain%2C%20water%20pooling%20on%20the%20lanes%2C%20blurred%20car%20lights%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / rieracanler",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-02-10-v1.jpg",
+  "tg_message_ids": [
+    1819,
+    1820
+  ],
+  "active_message_id": 1819,
+  "kb": 4
 }

@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a casino roulette table with chips and a football scarf left on the edge, editorial news photo, no logos",
   "id": "2026-12-02-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8d43db30448b5eb5100c900e2fc8c17b35205aca23b8615c6195977602aa14f117008430db75abcb847c43e0358fae2ed7286a2b26045e5f5a3c65815b1436d4_1280.jpg",
+      "credit": "Pixabay / whekevi"
+    },
+    {
+      "url": "https://pixabay.com/get/gfbf2ae73c757949a1f1fd0f5826a6ee99a8c36faba9d00b2c9d6b66a6a8f7a726337270be75562d1b6cdf60d6ee605ffb32988c85f6c80d6c008da200339be87_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://pixabay.com/get/g5b8a2f1f95e571aee932212f6ad19c03988a40169e44c1ce997c4c725e54a6160f82a55e4d7c4b99121798db77dd3fb458fa1b847c1f1f3e7698783a868d6bd2_1280.jpg",
+      "credit": "Pixabay / LukaszWyrwik"
+    },
+    {
+      "url": "https://pixabay.com/get/g0962d6bfe6d4760d82304a2fba8bab29b11f325a684d4e424acad169a566faf206cd1884b64eb47ee0b67aa11ea5580a9c53d2bf4c1cc122feeb64697b81eec1_1280.jpg",
+      "credit": "Pixabay / quinonesnaomy"
+    },
+    {
+      "url": "https://pixabay.com/get/g738af996ed5af1edaff7d1881f8117de57c2299ec7cc1bafc85a899742655ebd4556d018f89d50852b13e7b82d550d7f336fe20020d48a1f0a30729bd4a7f43c_1280.jpg",
+      "credit": "Pixabay / whekevi"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb86e56b4b3d87c782dc217041b7362fb00b0ac808edf64281fa05f22201d5c597f1686ab2e1f6fe481e01acfbf0c65b9306dbd7c1866802225bb883ac28539f_1280.jpg",
+      "credit": "Pixabay / staboslaw"
+    },
+    {
+      "url": "https://pixabay.com/get/g96cd67e82b6a2fa63063e94d9093b10278f703808057ac65aea9c0f4fb3fbbfef40995daeae30f80a6a88975beffeeeda794d1e75786759def4954db898da121_1280.jpg",
+      "credit": "Pixabay / 10741031"
+    },
+    {
+      "url": "https://pixabay.com/get/g921c71bced92a074055378439e57d177445332d939f84fab18affae37bb39dd638a210c7a0ba23336c29e81ea9c9bae302a14078b0f99800c3791ba87a132c72_1280.jpg",
+      "credit": "Pixabay / eGamingImagery"
+    },
+    {
+      "url": "https://pixabay.com/get/g5ed072ecd4c52e6561f4c26784068e3876026e35088399086241b616f661c81c4bf0e6ec96ea4151a514b308c29fa0fb2dd20abc1b28f1a7449d3e79fdf07260_1280.jpg",
+      "credit": "Pixabay / cuetor59"
+    },
+    {
+      "url": "https://pixabay.com/get/g20e2ddda74d5e210b6a6b806f9d4f6a4ad206b0e1f77f07d96d603bcc70a147484bf95bd0348abf9bece1f0a720dd352a72282695cefd0e75f22c823b6d2b1d6_1280.jpg",
+      "credit": "Pixabay / 26089"
+    },
+    {
+      "url": "https://pixabay.com/get/g81b452df08ccc7d3553db3f42795ca579110773204107d7d25509c4860a1aa0dcfdc24813b02964ad76ab0c50af9b6473f4616d6d365a9fb55b199d3a4228585_1280.jpg",
+      "credit": "Pixabay / 26089"
+    },
+    {
+      "url": "https://pixabay.com/get/g8b1e2faa73afd1eac76423acd9997e6e06ec91ffca4ff23532227bcbfe9c800dd85d9df3a5c468b9a515631c10ce0bf2755e7feb826e2b5e5435d71998e213ad_1280.jpg",
+      "credit": "Pixabay / ptksgc"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20casino%20roulette%20table%20with%20chips%20and%20a%20football%20scarf%20left%20on%20the%20edge%2C%20editorial%20news%20photo%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20casino%20roulette%20table%20with%20chips%20and%20a%20football%20scarf%20left%20on%20the%20edge%2C%20editorial%20news%20photo%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20casino%20roulette%20table%20with%20chips%20and%20a%20football%20scarf%20left%20on%20the%20edge%2C%20editorial%20news%20photo%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / whekevi",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-02-09-v1.jpg",
+  "tg_message_ids": [
+    1817,
+    1818
+  ],
+  "active_message_id": 1817,
+  "kb": 4
 }

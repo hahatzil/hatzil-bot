@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a close-up of a man's open palm holding exact change coins at a supermarket checkout, suspicious mood, editorial photo",
   "id": "2026-12-02-12",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g4d53efdeef60f9bf1997f0dfc8844b5ad6d4a993372b84a582701c72de7bb901b7626a1ed55c57065cafef03a0eb7410e5858d47aa5f20621036550c18376903_1280.jpg",
+      "credit": "Pixabay / Bessi"
+    },
+    {
+      "url": "https://pixabay.com/get/g807b087a57cc84008d5c6b81a515c2a9f804c98f635841cf48b708581edee306f3a359513af42b9a545fe083e13821c2049b191dc33a37224cea6311df466fbd_1280.jpg",
+      "credit": "Pixabay / Feygrace"
+    },
+    {
+      "url": "https://pixabay.com/get/g1fb87212a26bbd2facd4fdbae447dc555772b0e64142565c64ffb082e4b0d29ca3c69d33f4756335a70b2fcf85b2573cecb827fe788b955fbfaf26d74e1d522c_1280.jpg",
+      "credit": "Pixabay / Mizianitka"
+    },
+    {
+      "url": "https://pixabay.com/get/gf597a009320221b157237da2a61daded26e4d14e85a8202ab32ff8071e48862d34628e4f0605dc85c772f910e011e59d7222d9fd582385be45d1916b739a9435_1280.jpg",
+      "credit": "Pixabay / ljcor"
+    },
+    {
+      "url": "https://pixabay.com/get/g5506d5b77691d154cbee68a50487510edf00ff7be364c3393219e02d1538d028b4e8c72d973e575a740f4649c9c770a0433fcbba1da2ac7aba4119aded52cc64_1280.jpg",
+      "credit": "Pixabay / maabsnco0"
+    },
+    {
+      "url": "https://pixabay.com/get/ge7364d5317defc6fbcc29f09c3da2bc19a2e756cff85ef4a1bb4fb8f71f4bc3940c54a6bd97b01cee2bd4a98e15e98baa554985bc0a5661adc7cb261bc5cb810_1280.jpg",
+      "credit": "Pixabay / somov73"
+    },
+    {
+      "url": "https://pixabay.com/get/g4ae48c297e067e8331181401203f15536c9ff4cec8b972a81631c10e5c507259d1a6f20d1447a5b8bc66ee4988defcf5121fa566515c7baf6482bbe42e3eb320_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g2ba7f1299e6da4e44d82087296a80b8d3284f897542dd5da4e3a5258750f675a56c05d0bcaf46ab3824d1fb4f74fd82ce1c54310970009da2795b12b203cbf86_1280.jpg",
+      "credit": "Pixabay / ed_davad"
+    },
+    {
+      "url": "https://pixabay.com/get/g1897f9014087ad67b5d022476aff23858a0869cb71f136d0e685931a4f9f7f27e1efb9cd8e16a68d4234e51974fe2409_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g0f65d3d02e0ef167de1414119c02d458a21ed95245b439263b8ed3835308a7ae27526019fc4b7cb433e025b9ce13868d205846e78226603a5bfec2323f43467f_1280.jpg",
+      "credit": "Pixabay / pasja1000"
+    },
+    {
+      "url": "https://pixabay.com/get/ga5fa6f3bdc8aae76c16b617e42fe8232153d0636f3598290c21f97996cf06994f187ea8410ae7200f8bb2fc4e8743bd463e54775f6b58ca3b6e28ea88aadba8a_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/gc29cafbb1b704c7a657ba101437b33e23ab2d99502faa45dfeb34dcb4238a4ffbf9790eb223c1203666f99051835573f2781c5121ae6b03e28187767c499b41c_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20close-up%20of%20a%20man%27s%20open%20palm%20holding%20exact%20change%20coins%20at%20a%20supermarket%20checkout%2C%20suspicious%20mood%2C%20editorial%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20close-up%20of%20a%20man%27s%20open%20palm%20holding%20exact%20change%20coins%20at%20a%20supermarket%20checkout%2C%20suspicious%20mood%2C%20editorial%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20close-up%20of%20a%20man%27s%20open%20palm%20holding%20exact%20change%20coins%20at%20a%20supermarket%20checkout%2C%20suspicious%20mood%2C%20editorial%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Bessi",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-02-12-v1.jpg",
+  "tg_message_ids": [
+    1827,
+    1828
+  ],
+  "active_message_id": 1827,
+  "kb": 4
 }

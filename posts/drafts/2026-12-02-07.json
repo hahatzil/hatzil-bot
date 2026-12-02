@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a coalition agreement document on a desk with a big handwritten asterisk next to the signature line, editorial news photo",
   "id": "2026-12-02-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g11adeaebbfd66d9eae6671f3178314b69b4aa6e49f6b8cf8d73e978d4d7b33ed1eaed2a74e96eb66c2b34c423f622a610a975230543e64716ae370a6be745201_1280.jpg",
+      "credit": "Pixabay / AymaneJed"
+    },
+    {
+      "url": "https://pixabay.com/get/g46f4c2866bb429bbe9bdbdf3cfdf516b9c6a4e01f380e6d78372225f5192afdd8bf3de52f1e1b3462654a2a7678f5c609aebf49a6f7f7fba9995247ba9591791_1280.jpg",
+      "credit": "Pixabay / suicazuki"
+    },
+    {
+      "url": "https://pixabay.com/get/gb96e7da47e33298ab2afb3fe3ec98189e7b4dc2cbaec9952a77ba5aa98cd187cd16a892caae3e109613a51d0d4bf58d0c802650abea8591084adf693e5a4b141_1280.jpg",
+      "credit": "Pixabay / AymaneJed"
+    },
+    {
+      "url": "https://pixabay.com/get/gf22126e706483bb9633698dd642b66fa2a5132d257e6f13a3e44ef622a22d86acfdd37ccd12b0cc5bca79a8133bc89c8b87b4b950f35adcc9cd5b195c86e4f43_1280.jpg",
+      "credit": "Pixabay / Maximilianovich"
+    },
+    {
+      "url": "https://pixabay.com/get/g5f120b2dce47b7fdad1ad7bdfb53889538eedab3f5d9630d607447623806bf2ea9700571132aad2528af6e159de2c219b633069a88b7f837e4ab442aefa1fa80_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g4f955eb07e2282dc040cd767a99173712db46d0518bc3a628215dc65d8799d5caf4deb792bddfd6f54098195a24878ea8ffb2cb79a9f95a7f5c9aa0e6de92250_1280.jpg",
+      "credit": "Pixabay / Maximilianovich"
+    },
+    {
+      "url": "https://pixabay.com/get/gacf54288507ea920f28af2810332ae5bbd66dc4ed359e3bd439f2d0acb169f1af51857960c1b0d3b464e41a4f8fb240d5d6498d6d12b941c229865f11b13b2a3_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g909efef07d37938a88d5cc832910fe3f5b732ff54ad4eabb1ce743c5fe1f108cff36316c8c454d5683faf981581db039692bf3054a27e2c02d1a51cfe923eece_1280.jpg",
+      "credit": "Pixabay / ChrisFiedler"
+    },
+    {
+      "url": "https://pixabay.com/get/g268ee79759d2aa4e70a0315003685f5c8fe98dd6028db869b287d441971aefddf78a1bb4567a0511160e185a1a7ee9946be06bfb332910052e942689ee5cf402_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g32019dc3d7e718d6310e89613cbfd750d2112bc6ee818497eb419b451b375addc69ea726dfb99decbb928e5e8d918ae9891a8d3fd6ee64207deb07afe48a522a_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/gcffd6d0bcb5851fb4a4c1b1250260cf8796c0256fe7b0521e14bb8cc3eed5fe2c2c6e1633ebff02fcc3253c1eb8768a6da1eeb2a719c1dbc74cd571d1bffd5ad_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g9343414bd20c896170280a9e99d933e2650366e6e3929c8037d27649bc379cd0dcc6f69017953369256451479289b46c509cc3428c414ae7b3455a6c96842a61_1280.jpg",
+      "credit": "Pixabay / delphinmedia"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20coalition%20agreement%20document%20on%20a%20desk%20with%20a%20big%20handwritten%20asterisk%20next%20to%20the%20signature%20line%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20coalition%20agreement%20document%20on%20a%20desk%20with%20a%20big%20handwritten%20asterisk%20next%20to%20the%20signature%20line%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20coalition%20agreement%20document%20on%20a%20desk%20with%20a%20big%20handwritten%20asterisk%20next%20to%20the%20signature%20line%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / AymaneJed",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-02-07-v1.jpg",
+  "tg_message_ids": [
+    1813,
+    1814
+  ],
+  "active_message_id": 1813,
+  "kb": 4
 }

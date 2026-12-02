@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a calculator, receipts and a stack of budget papers on a ministry desk, editorial news photo",
   "id": "2026-12-02-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g58556fe2112b90101f177e41fb1ffaace47c0869c2ee60b614d049849447e277ac6e3e476f4f096c76cb314e116f9507dacf0fbceaf1fd8700eb86b5388f654e_1280.jpg",
+      "credit": "Pixabay / cloudhoreca"
+    },
+    {
+      "url": "https://pixabay.com/get/g23d7e09e704e290bb4817192ba336bae77301f72b12611421618ae2e5a03425b9f5f780569628e858c2f8a20e4fc7894e64ad62b7d6a799e475f4c60419efc65_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g27bcbb90e4dad1842f0d92c73a88dd98a85dda75ae4418b246430e42cd4d342b9143ebdebf2aa071205e0004f899aa87092b6f1e16a3856090c8480a125feccc_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e4b9859e94c1e814fa9e300c97bd79e8a6dcab8bd2d47f66f2395d79a0da1d20c5af9cbf4df156c229eb15e2447cae1be76c3890352910698f38583c433a8dc_1280.jpg",
+      "credit": "Pixabay / cloudhoreca"
+    },
+    {
+      "url": "https://pixabay.com/get/g62dd1ca9e502c698b8c4da00fdd4d01e18359d3ca92dfabfd6140ff5babb84f508b8e418677b0db8c7399bc4aad2e3eed859e206300ba0c6117ea42d40fada7d_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g2a2155b1daec2845f92d6627d4cba07af98927b9b41bf2820c9d81424a2a66415c98d1b3260f3b3b371c30233f2ad27bc351e02b2011c2855280d840c2a6b08e_1280.jpg",
+      "credit": "Pixabay / Barta4"
+    },
+    {
+      "url": "https://pixabay.com/get/g5796293535c0dfc494b458c4f53ddf43763b77a80d75badfbb8022a3fbeb87b28fcfe8b34ecc922c5c166fd8a2aa0997193acb0af014f3527666a2a7a6aac236_1280.jpg",
+      "credit": "Pixabay / Gadini"
+    },
+    {
+      "url": "https://pixabay.com/get/g970f168ae6cb74bc73454c077db819df5051d48cdc48105ac0ba85e21725cba06fc0d796c6d6544546e871bf7ef49ce8264ef4a7e25d99488a7f595c7f094f70_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g189cf503b9821262a8b84c50251e751481b6919e2b79f8e59b80ea20b360e56a5d532742636ad8f550f206ed960edccbeae4b52cd9a0a35069dfd9255f864090_1280.jpg",
+      "credit": "Pixabay / pasja1000"
+    },
+    {
+      "url": "https://pixabay.com/get/gb66a6e9b4ea06c501b8c6c08869eac2cf06ed712cb4730de7d396ac078cf374af74412d5c668bd60f46af470202d21836ba24137547e8053e66c63c266ae9b7a_1280.png",
+      "credit": "Pixabay / kropekk_pl"
+    },
+    {
+      "url": "https://pixabay.com/get/g2ed96e761dd1b27da6da2009443443d8dd6372bf7e8311b1350a3633ed0beed993c2ec5ef99f4d21ad4c699c55047c4ec66e1113d231b46391564ca875eb946f_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g31857e277b3b830c213d391ebf72b876ea48ab42a6915f8fc75a495783348cfaef98d8124ea30fefeb113a3de5b9e028d0a20a82aed52e321412321aa87ca7ab_1280.jpg",
+      "credit": "Pixabay / NikolayFrolochkin"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20calculator%2C%20receipts%20and%20a%20stack%20of%20budget%20papers%20on%20a%20ministry%20desk%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20calculator%2C%20receipts%20and%20a%20stack%20of%20budget%20papers%20on%20a%20ministry%20desk%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20calculator%2C%20receipts%20and%20a%20stack%20of%20budget%20papers%20on%20a%20ministry%20desk%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / cloudhoreca",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-02-08-v1.jpg",
+  "tg_message_ids": [
+    1815,
+    1816
+  ],
+  "active_message_id": 1815,
+  "kb": 4
 }
