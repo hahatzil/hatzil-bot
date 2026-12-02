@@ -1,6 +1,6 @@
 {
   "id": "2026-12-02-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T07:44:00+02:00",
   "story_url": "",
   "headline": "בעקבות עליית המחירים: סבתא מחולון העלתה את דמי החנוכה מ-20 ל-25 שקל; ההעלאה תיכנס לתוקף ב-2031",
@@ -13,5 +13,81 @@
     "hanukkah menorah table"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A smiling Israeli grandmother in her eighties at a kitchen table with a lit Hanukkah menorah, proudly handing a greeting card with a banknote and a coin taped to it to her bearded 38-year-old grandson in a tech company t-shirt, both looking at the camera, warm home lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A smiling Israeli grandmother in her eighties at a kitchen table with a lit Hanukkah menorah, proudly handing a greeting card with a banknote and a coin taped to it to her bearded 38-year-old grandson in a tech company t-shirt, both looking at the camera, warm home lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g82f4a93dd6d11d47e02a6cf3e4c16a9d4340a5191885fd5349a578b189e4a2029d2c700865d314e164695ef6d0de9473bbae155605cbeb0140163eff06f46d78_1280.jpg",
+      "credit": "Pixabay / sabinevanerp"
+    },
+    {
+      "url": "https://pixabay.com/get/g9c842f8eeae88d2fb21dfe47d9a6ff21f79f7ebee45e1e1bf6454739295751e98eb73b2b31a269abdb96c1206adfa6ae5ccb6949041df9a21528688264a9c642_1280.jpg",
+      "credit": "Pixabay / Innviertlerin"
+    },
+    {
+      "url": "https://pixabay.com/get/geafc668b4de21be668fa3b8274a6b82bb7b040f3eb4b547e8cdadd18fe7d0f403f48d0c7dadd2713db5d9cf8e5eec5d9dd21908561c3c65b724aec20fa1298cd_1280.jpg",
+      "credit": "Pixabay / s2dent"
+    },
+    {
+      "url": "https://pixabay.com/get/g452e0451bc19225d2eb5d98bb4f8e7f49e0f5dc71ab75944646db1ff37f0ac95ccac66f79bbe4a51daa5a058c736334bc48825abe6224b38d54e98b4baf90b1e_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g4e77ada69c54a3012aa781d61dae81ec808924586e3909967a60f5cd3f03415726cb378b41f8ef3dcae408eda7b9d0c0ab135e45e981a5a7d27aab44f0f872e8_1280.jpg",
+      "credit": "Pixabay / BiljaST"
+    },
+    {
+      "url": "https://pixabay.com/get/g63764a1b574af3fbf95bc9a6cf3e15070ee34720cd66d0b5d6fcb780238826c29087b936027c3e4e37d28a31942777b2b85ca52559a5f08d99072af7da6e0f90_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/g5c619c76d66ee2f3cc8c351903cd536908e2a609536c3a7489366280f941a334aed76efbbd9e3eee6faff7a3ddedd0f9f966f3579dbb44f85c1cc180b16fb8b1_1280.jpg",
+      "credit": "Pixabay / klimkin"
+    },
+    {
+      "url": "https://pixabay.com/get/gf042a38ac85e84e37694c3efc4befe2c8db622c2dde8f14a4b475b942f0d685620c043bcdbc4584a12f49eee86e6d3b360e702715a3922fff99da2d661632233_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/g397bdf06b7a211f1997ad55c4aa66f512c0fd99edbf30f25579a0c3c132d5d29dc37a6d83d35de06f2fed03dd23c5e46de61431832e685210a255ae8927385e5_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/g8950914ce8c6ae3f6b61ea0c5e3aad4ac7cd012486fe6f45b5536a61f2f082a1423f007119e1298bd81a2174d989fd6d17ed05741369f162d37447384bcdb831_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/gd136287bf249b773971e6056ef02b4f10cef435ced1f7b2149507ebcf58be3cb7c9da38c4fec7e0ce50ef8c30d3de0b80b9126b2b6a5a5c2bedaaacafb37e28b_1280.jpg",
+      "credit": "Pixabay / kaboompics"
+    },
+    {
+      "url": "https://pixabay.com/get/gc096debc1b028d975ebce6d5163fb836bde37f101c05214332edf347de89fb2c165438f80e3fd501ce784000797c6dfb71fd1ab82f0cefd5964566c1c97552c5_1280.jpg",
+      "credit": "Pixabay / EvgeniT"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20smiling%20Israeli%20grandmother%20in%20her%20eighties%20at%20a%20kitchen%20table%20with%20a%20lit%20Hanukkah%20menorah%2C%20proudly%20handing%20a%20greeting%20card%20with%20a%20banknote%20and%20a%20coin%20taped%20to%20it%20to%20her%20bearded%2038-year-old%20grandson%20in%20a%20tech%20company%20t-shirt%2C%20both%20looking%20at%20the%20camera%2C%20warm%20home%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20smiling%20Israeli%20grandmother%20in%20her%20eighties%20at%20a%20kitchen%20table%20with%20a%20lit%20Hanukkah%20menorah%2C%20proudly%20handing%20a%20greeting%20card%20with%20a%20banknote%20and%20a%20coin%20taped%20to%20it%20to%20her%20bearded%2038-year-old%20grandson%20in%20a%20tech%20company%20t-shirt%2C%20both%20looking%20at%20the%20camera%2C%20warm%20home%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20smiling%20Israeli%20grandmother%20in%20her%20eighties%20at%20a%20kitchen%20table%20with%20a%20lit%20Hanukkah%20menorah%2C%20proudly%20handing%20a%20greeting%20card%20with%20a%20banknote%20and%20a%20coin%20taped%20to%20it%20to%20her%20bearded%2038-year-old%20grandson%20in%20a%20tech%20company%20t-shirt%2C%20both%20looking%20at%20the%20camera%2C%20warm%20home%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / sabinevanerp",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-02-04-v1.jpg",
+  "tg_message_ids": [
+    1806,
+    1807
+  ],
+  "active_message_id": 1806,
+  "kb": 4
 }

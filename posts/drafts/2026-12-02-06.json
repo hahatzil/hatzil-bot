@@ -1,6 +1,6 @@
 {
   "id": "2026-12-02-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T07:46:00+02:00",
   "story_url": "",
   "headline": "קבלן שיפוצים בפתח תקווה התחייב לסיים את העבודה עד חנוכה; בני הזוג מנסים לברר באיזו שנה",
@@ -13,5 +13,81 @@
     "cement bags room"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A tired Israeli couple in their thirties standing in a gutted apartment with bare concrete walls and cement bags, the woman holding an unlit Hanukkah menorah, a cheerful contractor behind them giving a thumbs up, all looking at the camera, bare bulb lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A tired Israeli couple in their thirties standing in a gutted apartment with bare concrete walls and cement bags, the woman holding an unlit Hanukkah menorah, a cheerful contractor behind them giving a thumbs up, all looking at the camera, bare bulb lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gbf338448fc9b06b7b8ab9eb03929abaad3b108c51ce540e5a3524d4804fbf3be66d9fa769f451bab5573fe3bc93dc3989f920114160ee978605fe92289e0a1a0_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g6233b3963323453b96b864868dc689748f39df37228083f2aa6ade8cc02d9603abffdfa7cb8706a121bd78710eb3f4db075218ab424e3e68ba58b656fab126a0_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/ge6d0f573517e1a7d5fc4f900d2333836d23ffe4c63e5bf37e8643212f877712c43f910430b76772f2efd0b817b93a77f6d28000bf5b3bb41257579f5571a7404_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gee38b8dd11f8fd435b09bd8ff93abf929dfb9fa1622814b402104b4f9e37154590e5f76e66f9fb4ae38642e48536ef2d3db000159637348d58bab1d5136cead6_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/g962e210e46f2b7ef1e257b5d63088151818f9a3e43dfab98a92c40f7992b4bdaf21d96b37142f3415732737133fff5c5569e5235245679921cd88578639854e7_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8671e1efadb3e4c9d27d6ed293da7c5994502ca4e39e38db50e8a22299ec4c0f33be69c2106558067c09cbe1c757c02acbbaacf790f407485b8fde5f22b876e5_1280.jpg",
+      "credit": "Pixabay / PIRO4D"
+    },
+    {
+      "url": "https://pixabay.com/get/g7cf35f7dd80bb851e7dd8b9b70556553b935b6e02e706226fc0088e7c1219acf28231e173b557024c513fc913f36b9d6ef51d7e08d6658e6180b1362976c650f_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/gd23847f129059217e3ff13953a151237e4f42bd0cba1b9f286ea44c400164325c12256020ed5dd7533f1b047117d5d52c9dcfc6a0692e4832041be5dbf0455d5_1280.jpg",
+      "credit": "Pixabay / ElisaRiva"
+    },
+    {
+      "url": "https://pixabay.com/get/g60aee1e10f6fc2f8b3b8f985da6cce17c0f05af3159758fd9b8180dd2531ac7ca15bf2ce71cfbbaf7f02232511e24250b193081194fd7d5135c1b9f80850fc24_1280.jpg",
+      "credit": "Pixabay / Predra6_Photos"
+    },
+    {
+      "url": "https://pixabay.com/get/g264a3c908080d5d98c746276c510527bc4b49ce82fbb0dcce81c839b2b93351fcdd7e7157e5cfca9da2151b670272a6d30a633e75170b666d372259e66b3c27a_1280.jpg",
+      "credit": "Pixabay / RandyJost"
+    },
+    {
+      "url": "https://pixabay.com/get/gb5e08c8a234c706047bc46335e9a32ac697d7821c6869b9e8ecd8a8d7f27b45af944ef521ecdcb0c43133094c20a796b480fe09181a133a880da9c9a79923207_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/g0e0bb886c14dc54658c456f6d274baee7295feb1c7367d3574076a0286fe49876a74a80968cb9bd388df1747f5ef6803467d20345358c4f689d43123c5c10afc_1280.jpg",
+      "credit": "Pixabay / gonghuimin468"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20couple%20in%20their%20thirties%20standing%20in%20a%20gutted%20apartment%20with%20bare%20concrete%20walls%20and%20cement%20bags%2C%20the%20woman%20holding%20an%20unlit%20Hanukkah%20menorah%2C%20a%20cheerful%20contractor%20behind%20them%20giving%20a%20thumbs%20up%2C%20all%20looking%20at%20the%20camera%2C%20bare%20bulb%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20couple%20in%20their%20thirties%20standing%20in%20a%20gutted%20apartment%20with%20bare%20concrete%20walls%20and%20cement%20bags%2C%20the%20woman%20holding%20an%20unlit%20Hanukkah%20menorah%2C%20a%20cheerful%20contractor%20behind%20them%20giving%20a%20thumbs%20up%2C%20all%20looking%20at%20the%20camera%2C%20bare%20bulb%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20couple%20in%20their%20thirties%20standing%20in%20a%20gutted%20apartment%20with%20bare%20concrete%20walls%20and%20cement%20bags%2C%20the%20woman%20holding%20an%20unlit%20Hanukkah%20menorah%2C%20a%20cheerful%20contractor%20behind%20them%20giving%20a%20thumbs%20up%2C%20all%20looking%20at%20the%20camera%2C%20bare%20bulb%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / stevepb",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-02-06-v1.jpg",
+  "tg_message_ids": [
+    1810,
+    1811
+  ],
+  "active_message_id": 1810,
+  "kb": 4
 }

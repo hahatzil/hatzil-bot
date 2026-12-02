@@ -1,6 +1,6 @@
 {
   "id": "2026-12-02-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T07:42:00+02:00",
   "story_url": "https://en.globes.co.il/en/article-israeli-startups-raised-over-900m-in-november-1001565774",
   "headline": "סטארט-אפ ישראלי גייס 58 מיליון דולר לבינה מלאכותית שכותבת ספרים; כעת הוא מגייס לפיתוח בינה מלאכותית שתקרא אותם",
@@ -13,5 +13,81 @@
     "warehouse shelves books"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A confused Israeli man in his thirties wearing a startup hoodie standing in a warehouse in front of a towering pile of identical new books reaching the ceiling, holding one open book and looking at the camera bewildered, fluorescent warehouse light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A confused Israeli man in his thirties wearing a startup hoodie standing in a warehouse in front of a towering pile of identical new books reaching the ceiling, holding one open book and looking at the camera bewildered, fluorescent warehouse light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7c5fcf92af517fac3fbf896250059e2972270da5a9401725cc0fdd16694f8dcf17694318d1104e5f455a01680f8e4af5ae9cb6a43116bc6c9ed79c68954fe6a3_1280.jpg",
+      "credit": "Pixabay / EliFrancis"
+    },
+    {
+      "url": "https://pixabay.com/get/g8bc337b0ca9e8e6880f78a7be0899f7d81afe7f994f91dbf729cd71e5686bad0ddb97725318c096d564958d4e6c5759a7ff53490d0f3cdc750bfeaed50043de9_1280.jpg",
+      "credit": "Pixabay / Fotospks"
+    },
+    {
+      "url": "https://pixabay.com/get/g16778cebcfc21796a4aadafdc9b407adb2abe7f49ede1a9515c1bcac8054724221e55bcbf3b40afd7679f4668f2cf271aef8b32952f58bb45758ff3a5f40142b_1280.jpg",
+      "credit": "Pixabay / 2857440"
+    },
+    {
+      "url": "https://pixabay.com/get/g497e36f65f1a7cf410f6ed6c2d31bd28e1b4529303a91bd69b135b0f03be363824ad2635835b61a6caee11a9b2c4c71b6b7e6bccd769bbde1175c322087692e9_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g10ec855595342f831a4666a6a705b5c17b2ebf5ca990cbd01b0061ec159b838aa29a3e221c216f77d3648c58579ed87af2a30f88a095ad28bc225be7fadf2654_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g0ba46a3eb619b17f14de2716c2858ab7e2a3e447aa5d5ce47dd6bc92145d0590d2f60525fdb51c77612df7d1b396ba0717385b7665bd45bf43b2c4ea66317ed7_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/g193e564453b1912a149c6301c3ac1b26a298c1e8164dc8870d2569a6b75bd170558648fb93119a99d8a9422166bf91598e4db649f10cb5456c46175675946e01_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb32c78ad2fc0a24608cbd6f6bd0ebc090ba6c1e8f7e81c89ac85d83f93c048c2c450fed214c14f6076f5c8963899fcaf3fe18e11b430c069c5aa6715e4f13ba_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g943478ea43f4e43302e1acd55f39eb5713522f974c3bd0e40be89e3f363d572ef228d1662b329e19cf68eadc5dba605131e1cc2cfcc179aee3437f0cb475c9c1_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g17e9e84a278a1c5de582b8c7684e9eb8e3639d29d7ba72ac14ea3f584076d721dc6b98896588aaa3aa98424efa5084ae48bd379a1fd0b5f81e1ddaecd6b014f5_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/gb8f40519cb56cbebd9b37340ae6843900bf12e619f09b310594d2baa1bd511f7781534bb36fbc27fce383d8c149b9249506acfae671114498283620e9b43666c_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g6f5dcd6b1a92c8cbd132d0ecc5e4b7c765a34b63b535b7dc9314059c8a5999bb45e0627c0427b92e1a23d9d81a937fc902ff6e1956909a34a4b82c7d651d15d8_1280.jpg",
+      "credit": "Pixabay / kerttu"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20confused%20Israeli%20man%20in%20his%20thirties%20wearing%20a%20startup%20hoodie%20standing%20in%20a%20warehouse%20in%20front%20of%20a%20towering%20pile%20of%20identical%20new%20books%20reaching%20the%20ceiling%2C%20holding%20one%20open%20book%20and%20looking%20at%20the%20camera%20bewildered%2C%20fluorescent%20warehouse%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20confused%20Israeli%20man%20in%20his%20thirties%20wearing%20a%20startup%20hoodie%20standing%20in%20a%20warehouse%20in%20front%20of%20a%20towering%20pile%20of%20identical%20new%20books%20reaching%20the%20ceiling%2C%20holding%20one%20open%20book%20and%20looking%20at%20the%20camera%20bewildered%2C%20fluorescent%20warehouse%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20confused%20Israeli%20man%20in%20his%20thirties%20wearing%20a%20startup%20hoodie%20standing%20in%20a%20warehouse%20in%20front%20of%20a%20towering%20pile%20of%20identical%20new%20books%20reaching%20the%20ceiling%2C%20holding%20one%20open%20book%20and%20looking%20at%20the%20camera%20bewildered%2C%20fluorescent%20warehouse%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / EliFrancis",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-02-02-v1.jpg",
+  "tg_message_ids": [
+    1802,
+    1803
+  ],
+  "active_message_id": 1802,
+  "kb": 4
 }

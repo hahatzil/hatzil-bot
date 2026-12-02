@@ -1,6 +1,6 @@
 {
   "id": "2026-12-02-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T07:41:00+02:00",
   "story_url": "https://ynet.co.il/economy/article/hyintvhy7g",
   "headline": "הבורסה בתל אביב זינקה בעקבות ההתקדמות בהקמת הממשלה; אנליסטים מזהירים מירידות חדות אם היא תקום באמת",
@@ -13,5 +13,81 @@
     "champagne office"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A nervous middle-aged Israeli financial analyst in a cheap suit at a trading desk, green rising charts on monitors behind him, holding a plastic cup of sparkling wine in one hand and his phone in the other, looking at the camera with a forced worried smile, harsh office lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A nervous middle-aged Israeli financial analyst in a cheap suit at a trading desk, green rising charts on monitors behind him, holding a plastic cup of sparkling wine in one hand and his phone in the other, looking at the camera with a forced worried smile, harsh office lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc213a6b0dcc9fdb7dc09603f65e0443f494fd86dbced3e1a82fb9272c3454849f8f34be4b7113e1869020d70618793464da950cb11f539948aaec12c4ce2b7f6_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g9dd48b8087665cd5bcba12f2e4ae1461984bbddacb6b4fa6d6f498e87d6ab36f0cc12ee204e643178e40a5995c09155d91e1d888bbc615b965b301437f427ded_1280.jpg",
+      "credit": "Pixabay / michael_schueller"
+    },
+    {
+      "url": "https://pixabay.com/get/g53b4095d560538f838c66342bd2f24ef21d4fe8a09052830ca6bb998e56226328789e6340e65830573c4277b48026122024bbb21aa991658905d9d26822f07b6_1280.jpg",
+      "credit": "Pixabay / TheDigitalArtist"
+    },
+    {
+      "url": "https://pixabay.com/get/g611ef52742e1af907281059162e16be94c6bc21ff8cc2ac08f2514c734a1ee5d9582f2e707dff4fe58ed23a0c269392b0f820520c015751bab25b44d019b6ee0_1280.jpg",
+      "credit": "Pixabay / 3844328"
+    },
+    {
+      "url": "https://pixabay.com/get/g546a9bbf5de7b96ddf4771d1486082e52ae7db0e177d7a47c092fecaf10df4a38804d56e1986bfd9bd454034fbde33ab9743860f365b689e97a640ee01e7b403_1280.jpg",
+      "credit": "Pixabay / stevedimatteo"
+    },
+    {
+      "url": "https://pixabay.com/get/g78ac79ad3d85624409b42ebd04aade6357ae088095a20ca296cf591148176b4cbc55d2eb3efaa642e1d47ceaa627613259b5291731280d19d0fbeaa55da4eb28_1280.jpg",
+      "credit": "Pixabay / kundennote_com"
+    },
+    {
+      "url": "https://pixabay.com/get/g9e26f7e5c60b96e1632c8bad0a7312cbff75917039f56b3e35c92b6525e50f58c936eb49af866ee01b254acde248d93b7202447c9d445a3700ac8f2adc7e752b_1280.jpg",
+      "credit": "Pixabay / IqbalStock"
+    },
+    {
+      "url": "https://pixabay.com/get/ga4054dd0bee0090336ad31ef00ef85aecc34fb6c2a2030e0dbe4357cf1f70c5dca0d246e019cfa479f726876fe136a944ba19e7bbfbf17fd91b0d6727821ac33_1280.jpg",
+      "credit": "Pixabay / niekverlaan"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a0ea5cef4877b73027fe167970e77ada13b60e40bdebdceed2e70ea9157374ee3cf8d7fffe33a54c95050a856c9dc28e032fd0e1a7e23a4de54f68c4d8e21ba_1280.jpg",
+      "credit": "Pixabay / Myriams-Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g2f1028c1c3af24b79542da7c93eea0c2db44544ed125fbc9f2efcce617d770596f304c928fc0853f37cbc032f8818b169f6af8856cb6ea916607c70276b9ced2_1280.jpg",
+      "credit": "Pixabay / PriismaDesign"
+    },
+    {
+      "url": "https://pixabay.com/get/gbae8be0db8a4a303cf3a0524deb38b350e4715593ddaabdb048ea13e9dfdc05f8e76774d47d2eb181fa6c23be509c565117d0dccda2366d87fe3a06f84f6d23c_1280.jpg",
+      "credit": "Pixabay / niekverlaan"
+    },
+    {
+      "url": "https://pixabay.com/get/g84c2229d92225b14eb9711988a0536ad1f72e77e78d933b309c864467479acfb75314df59bb49348094d123bbde8d2b310b206ebacfa9a438de535d6343d80e5_1280.jpg",
+      "credit": "Pixabay / OleksandrPidvalnyi"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20nervous%20middle-aged%20Israeli%20financial%20analyst%20in%20a%20cheap%20suit%20at%20a%20trading%20desk%2C%20green%20rising%20charts%20on%20monitors%20behind%20him%2C%20holding%20a%20plastic%20cup%20of%20sparkling%20wine%20in%20one%20hand%20and%20his%20phone%20in%20the%20other%2C%20looking%20at%20the%20camera%20with%20a%20forced%20worried%20smile%2C%20harsh%20office%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20nervous%20middle-aged%20Israeli%20financial%20analyst%20in%20a%20cheap%20suit%20at%20a%20trading%20desk%2C%20green%20rising%20charts%20on%20monitors%20behind%20him%2C%20holding%20a%20plastic%20cup%20of%20sparkling%20wine%20in%20one%20hand%20and%20his%20phone%20in%20the%20other%2C%20looking%20at%20the%20camera%20with%20a%20forced%20worried%20smile%2C%20harsh%20office%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20nervous%20middle-aged%20Israeli%20financial%20analyst%20in%20a%20cheap%20suit%20at%20a%20trading%20desk%2C%20green%20rising%20charts%20on%20monitors%20behind%20him%2C%20holding%20a%20plastic%20cup%20of%20sparkling%20wine%20in%20one%20hand%20and%20his%20phone%20in%20the%20other%2C%20looking%20at%20the%20camera%20with%20a%20forced%20worried%20smile%2C%20harsh%20office%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-02-01-v1.jpg",
+  "tg_message_ids": [
+    1800,
+    1801
+  ],
+  "active_message_id": 1800,
+  "kb": 4
 }

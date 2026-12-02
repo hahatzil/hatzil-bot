@@ -1,6 +1,6 @@
 {
   "id": "2026-12-02-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T07:43:00+02:00",
   "story_url": "https://www.thejc.com/news/israel/nvidia-to-supply-more-than-200-000-ai-chips-in-israel-by-2030-uvumfgti",
   "headline": "אנבידיה תציב בישראל 200 אלף שבבים עד 2030; חברת החשמל ביקשה מהציבור לא להדליק את הדוד בזמן שהמודל חושב",
@@ -13,5 +13,81 @@
     "boiler switch off"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli family of four huddled under wool blankets on a sofa in a dim cold living room, the father holding up his phone to the camera as if showing an alert, everyone looking at the camera with resigned faces, a single lamp on. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "An Israeli family of four huddled under wool blankets on a sofa in a dim cold living room, the father holding up his phone to the camera as if showing an alert, everyone looking at the camera with resigned faces, a single lamp on. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g831c6e77fb4d0b95e25291fdff4985f83c1ab293874bb66071fc70c43f7787c6050ac590adc62bbe454068fd4c94b60d_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g6a9d96ea2d90d06e781faeca187841a319bc72bc041bbd70aa209c239944c3ae0ab86ac1b3c325e15d335de25eda2d895b9f9fe3f7b4b41abe9dcc72f11f18bf_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g6a1e39b05583e3431776bb6f211927b0abf395997c9d73e420459204893f7e605686d0b5e689ae072b55c9db1d2b7814b039ebc6c71ac912e38571563113eb6c_1280.jpg",
+      "credit": "Pixabay / GregoryButler"
+    },
+    {
+      "url": "https://pixabay.com/get/ge9461fb54d9df698ede931660e862e53375febabc7102f6a1898490086b774e8ef94dcbc8d074db366a54d36372d63cebd8767b474b29ac7a50225ab8813b3d4_1280.jpg",
+      "credit": "Pixabay / Marjonhorn"
+    },
+    {
+      "url": "https://pixabay.com/get/gfa5f4d6c0984ccf496d1fece41ef237acb1f052af3ab00446e607a32491b5033c8f8b5c37e344d89befae2848716f53422e72c4481afa81264208d6b679ff803_1280.jpg",
+      "credit": "Pixabay / Monoar_CGI_Artist"
+    },
+    {
+      "url": "https://pixabay.com/get/g4cdf00b8b3b8cba2b30d58d53c9f089239ceadebe996c103f975f7429b7328a35b0ba5116c957df6ff8c01434497b18fa6f3fa4649084200fc02a4768b40289c_1280.jpg",
+      "credit": "Pixabay / SeppH"
+    },
+    {
+      "url": "https://pixabay.com/get/g466d7d412a71524538a093a51f06a8a7397cfe8cb04152784544d7cda02b86df64a6076ef0e8ab11ddb4448753437c75c01a8eaff2a994df55410892ab009905_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g737ce9f6b29383adc7fb132801bb0affe9dc86d39a212dab2fdfa4dfd2fd86942fee3f13c2fecb06fa34dcb1ad62676758cd3b13dbd06c74e40b5ae9c895bf9f_1280.jpg",
+      "credit": "Pixabay / jeanvdmeulen"
+    },
+    {
+      "url": "https://pixabay.com/get/g559128315be87cb3687ec5eb4321e1ab67f55742da8bf28d5d822238250ae250445ac034453cf29b909df870a8161f661173e67cf211fe7581986e9dfbbd047f_1280.jpg",
+      "credit": "Pixabay / Deniz_Turgut"
+    },
+    {
+      "url": "https://pixabay.com/get/g07c6ca0e4128eb16b2daafde0295d5075de9dbb042042243a2937fabd3e2e67047aa0c5dcf82c03d99763d46a772932532165e5161179290bd19ff2c46c212fc_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd58cc41020e6f2a06c4e56a5039fba8f0e372be9ef8f6ae04fe6cd80e3b7f4f0e9a575e5aa46f0015ae00548e36c1e00c376792233c6bc78e2337d4f44f7dfce_1280.jpg",
+      "credit": "Pixabay / user32212"
+    },
+    {
+      "url": "https://pixabay.com/get/gfc81aa9fb57e4b7fee0f88acc53a54dc734e116eba6ebdbdf368b0bb4a1ceea92ec8d69c849a1cf444060d97c9159c57ab1e20546f68907cfbba026b4b1c8449_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20family%20of%20four%20huddled%20under%20wool%20blankets%20on%20a%20sofa%20in%20a%20dim%20cold%20living%20room%2C%20the%20father%20holding%20up%20his%20phone%20to%20the%20camera%20as%20if%20showing%20an%20alert%2C%20everyone%20looking%20at%20the%20camera%20with%20resigned%20faces%2C%20a%20single%20lamp%20on.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20family%20of%20four%20huddled%20under%20wool%20blankets%20on%20a%20sofa%20in%20a%20dim%20cold%20living%20room%2C%20the%20father%20holding%20up%20his%20phone%20to%20the%20camera%20as%20if%20showing%20an%20alert%2C%20everyone%20looking%20at%20the%20camera%20with%20resigned%20faces%2C%20a%20single%20lamp%20on.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20family%20of%20four%20huddled%20under%20wool%20blankets%20on%20a%20sofa%20in%20a%20dim%20cold%20living%20room%2C%20the%20father%20holding%20up%20his%20phone%20to%20the%20camera%20as%20if%20showing%20an%20alert%2C%20everyone%20looking%20at%20the%20camera%20with%20resigned%20faces%2C%20a%20single%20lamp%20on.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / PublicDomainPictures",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-02-03-v1.jpg",
+  "tg_message_ids": [
+    1804,
+    1805
+  ],
+  "active_message_id": 1804,
+  "kb": 4
 }

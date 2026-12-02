@@ -1,6 +1,6 @@
 {
   "id": "2026-12-02-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-02T07:45:00+02:00",
   "story_url": "",
   "headline": "תושב רעננה שחזר משבוע בטוקיו הודיע שמעכשיו הוא \"אדם שקט ומנומס\"; ההודעה נמסרה בצעקה מהמרפסת",
@@ -13,5 +13,81 @@
     "tourist souvenir chopsticks"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A sunburned middle-aged Israeli man on the balcony of a plain apartment building, wearing a souvenir t-shirt with a red sun and a pair of chopsticks in his shirt pocket, shouting with arms spread wide while looking at the camera, a neighbor watching from the next balcony, overcast daylight. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A sunburned middle-aged Israeli man on the balcony of a plain apartment building, wearing a souvenir t-shirt with a red sun and a pair of chopsticks in his shirt pocket, shouting with arms spread wide while looking at the camera, a neighbor watching from the next balcony, overcast daylight. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g9abfdd265356e2d1ae8082ca27cbd9e126a0f98891dbe7cbbf1ca9d68a36e27a26393a5e411e994034c05929830c084de1c1640ff5537d1e3408806831381e01_1280.jpg",
+      "credit": "Pixabay / Up-Free"
+    },
+    {
+      "url": "https://pixabay.com/get/g07632919375a3e46e079999a018460963a2500720f3115136ff37dd2d9adee9449f5685a74032ae6acddeb22c9558757bcb64a3499ac5107434e34672eca86e3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8500522f06ca5793afb0343800bf643785d37a0e7b1c280301c36328a23679d84f2db744363fbaa8c4c615c11cf1071f0a945eb82de56eb877da0f1a3c323aac_1280.jpg",
+      "credit": "Pixabay / kasjanf"
+    },
+    {
+      "url": "https://pixabay.com/get/g1f90271e73a92d4d8cd1ce8d648d0c4b725eb08ae6b8b136a8072fc481e5a1a02202ae6aa0388b86b01b75f1abe1bda0028683f0f1735d59b18dcefb475ae260_1280.jpg",
+      "credit": "Pixabay / itay-verchik"
+    },
+    {
+      "url": "https://pixabay.com/get/g4cf4287e724ee01b90e29a46d47a2ce6afe45e590caded8dabe689d0f273657ba21985aa508168c898afedafff8bb48408d626154383346993998322ee4df2c1_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/g8384e4658d1119cba078bc90a9d6ab6bc1fcef4eaabf78e0319cbd1bc82936ac1460be4c4d49e6ac223b84fefb45ca6997728de557449a88bbcae64752e4607b_1280.jpg",
+      "credit": "Pixabay / NguyenDo"
+    },
+    {
+      "url": "https://pixabay.com/get/g6c9789da4b7dd139163b1466fbf89c006097d58fba5c108822197d42ffb020df121ef1947e437ce79984ee942d776b287644d1e691872a3f31be195e609afabd_1280.jpg",
+      "credit": "Pixabay / itayverchik"
+    },
+    {
+      "url": "https://pixabay.com/get/gecf84942c96075cacb17150fb6e95e589da7cc16cea882f09abe93449bd91bac3e49db2b08106f5cb1cd6be89d41a912f0e167ad4e8c148959bc7bb62d7148de_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/gd7a6d636feaab85fdb2e1ea3df9bcbcc7bc97dd17decb70e88ae7c5238f6f935a73a27031bd7bdb3fe2a4fbe3ce3696881f4934a2508a714192084078336ca85_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g8167078bfed83421af969efe26c52590d33470014c7c2c922eb8e3a5c656183ec5ae3b6442cf04f86008fd721e3e4d631cb7424a5790123297cffbd4670d85dd_1280.jpg",
+      "credit": "Pixabay / sahinsezerdincer"
+    },
+    {
+      "url": "https://pixabay.com/get/g4352c9685bc575d88429542cf5a98bdf4da0a3aa8bcea58251d6d4d6e7f5000bab86e5ac91e9825d8c94c4316b4192563d872d818a8a3ca06bf76eb4bd86364b_1280.jpg",
+      "credit": "Pixabay / wal_172619_II"
+    },
+    {
+      "url": "https://pixabay.com/get/gc7b2886f0ccb6b3f2b0409cdb319495cde7add0093c57aced6b47b18b280c25f6f41d4a3391e6b25c1c094e09b37511175e040b406beea86e82c6414510ba7bb_1280.jpg",
+      "credit": "Pixabay / Wow_Pho"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20sunburned%20middle-aged%20Israeli%20man%20on%20the%20balcony%20of%20a%20plain%20apartment%20building%2C%20wearing%20a%20souvenir%20t-shirt%20with%20a%20red%20sun%20and%20a%20pair%20of%20chopsticks%20in%20his%20shirt%20pocket%2C%20shouting%20with%20arms%20spread%20wide%20while%20looking%20at%20the%20camera%2C%20a%20neighbor%20watching%20from%20the%20next%20balcony%2C%20overcast%20daylight.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20sunburned%20middle-aged%20Israeli%20man%20on%20the%20balcony%20of%20a%20plain%20apartment%20building%2C%20wearing%20a%20souvenir%20t-shirt%20with%20a%20red%20sun%20and%20a%20pair%20of%20chopsticks%20in%20his%20shirt%20pocket%2C%20shouting%20with%20arms%20spread%20wide%20while%20looking%20at%20the%20camera%2C%20a%20neighbor%20watching%20from%20the%20next%20balcony%2C%20overcast%20daylight.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20sunburned%20middle-aged%20Israeli%20man%20on%20the%20balcony%20of%20a%20plain%20apartment%20building%2C%20wearing%20a%20souvenir%20t-shirt%20with%20a%20red%20sun%20and%20a%20pair%20of%20chopsticks%20in%20his%20shirt%20pocket%2C%20shouting%20with%20arms%20spread%20wide%20while%20looking%20at%20the%20camera%2C%20a%20neighbor%20watching%20from%20the%20next%20balcony%2C%20overcast%20daylight.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Up-Free",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-02-05-v1.jpg",
+  "tg_message_ids": [
+    1808,
+    1809
+  ],
+  "active_message_id": 1808,
+  "kb": 4
 }
