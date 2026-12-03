@@ -1,6 +1,6 @@
 {
   "id": "2026-12-03-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T07:45:00+02:00",
   "story_url": "",
   "headline": "קבלן בבת ים שיווק דירות עם \"נוף פתוח לים\"; בחוזה הובהר כי הנוף בתוקף עד שייבנה המגדל הבא",
@@ -13,5 +13,81 @@
     "concrete wall building"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A young Israeli couple standing on a small new apartment balcony, smiling stiffly at the camera, while right behind them, just a few meters away, rises the grey concrete wall of a new high-rise under construction completely blocking the sea view, hazy afternoon light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A young Israeli couple standing on a small new apartment balcony, smiling stiffly at the camera, while right behind them, just a few meters away, rises the grey concrete wall of a new high-rise under construction completely blocking the sea view, hazy afternoon light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf8b20d81c29025d38557993ddc00588ed3ea88359c4a62ebf2232550d49b26a1fe5bcedd35caa0c254c3d6ae83a80b38180ade4c53be7e90d64a9af14b6e7155_1280.jpg",
+      "credit": "Pixabay / GAIMARD"
+    },
+    {
+      "url": "https://pixabay.com/get/gc95860462cf0b71063ad5d1318241495aba2fec0174d79e273a84bc73a6e1b321327df7bb5e1743fc5d9da2dd0e1cebfd18a4b8f7da0103ddb92bc6bf628d4ec_1280.jpg",
+      "credit": "Pixabay / natik_1123"
+    },
+    {
+      "url": "https://pixabay.com/get/gaf268ef17d1ec180a361ccb676c465df9f13a51c222c008b3e168db837a7ff98f89bc6e1afd918b3c10e12941c8fc3ce7dad1811af9824b007a90601f1484c11_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g11f8676759f4bf8cb3fdf2320e2e5377eb976f005be13a9527f9f7a2083ea9dde994c1ab6c5b2fc7bb93e04cf4757b04681f8d50bdef3954d48e84303f781ad3_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/ga0a2e4223ecdcee2b49f1bf2afc7cdf589a164b9f678e3eeaa6fa553f5b6347c5208381c97913c1e146b08614fb9a9e7c001abaee5a89196c46fa8d9836f415b_1280.jpg",
+      "credit": "Pixabay / SAAD_KURT"
+    },
+    {
+      "url": "https://pixabay.com/get/gd3eb36c7a3c8713f6792b99ddf1574ddec1874b4f3063971fc1e2eaa2fd3f0995853f6f1d6adeac12d53bbf05d4b184c4b408efba2313a29b0aaf4eba8d48370_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g7fe610ef3f6f342da069c4ec430ee25f3901637afa78cc16c54329084b5691d94d5633db3ed7c1f034e4b0d0e2c6406c1a0064137b7f2d3d95edfd688aef9159_1280.jpg",
+      "credit": "Pixabay / Daniil_Kondrashin"
+    },
+    {
+      "url": "https://pixabay.com/get/g11e2c2d02b78e076dac9c05bafe1995c30c72389ddca31c8fc209c7ecb7a94ccca8855f020023d826c628f5b7f089e64d91c3467cd3fedc1b06c0067f68bcf4b_1280.jpg",
+      "credit": "Pixabay / N-Y-C"
+    },
+    {
+      "url": "https://pixabay.com/get/gbce1d094bbf89235f54b879e2818f36a01e3eba42ab440b16ac1cf71bf422f2b7f3029c642f40a0e807469c3db4245b3e28b34b1f80d5b958fd6614f3f4a8b64_1280.jpg",
+      "credit": "Pixabay / sakibmia3"
+    },
+    {
+      "url": "https://pixabay.com/get/gd91bfc4333fb2d9481fed44576d06af894952c8c17bf2e5d3648426528e3a498cecc0c3ee8b13e0cc27ef9cf616ccbe91586dd4df6f8978a258ef0885037736f_1280.jpg",
+      "credit": "Pixabay / JoergFunk"
+    },
+    {
+      "url": "https://pixabay.com/get/g94644692fbd4d12672e97562dae3e250d27604faf6abc97b4608e6711e8256d2067d94fac6098e401a7c064a5bd86ca9bbdb2ff713c8ba81adf14f341b6eb9ca_1280.jpg",
+      "credit": "Pixabay / N-Y-C"
+    },
+    {
+      "url": "https://pixabay.com/get/g5caa8ad2ba1a9c41c26d350853b2c42b6397e1c05df33baaeebe6f23a8a108176acc8d47293d2761e1654448ae3b0b0bdecae89e2cef9cc40ebea8771aa4f811_1280.jpg",
+      "credit": "Pixabay / anaterate"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20young%20Israeli%20couple%20standing%20on%20a%20small%20new%20apartment%20balcony%2C%20smiling%20stiffly%20at%20the%20camera%2C%20while%20right%20behind%20them%2C%20just%20a%20few%20meters%20away%2C%20rises%20the%20grey%20concrete%20wall%20of%20a%20new%20high-rise%20under%20construction%20completely%20blocking%20the%20sea%20view%2C%20hazy%20afternoon%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20young%20Israeli%20couple%20standing%20on%20a%20small%20new%20apartment%20balcony%2C%20smiling%20stiffly%20at%20the%20camera%2C%20while%20right%20behind%20them%2C%20just%20a%20few%20meters%20away%2C%20rises%20the%20grey%20concrete%20wall%20of%20a%20new%20high-rise%20under%20construction%20completely%20blocking%20the%20sea%20view%2C%20hazy%20afternoon%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20young%20Israeli%20couple%20standing%20on%20a%20small%20new%20apartment%20balcony%2C%20smiling%20stiffly%20at%20the%20camera%2C%20while%20right%20behind%20them%2C%20just%20a%20few%20meters%20away%2C%20rises%20the%20grey%20concrete%20wall%20of%20a%20new%20high-rise%20under%20construction%20completely%20blocking%20the%20sea%20view%2C%20hazy%20afternoon%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / GAIMARD",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-06-v1.jpg",
+  "tg_message_ids": [
+    1845,
+    1846
+  ],
+  "active_message_id": 1845,
+  "kb": 4
 }

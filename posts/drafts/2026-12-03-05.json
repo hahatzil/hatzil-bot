@@ -1,6 +1,6 @@
 {
   "id": "2026-12-03-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T07:44:00+02:00",
   "story_url": "",
   "headline": "חברת הייטק בהרצליה הודיעה על חזרה מלאה למשרד; לא היו מספיק כיסאות, והעובדים נשלחו לעבוד מהבית",
@@ -13,5 +13,81 @@
     "people holding laptops"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A crowded open-plan Israeli tech office where dozens of young employees in hoodies stand pressed together holding laptops, while a single empty office chair sits in the middle; several of them look at the camera with awkward smiles. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A crowded open-plan Israeli tech office where dozens of young employees in hoodies stand pressed together holding laptops, while a single empty office chair sits in the middle; several of them look at the camera with awkward smiles. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb1a37a1b5bedb2756c27347c1d48423c4ec31a56f0a8174e2f88a7d03416ccabb16eb9b83bfb2d8a995d6d9f33e9fd038e21237c62b807c37ee79065b1b9b7c4_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g970a9d9f77f425aa13f61f4300acf420c78da5377f47e1d42a632dd3d07e32d5426dfed3ab2f1de086c7eba85f8f897f5f4fb7b73edf28ec2643f0d681f51577_1280.jpg",
+      "credit": "Pixabay / MagicDesk"
+    },
+    {
+      "url": "https://pixabay.com/get/geef6088d69ab9c632d74cf3c8eb51c7f257c79f0b605e86637c297e62fde99bdd6491fc09c6fbab676a6dd5e5095919b0593c6ec755dcfcf743fb12de6960e5e_1280.jpg",
+      "credit": "Pixabay / ninosouza"
+    },
+    {
+      "url": "https://pixabay.com/get/g1e538a82aba9331055fd5daa2b07fbba90a3829d294c86d8439ec3593cea65ed72a7e009d4ae395b10412f02cdbb3a2554eac21ef2fa213f14e1a54ad6526dc0_1280.jpg",
+      "credit": "Pixabay / Edar"
+    },
+    {
+      "url": "https://pixabay.com/get/g7439b25e1e0750be70e29c4064b941d46b8c48a6e3ef65d387ba424052c6b43a8d1cc835bef3f1cc7d3cadb68a05eec78cb32226e16ab7b675cb9d8cffb552ae_1280.jpg",
+      "credit": "Pixabay / jhenning"
+    },
+    {
+      "url": "https://pixabay.com/get/ga2921a7507cf29bd65c5cca3eb29fdbef7ecec3773e726286f321039e166e674ea9c378d5532169b5cbbc9d721661896d6686959efcfaec64f45d4907d1b4944_1280.jpg",
+      "credit": "Pixabay / Persblik"
+    },
+    {
+      "url": "https://pixabay.com/get/g8bc682aa7e98319a45c615532609694b2bf829cd52493c9ae11bb35e6fc036a833b5aa988fcfaff47408abeaa4317f21a5aa23399c2875caf6fbc3d6b660c389_1280.jpg",
+      "credit": "Pixabay / kaboompics"
+    },
+    {
+      "url": "https://pixabay.com/get/g7afc96bac11397ac1063991a147eba539a05af752cc5974d550b6e82764a818c087dd9947626ba2bfb14ecca18dd72316908e48a4f995a03aa5799c45b241805_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga059a2db21d49588632d59137d19e43b00ea62d04368e629513339743509aac1e9311a1e5b6bc823e8757c1c5e6e49151103121143811d47a4b8c131e87eb9e4_1280.jpg",
+      "credit": "Pixabay / MULTIMEDIOSDS"
+    },
+    {
+      "url": "https://pixabay.com/get/gbdb58fffb12eea4a57aafbfa5b45a240b7076f7036e4422e15e14855a9e6e17656d78122691da0a50fe1f5b68128e4f7b8080375c1c11798f4258dccd522d69e_1280.jpg",
+      "credit": "Pixabay / rperucho"
+    },
+    {
+      "url": "https://pixabay.com/get/g0f93171af8c44728850d40f079b4483482f502991a128b0d9a9594c84275b5af66fa037b125da98fcce23af64ec1a33977f9696288a13b1dbce4d485026afb1f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g1066b31b5de6563360bcb7281499fa8eb9a859d24ac76c51ae5d0a8da9d4b06769fd601eba09f76bdb7259bba081f444804f85c320747038dac2b06526e5a422_1280.jpg",
+      "credit": "Pixabay / makieni777"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20crowded%20open-plan%20Israeli%20tech%20office%20where%20dozens%20of%20young%20employees%20in%20hoodies%20stand%20pressed%20together%20holding%20laptops%2C%20while%20a%20single%20empty%20office%20chair%20sits%20in%20the%20middle%3B%20several%20of%20them%20look%20at%20the%20camera%20with%20awkward%20smiles.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20crowded%20open-plan%20Israeli%20tech%20office%20where%20dozens%20of%20young%20employees%20in%20hoodies%20stand%20pressed%20together%20holding%20laptops%2C%20while%20a%20single%20empty%20office%20chair%20sits%20in%20the%20middle%3B%20several%20of%20them%20look%20at%20the%20camera%20with%20awkward%20smiles.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20crowded%20open-plan%20Israeli%20tech%20office%20where%20dozens%20of%20young%20employees%20in%20hoodies%20stand%20pressed%20together%20holding%20laptops%2C%20while%20a%20single%20empty%20office%20chair%20sits%20in%20the%20middle%3B%20several%20of%20them%20look%20at%20the%20camera%20with%20awkward%20smiles.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-05-v1.jpg",
+  "tg_message_ids": [
+    1843,
+    1844
+  ],
+  "active_message_id": 1843,
+  "kb": 4
 }

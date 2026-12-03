@@ -1,6 +1,6 @@
 {
   "id": "2026-12-03-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T07:43:00+02:00",
   "story_url": "",
   "headline": "גן ילדים בכפר סבא ביקש מכל ילד להכין חנוכייה מחומרים ממוחזרים; 19 מתוך 22 החנוכיות תוכננו על ידי מהנדסים",
@@ -13,5 +13,81 @@
     "cardboard kids project"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "In a colorful kindergarten classroom, a serious Israeli father in a button-down shirt holds a huge elaborate homemade menorah full of wires, LED lights and a small circuit board, while his five-year-old son next to him holds a tiny crooked cardboard menorah covered in tinfoil; both look at the camera. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "In a colorful kindergarten classroom, a serious Israeli father in a button-down shirt holds a huge elaborate homemade menorah full of wires, LED lights and a small circuit board, while his five-year-old son next to him holds a tiny crooked cardboard menorah covered in tinfoil; both look at the camera. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g1468e3b836b04b1de36f311450e344df6223c7d0073c6fcfadafb86a5a4beda9068a45284a69f740b084d516be4df437655088f741589123a282802c8d9c34f4_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/g1fdb58bd0d3cf8d0353433d57a9fe252c6de02b94cb10434de5e09f23b10e77acf097191c8be01fbd0681fe52bfb36f46a7cdd59c8a51d2e1084d7da8d1fcb58_1280.jpg",
+      "credit": "Pixabay / ljcor"
+    },
+    {
+      "url": "https://pixabay.com/get/g1851202e4fbdcd93e91cd1dfc9dc1cc56b19aa709195e6b797b7a496e282c39b693ff81a9eddd8912ae37953536f20cb08fd7f56bdbe4c4cd4defdb98a97bde9_1280.jpg",
+      "credit": "Pixabay / ThaneKeller"
+    },
+    {
+      "url": "https://pixabay.com/get/g1153f58fc13f3363c3cf81d445a37042c544f54c86074d472e6310cf66dbf8cca2482185ac20553b0c6751a3535af93f1d9c44abf1c6ecb025b04088d81e1bb2_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/gbe44d964f5574790fc7188e873bf49a0407bab4abeecbc3c347f9de57cb37cc22090ba696a00468932b193252eb7f680ca762a5f4a3e8d9e06ed1600453276eb_1280.jpg",
+      "credit": "Pixabay / 4144132"
+    },
+    {
+      "url": "https://pixabay.com/get/g44d8beb458bfabf8cae73eacce8352b2716b09d326f31f767107b376d1d6152c31f9e4260a17e723f04d5d0002ce02744d36b6663283c432f1be00bdb4ac8ef9_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g175b1cfc52773f0b612dbc8d5274c63a5f486d862026b3e0d9121c9a65ef2e5b0d9e1eeab95bee78449dec059400fd49623616e211ed7a937d3100c80ac91a38_1280.jpg",
+      "credit": "Pixabay / EvgeniT"
+    },
+    {
+      "url": "https://pixabay.com/get/gbfab79bff007c3b63a5a9bee7db55c765b82b74805b23254654e28406f5119e983d4dde53b5be30b764295886c265aa3d6c61b8de02b670766d4fe1953854fc1_1280.jpg",
+      "credit": "Pixabay / Olichel"
+    },
+    {
+      "url": "https://pixabay.com/get/gb4238b76c35a4dfd93c79a6a3106b7ebc781c1501fbfb53f01ce993751fd5aaf4955c2e8cdff920f0435c0705b7f5617d4e802505012fa3a33aff18f5e9b86ad_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/ga588916b9cf202f45543e835e6694ea3542a66d81d28dcaa2bf4211d02747732a5a07e19e08197bf6e472a2e9785ace1317ef126cc61a5844ec6dd8af0a38746_1280.jpg",
+      "credit": "Pixabay / EvgeniT"
+    },
+    {
+      "url": "https://pixabay.com/get/g9b618103f4dd694ca6dd9ebd80cbfb657d2aa004ca8a4a1085a6b760bd93c7eee29018d739cc15fcb41e50f38fe606863c83cbb779bdc8a1a159cfa11cbe44ca_1280.jpg",
+      "credit": "Pixabay / chillla70"
+    },
+    {
+      "url": "https://pixabay.com/get/g262e1480cf7d6c5762c17d500df5c2035e665e20db44dd7e8d3c772257301d401dfa68b55ba8f09e451d584ecbded8709527d8ef150237e15e3bfe953809b7e1_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/In%20a%20colorful%20kindergarten%20classroom%2C%20a%20serious%20Israeli%20father%20in%20a%20button-down%20shirt%20holds%20a%20huge%20elaborate%20homemade%20menorah%20full%20of%20wires%2C%20LED%20lights%20and%20a%20small%20circuit%20board%2C%20while%20his%20five-year-old%20son%20next%20to%20him%20holds%20a%20tiny%20crooked%20cardboard%20menorah%20covered%20in%20tinfoil%3B%20both%20look%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/In%20a%20colorful%20kindergarten%20classroom%2C%20a%20serious%20Israeli%20father%20in%20a%20button-down%20shirt%20holds%20a%20huge%20elaborate%20homemade%20menorah%20full%20of%20wires%2C%20LED%20lights%20and%20a%20small%20circuit%20board%2C%20while%20his%20five-year-old%20son%20next%20to%20him%20holds%20a%20tiny%20crooked%20cardboard%20menorah%20covered%20in%20tinfoil%3B%20both%20look%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/In%20a%20colorful%20kindergarten%20classroom%2C%20a%20serious%20Israeli%20father%20in%20a%20button-down%20shirt%20holds%20a%20huge%20elaborate%20homemade%20menorah%20full%20of%20wires%2C%20LED%20lights%20and%20a%20small%20circuit%20board%2C%20while%20his%20five-year-old%20son%20next%20to%20him%20holds%20a%20tiny%20crooked%20cardboard%20menorah%20covered%20in%20tinfoil%3B%20both%20look%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Ri_Ya",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-04-v1.jpg",
+  "tg_message_ids": [
+    1841,
+    1842
+  ],
+  "active_message_id": 1841,
+  "kb": 4
 }

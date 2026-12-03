@@ -1,6 +1,6 @@
 {
   "id": "2026-12-03-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T07:42:00+02:00",
   "story_url": "https://www.jpost.com/israel-news/article-916858",
   "headline": "דוח: מזון בשווי 26.6 מיליארד שקל נזרק בישראל מדי שנה; רשתות השיווק הגיבו במבצע 1+1 על פחי אשפה",
@@ -13,5 +13,81 @@
     "vegetables garbage"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A cheerful Israeli supermarket employee in a store vest standing in a produce aisle, proudly holding up two shiny kitchen trash bins tied together with a big sale sticker, piles of tomatoes behind her, smiling at the camera, harsh fluorescent light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A cheerful Israeli supermarket employee in a store vest standing in a produce aisle, proudly holding up two shiny kitchen trash bins tied together with a big sale sticker, piles of tomatoes behind her, smiling at the camera, harsh fluorescent light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g06db23a30f1d85b9eff08f37334a5ba332b73a338d80500c611a2e428e39f330990d4eadabf8b6e366c0c84da2c211d35c648552b3f82e92fc073fa3211d5516_1280.jpg",
+      "credit": "Pixabay / sdg_Rai"
+    },
+    {
+      "url": "https://pixabay.com/get/g5d5b53d5d64ac60e7acebd1b9d07ab336a6b234739013d5cb4b87c7cee296aa1a68582a2297ccce6c4c76307cd69c9f6878bcb045d738ce0adee50e267a871f1_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/gd538a4febaf55ab370646a7ea1a679395cafa1c9ca8a5e43562c2a62021fb250200a3bcd99fd5da0db2d921e164153bc13954b8d7d2a54043500c41799f6f716_1280.jpg",
+      "credit": "Pixabay / domeckopol"
+    },
+    {
+      "url": "https://pixabay.com/get/g309c791a599c52f89697fb719c58c025919da2129ca65d4c6aef6a412e8c8b264e58ba84102773c78bb7cf6501d0c4ae2cfcc16f21658853792a7be3f35da37c_1280.jpg",
+      "credit": "Pixabay / Hans"
+    },
+    {
+      "url": "https://pixabay.com/get/g23a2b1ea7d5960a43368f84c67e66126ffb0fab41cd8302026081ec5f275aedd59a0b9659698d2825d9fbc75f196f2fac8cb5653be92c9daaa421a31155b9c28_1280.jpg",
+      "credit": "Pixabay / SongYang11"
+    },
+    {
+      "url": "https://pixabay.com/get/gc06a457a12f9addba7fea628491147f2cae526faf1defc69fa15ad250a05b4b4effa50a8dd5aa0af2544e78a2ac90212126cae9d04ece4c0816af17a28e6dba6_1280.jpg",
+      "credit": "Pixabay / Elsemargriet"
+    },
+    {
+      "url": "https://pixabay.com/get/g97ff0dcdd51221b526faf9f4efc4a7991819ec90f57b54e8f1423039df91757b1d8b3dba99921affa1540ba4ad84c4cf7cce63f623b36810ccc267237fb7c054_1280.png",
+      "credit": "Pixabay / anaterate"
+    },
+    {
+      "url": "https://pixabay.com/get/g9e04ddf83f2016f7a4cf65036165af85f9bf9fa0e3e27f5574676cec9b539f43bbc4eaf586d8b54682fa8d56f6c4a6590d9da4062e4b00341dbc02cb9b87cf4d_1280.jpg",
+      "credit": "Pixabay / jese75"
+    },
+    {
+      "url": "https://pixabay.com/get/g2932fcd11efcce0e38cad873f69b22ac0459f74a9040683b78d5c8d5f61c2b4875ad302e19e30697d8f7da3c65cae52cae708600ba289c924589bd8f86861cf4_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g98b8319750f0fbbe0a007141d0935c2be5e51c106a5a186d4720237ee432efa31f4fec4b8e4112f87396a5aba1545bfd7a017c81f87345070b8bc044e227c2a6_1280.jpg",
+      "credit": "Pixabay / manfredrichter"
+    },
+    {
+      "url": "https://pixabay.com/get/g629b75ec274f83cdeed5f873c16f3b8096758e612e45f025a3195b6927908d10c7a5cf1592978b47e0e127be350d21f078397851ff0e7c3bed20558e62c38764_1280.jpg",
+      "credit": "Pixabay / ElasticComputeFarm"
+    },
+    {
+      "url": "https://pixabay.com/get/g470eb9eadffd375432931670e37c627d98f3e092c0d46632c8c1a782d85c0e38d8b28a9a07c81f5bbdd9bd61034967535a016f92be226aac7109e4cf1b144f46_1280.jpg",
+      "credit": "Pixabay / pasja1000"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20cheerful%20Israeli%20supermarket%20employee%20in%20a%20store%20vest%20standing%20in%20a%20produce%20aisle%2C%20proudly%20holding%20up%20two%20shiny%20kitchen%20trash%20bins%20tied%20together%20with%20a%20big%20sale%20sticker%2C%20piles%20of%20tomatoes%20behind%20her%2C%20smiling%20at%20the%20camera%2C%20harsh%20fluorescent%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20cheerful%20Israeli%20supermarket%20employee%20in%20a%20store%20vest%20standing%20in%20a%20produce%20aisle%2C%20proudly%20holding%20up%20two%20shiny%20kitchen%20trash%20bins%20tied%20together%20with%20a%20big%20sale%20sticker%2C%20piles%20of%20tomatoes%20behind%20her%2C%20smiling%20at%20the%20camera%2C%20harsh%20fluorescent%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20cheerful%20Israeli%20supermarket%20employee%20in%20a%20store%20vest%20standing%20in%20a%20produce%20aisle%2C%20proudly%20holding%20up%20two%20shiny%20kitchen%20trash%20bins%20tied%20together%20with%20a%20big%20sale%20sticker%2C%20piles%20of%20tomatoes%20behind%20her%2C%20smiling%20at%20the%20camera%2C%20harsh%20fluorescent%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / sdg_Rai",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-03-v1.jpg",
+  "tg_message_ids": [
+    1839,
+    1840
+  ],
+  "active_message_id": 1839,
+  "kb": 4
 }

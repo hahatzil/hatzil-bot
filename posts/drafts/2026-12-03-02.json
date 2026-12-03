@@ -1,6 +1,6 @@
 {
   "id": "2026-12-03-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T07:41:00+02:00",
   "story_url": "https://www.ynet.co.il/economy/article/bk6i008ekxx",
   "headline": "האוצר האשים את רכבת ישראל ב\"גרירת רגליים\"; ברכבת מסרו כי התגובה המלאה תגיע באיחור של 20 דקות",
@@ -13,5 +13,81 @@
     "bored commuters"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Tired Israeli commuters standing on a concrete train platform under a large station clock, one man in a work vest holding a paper cup of coffee, all looking at the camera with resigned expressions, grey overcast daylight. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "Tired Israeli commuters standing on a concrete train platform under a large station clock, one man in a work vest holding a paper cup of coffee, all looking at the camera with resigned expressions, grey overcast daylight. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g521cadda35a3d7bd6b2552e4a626231f47c27428bfde3bbc81f91115216af8f32b3be98ecc6c43352c0a06bfa13c02f4a9054131282924528bb8d875f66e21ed_1280.jpg",
+      "credit": "Pixabay / Fang_Y_M"
+    },
+    {
+      "url": "https://pixabay.com/get/gfaf379d17af1ce77debb74b0aa5bdf9636771f166e7006d2f6883d9b594b6ca213598f12dbaa8092c579be7b03ab84f34da06fc85ac3f9b308773fb24306b019_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g195b904c924ff21bccd2121d91327d9575bcd100494878c826b9aa4bb22e4f7fffd56c7922e960538c2f9591d59e7cd985cae50582514e4bc14cd6cf6629db92_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gf00bd3cd5030a8a042fe5e5757103db3c555d708b102fb84fecb1effa2b77a793484d513b45205f377222710407cdaa2a98371022682cb621220a8f1608c5895_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g28f8dda23aeaf8b50a1a00485a540a5ecff92109022da4e372489b351363f88cc684d3929cafc767e6b814b302a40f90a0bfe1fe432670104177992b1a83a638_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/gb04029861cc193fcf2fea3c054ddf7c74bb76269e35dc4d322568cc70b3fb060c40335904125c4d2cebebcd9b84c6b6d58611ccd757787f50d436d55a70dcc7b_1280.jpg",
+      "credit": "Pixabay / Shlomaster"
+    },
+    {
+      "url": "https://pixabay.com/get/g3d60f201989ec57976ee9d24b52dcf1135ded50cb6f36e42962f237d0e401870175ce4aa9d3e1d5433617edae8febf326ed5fe0321f83f26db8b35d92af09484_1280.jpg",
+      "credit": "Pixabay / 3935302"
+    },
+    {
+      "url": "https://pixabay.com/get/gedf5b77714147d804455f0667109a8cadf77bfd42b7a79528d44a2cf8ae1f2d21c11a9f2fa059f5fb822a510c7dd80981e23496872d14025e2a121ab7e1da4da_1280.jpg",
+      "credit": "Pixabay / TheOtherKev"
+    },
+    {
+      "url": "https://pixabay.com/get/g1c56d058d1abd7b273eeb860a4fac45bd212597e7e84341ac7af2ef66ddbe3f9b9aa8d0e38ae9a26c4a9372c69dcf0390ff643ea337e0fbb6c131136d2fd2483_1280.jpg",
+      "credit": "Pixabay / Pitsch"
+    },
+    {
+      "url": "https://pixabay.com/get/g286077891719f42a6c83984b6ea85a4989e7b2d6dbd6ff02821671e30c40f67b8347e5fe4c82bf458f44cb73a9b28a6657c8fb315918bc9271ad4118c31eab7a_1280.jpg",
+      "credit": "Pixabay / Michael_Kastelic"
+    },
+    {
+      "url": "https://pixabay.com/get/gb38197f7a12fd109f2640a6b3f3ce66cfe75c1cd3dd0939396bdec4fd898d990a6b5139462d4f2e04e1b6784a846832403328919e6e69b4f30fab781dc538c89_1280.jpg",
+      "credit": "Pixabay / kokygonzalez"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb1559b4adacc4da4f69f24c8b1f9e1eaaa4c01edbe64337fcf4c14b5fec1fe272ff94549121cba03fbfc84add73b1dc542b088691ea17fc3ab847ebf4fc8024_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Tired%20Israeli%20commuters%20standing%20on%20a%20concrete%20train%20platform%20under%20a%20large%20station%20clock%2C%20one%20man%20in%20a%20work%20vest%20holding%20a%20paper%20cup%20of%20coffee%2C%20all%20looking%20at%20the%20camera%20with%20resigned%20expressions%2C%20grey%20overcast%20daylight.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Tired%20Israeli%20commuters%20standing%20on%20a%20concrete%20train%20platform%20under%20a%20large%20station%20clock%2C%20one%20man%20in%20a%20work%20vest%20holding%20a%20paper%20cup%20of%20coffee%2C%20all%20looking%20at%20the%20camera%20with%20resigned%20expressions%2C%20grey%20overcast%20daylight.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Tired%20Israeli%20commuters%20standing%20on%20a%20concrete%20train%20platform%20under%20a%20large%20station%20clock%2C%20one%20man%20in%20a%20work%20vest%20holding%20a%20paper%20cup%20of%20coffee%2C%20all%20looking%20at%20the%20camera%20with%20resigned%20expressions%2C%20grey%20overcast%20daylight.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Fang_Y_M",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-02-v1.jpg",
+  "tg_message_ids": [
+    1837,
+    1838
+  ],
+  "active_message_id": 1837,
+  "kb": 4
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-03-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T07:40:00+02:00",
   "story_url": "https://www.washingtonpost.com/world/2026/12/02/israels-eisenkot-racing-stich-coalition-together-deadline-nears/",
   "headline": "לקראת סיום המנדט, ראש הגוש קיבל 14 אולטימטומים ביום אחד; לשכתו הציבה מכונת מספרים בכניסה",
@@ -13,5 +13,81 @@
     "businessmen waiting"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A line of middle-aged Israeli politicians in slightly rumpled suits waiting in a fluorescent-lit government office corridor, each holding a paper queue number and a thick folder, a red take-a-number machine on the wall, looking at the camera impatiently. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A line of middle-aged Israeli politicians in slightly rumpled suits waiting in a fluorescent-lit government office corridor, each holding a paper queue number and a thick folder, a red take-a-number machine on the wall, looking at the camera impatiently. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ged2f3b9016f7cc999f937b28aaaa17aea2732dee3a6ded037301b6811faa02b2c60150f531c8e153117ff0ca7adba699a9409364ebc1598ffed24f1753259d21_1280.jpg",
+      "credit": "Pixabay / Icsilviu"
+    },
+    {
+      "url": "https://pixabay.com/get/g72456eedd81ee131ea69693a9a9803348216177eacdb798ef887214ac563e109d5c7f7f43c10a8b5a62bdfd85a6282798f79c1d34d9bd635b9e6d263e63ff5f5_1280.jpg",
+      "credit": "Pixabay / RichardMc"
+    },
+    {
+      "url": "https://pixabay.com/get/ge8bb5e07bb0966cdb443b456269fb6916ba06509b86d02403a6f511393a492ed24dc8b76163ce3d2987b545ecf59cbd31e2da988c90de5b9c9c0e3ddee1cb557_1280.jpg",
+      "credit": "Pixabay / oh0725"
+    },
+    {
+      "url": "https://pixabay.com/get/gabf72f72b06f9206079592d4c3b52a7799ec4538e376d523813789df09f10a5e00aeb986b0924dc5456cb3a2665f717786179fe013cfe88d00aab358846cc479_1280.jpg",
+      "credit": "Pixabay / igorovsyannykov"
+    },
+    {
+      "url": "https://pixabay.com/get/g38d1b63134ecd371f52e30ed90ea1c8a4226fd3a85e647bcd6faf61db3e4f7b6df65b5d84bbe2f5d7a7f538650e0f924fe43f525d5fe7f4b2ae6f0bfe3d77914_1280.jpg",
+      "credit": "Pixabay / jhenning"
+    },
+    {
+      "url": "https://pixabay.com/get/gbf34eb4452517193fc204b84a7c3ad843067884d9f71581a6aef1e4e39561c22ab8cb1088ed62dd464a5b3775e1c4e1eb05fbdce6648479c6c4f7be078aa528b_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g106cc9c6b35aec0a46d0b90fc3bfc2143c4904e6098ef8ce28a0c8606ad8d506481c0ef43c863fd1bdb995d096c05ad42dac1b5297d92b45218eebf2b434518a_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g265d08cdd6a09921c3528ece86c5340ce50501adc3996a8b50a123c1a1b1e2e026555786de38614c1a20c03726788732facc873d8278ecf64b1c9ec89b686dd5_1280.jpg",
+      "credit": "Pixabay / tobiaswahl"
+    },
+    {
+      "url": "https://pixabay.com/get/gafa084db333e4aff580464ac957217cecbc080e04fcd1412543f23f70c1dfc8d7a40ca9126907b7ca5433cd14ceefeb38a67ae214a953c1b0b48a03fc1eba697_1280.jpg",
+      "credit": "Pixabay / 3935302"
+    },
+    {
+      "url": "https://pixabay.com/get/g8977154ac525affe813bd964f5826675f622baf5ce37385345a732dba20440d40b20d8f4377b5a1c78b61920a9bba715c8b790489b5e7437e1d54af21b59857d_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g1f488c573d80023e458ba1b2a926cab95120f2c2577ce181fba0f90951a709474e9ac820a1bdad38cd394d517971ed01702df88bcd561fa98778547781f746b8_1280.jpg",
+      "credit": "Pixabay / IqbalStock"
+    },
+    {
+      "url": "https://pixabay.com/get/gf727762adc6768504a8800ec7634e68510dccc258893d9d22a2364f731f078bf30fd7b570d0bb24dc9b97b806b1dd174bad1f8bb02f27c4b9f7361a2d963c185_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20line%20of%20middle-aged%20Israeli%20politicians%20in%20slightly%20rumpled%20suits%20waiting%20in%20a%20fluorescent-lit%20government%20office%20corridor%2C%20each%20holding%20a%20paper%20queue%20number%20and%20a%20thick%20folder%2C%20a%20red%20take-a-number%20machine%20on%20the%20wall%2C%20looking%20at%20the%20camera%20impatiently.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20line%20of%20middle-aged%20Israeli%20politicians%20in%20slightly%20rumpled%20suits%20waiting%20in%20a%20fluorescent-lit%20government%20office%20corridor%2C%20each%20holding%20a%20paper%20queue%20number%20and%20a%20thick%20folder%2C%20a%20red%20take-a-number%20machine%20on%20the%20wall%2C%20looking%20at%20the%20camera%20impatiently.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20line%20of%20middle-aged%20Israeli%20politicians%20in%20slightly%20rumpled%20suits%20waiting%20in%20a%20fluorescent-lit%20government%20office%20corridor%2C%20each%20holding%20a%20paper%20queue%20number%20and%20a%20thick%20folder%2C%20a%20red%20take-a-number%20machine%20on%20the%20wall%2C%20looking%20at%20the%20camera%20impatiently.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Icsilviu",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-01-v1.jpg",
+  "tg_message_ids": [
+    1835,
+    1836
+  ],
+  "active_message_id": 1835,
+  "kb": 4
 }
