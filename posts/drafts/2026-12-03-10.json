@@ -1,0 +1,17 @@
+{
+  "section": "פוליטיקה",
+  "headline": "טראמפ: העמדות שלי ושל אייזנקוט זהות; בלשכת אייזנקוט ביקשו לדעת באיזה נושא",
+  "caption": "בתדריך בבית הלבן אמר הנשיא כי יוכל לעבוד עם ראש הממשלה המיועד. בסביבת אייזנקוט מסרו שהם \"שמחים מאוד\", ושהם כבר מחפשים את הנושא.",
+  "visual_brief": "white house press briefing",
+  "image_queries": [
+    "white house press briefing",
+    "press conference podium flags",
+    "reporters microphones"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a press briefing room podium with American flags and reporters' microphones, editorial news photo, no recognizable people",
+  "id": "2026-12-03-10",
+  "status": "new",
+  "created": "2026-12-03T08:20:00+02:00",
+  "story_url": ""
+}

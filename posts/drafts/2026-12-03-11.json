@@ -1,0 +1,51 @@
+{
+  "layout": "social",
+  "section": "מזג אוויר",
+  "headline": "אשדוד עקפה את תל אביב בכמות הגשם; בקבוצת התושבים כבר חוגגים",
+  "banners": [
+    "אשדוד עקפה את תל אביב.",
+    "בכמות הגשם, לפחות.",
+    "בקבוצת התושבים כבר חוגגים."
+  ],
+  "social": {
+    "style": "chat",
+    "name": "תושבי רובע ג' אשדוד 🌊",
+    "subtitle": "שושי, דודי, רחל ועוד 488",
+    "messages": [
+      {
+        "name": "דודי",
+        "text": "60 מ\"מ!!! תל אביב רק 45 😂😂",
+        "time": "09:02",
+        "color": "#b0552b"
+      },
+      {
+        "name": "שושי",
+        "text": "סוף סוף משהו שאנחנו לפניהם",
+        "time": "09:03",
+        "color": "#7a3b9f"
+      },
+      {
+        "name": "רחל",
+        "text": "מישהו יודע למה יש מים בסלון?",
+        "time": "09:11",
+        "color": "#2f6f9f"
+      },
+      {
+        "me": true,
+        "text": "זה ה-15 מ\"מ שעקפנו בהם",
+        "time": "09:12"
+      }
+    ]
+  },
+  "caption": "לפי נתוני השירות המטאורולוגי, באשדוד נמדדו 60 מ\"מ גשם, יותר מבתל אביב (45). התחנה בפלמחים רשמה 78 מ\"מ, אבל שם אין קבוצת וואטסאפ.",
+  "image_queries": [
+    "flooded street rain city",
+    "rainy residential street",
+    "heavy rain apartments"
+  ],
+  "ai_prompt": "a rainy residential street with apartment buildings and big puddles, overcast sky, softly out of focus, no people",
+  "id": "2026-12-03-11",
+  "status": "new",
+  "created": "2026-12-03T08:20:00+02:00",
+  "story_url": ""
+}

@@ -1,0 +1,17 @@
+{
+  "section": "כנסת",
+  "headline": "ח\"כ קרעי נאם 12 שעות ברצף ושבר שיא של 34 שנה; הסטנוגרפית ביקשה לצאת לחל\"ת",
+  "caption": "הנאום, שהחל בבוקר והסתיים בלילה, נכנס לספר השיאים של הכנסת. לפי עובדי המליאה, בשעה השמינית נשארו באולם רק הדובר, הסטנוגרפית ומנקה אחד, שלדבריו \"נשאר לראות איך זה נגמר\".",
+  "visual_brief": "empty parliament hall speaker",
+  "image_queries": [
+    "empty parliament hall speaker",
+    "parliament podium microphone",
+    "empty plenary seats"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an almost empty parliament plenary hall at night with one speaker at the podium, editorial news photo, face not recognizable",
+  "id": "2026-12-03-07",
+  "status": "new",
+  "created": "2026-12-03T08:20:00+02:00",
+  "story_url": ""
+}

@@ -1,0 +1,17 @@
+{
+  "section": "תחבורה",
+  "headline": "נהגי האוטובוסים מאיימים בשביתה מ-1 בינואר; נוסעים שאלו איך ידעו",
+  "caption": "הנהגים דורשים מהאוצר מיליארד שקל לתוכנית שלהם. לפי ההודעה, אם הדרישות לא ייענו, האוטובוסים לא יגיעו לתחנות, ובתחנות ביקשו לדעת מה ההבדל.",
+  "visual_brief": "empty bus stop",
+  "image_queries": [
+    "empty bus stop",
+    "bus stop waiting people",
+    "bus station israel"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an empty bus stop in an Israeli city with people looking at their phones and checking the road, editorial news photo",
+  "id": "2026-12-03-09",
+  "status": "new",
+  "created": "2026-12-03T08:20:00+02:00",
+  "story_url": ""
+}
