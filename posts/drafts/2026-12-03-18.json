@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a very thick book lying open on a parliament speaker's podium with a microphone, empty seats behind, editorial news photo",
   "id": "2026-12-03-18",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T08:40:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g487e1d238da1b680d81162b9f804dabe9f9d9f06522e7797dd680634ea2dbee5ce0d011dc8c7ae667db9deb4c29ad9a15490f1d0c27ef13d31051cf2ba06e083_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/gc4734ec35b771f237e18546049bfe11b0339c25739e6728f3fd7f16e242b0a453121542235ebe6599c6589476c52c23c8cab190e88342313cf8fd66fc7dcd9d3_1280.jpg",
+      "credit": "Pixabay / bubbiomarco"
+    },
+    {
+      "url": "https://pixabay.com/get/g85a4986ebc9416038f23ceb384fef2995508134132f2759650d935586c0fd74cedf0a5e628804de9604b244466688e44dfbb163fa66a88225fed819003a7dbcc_1280.jpg",
+      "credit": "Pixabay / siala"
+    },
+    {
+      "url": "https://pixabay.com/get/g04dbc84a617a7588db503285c214290b2ca4180c882cc1e65b1883a2876e1a65279cea34baa8912d25800334ab5c56deb29056115ad46294d004bc4b0768e31d_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g88a2a7a1a6e5c5f456a07c91dcc167344fc8ed742c089dd2fb99717db428df0a2244385011edb68a36467b31e4809bcd12b955863a2c271912c8cf7413c39e94_1280.jpg",
+      "credit": "Pixabay / Walkerssk"
+    },
+    {
+      "url": "https://pixabay.com/get/g85ee8c866af9641fdb2670b4a5ddfe8bd7ac028d971a97dd3433b34052cf72ff60cd9c09113fd495f77b18527e494f212bc7bb792be1dc3f87610b76c3709a59_1280.jpg",
+      "credit": "Pixabay / fotoblend"
+    },
+    {
+      "url": "https://pixabay.com/get/gc86f65f9b044d6501397cad237c5233b5f9d68984e131e86de70336b58f7d1ee31113186e8238f9859926d476c19fafd59bc209a5821df457233df751329a88d_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g89f5bacde24890a001dc9dc6dea333c92509a5f800812660ed6a2351378fe049c4b09c71bfbc857dbcb617003f61d974_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/gb03a0bba921bf79cc3dc5a29834156d5522fbca14ab9d0de1bb5f9fa330298befdf9bb57a18c478e264de8785ab46e7800b68747e53b81a247ed75257d881a97_1280.jpg",
+      "credit": "Pixabay / Pezibear"
+    },
+    {
+      "url": "https://pixabay.com/get/gbde169a0da58fc5014effc2bfc79510e38f4717b359739cf3e71729e4eb01d6b274ea8ca3af2a674fd1c277b65f1d1e4bdcd07b0df5eac18bdcf585bf34f6b56_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/gbdd292f86c8902270dc34a524e258471e85c1ea02b72ef755e6a9fa0433b54c353487d75c1b95b22370f5da0b348b464bc5ecfb3785173599c2198fac7a98b60_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/gca7e0f7824026083216547fd4ae474b55781b7c49f6c61d9779c2fb6e9038bf34bc86fc977e987a6e3941588de2807f7b04dbf46063cd2624be2ca7c73a73054_1280.jpg",
+      "credit": "Pixabay / fotoblend"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20very%20thick%20book%20lying%20open%20on%20a%20parliament%20speaker%27s%20podium%20with%20a%20microphone%2C%20empty%20seats%20behind%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20very%20thick%20book%20lying%20open%20on%20a%20parliament%20speaker%27s%20podium%20with%20a%20microphone%2C%20empty%20seats%20behind%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20very%20thick%20book%20lying%20open%20on%20a%20parliament%20speaker%27s%20podium%20with%20a%20microphone%2C%20empty%20seats%20behind%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / garten-gg",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-18-v1.jpg",
+  "tg_message_ids": [
+    1879,
+    1880
+  ],
+  "active_message_id": 1879,
+  "kb": 4
 }

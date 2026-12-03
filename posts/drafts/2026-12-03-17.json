@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a surprised Israeli student in a dorm room looking at his phone with headphones around his neck, editorial photo, no logos",
   "id": "2026-12-03-17",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T08:40:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gfb075a827cd3968166e6500fd51459a4845bf71c54dcf69db8789c43685a1a0185aa14b543d1ce5b319df5fd69a58463c63549479a661696c6ba74db0108c9b8_1280.jpg",
+      "credit": "Pixabay / mahbubhasan2550"
+    },
+    {
+      "url": "https://pixabay.com/get/gd0942471484d126dbc9d0d2104e77485232ecdeb979f59d5f12db77c14806d33f63cdb265804b51b25efa8038c93f163247b2ab700436db5f94bde48864de1f1_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/g221cbdfc27f7372391c721224622743a0d93f03f2cd920dcc3b54336e7b1a0f64a68dbba3d0a640ce458e7cdd98032dc93d0e9dcb831e9cc8091a002731d326d_1280.jpg",
+      "credit": "Pixabay / OmarMedinaFilms"
+    },
+    {
+      "url": "https://pixabay.com/get/gf41c804aa806d06eca846028bf9cd8dc50b284fb289751cb13ec9bf45f160ae583718d991494962f430fb4849fc988b319f06f915a5444b6b340da9a2c8b3d29_1280.jpg",
+      "credit": "Pixabay / sewuparistudio"
+    },
+    {
+      "url": "https://pixabay.com/get/g1c42bc234791183a6c53c94a19794a5cfc4feb8915c869cffeb1c539bd3013bb61745a7aeb98ef61df81ba6465c8c3623f457a298077884336c211a5d460377d_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/ga4e18778580c835f86ae6a8b6303729c5e58e29cddeca27d405c825f1637681d949d6e8afe72f0d4a9576d5a043ac83c9cae7dba9d6d67057a07601b0ba42990_1280.jpg",
+      "credit": "Pixabay / em0rix"
+    },
+    {
+      "url": "https://pixabay.com/get/g65bd97f08e70b270a905814d815aacbd768d3de2159d9e59620eef7c5fd5412ce9d81d74e21b7fbfecb26628dc48abd7099fd79d533a25d25de51f9e42825eda_1280.jpg",
+      "credit": "Pixabay / akshayapatra"
+    },
+    {
+      "url": "https://pixabay.com/get/g3e1df743a9c1596e90eae951473d8d3a129d1a9eb2bd8c2ce705602ee7460e611842d9ed86d8787c2e9b0bf8efd52619fb43b1643f857b7a95ec90ae3efb8e90_1280.jpg",
+      "credit": "Pixabay / BKjaev"
+    },
+    {
+      "url": "https://pixabay.com/get/g8e602df70f9ac9ff15616d658729ccc6975079ae44dca6f5596d5e7bc74a44c6d3df33d57c1eb3e5fedc419cf67de2f1fb40d0b83eb9a32051e1e193bab42813_1280.jpg",
+      "credit": "Pixabay / PourquoiPas"
+    },
+    {
+      "url": "https://pixabay.com/get/g5b7b564b9a55d449bbdf0a0aa2586159ebf60125c6eb6aa4c5658a37298df1de91099e9d73f70de0a7b4d5574f66b19e1b19dd73520959cadd2b1e83903f7b3d_1280.jpg",
+      "credit": "Pixabay / TheDigitalChronicles"
+    },
+    {
+      "url": "https://pixabay.com/get/g2456cbda4b9143ed79798f15be293c92b86f4e001d359f695c624a138c8961ff77f9a9b1973180a90311afd67973a6c54bda25c7a2c86098f50620cd73796c0d_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/ge9273ba3bd30060d8add495994ae9b14444d06ff64243b662cd4a143ebd7c5eae806a95799b72206f9d311a348d68cf1bd323a271add60f81eed9bae9531f18f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20surprised%20Israeli%20student%20in%20a%20dorm%20room%20looking%20at%20his%20phone%20with%20headphones%20around%20his%20neck%2C%20editorial%20photo%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20surprised%20Israeli%20student%20in%20a%20dorm%20room%20looking%20at%20his%20phone%20with%20headphones%20around%20his%20neck%2C%20editorial%20photo%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20surprised%20Israeli%20student%20in%20a%20dorm%20room%20looking%20at%20his%20phone%20with%20headphones%20around%20his%20neck%2C%20editorial%20photo%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / mahbubhasan2550",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-17-v1.jpg",
+  "tg_message_ids": [
+    1877,
+    1878
+  ],
+  "active_message_id": 1877,
+  "kb": 4
 }

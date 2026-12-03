@@ -25,7 +25,26 @@
     }
   ],
   "id": "2026-12-03-16",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T08:40:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "slides": [
+    "media/formats/2026-12-03-16-1.jpg",
+    "media/formats/2026-12-03-16-2.jpg",
+    "media/formats/2026-12-03-16-3.jpg",
+    "media/formats/2026-12-03-16-4.jpg",
+    "media/formats/2026-12-03-16-5.jpg"
+  ],
+  "media": "media/formats/2026-12-03-16-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    1871,
+    1872,
+    1873,
+    1874,
+    1875,
+    1876
+  ],
+  "active_message_id": 1876,
+  "kb": 4
 }

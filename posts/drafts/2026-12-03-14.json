@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a couple on a sofa, the wife smiling with earbuds in, the husband suspiciously looking at her phone screen, editorial photo, no logos",
   "id": "2026-12-03-14",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T08:40:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge876e01fc5e8f0f434713b30fbcde28f4243d46fb19cc74f7b964010e4da58b287ef23d71e8fadf17ee5113bbc00a4361625ece4b0d0ea80e7fb61325c975f98_1280.jpg",
+      "credit": "Pixabay / 5688709"
+    },
+    {
+      "url": "https://pixabay.com/get/ga865af441d8071aa5751f0b328d10c2667134d0590aa39eeab5828d44dce05c94302f5e01ebe8bf32ab202610539413ec163d06d280eda314c4e3b58ea9d5647_1280.jpg",
+      "credit": "Pixabay / Foundry"
+    },
+    {
+      "url": "https://pixabay.com/get/g574a9b32ad09331051f9f6a2450cd85295063db4a081f61f0ab093aba30ea2f781066b22e5d50709a8fb62fba5c3a041f16941bd5abc8439b99afab14ffd82ae_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/ge14326fe277cdece4b3e7142afe73634b5c3c188ae53a2083eeee8f4b5be9ce0736b98b37e1cf95abd32b2064f324b97e7dc16f96a6c75a9563574edb1d78620_1280.jpg",
+      "credit": "Pixabay / claudid"
+    },
+    {
+      "url": "https://pixabay.com/get/g980e490cc9f7755d5b24759a295a06243b5cb7d415bcde544424b2dfd54fffbb070a559788f8ecbcc6cae19b9326ee86f9ccf2cd3943811318d1c0b18f2b20b3_1280.jpg",
+      "credit": "Pixabay / OmarMedinaFilms"
+    },
+    {
+      "url": "https://pixabay.com/get/ga4ab1404a77f34cd276a1d1750fe99949145b552c9fc20f6f4b667084161e0799a8ebd4a9aba240d2a32af2ce6c4ef8eec2551ea915446bc55c3c438368e8046_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga54b6548b22aca134ce43e21e087f08688e817abe41d4d63e8bc9a91f70ac2f756e06fc555c0696f591a69d4e93771ca1f37cebe5340f7c76ee9b02c60093051_1280.jpg",
+      "credit": "Pixabay / Joneswick"
+    },
+    {
+      "url": "https://pixabay.com/get/g468a9f1cf9edb67b8a1d26e1dffc8ac9fbe70302147a8a5bed1219382d88f8a85e83ced913390356ca9fd503c5fa0c1198b392dfe1c1073ee8175e75cba0d32a_1280.jpg",
+      "credit": "Pixabay / PourquoiPas"
+    },
+    {
+      "url": "https://pixabay.com/get/gd789833a9d6926a01abc7316c707f245bfc0bdf7883d658592c9900b24f2ac65f4ff9213ad06baef5cc846a56484a69a292190ae394800f765a281c7800cfe63_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gf90987d65ef5bb40cdad51a9c73c2102613d5bd2ac6d98fe941bb01bd2e0e1e29172117d1760bbaacd8e94127c332db8a016245d32ae426df74c0873ca47fe2a_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g93d0f5f506b97d031f171f7707bb5d00d3ef45847efd190fea5f98b1586caeb0ffbf80d4b1a0700c91557a6baca111fa038a31f8a3a1389d183a67c169898cf4_1280.jpg",
+      "credit": "Pixabay / CaiHuuThanh"
+    },
+    {
+      "url": "https://pixabay.com/get/g0fee9de3494bdc2eea2f30f993b17b83877de21e04f40e8160178e259a8cb6119301f026003410462cc04484af076abfbc0bd4f540e9f61e2a033baf8bc69fa4_1280.jpg",
+      "credit": "Pixabay / 1857643"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20couple%20on%20a%20sofa%2C%20the%20wife%20smiling%20with%20earbuds%20in%2C%20the%20husband%20suspiciously%20looking%20at%20her%20phone%20screen%2C%20editorial%20photo%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20couple%20on%20a%20sofa%2C%20the%20wife%20smiling%20with%20earbuds%20in%2C%20the%20husband%20suspiciously%20looking%20at%20her%20phone%20screen%2C%20editorial%20photo%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20couple%20on%20a%20sofa%2C%20the%20wife%20smiling%20with%20earbuds%20in%2C%20the%20husband%20suspiciously%20looking%20at%20her%20phone%20screen%2C%20editorial%20photo%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 5688709",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-14-v1.jpg",
+  "tg_message_ids": [
+    1867,
+    1868
+  ],
+  "active_message_id": 1867,
+  "kb": 4
 }

@@ -42,7 +42,83 @@
   ],
   "ai_prompt": "a dark baby nursery at night lit by a small night lamp, a crib and a rocking chair, softly out of focus, no people",
   "id": "2026-12-03-15",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T08:40:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g047c6eb91fb8323b8d2459a4e72bee20bf81873c8a4dd8b468c16ab4add86bb1110194d91d62f6ff18f2e22c96ed2c17b47c0a8220dfcdeaf36382aa6e9fa527_1280.jpg",
+      "credit": "Pixabay / bongbabyhousevn"
+    },
+    {
+      "url": "https://pixabay.com/get/g7daf54858b292a54fa7fabcbd88bc548bb73466169b60578f2cdbeb1918de942110473d01b5677abd3df7fa29d755a61b3c0cc4c41f4ac235272e49e69e9389a_1280.jpg",
+      "credit": "Pixabay / Antonio_Cansino"
+    },
+    {
+      "url": "https://pixabay.com/get/g1b04d9ee21c50270729de2dda39e7f406b726cac297052e496836cd877da0be488cc8be6f48d037d3b80d28ce2c8aec1b20fdcf791f474cba97bab603eb2b362_1280.jpg",
+      "credit": "Pixabay / RitaE"
+    },
+    {
+      "url": "https://pixabay.com/get/g5ce355cbc5a12896e61bc3553d576b90ad4e867bc2933b210ff0e16125f55ab5f6274d564347fb7a5fce46ac429a9eb0399adc5e7872de61b753e036b498b899_1280.jpg",
+      "credit": "Pixabay / nifi_jolly"
+    },
+    {
+      "url": "https://pixabay.com/get/gf2028744dc46836f68defdc319e97d6609b5b096d11d3713924eac0e50a2d957b38c75bc64cc8eb250a50958d426070cb8c816d0ae9ae2cfc548a6ce35dac7ef_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ge51e6ed3d5dca79162687989b59e73a6bf53f0378259b5dc80fa2a357c83ed0dec39224520aaa6b76dc802e1e511c5be3a67a1e1511b79d2731234103358afaf_1280.jpg",
+      "credit": "Pixabay / 1899441"
+    },
+    {
+      "url": "https://pixabay.com/get/g88152fcdee5542e2ce04256755bc8262ed6d34a5576176bd638440c6b6a9e13f94d87d94f014e84e5c7a49eec49c32affaffff33329f779c264a86ba5ebb7dc7_1280.jpg",
+      "credit": "Pixabay / rkarkowski"
+    },
+    {
+      "url": "https://pixabay.com/get/g53fb7fe1272d80f9b59d088d544ced3dcfa6e272228124331934468c036ce227334582fd82156f13b5a99ee5edb0b950cdb0a55cb512241ee1b3e063f929488e_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd15dd21c5e03e60656db02ce6624c4734da1e33811c9fe442f27f55c40b762c46b6fe76b0d97df882dedfc9b93c9f03e_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/gb8013ba5f59cca0b4d04f75f194daf47b14a8ccd778c2c9886fa9307269f385d12df02a99ddcc45821ed2851ff0f41748112984d79d95ef657c7996fbdfe1303_1280.jpg",
+      "credit": "Pixabay / Ri_Lens"
+    },
+    {
+      "url": "https://pixabay.com/get/g228d7b9061cc7307bcc36b8d1b6fe578fc6ea1d7de05358e7e32c4423d491409dae5414147195ac92d458cd44d48bc1a3103761981f3be894462ac7b36ef80c6_1280.jpg",
+      "credit": "Pixabay / karishea"
+    },
+    {
+      "url": "https://pixabay.com/get/gdab82aeb797c88a04be62fbbde33fdc5afe51ca70d369b22eb33ccafd87dca6d3582ef1b2927a87f4f58a222b6bd7b9dab3ce29696053e297470746938b07d85_1280.jpg",
+      "credit": "Pixabay / 5921373"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20dark%20baby%20nursery%20at%20night%20lit%20by%20a%20small%20night%20lamp%2C%20a%20crib%20and%20a%20rocking%20chair%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20dark%20baby%20nursery%20at%20night%20lit%20by%20a%20small%20night%20lamp%2C%20a%20crib%20and%20a%20rocking%20chair%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20dark%20baby%20nursery%20at%20night%20lit%20by%20a%20small%20night%20lamp%2C%20a%20crib%20and%20a%20rocking%20chair%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / bongbabyhousevn",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-15-v1.jpg",
+  "tg_message_ids": [
+    1869,
+    1870
+  ],
+  "active_message_id": 1869,
+  "kb": 4
 }

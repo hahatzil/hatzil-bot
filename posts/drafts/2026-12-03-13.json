@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a man in his late 30s staring at his phone in disbelief, wearing big headphones, living room, editorial news photo, no logos",
   "id": "2026-12-03-13",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T08:40:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge4d014f2e77f9b314a07c34f6a9ab24e325197175af7067f6f881c2f9e56c92339efd2b5a76b79749511c11cd8c1d9e2bc2ffa61d89fbfdd5005ce0dc0c68036_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g2f67d7733236b26730b2a07d0815b71ae3be7018f4fa06c6c1f96e5a5861dc67078773b5ddd91615c77456b054eab2dc5c22ebe48dc7e0ce52d7b254e68b6311_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/g5450cee2a7a779c170149904f9c2dba9674bb3bf5516ffc1b7e3cfaf25dfbcb012d2745f64024b5c14e442faa6f58896d9c863951074196e019c3e890a737c6f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g620bb37cd3f1cf19f5f27c28960835d727b9b673a0199c3045c5b955fe81470187386c8e51bf8fb4897b69017801914c0b8a1b32153a6bf656574a4d9675d854_1280.jpg",
+      "credit": "Pixabay / Alexandra_Koch"
+    },
+    {
+      "url": "https://pixabay.com/get/gef668822bc49d27ed96caae861200d19d0b9c0e67607574267e75a9819c5329d40c9d78538cd2662d1098c3e0c3cff136eb4c80e8ff1d6dc63e20ce9ffcc1c21_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g10f079c53621a311275358453e0c209fd3b7682bd0e08f3ea17622e0b51bc175af9a06887b4bc8a10ca74c9f77441159083f198e68da6a7cafe7e0945a323347_1280.jpg",
+      "credit": "Pixabay / fernandozhiminaicela"
+    },
+    {
+      "url": "https://pixabay.com/get/gb7d6fe50a2f2f4622f66662e4748ffb745fe101a81bf06044273c7803b5a33b76c5eef00daf1f082917e175124a31a2d26a7f6624b0a8e7501d4d6bf1f91fbc2_1280.jpg",
+      "credit": "Pixabay / jakealdridge"
+    },
+    {
+      "url": "https://pixabay.com/get/g6d10350566c0bf7c228d036fe152108db3a2c59187c83d8f0a8ad716acdad962431f86a9c275aafc26fd258fd1027efe0711400137aafd57e4f57de4c2047462_1280.jpg",
+      "credit": "Pixabay / sewuparistudio"
+    },
+    {
+      "url": "https://pixabay.com/get/gd1ee1fc70bfa08f510328bc7e0734c40f0bdde81545a3ca0b4672c1ed81860b071540ca9e1aeac61e34e3d29ab8b7105c83f8f3222481475f330979f45f0dbae_1280.jpg",
+      "credit": "Pixabay / Kranich17"
+    },
+    {
+      "url": "https://pixabay.com/get/g91b7a3bcb61f79fbdc09dcae0d8e89656c0e8cc079892acfefd409b04fc970c94ecb8c889ceb4128b03ae330ba5cfaf3760ee6a57639f9d727fd85976f576249_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g20b95464e2de2595b6db74e498aeabdc02f8bb806a85ced5b8f637caedd56a74c5ad1420561cc72cc0c59c539dde080428afa80ba0a2de423dcc092d09be7092_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gafc89e131bbff5ca1054e500bfcaaa33d378ae9c7aebedcdca99acd2fe67ee6075556b8540ae7be44e2035e2901bdd1e81a9dd81f6e1279daa2cdb3d0a6151ac_1280.jpg",
+      "credit": "Pixabay / felix_w"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20man%20in%20his%20late%2030s%20staring%20at%20his%20phone%20in%20disbelief%2C%20wearing%20big%20headphones%2C%20living%20room%2C%20editorial%20news%20photo%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20man%20in%20his%20late%2030s%20staring%20at%20his%20phone%20in%20disbelief%2C%20wearing%20big%20headphones%2C%20living%20room%2C%20editorial%20news%20photo%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20man%20in%20his%20late%2030s%20staring%20at%20his%20phone%20in%20disbelief%2C%20wearing%20big%20headphones%2C%20living%20room%2C%20editorial%20news%20photo%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StockSnap",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-13-v1.jpg",
+  "tg_message_ids": [
+    1865,
+    1866
+  ],
+  "active_message_id": 1865,
+  "kb": 4
 }
