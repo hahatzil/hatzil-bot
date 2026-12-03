@@ -45,7 +45,83 @@
   ],
   "ai_prompt": "a rainy residential street with apartment buildings and big puddles, overcast sky, softly out of focus, no people",
   "id": "2026-12-03-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge19723c5cca4bd58be7c2ce0a60cac7eb4ee66d900370d3c9f1035c6704383c89cbb944a78f3325d1fb5c10bec7e420f18a3a83287c7f6e22e9aa5961bc614f3_1280.jpg",
+      "credit": "Pixabay / BMeyendriesch"
+    },
+    {
+      "url": "https://pixabay.com/get/g65646471837ed2099cefadf13a9f17117badce8404b9289dab446595a7a50b5ec593018bebea19fbc1f3c961d7bcdd6f_1280.jpg",
+      "credit": "Pixabay / STVIOD"
+    },
+    {
+      "url": "https://pixabay.com/get/gba737dea86d2115988e0d119ded6a3ac28b625f4b13192d223506ed02208f9fd26b295ffb8d0cf960166a2ccfe1cf4c41bef5a7ea5edb9b820bde3383db99196_1280.jpg",
+      "credit": "Pixabay / cskkkk"
+    },
+    {
+      "url": "https://pixabay.com/get/ge59bbea6474397123d01f3649bda4cc9c39972e33cef5a49e2a18e02545a21763bab8b60603ae65dd05fcd2978cb2ce184a51641b0fd70c33de44f9a24b4d072_1280.jpg",
+      "credit": "Pixabay / j_lloa"
+    },
+    {
+      "url": "https://pixabay.com/get/gc701757aaae3d493ee5096203318fab88b1744db70a07df2e0df69bb815a93650159ab8f4b688928bc14583643e8e638565083e373508523b63955f511c29db2_1280.jpg",
+      "credit": "Pixabay / coombesy"
+    },
+    {
+      "url": "https://pixabay.com/get/ga8d691fc23079067dd1ed2e681dbe62056c6d76c87ef50ae9a52e020ac82066ddbdddb51f2a801faee072f0d09a269e0fccafdbf493b8e1e7af147b8aaad5978_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/g296081d401b0f79ce381eafd86145a7988837bf469f17b232de62906f2b070e2d45acf65b734477f35d0efcfc77508d8_1280.jpg",
+      "credit": "Pixabay / jsptoa"
+    },
+    {
+      "url": "https://pixabay.com/get/g6014cf0a5d13e8cc8074c22ebc2f8388094f06cbc47065c2e4c97e709a3c80bc7aa4be01af78d4f4789a69746edb08beb769df67e0ccbdeaae5ce948b45374a6_1280.jpg",
+      "credit": "Pixabay / coombesy"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd5e907a51220625b147c076bf573292b0ac92f0131cf6a5040ef10bf146fdbed74d50b4e37a59aa645e8c4db6780d84a04af88d392ee9b7a6f4dbcab16a2429_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gb7694d011649a1f4a48db3be266b4279abcb09f4ac1dcadfab9cebec475ccc8b66f3cd0dec9a11766793bb0248baf827fe42d13815234fbb56a213ca0a649582_1280.jpg",
+      "credit": "Pixabay / AllThingsCoastal"
+    },
+    {
+      "url": "https://pixabay.com/get/gf0b2943ccf7c1f314924bc091dc0ae7126f806c37ebacfe6fcecb80b9acd21f836e42be05a478108d26f6c4ee017a9bd59f3f69f0c249e3808e94a7e4b5d5f00_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g143fe1b3d730cd35b4384fe6e18d703f06994374df5742a526ae211728ffb3720b6201e97981351044afbecdec28d2906c089159c91eed7d3acdb8458536bae6_1280.jpg",
+      "credit": "Pixabay / ELG21"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20rainy%20residential%20street%20with%20apartment%20buildings%20and%20big%20puddles%2C%20overcast%20sky%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20rainy%20residential%20street%20with%20apartment%20buildings%20and%20big%20puddles%2C%20overcast%20sky%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20rainy%20residential%20street%20with%20apartment%20buildings%20and%20big%20puddles%2C%20overcast%20sky%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / BMeyendriesch",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-11-v1.jpg",
+  "tg_message_ids": [
+    1856,
+    1857
+  ],
+  "active_message_id": 1856,
+  "kb": 4
 }

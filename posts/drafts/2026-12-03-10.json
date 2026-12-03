@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a press briefing room podium with American flags and reporters' microphones, editorial news photo, no recognizable people",
   "id": "2026-12-03-10",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g384a09d2939867a8098ebe85090cf2fbcd5ef2b0f22cb527405e161002bd1c2a72d96eb872ad05d24f5818e6370b3d69cc1d775dfa92ea5e7150381ee5ec20e0_1280.jpg",
+      "credit": "Pixabay / damianlopjus"
+    },
+    {
+      "url": "https://pixabay.com/get/gf8c624478ca0d1980bb94c57a7daa4892e91b1136098fba7315eb57fa7e36f40396a052610e53d4fb11b2366fb3281bd72f2700978a3d501b938a3170ddf2817_1280.jpg",
+      "credit": "Pixabay / DimitroSevastopol"
+    },
+    {
+      "url": "https://pixabay.com/get/g2545d8075bc732c1f51064cdda33f57bb642d9665a1152b5decbb12a16a3cfd4e92d03b61762fbd1a6ecc747082a471d1b2f806ceb4b0a975e5ac9dc4266ffce_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g10e343d3e9fe0394f211accac334dd267a1cbbd0925521b64c76bb47ce21f0b135da29535874960a19c784c3ad2472e185b3b7653278edf9ac9d0a25e1968ff3_1280.jpg",
+      "credit": "Pixabay / thekurupi"
+    },
+    {
+      "url": "https://pixabay.com/get/g666f0ffed4bb8760227a0b424ce64e058385f8c9b73953696f90300f20da230ca8516c15ab379f4b767f90dff0ef549af3f31437a8add9dfd1cce054cbc8f12f_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g07c2e4603f19618f903a63b59913fd04ee8b6229bc2e0ef2eca0fe1fd4efa27fe948575795899ac1821609e969b2c225ad8c68610daeae651017f9c770e241c7_1280.jpg",
+      "credit": "Pixabay / Engin_Akyurt"
+    },
+    {
+      "url": "https://pixabay.com/get/g00e270a763e33e5730c3defe1ea2677b3499896b4b4a916cc581bca33d7f9e485de0a1c9a1e8c990fb4fa9d18f3914f88ee0fff7e4855ee0f3ad9108cffc389b_1280.jpg",
+      "credit": "Pixabay / ChristopherPluta"
+    },
+    {
+      "url": "https://pixabay.com/get/gd7581f5123417cadc4195137cbdda438dba9cd019f5d95f62f2fb87546131f29e5321b63c7ce5fa6db6fdb4c9eeb7731_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/ga209099b5c5f8801afb2b5d1dc694097126d24820cde514759dece56224a82107f9165392a3135cb7ced1811abf4f3f5a908bef34c0de1544e11fb28411e70b6_1280.jpg",
+      "credit": "Pixabay / Neva79"
+    },
+    {
+      "url": "https://pixabay.com/get/gf1469ca5a0df7e798b7fb9c355f72ca1454d27a46fcbc9aa00144dfe7ba3b3f3932264389d290b9cbfa48f5a5d6f7cf12edac69268a4a613594a14dbb0a06177_1280.jpg",
+      "credit": "Pixabay / H031175"
+    },
+    {
+      "url": "https://pixabay.com/get/gf3be794a750c1e462799e2875404f767d4116aebcb35010dcc7f71da6d623e49ec23c94e3427b15bb6d5ccffead5643794bcd0912c7025a7f8e593c4f0f71de8_1280.jpg",
+      "credit": "Pixabay / thekurupi"
+    },
+    {
+      "url": "https://pixabay.com/get/g2b127c87c48c0b39eca579bf4a64fc1b193bdf3e78d6f4ac35719d3d2fa30fa40b0ddb4a42013067e72b37ec552eda2224ea86e1068467cd83156a9b3387038e_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20press%20briefing%20room%20podium%20with%20American%20flags%20and%20reporters%27%20microphones%2C%20editorial%20news%20photo%2C%20no%20recognizable%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20press%20briefing%20room%20podium%20with%20American%20flags%20and%20reporters%27%20microphones%2C%20editorial%20news%20photo%2C%20no%20recognizable%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20press%20briefing%20room%20podium%20with%20American%20flags%20and%20reporters%27%20microphones%2C%20editorial%20news%20photo%2C%20no%20recognizable%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / damianlopjus",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-10-v1.jpg",
+  "tg_message_ids": [
+    1854,
+    1855
+  ],
+  "active_message_id": 1854,
+  "kb": 4
 }

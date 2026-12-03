@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a government office desk with stacks of messy files being hurriedly put back into a cabinet, editorial news photo",
   "id": "2026-12-03-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gef6697fcbdcaceb144965577b11d066371c7d819eaa9c9907180c3be9b8f6a4338e81602e2abd427ccc138fe59b35de0600b492b7361d5967dda9e6fb4ed1010_1280.jpg",
+      "credit": "Pixabay / myrfa"
+    },
+    {
+      "url": "https://pixabay.com/get/g641579db3af2faff9d0c901dc5e70ff3864637d941fc24251586b1ec2aa970ad940ae6f75bdc6c3bd7db9a7c07af7bc6df35c0ae223dfd00c0fb7bc47ca311a0_1280.jpg",
+      "credit": "Pixabay / myrfa"
+    },
+    {
+      "url": "https://pixabay.com/get/gc75e2c72d435541ec523c84e5599b0f0d63f1cccad36976c0d3e2ea17a6c82c7fa6ff651009103102efe40360a9bd3b2b3017dfa3cac0b5c807e1e6f58696f34_1280.jpg",
+      "credit": "Pixabay / Angelo_Giordano"
+    },
+    {
+      "url": "https://pixabay.com/get/gcf6ae3464e2fb64deb7a1c347830abbed56c971f5a73528a808d8c250ed74275fe6f1f4101d846eb889202d891470bd8f8fb24cb5dc14bf901e7a831bd5f55ae_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g2441ee7c2bad9866029bb284fcee19f318ea96b53499a1e2200027b91a2c1bf658217d54417896e9d41ab329595ef883905cfdf7a594291a238ad4d14dc8a124_1280.jpg",
+      "credit": "Pixabay / RosZie"
+    },
+    {
+      "url": "https://pixabay.com/get/g85522189e93ef2d9e4198e17a969ce0f766f6203ed9409b854391cb6cb789431fb7b3492a6901173be90d307bef7812b90f4d8cf570c06fdabee4300645aca7a_1280.jpg",
+      "credit": "Pixabay / roma1880"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd779cb475aa1bc7218a55f3359749eac3c054cb99987b4ea439812a0f87e2e665bd34edbb23ea342961454be4eb4e467ad81678c4e9b31b0af650bf549b4d5f_1280.jpg",
+      "credit": "Pixabay / LoboStudioHamburg"
+    },
+    {
+      "url": "https://pixabay.com/get/g6ff9600deba7f4f27c035a963b50a3c308f6b4b03a44b96c3af9313468d6e183959cc8d976b485f63121c5fa6b74a25dcedb328d5e38100f5c64000a61906894_1280.jpg",
+      "credit": "Pixabay / JerzyGórecki"
+    },
+    {
+      "url": "https://pixabay.com/get/gc925862cf9216aea64dfc026eddf7ba12d65ff79c9b725865ccc60ede51ec146848a7ecddf2af745ada78f79fff0c840d8b284a06c317754c50fc4942709f324_1280.jpg",
+      "credit": "Pixabay / 4262159"
+    },
+    {
+      "url": "https://pixabay.com/get/g38c756b78983a2d98108de6643aca4793a05ee89926b21fbb397d349371fc5d3999b5293a7cf356f06785853397ac23b5d97f0a20d131b734ffa09a4393a9e68_1280.jpg",
+      "credit": "Pixabay / cskkkk"
+    },
+    {
+      "url": "https://pixabay.com/get/g03bbdac054d08fbb6949c3a0288b3df2add8246153b01e938bd3e07253c5795285bee58432d1725a8139623c2c9c6e0e9a2644cfdc24aa71a2273e15d385219d_1280.png",
+      "credit": "Pixabay / sazzadbd128"
+    },
+    {
+      "url": "https://pixabay.com/get/ge9f12116f1612022fdff7f95d5eeae7d22528394cb29e046b891beae59da8e63012eb5af72ccdc71d772e6b919b63e2eb33860be9aee07010be9e34683e72aad_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20government%20office%20desk%20with%20stacks%20of%20messy%20files%20being%20hurriedly%20put%20back%20into%20a%20cabinet%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20government%20office%20desk%20with%20stacks%20of%20messy%20files%20being%20hurriedly%20put%20back%20into%20a%20cabinet%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20government%20office%20desk%20with%20stacks%20of%20messy%20files%20being%20hurriedly%20put%20back%20into%20a%20cabinet%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / myrfa",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-08-v1.jpg",
+  "tg_message_ids": [
+    1850,
+    1851
+  ],
+  "active_message_id": 1850,
+  "kb": 4
 }

@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an almost empty parliament plenary hall at night with one speaker at the podium, editorial news photo, face not recognizable",
   "id": "2026-12-03-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g19e50627855bbfc7236cba1e4c33ad596efe0c317c0f4dedb9f5b2f174e0752abda3f65097ad6c1b8bf30023ee2f7d5c27afc75dfb95b2a0ef7aaf88f01c3a13_1280.jpg",
+      "credit": "Pixabay / MarreKrisu"
+    },
+    {
+      "url": "https://pixabay.com/get/gadc441020ab32564b80ae82c3f136bc871314ad4694cbe80ee2c85b851b6c3ecd75dc6bb45a3be44448178301466ceac8103a6187bd0cdbcc9328e32b5f9aacb_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://pixabay.com/get/g1b3adbc2ff4c6304f6efe05b7d94a8ffadc29cd1b428230123e892730aef4d4a4291900113bb1438faa0479f2f6bcf6c1d25ce183b0fd1fcd5fa7e8909abccbc_1280.jpg",
+      "credit": "Pixabay / TobiasGolla"
+    },
+    {
+      "url": "https://pixabay.com/get/gd317d8c400134f13f968547c883346171f482718fda64b2cf0e37f6e6fac0c5b3437c65ade7766020a00022a1bb571f75b074c7f10d0d46be9d0180673d1a781_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/g4432337488fdda4102024e05a9125995d0a8a8acf5347274080ab2df345908608976f91899c27c3bce0923692c6cec8701095bbe4c3a7341aad2400ec447f694_1280.jpg",
+      "credit": "Pixabay / gregroose"
+    },
+    {
+      "url": "https://pixabay.com/get/g1d82f3ebbfdb79e14b798e65bbff8402a9ff56d7ff03f5e9284d9af53734b6ca2d53e9d611d0d687c3f4cdd6094d602c6bc2ef233a355138067d42ed3d2884a1_1280.jpg",
+      "credit": "Pixabay / fill"
+    },
+    {
+      "url": "https://pixabay.com/get/g45df5c8a6003c41b9e41116cd27be79e9283806b83389156eab6799fe1fb7597319fc8db9ddfcc07e5dcd5ce8d071fe2f8c8061d6d08c02dd8241dae6d2b495a_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/g9568108ba45848ac48613a8718964f13013843625132955e97d790147617ac8c83250888137a2385d531372aa2b586cf8ab6b694ae7586dddbfc86e7854693b0_1280.jpg",
+      "credit": "Pixabay / manfredgrund_mdb"
+    },
+    {
+      "url": "https://pixabay.com/get/gc00e813cc867279d096509adcce303ff172f71c2bb6d4f38977ad8cd0a5ac2d0c906dc010fdf0d9d9b29c4c56b84060cee90a6ac301c14c39e7161e3aab5497f_1280.jpg",
+      "credit": "Pixabay / marcelkessler"
+    },
+    {
+      "url": "https://pixabay.com/get/g4bcd8a5145cefb6fcbc96051fde6491048e8b42491443b6ba9cfa18405763d4ba0315fc1ad80f6cd1fc42e4cd87ff92bc4f8a1da7fd2739d316f551ffb26bd57_1280.jpg",
+      "credit": "Pixabay / bubbiomarco"
+    },
+    {
+      "url": "https://pixabay.com/get/g30ce53f0746d752edafa278d8742e76b0f35c0606954bdd85922f747627b88492becaec789d62f45208f4afdf0375d09daaae7e75b7f82e892e460a5eeddb3da_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/ge52530c873119d801323d3da7b03f018491b4eab2334f9cc4ddbfaef6db2d8087f11a32384e812524288ccc500f021d31a1ec216af9fba0bccaeef7e915320ff_1280.jpg",
+      "credit": "Pixabay / pepperminting"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20almost%20empty%20parliament%20plenary%20hall%20at%20night%20with%20one%20speaker%20at%20the%20podium%2C%20editorial%20news%20photo%2C%20face%20not%20recognizable%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20almost%20empty%20parliament%20plenary%20hall%20at%20night%20with%20one%20speaker%20at%20the%20podium%2C%20editorial%20news%20photo%2C%20face%20not%20recognizable%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20almost%20empty%20parliament%20plenary%20hall%20at%20night%20with%20one%20speaker%20at%20the%20podium%2C%20editorial%20news%20photo%2C%20face%20not%20recognizable%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / MarreKrisu",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-07-v1.jpg",
+  "tg_message_ids": [
+    1848,
+    1849
+  ],
+  "active_message_id": 1848,
+  "kb": 4
 }

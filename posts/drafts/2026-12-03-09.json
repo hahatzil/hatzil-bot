@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an empty bus stop in an Israeli city with people looking at their phones and checking the road, editorial news photo",
   "id": "2026-12-03-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-03T08:20:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gcf3d27054f5a31d10b17de289b935d6bd8ee45266b1dec775e335b494f269919b2443026d778a44f2c91c46f6b0a63dd1071150dc1d26dc25fa089122a263f88_1280.jpg",
+      "credit": "Pixabay / radonracer"
+    },
+    {
+      "url": "https://pixabay.com/get/g834ed9cdb8cbddf9b2a446b4f587613a6d323c94bd2335d024f89bf0c7bbc2d6fae9e675196e5bdcb5da7d4a57f95d733af9b7cb876388fb61b7ba02cd1d007b_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/gc1e3c11a66851be0beab2866aa23c3db1183679648722174f551658a1200d71e58510df2b15f6efbeeb7de69d4121e3558a76085b26d3f5cd953cbb815917fda_1280.jpg",
+      "credit": "Pixabay / tonysell"
+    },
+    {
+      "url": "https://pixabay.com/get/g10fbe38565642df180dcffbb7c7d57d459077e757d6c4d7c6a7e8e05d902d9dcbcb6ecf951264e15986b8b8788d658c2ace4d39fea6f0362558e58aa062847fa_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g12119ea3ed2d060c94f958e5480ae86ca9fc9eb55950e77c6504b12564cec90842a8ace6a21bebc2b268a569985a3e1c41749dd25e82df55b8f334560ff75470_1280.jpg",
+      "credit": "Pixabay / Explore_With_Mohini"
+    },
+    {
+      "url": "https://pixabay.com/get/g295aa051dc249b410cbe5371ff8911722e17b49633f2c163138db53f2c0fead6d2039c6050c17d7a7865029f4413e7da5ac03740c8ea117ebf653775caab6b99_1280.jpg",
+      "credit": "Pixabay / AlisaDyson"
+    },
+    {
+      "url": "https://pixabay.com/get/g90c701a72e32a156057eb7dd5bc49920598127c49b1de1bfc85b8ec0eddd725db93b8fd743895f26e847009ff6e633540a33065f79095f62d4f2057b505ade66_1280.jpg",
+      "credit": "Pixabay / perspective_two"
+    },
+    {
+      "url": "https://pixabay.com/get/g713f8de96c0e76ba79a8be531f84362a484135dc5c756a1ef984f28f7b20dc114ba5c1c59abd90b3a5da0e43b14d3a60_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g84deab44a27888542df3477a29a0f8c2bb3dd6a696020f4f36dae3e33a0ca19f2db8c25b23a04fd22c8f4bf494a444638d6ee2af380dd55d38619786bce9162d_1280.jpg",
+      "credit": "Pixabay / RebaSpike"
+    },
+    {
+      "url": "https://pixabay.com/get/gf935cc50b8f9aeb404bb5ec8e01224baf53765c395a3a3d3cc9eef83183de614be0fde5d7b36a39bccab36a855e91033c75ffb2ac0e666e668ab327de9f980a8_1280.jpg",
+      "credit": "Pixabay / Bru-nO"
+    },
+    {
+      "url": "https://pixabay.com/get/gb133c844f69b07c1d25057a5111a79366b8bfe1fa025fedd599590165134b6819dc0f62bbb9f6ccd0f35a5555b89eb07147a26c4561d420f710a77c521c92ca6_1280.jpg",
+      "credit": "Pixabay / jplenio"
+    },
+    {
+      "url": "https://pixabay.com/get/ga6449a35762a5560df382220122d5130f9cabefae7eea861bf26e682830790fa6dc8d476d8c0a341e5a7652da4d68bbcf8124d9e7948c425ff269ceb4829ba75_1280.jpg",
+      "credit": "Pixabay / Morgengry"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20bus%20stop%20in%20an%20Israeli%20city%20with%20people%20looking%20at%20their%20phones%20and%20checking%20the%20road%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20bus%20stop%20in%20an%20Israeli%20city%20with%20people%20looking%20at%20their%20phones%20and%20checking%20the%20road%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20bus%20stop%20in%20an%20Israeli%20city%20with%20people%20looking%20at%20their%20phones%20and%20checking%20the%20road%2C%20editorial%20news%20photo%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / radonracer",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-03-09-v1.jpg",
+  "tg_message_ids": [
+    1852,
+    1853
+  ],
+  "active_message_id": 1852,
+  "kb": 4
 }
