@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-03",
+  "status": "new",
+  "created": "2026-12-03T07:42:00+02:00",
+  "story_url": "https://www.jpost.com/israel-news/article-916858",
+  "headline": "דוח: מזון בשווי 26.6 מיליארד שקל נזרק בישראל מדי שנה; רשתות השיווק הגיבו במבצע 1+1 על פחי אשפה",
+  "caption": "רשתות שיווק גדולות הודיעו היום (חמישי) על השקת מבצע \"קנה פח, קבל פח\", זמן קצר אחרי שדוח של ארגון לקט ישראל קבע כי מזון בשווי 26.6 מיליארד שקל נזרק בישראל מדי שנה. בעקבות הדוח, הסבירו ברשתות, \"זיהינו צורך אמיתי של הלקוחות\". \"אנחנו רואים משפחות שקונות שלושה קילו עגבניות במבצע וזורקות שניים וחצי,\" אמר מנהל סניף באחת הרשתות, אלון פרץ, 44. \"עד היום הם עשו את זה עם פח אחד. זה פשוט לא הוגן כלפיהם.\"\nלפי הרשתות, המבצע יחול בקנייה של שני מגשי פטריות לפחות, ויכלול גם שקיות אשפה במארז חיסכון של 120 יחידות, \"שיספיקו בערך עד סוף השבוע\". פרץ הוסיף כי בשבוע הבא תושק גם יוזמה ירוקה: הלקוחות יוכלו להחזיר לסניף את המזון שלא אכלו, והרשת תמכור להם אותו שוב במבצע.",
+  "section": "צרכנות",
+  "visual_brief": "קופאית בסופר מחייכת למצלמה ומחזיקה שני פחי אשפה עם מדבקת מבצע, מאחוריה מדפי ירקות",
+  "image_queries": [
+    "trash bin kitchen",
+    "supermarket promotion",
+    "vegetables garbage"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A cheerful Israeli supermarket employee in a store vest standing in a produce aisle, proudly holding up two shiny kitchen trash bins tied together with a big sale sticker, piles of tomatoes behind her, smiling at the camera, harsh fluorescent light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

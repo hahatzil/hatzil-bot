@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-05",
+  "status": "new",
+  "created": "2026-12-03T07:44:00+02:00",
+  "story_url": "",
+  "headline": "חברת הייטק בהרצליה הודיעה על חזרה מלאה למשרד; לא היו מספיק כיסאות, והעובדים נשלחו לעבוד מהבית",
+  "caption": "חברת תוכנה בהרצליה פיתוח הודיעה אמש (רביעי) כי ההחלטה להחזיר את כל העובדים למשרד חמישה ימים בשבוע \"יושמה בהצלחה למשך כ-40 דקות\". לפי גורם בחברה, ביום הראשון הגיעו 380 עובדים לקומה שתוכננה ל-210, ואחרי ויכוח ממושך ליד מכונת הקפה הוחלט לשלוח את כל מי שלא מצא כיסא לעבוד מהבית \"באופן זמני\". \"חיכיתי שנתיים לחזור למשרד,\" אמר מפתח בכיר, יואב קלדרון, 36. \"הגעתי, ראיתי שמישהו יושב לי על הכיסא עם הלפטופ שלו, ונסעתי הביתה. בזום כולם נראו יותר שמחים.\"\nבהנהלה הבהירו כי אינם מוותרים על המדיניות, ומסרו כי מהשבוע הבא תיכנס לתוקף שיטת \"משרד בתורנות\": העובדים יגיעו למשרד לפי סדר האלף-בית, ושאר הצוות יצטרף לפגישות מרחוק. כך, לדברי החברה, תישמר \"תחושת היחד\". \"המטרה היא שכולם יהיו כאן,\" אמר גורם בהנהלה. \"רק לא באותו זמן.\"",
+  "section": "הייטק",
+  "visual_brief": "עובדי הייטק עומדים צפופים במשרד פתוח עם לפטופים ביד, רק כיסא אחד פנוי, מסתכלים למצלמה",
+  "image_queries": [
+    "crowded open office",
+    "empty office chair",
+    "people holding laptops"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A crowded open-plan Israeli tech office where dozens of young employees in hoodies stand pressed together holding laptops, while a single empty office chair sits in the middle; several of them look at the camera with awkward smiles. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

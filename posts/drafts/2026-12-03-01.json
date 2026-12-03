@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-01",
+  "status": "new",
+  "created": "2026-12-03T07:40:00+02:00",
+  "story_url": "https://www.washingtonpost.com/world/2026/12/02/israels-eisenkot-racing-stich-coalition-together-deadline-nears/",
+  "headline": "לקראת סיום המנדט, ראש הגוש קיבל 14 אולטימטומים ביום אחד; לשכתו הציבה מכונת מספרים בכניסה",
+  "caption": "על רקע המרוץ להשלמת הקואליציה לפני תום המנדט, הודיעו אמש (רביעי) בלשכת ראש הגוש כי בכניסה הוצבה מכונת מספרים לטובת שותפים פוטנציאליים שמבקשים להגיש אולטימטום. לדברי גורם בלשכה, ביום רביעי לבדו התקבלו 14 אולטימטומים, שלושה מהם סותרים זה את זה ואחד סותר את עצמו. \"פעם היו מגיעים עם דרישה ופשוט מתווכחים,\" סיפר יועץ פוליטי ותיק, דורון שגיא, 61. \"היום כל אחד רוצה את הקווים האדומים שלו בכתב, עם חותמת ותאריך תפוגה.\"\nלפי הלשכה, אולטימטומים שיוגשו בין 14:00 ל-16:00 ייענו רק ביום ראשון, והגשת אולטימטום חוזר מחייבת הצגת האולטימטום המקורי. בשל העומס נשקלת גם הקמת מוקד טלפוני, שבו ממתינים יוכלו להשאיר הודעה ולקבל בחזרה התחייבות שתבוטל עד יום שני. \"המטרה היא שירות,\" הוסיף שגיא. \"אף אחד לא צריך לעמוד שעה בתור רק כדי שיגידו לו לא.\"",
+  "section": "פוליטיקה",
+  "visual_brief": "פוליטיקאים בחליפות עומדים בתור במסדרון משרדי, כל אחד מחזיק פתק מספר ותיקייה, מסתכלים למצלמה בחוסר סבלנות",
+  "image_queries": [
+    "queue ticket machine",
+    "waiting line office",
+    "businessmen waiting"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A line of middle-aged Israeli politicians in slightly rumpled suits waiting in a fluorescent-lit government office corridor, each holding a paper queue number and a thick folder, a red take-a-number machine on the wall, looking at the camera impatiently. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

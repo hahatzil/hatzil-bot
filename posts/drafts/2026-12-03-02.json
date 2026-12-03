@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-02",
+  "status": "new",
+  "created": "2026-12-03T07:41:00+02:00",
+  "story_url": "https://www.ynet.co.il/economy/article/bk6i008ekxx",
+  "headline": "האוצר האשים את רכבת ישראל ב\"גרירת רגליים\"; ברכבת מסרו כי התגובה המלאה תגיע באיחור של 20 דקות",
+  "caption": "האוצר האשים את רכבת ישראל ב\"גרירת רגליים\"; ברכבת מסרו כי התגובה המלאה תגיע באיחור של 20 דקות",
+  "section": "תחבורה",
+  "visual_brief": "נוסעים ממתינים על רציף רכבת, מסתכלים בשעון ובמצלמה בייאוש",
+  "image_queries": [
+    "train platform waiting",
+    "station clock",
+    "bored commuters"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Tired Israeli commuters standing on a concrete train platform under a large station clock, one man in a work vest holding a paper cup of coffee, all looking at the camera with resigned expressions, grey overcast daylight. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}
