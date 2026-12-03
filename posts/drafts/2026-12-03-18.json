@@ -1,0 +1,17 @@
+{
+  "section": "תרבות",
+  "headline": "ספוטיפיי סיכם את השנה של חבר כנסת כספר; הוא כבר קרא אותו במליאה, 12 שעות",
+  "caption": "הפיצ'ר \"השנה שלך כספר\" מעניק לכל משתמש כותר שמסכם את ההאזנה שלו. לפי עובדי הכנסת, הספר נקרא \"אני רק אסיים משפט\".",
+  "visual_brief": "thick book podium",
+  "image_queries": [
+    "thick book podium",
+    "parliament podium book",
+    "old book open desk"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a very thick book lying open on a parliament speaker's podium with a microphone, empty seats behind, editorial news photo",
+  "id": "2026-12-03-18",
+  "status": "new",
+  "created": "2026-12-03T08:40:00+02:00",
+  "story_url": ""
+}

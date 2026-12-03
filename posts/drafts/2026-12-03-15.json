@@ -1,0 +1,48 @@
+{
+  "layout": "social",
+  "section": "תרבות",
+  "headline": "ספוטיפיי חשף את השיר הראשון שאבא מפתח תקווה שמע השנה: שיר ערש, 03:12 בלילה",
+  "banners": [
+    "ספוטיפיי חשף את השיר הראשון",
+    "שאבא מפתח תקווה שמע השנה:",
+    "שיר ערש, ב-03:12 בלילה."
+  ],
+  "social": {
+    "style": "notify",
+    "date": "יום חמישי, 3 בדצמבר",
+    "clock": "08:31",
+    "notifications": [
+      {
+        "app": "ספוטיפיי",
+        "time": "עכשיו",
+        "title": "הסיכום השנתי שלך מוכן 🎉",
+        "text": "השיר הראשון שלך ב-2026: \"שיר ערש לתינוקות (גרסה ארוכה)\", 1 בינואר, 03:12",
+        "color": "#1db954"
+      },
+      {
+        "app": "ספוטיפיי",
+        "time": "עכשיו",
+        "text": "האמן המוביל שלך: \"רעש לבן למזגן\". 41,220 דקות",
+        "color": "#1db954"
+      },
+      {
+        "app": "וואטסאפ",
+        "time": "לפני דקה",
+        "title": "נועה ❤️",
+        "text": "אל תעז לשתף את זה בסטורי",
+        "color": "#25a244"
+      }
+    ]
+  },
+  "caption": "הסיכום השנתי של ספוטיפיי הגיע, והשנה הוא כולל גם את השיר הראשון שכל משתמש שמע בשנה. הורים טריים דיווחו כי מדובר בתזכורת ולא בסיכום.",
+  "image_queries": [
+    "dark nursery night",
+    "baby room night lamp",
+    "father holding baby night"
+  ],
+  "ai_prompt": "a dark baby nursery at night lit by a small night lamp, a crib and a rocking chair, softly out of focus, no people",
+  "id": "2026-12-03-15",
+  "status": "new",
+  "created": "2026-12-03T08:40:00+02:00",
+  "story_url": ""
+}
