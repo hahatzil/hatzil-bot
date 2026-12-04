@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-23",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T19:55:00+02:00",
   "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
   "section": "פוליטיקה",
@@ -13,5 +13,33 @@
     "man carrying cardboard box"
   ],
   "needs_ai_image": true,
-  "ai_prompt": "Photorealistic photo of Naftali Bennett (use the attached reference photo for his face), walking in a Knesset corridor in a suit, carrying a cardboard office box with a desk plant and a mug, hurrying to catch up with six politicians in suits walking ahead of him who are also carrying cardboard boxes. Bennett looks straight at the camera with a hopeful, slightly sheepish smile. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos."
+  "ai_prompt": "Photorealistic photo of Naftali Bennett (use the attached reference photo for his face), walking in a Knesset corridor in a suit, carrying a cardboard office box with a desk plant and a mug, hurrying to catch up with six politicians in suits walking ahead of him who are also carrying cardboard boxes. Bennett looks straight at the camera with a hopeful, slightly sheepish smile. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos.",
+  "candidates": [
+    {
+      "url": "https://image.pollinations.ai/prompt/Photorealistic%20photo%20of%20Naftali%20Bennett%20%28use%20the%20attached%20reference%20photo%20for%20his%20face%29%2C%20walking%20in%20a%20Knesset%20corridor%20in%20a%20suit%2C%20carrying%20a%20cardboard%20office%20box%20with%20a%20desk%20plant%20and%20a%20mug%2C%20hurrying%20to%20catch%20up%20with%20six%20politicians%20in%20suits%20walking%20ahead%20of%20him%20who%20are%20also%20carrying%20cardboard%20boxes.%20Bennett%20looks%20straight%20at%20the%20camera%20with%20a%20hopeful%2C%20slightly%20sheepish%20smile.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Photorealistic%20photo%20of%20Naftali%20Bennett%20%28use%20the%20attached%20reference%20photo%20for%20his%20face%29%2C%20walking%20in%20a%20Knesset%20corridor%20in%20a%20suit%2C%20carrying%20a%20cardboard%20office%20box%20with%20a%20desk%20plant%20and%20a%20mug%2C%20hurrying%20to%20catch%20up%20with%20six%20politicians%20in%20suits%20walking%20ahead%20of%20him%20who%20are%20also%20carrying%20cardboard%20boxes.%20Bennett%20looks%20straight%20at%20the%20camera%20with%20a%20hopeful%2C%20slightly%20sheepish%20smile.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Photorealistic%20photo%20of%20Naftali%20Bennett%20%28use%20the%20attached%20reference%20photo%20for%20his%20face%29%2C%20walking%20in%20a%20Knesset%20corridor%20in%20a%20suit%2C%20carrying%20a%20cardboard%20office%20box%20with%20a%20desk%20plant%20and%20a%20mug%2C%20hurrying%20to%20catch%20up%20with%20six%20politicians%20in%20suits%20walking%20ahead%20of%20him%20who%20are%20also%20carrying%20cardboard%20boxes.%20Bennett%20looks%20straight%20at%20the%20camera%20with%20a%20hopeful%2C%20slightly%20sheepish%20smile.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "AI",
+  "ai_image": true,
+  "version": 1,
+  "media": "media/2026-12-04-23-v1.jpg",
+  "tg_message_ids": [
+    1933,
+    1934
+  ],
+  "active_message_id": 1933,
+  "kb": 4
 }
