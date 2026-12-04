@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-15",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T17:45:00+02:00",
   "needs_ai_image": false,
   "section": "צרכנות",
@@ -13,5 +13,81 @@
     "coffee machine price",
     "apologetic salesman"
   ],
-  "ai_prompt": "a young Israeli electronics store employee in a company polo shirt standing next to a shelf with an espresso machine and a big blank price tag, hands clasped, apologetic face, looking straight at the camera, harsh fluorescent store lighting, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+  "ai_prompt": "a young Israeli electronics store employee in a company polo shirt standing next to a shelf with an espresso machine and a big blank price tag, hands clasped, apologetic face, looking straight at the camera, harsh fluorescent store lighting, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g031b6c729e6b5c33d10355fd35b5fa2bb1cd16a61a3049cd79d9b510f3f19215b1cb28f5a2cc67cc9f259608c6294b2a5ff5bdcf1bbb503c3c52326e869c71db_1280.jpg",
+      "credit": "Pixabay / Alterfines"
+    },
+    {
+      "url": "https://pixabay.com/get/gd56efa5e545f64ff0b7449d2680f7b91063452b9392841f9249d8a3349d701d44978244e019f5da1415c3b42971308d1c2afa87b8fdca2cbd8de85350dcc4b82_1280.jpg",
+      "credit": "Pixabay / cskkkk"
+    },
+    {
+      "url": "https://pixabay.com/get/g72736249273bedb81714a3baaefa7eced720025ef5a581d7334eae54633acec2dfd864703bba61c4a8f1e8e37da240c10ff932ef9e39fb3f43f3c5b2feb9accd_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/ge7b66cfc81f5f21eaea3464f379a77e6ab640f9b092f1efc6b0df1de23e284d6fdc43d11e3dd3d966a1b725c753d9a852d7e74ae4c137dda1f520ddc3e659118_1280.jpg",
+      "credit": "Pixabay / This_is_Engineering"
+    },
+    {
+      "url": "https://pixabay.com/get/ga5251cfbed0fc046fb6bbb1f7fdb598eabe7565e628b71d40aa37489f3faf14f8e69402a88ffcc137f594dc4c4415f259d690b18c080b77504d630e1559db163_1280.jpg",
+      "credit": "Pixabay / Tho-Ge"
+    },
+    {
+      "url": "https://pixabay.com/get/g5b9ce50c12ac2e99b81ec3754403aea4e6c1cae6d009f0571eec945632a8a8ddf5f6726429e4d270dd4bf7143aa586f73dfe841d9557102ec4dbbd7ccc1164c9_1280.jpg",
+      "credit": "Pixabay / volvo1234"
+    },
+    {
+      "url": "https://pixabay.com/get/gafaa7410056f75bbc7571e48f395481e43aeba7d755aac2054da6eb83b8f47ffe3dd7efa6334c44f737a82f66e91d3d5acde1a39e59bd6f1a754778ef7b31179_1280.jpg",
+      "credit": "Pixabay / kirill_makes_pics"
+    },
+    {
+      "url": "https://pixabay.com/get/g96d76236fd27b348ed77d404b05e2b0a4ede20fd05476cf8c0b0d52ef3d7afd76e47206c0ffdb41c572208889d68bb2fbe4f8960214ff95a904fa8cb2fe45158_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ge2fc3304b26211292fa66ff508f0c8173aea580dc27713066de789737356f4eb8281160f3cf39db96ec2a8c1435ebcef0e69d7024ca1a89e9d62554c88591736_1280.jpg",
+      "credit": "Pixabay / gabriellepapalia"
+    },
+    {
+      "url": "https://pixabay.com/get/gabc637e3a29c17aa91af12de9d899726c613e72bed7104a9b78b3846b575e2b6a13b1debcd06467e34b9a1ee34b62edd93af49fde797c2d45e707ca3960a5b57_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g9ccf0d0e667ce7273a3d146ab579a8537e2ea3cae865136faeb299d0ba01a0927022b7518602aa80348ffd76096ac5fa532ca22e44620a8a69dcb0ae3e88eba8_1280.jpg",
+      "credit": "Pixabay / bbom100892"
+    },
+    {
+      "url": "https://pixabay.com/get/g0fce43343c77456a7aa9b04834505f2083f13b19d709e374313c48aff73aaaaf7088eb0f969f4e05ebb270bb3edb05dac3778bf25f3a5c6b4654cde86dff039b_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20electronics%20store%20employee%20in%20a%20company%20polo%20shirt%20standing%20next%20to%20a%20shelf%20with%20an%20espresso%20machine%20and%20a%20big%20blank%20price%20tag%2C%20hands%20clasped%2C%20apologetic%20face%2C%20looking%20straight%20at%20the%20camera%2C%20harsh%20fluorescent%20store%20lighting%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20electronics%20store%20employee%20in%20a%20company%20polo%20shirt%20standing%20next%20to%20a%20shelf%20with%20an%20espresso%20machine%20and%20a%20big%20blank%20price%20tag%2C%20hands%20clasped%2C%20apologetic%20face%2C%20looking%20straight%20at%20the%20camera%2C%20harsh%20fluorescent%20store%20lighting%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20electronics%20store%20employee%20in%20a%20company%20polo%20shirt%20standing%20next%20to%20a%20shelf%20with%20an%20espresso%20machine%20and%20a%20big%20blank%20price%20tag%2C%20hands%20clasped%2C%20apologetic%20face%2C%20looking%20straight%20at%20the%20camera%2C%20harsh%20fluorescent%20store%20lighting%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Alterfines",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-15-v1.jpg",
+  "tg_message_ids": [
+    1916,
+    1917
+  ],
+  "active_message_id": 1916,
+  "kb": 4
 }

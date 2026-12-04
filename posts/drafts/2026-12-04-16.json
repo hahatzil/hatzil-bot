@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-16",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T17:45:00+02:00",
   "needs_ai_image": false,
   "section": "מורשת",
@@ -13,5 +13,81 @@
     "tour guide flag",
     "empty service window"
   ],
-  "ai_prompt": "a cheerful Israeli woman in her late 50s acting as a tour guide, holding a small flag on a stick, standing next to an empty, closed post office service window with a small handwritten paper sign taped to the glass, a small group of retirees in windbreakers behind her, everyone looking straight at the camera, dull fluorescent office lighting, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+  "ai_prompt": "a cheerful Israeli woman in her late 50s acting as a tour guide, holding a small flag on a stick, standing next to an empty, closed post office service window with a small handwritten paper sign taped to the glass, a small group of retirees in windbreakers behind her, everyone looking straight at the camera, dull fluorescent office lighting, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g430b65896351e978959e1907e973d6dd05becdbc3492a85f438c16d3801c208cfb87f0af9353120d420720bf2a9d188747388b5c99f5883997871c8cb906f5c4_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/gefd3c1af90bba1352dfd74739374d3a7af55a5f1d3d7dbf92e842fca0e904dcb9aa2ef81cdb8bf6b5e5cef107eaf00096fb7c06915a2702289ce50bfdaaf1e2c_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/g552d9c2cd91a75f76e92e02ffbd185bba3116029abe9aa3d743dc89b3cd61a982e14fdd876456cb7d6f299a6b80944b0dd4c338f28f75f68139e4dc4458112be_1280.jpg",
+      "credit": "Pixabay / fabdizInteriors"
+    },
+    {
+      "url": "https://pixabay.com/get/ge3843aa43ac9bbaba14ee42ecef032c1d01e16e532bdc285a6a4dbe8d163abda77913cf30f630f3a6a8b8716271dfc0a56cbf2aa3d780270271faf929765c364_1280.jpg",
+      "credit": "Pixabay / ahmetyuksek"
+    },
+    {
+      "url": "https://pixabay.com/get/g3afde5edabb2e3576c67c9b08c86ceb3fd2e4eb53d23b0292ec0f3c241c8f380b294fcaddb8f570ade202c486bccc50a5e055f49cdca82a3f63c939ddfff5e99_1280.jpg",
+      "credit": "Pixabay / Icsilviu"
+    },
+    {
+      "url": "https://pixabay.com/get/g3651d460bb7152f4c046a4adec45d84d89f5040ce1df273d38f8073e6bd449a22e31776968be967449f48cab5919f280dc23be160c3c4726c546965ff96b231e_1280.jpg",
+      "credit": "Pixabay / tcausley"
+    },
+    {
+      "url": "https://pixabay.com/get/gffa7f2b1e745ed08e528bf9e98da3419998179d568b025485b410e809cda532a8d21b02e11990dfafb817df809b999a2a6d2740c3152ac3076707ce6577f5bbe_1280.jpg",
+      "credit": "Pixabay / Janvanbizar"
+    },
+    {
+      "url": "https://pixabay.com/get/g8791bcc90e3938375ed2aa215d626b6a2293f250860cd633b5ae6534e33ddf12170efd1475490f6456bdbf52c8660589507d2a6b6e65260d411676c36024cdd9_1280.jpg",
+      "credit": "Pixabay / IvanPais"
+    },
+    {
+      "url": "https://pixabay.com/get/g0d2dfcdfda1e737f388d2b4e93c6464a588635a3b3f553561b74b4f1621b39cd9282f0a2380da036b3650fd8474764126a390cb0c9e3e323589e1136bedb2e83_1280.jpg",
+      "credit": "Pixabay / analogicus"
+    },
+    {
+      "url": "https://pixabay.com/get/geb62027d9c6c5beec38ba99864157c3ae1d556fe44a0fd14bdd0cb1cb3c274a3d7b3e74a858b5d1c3deeb98dbc50689b0011088717ad1b3a7c0688a949f802c1_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/gd02d92ab08f7faf0346846c53036a9dcafd06e242ec27a712579f75cfcad124e570c7153fb1b3c59a4bf6a5c8acd63572350ebba430e5bc342e61809e43ce73a_1280.jpg",
+      "credit": "Pixabay / eignatik17"
+    },
+    {
+      "url": "https://pixabay.com/get/g1746150f9ee6da3d6cfdd6905fca71c77b47feefb5ddef43b87a210a0cbe8b829a08a65de4439842ef326203fe36afcbd69d0fdf0de5381e2357e5835102be79_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20cheerful%20Israeli%20woman%20in%20her%20late%2050s%20acting%20as%20a%20tour%20guide%2C%20holding%20a%20small%20flag%20on%20a%20stick%2C%20standing%20next%20to%20an%20empty%2C%20closed%20post%20office%20service%20window%20with%20a%20small%20handwritten%20paper%20sign%20taped%20to%20the%20glass%2C%20a%20small%20group%20of%20retirees%20in%20windbreakers%20behind%20her%2C%20everyone%20looking%20straight%20at%20the%20camera%2C%20dull%20fluorescent%20office%20lighting%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20cheerful%20Israeli%20woman%20in%20her%20late%2050s%20acting%20as%20a%20tour%20guide%2C%20holding%20a%20small%20flag%20on%20a%20stick%2C%20standing%20next%20to%20an%20empty%2C%20closed%20post%20office%20service%20window%20with%20a%20small%20handwritten%20paper%20sign%20taped%20to%20the%20glass%2C%20a%20small%20group%20of%20retirees%20in%20windbreakers%20behind%20her%2C%20everyone%20looking%20straight%20at%20the%20camera%2C%20dull%20fluorescent%20office%20lighting%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20cheerful%20Israeli%20woman%20in%20her%20late%2050s%20acting%20as%20a%20tour%20guide%2C%20holding%20a%20small%20flag%20on%20a%20stick%2C%20standing%20next%20to%20an%20empty%2C%20closed%20post%20office%20service%20window%20with%20a%20small%20handwritten%20paper%20sign%20taped%20to%20the%20glass%2C%20a%20small%20group%20of%20retirees%20in%20windbreakers%20behind%20her%2C%20everyone%20looking%20straight%20at%20the%20camera%2C%20dull%20fluorescent%20office%20lighting%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Peggy_Marco",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-16-v1.jpg",
+  "tg_message_ids": [
+    1918,
+    1919
+  ],
+  "active_message_id": 1918,
+  "kb": 4
 }

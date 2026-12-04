@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-17",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T17:45:00+02:00",
   "needs_ai_image": false,
   "section": "כלכלה",
@@ -13,5 +13,81 @@
     "confused man bank",
     "bank fees paper"
   ],
-  "ai_prompt": "a smiling Israeli bank clerk in a tie sitting behind a desk at a bank branch, handing a very long printed list of fees to a confused man in his 60s, both looking straight at the camera, beige office decor, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+  "ai_prompt": "a smiling Israeli bank clerk in a tie sitting behind a desk at a bank branch, handing a very long printed list of fees to a confused man in his 60s, both looking straight at the camera, beige office decor, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g4fdd85efb15d2947de953a58ec2e9e6452ab6060c73c85a880d1059743b0210abe13077a209628c3feaf3cab0191ab1b_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g0344a69be032f0e0b390d37ddb3951444f898bbbbbfa0a69ecf31bbcf2f87981b0a66f08b649cb21cd54eacf02fa4e9da9e53d52b5ecb2adf92ec7a226f6d644_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://pixabay.com/get/g54fb9102e87cba28e08675e327d131cec7779b8793e158aa13c90cf744795c456b2da2e01d6b1bb7a19233ded631407b3886c5cfda7709825129e297fb62ff73_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f3a0213cff08ba6b07ee03166d83f84f90c2a0efcecb137f520dce19a9323f1fab0b7c060f8835d2fb54793e429ce38efc605f089986dfc501309c3f88ea1f8_1280.jpg",
+      "credit": "Pixabay / fietzfotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g4d925f0c77c7cf16d59abf323e1a6ac5d0620c1f75a261d48ac48e837bdb1b5b0bf2185d07d5540ecd48841043be370f97586da0ffcc9626e89d0034e89f9346_1280.jpg",
+      "credit": "Pixabay / ernestflowerss"
+    },
+    {
+      "url": "https://pixabay.com/get/g84bb4e0b919b571407796a4f149ef7aae654f1a17bd296fb55e08a29d97f223d2b6d1404390b079191b11fa19b4e2a63a7e83231a07ea186dfda416fd1c25c1b_1280.jpg",
+      "credit": "Pixabay / suicazuki"
+    },
+    {
+      "url": "https://pixabay.com/get/ge848b75522dccb35f0d662bd9475b5442ad6b35166a3230ec76348b62f568c6374b438c7e4b124afca8dccde1b444bf2af4f45b8b199ca2883cd144a8b2f507a_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g6080c14e9b971519463caded6285005c82fbc985290998e663a69185962d6c95f0761bba46a0f86c537aec29dd46b1fdd4bb2bbef18999acbbcfea169e3f5c92_1280.jpg",
+      "credit": "Pixabay / fietzfotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gc3ff5fb7e0c070fb7c5c479ef3be61c3d4f889890fe107f5bb6b6b03e4a23beea178f7111c0cb8dda25420c3e24a28ba33bf9a80628c7ad594ffe63449444838_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/gab19d7ab008bdfbef3a7bd9fa6ec514073c902ae68ca88c39a2f8935c58752354caa57032ec1715b1d51b4ff39b1c324835a726c5df082f90495f18b5b4bb6e1_1280.jpg",
+      "credit": "Pixabay / Ray_Shrewsberry"
+    },
+    {
+      "url": "https://pixabay.com/get/g4d796822acdc5648b3f32ae57c4402ab7d6dbe8f23c1ed5b7e793fd5cd1a07b2c5ef40d799dd5af8de22f35ed14a4145e81f92bc7d428192b1a532e2985a37ba_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g1fb81cb6dc0f95a5d633298d1430bf05e7f6cfbff0992875e9ab632b9cbce60fb5f84ee32705e37a5bb7f82e7c85eecd803f395564ded24a70f50c1ad00ac251_1280.jpg",
+      "credit": "Pixabay / ChrisFiedler"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smiling%20Israeli%20bank%20clerk%20in%20a%20tie%20sitting%20behind%20a%20desk%20at%20a%20bank%20branch%2C%20handing%20a%20very%20long%20printed%20list%20of%20fees%20to%20a%20confused%20man%20in%20his%2060s%2C%20both%20looking%20straight%20at%20the%20camera%2C%20beige%20office%20decor%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smiling%20Israeli%20bank%20clerk%20in%20a%20tie%20sitting%20behind%20a%20desk%20at%20a%20bank%20branch%2C%20handing%20a%20very%20long%20printed%20list%20of%20fees%20to%20a%20confused%20man%20in%20his%2060s%2C%20both%20looking%20straight%20at%20the%20camera%2C%20beige%20office%20decor%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smiling%20Israeli%20bank%20clerk%20in%20a%20tie%20sitting%20behind%20a%20desk%20at%20a%20bank%20branch%2C%20handing%20a%20very%20long%20printed%20list%20of%20fees%20to%20a%20confused%20man%20in%20his%2060s%2C%20both%20looking%20straight%20at%20the%20camera%2C%20beige%20office%20decor%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / PublicDomainPictures",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-17-v1.jpg",
+  "tg_message_ids": [
+    1920,
+    1921
+  ],
+  "active_message_id": 1920,
+  "kb": 4
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-13",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T17:45:00+02:00",
   "needs_ai_image": false,
   "section": "עסקים",
@@ -13,5 +13,81 @@
     "businessmen fast food",
     "limp french fry"
   ],
-  "ai_prompt": "two Israeli tech-founder types in their 40s wearing hoodies sitting at a fast-food restaurant table, one holding up a single limp french fry with a serious face, both looking straight at the camera, plastic tray with burger wrappers, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+  "ai_prompt": "two Israeli tech-founder types in their 40s wearing hoodies sitting at a fast-food restaurant table, one holding up a single limp french fry with a serious face, both looking straight at the camera, plastic tray with burger wrappers, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g2292316770fd7cffe6532a1ac73702c6b3e65eb18d146f5301f862c389d02dc39054a9ce6f67cb773be2e5c6bb57d49a59742c60bb2301c50140efd4b56889fa_1280.jpg",
+      "credit": "Pixabay / DanielaElenaTentis"
+    },
+    {
+      "url": "https://pixabay.com/get/g14fc60d7bb64bf5d2019e42ad8d3482bc07b19dd65354a914d4054eff40c6cd55e299d8e879c18678a310c4c7a467519567bafd0bf0710f8f9b8b1dd54e03aec_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5a908a291aee236c86c1ff6ee91c88a76f47bf852f89e4d6808f59d095d2c9f7082fb2961624d9ca7725bcf204f3a2ad5b88b95ee2bb11d5f15f697f0583fabf_1280.jpg",
+      "credit": "Pixabay / MichielTon"
+    },
+    {
+      "url": "https://pixabay.com/get/g6e363947021a42ecf85933116183df9645d4b49138d9f1ce52e214531b20c61354113dc85109cea07c40acf729717466c1dde68ae0ed280f9c085354acabc7cf_1280.jpg",
+      "credit": "Pixabay / kgberlin"
+    },
+    {
+      "url": "https://pixabay.com/get/g71671a64f577d5dc841377d1fc12f9b601717ad5905aedbc8de4d88f15edf5c382f04ff88fcb3cbfc6baa093d4965def783fdf53d68b660a5191d989b3ce966d_1280.jpg",
+      "credit": "Pixabay / Sponchia"
+    },
+    {
+      "url": "https://pixabay.com/get/ge7ab9a24adbdc2ec767e4f52808dfd2722d579e09388dee19181c747ee12f54dd85ffbb5a58b84cef69e11900ad3465eb775422bb36342fde602d276a32771c7_1280.jpg",
+      "credit": "Pixabay / RitaE"
+    },
+    {
+      "url": "https://pixabay.com/get/g2de2103a5e3c9f2e5d6f02bf727a54f1b7a4440ab6f9afb84ce764a3058e78679a4bc7caa20546d6aa94fcc2e2f285690f2995cbac7c00d0e4ad376e840a4a4e_1280.jpg",
+      "credit": "Pixabay / Fabricio_Macedo_Photo"
+    },
+    {
+      "url": "https://pixabay.com/get/gc3d7c1788f00cf75568ca9a6bd329d9e688926ea665ef488a8efe951fcac963a2996b932ca99f789ad54724a11dc56ceeb7b1e34ed15e922fc1c3e02243e8953_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga6dfa67734847e80b2cb39754b16e49abf33392fca26229ca8732d78db6e09d17543c552606631f8fe0e0547b3f99098ae0e38f6362283faf8cacb415fe75dda_1280.jpg",
+      "credit": "Pixabay / karriezhu"
+    },
+    {
+      "url": "https://pixabay.com/get/gead9d1701cb13ae608a94285e29c4473eb7c3813532c488fca274b677d994d13ce9a3fc88a3acf1b90c3ae836f3cb250b48ff108368d638bf0b86dd9e64d895d_1280.jpg",
+      "credit": "Pixabay / phamkhanhquynhtrang"
+    },
+    {
+      "url": "https://pixabay.com/get/g55b7cfdb7f5970533828c7a619ef9983b95c7d27516889c3815c0367997fdc6cb7f52f1ec37807502fb0bdd4207f1373c1375782a543e17d28c8baea647f552f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g4c2117c45e091ebd28527fcdc6aa4e03c50d99e4e6f345d81f222ed65534107d821391825017f18ef5af11bced3a8557733129b34c096b858bae248077eca113_1280.jpg",
+      "credit": "Pixabay / follow4"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20Israeli%20tech-founder%20types%20in%20their%2040s%20wearing%20hoodies%20sitting%20at%20a%20fast-food%20restaurant%20table%2C%20one%20holding%20up%20a%20single%20limp%20french%20fry%20with%20a%20serious%20face%2C%20both%20looking%20straight%20at%20the%20camera%2C%20plastic%20tray%20with%20burger%20wrappers%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20Israeli%20tech-founder%20types%20in%20their%2040s%20wearing%20hoodies%20sitting%20at%20a%20fast-food%20restaurant%20table%2C%20one%20holding%20up%20a%20single%20limp%20french%20fry%20with%20a%20serious%20face%2C%20both%20looking%20straight%20at%20the%20camera%2C%20plastic%20tray%20with%20burger%20wrappers%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20Israeli%20tech-founder%20types%20in%20their%2040s%20wearing%20hoodies%20sitting%20at%20a%20fast-food%20restaurant%20table%2C%20one%20holding%20up%20a%20single%20limp%20french%20fry%20with%20a%20serious%20face%2C%20both%20looking%20straight%20at%20the%20camera%2C%20plastic%20tray%20with%20burger%20wrappers%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / DanielaElenaTentis",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-13-v1.jpg",
+  "tg_message_ids": [
+    1912,
+    1913
+  ],
+  "active_message_id": 1912,
+  "kb": 4
 }

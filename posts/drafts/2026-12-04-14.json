@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-14",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T17:45:00+02:00",
   "needs_ai_image": false,
   "section": "ספורט",
@@ -13,5 +13,81 @@
     "hotel conference hall",
     "football official suit"
   ],
-  "ai_prompt": "a middle-aged Israeli man in a blue-and-white national team tracksuit standing in a hotel conference hall, proudly holding a life-size cardboard cutout of a generic football coach in a suit and tie, the man looking straight at the camera with a serious expression, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+  "ai_prompt": "a middle-aged Israeli man in a blue-and-white national team tracksuit standing in a hotel conference hall, proudly holding a life-size cardboard cutout of a generic football coach in a suit and tie, the man looking straight at the camera with a serious expression, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc3085cb184e6aecf0757f739ef47d9d97f1e11213d29e51cfc036f2ee0cbdcc20ccc868ed70427b6ff7367fe949696ee12dea5741d6f1d703ce1beb7cc1a8172_1280.jpg",
+      "credit": "Pixabay / LoboStudioHamburg"
+    },
+    {
+      "url": "https://pixabay.com/get/ga1c936f162bbc64fd54f7b0e97f9e4b40dcc058716c1443ed948445d8ed5f0ad8ade7ba95d8dd4840812837440dd689fdb0f7ef5a9efb93c4e2986463f17be6b_1280.jpg",
+      "credit": "Pixabay / chxfly9527"
+    },
+    {
+      "url": "https://pixabay.com/get/g3a70402e8ae429dd8e1ebcc190dd583f7c31afec02e1756597b6b07886eb63bda56e6122631afe69e60157fcaddcd1940b5c0d48fa6cbd3f0bf4af2106209b2d_1280.jpg",
+      "credit": "Pixabay / KeithJJ"
+    },
+    {
+      "url": "https://pixabay.com/get/g9dcfca52c075c39529e465866bc4c52a95a0a1e9c1661bd39fa4e9236f30c06b59ef3278ad3c88a05c778497d96acd66c2057ee0c06ca6ff71ab4633fa8d6951_1280.jpg",
+      "credit": "Pixabay / ulotkidruk"
+    },
+    {
+      "url": "https://pixabay.com/get/gbb7f749b6aa76826184abdf30571ed2b03ad3eb726da2b1f2f3a935a69cd421753932087cbe49c37c5375a79a8fb88c135eaa1349f83b0601791e1efb4cc5e14_1280.jpg",
+      "credit": "Pixabay / fudowakira0"
+    },
+    {
+      "url": "https://pixabay.com/get/gf7fa316e6ecb52834e0c28531f2dae95e4323e27a91e1eb5fd64d127fa5b134b8cb33663813d7d576c0966c5c0c004c2e532074540c5f7a1adfaafc8343f0590_1280.jpg",
+      "credit": "Pixabay / KeithJJ"
+    },
+    {
+      "url": "https://pixabay.com/get/g593258e167e577af055cbe383171337fd4d497ba5e1d2e7f089c81ca8db99f0d10f42ef22f92d6865cff0619db8bffa4518f5f474d4d4ca549dad01ce63a99cd_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g3f6866eee34c2b4cc8b1b9a71a02c03ebd8a7bb92bce1b075185ed86720a53078c5188fe26b6225169d732ffd301ab54edfd877c0322d877c1d7f06af3f5727f_1280.jpg",
+      "credit": "Pixabay / RonaldCandonga"
+    },
+    {
+      "url": "https://pixabay.com/get/g23dfbbe221e6bbfe005161869ea901725f5791516015ff187fa6187d203e0343757c40049e5c9e43aad00f1329caf47aaef48239788a9444ef671836b974a274_1280.jpg",
+      "credit": "Pixabay / derJani"
+    },
+    {
+      "url": "https://pixabay.com/get/g20ad11b0ccee4b5fe735972183129197cdaa85376ef6a6adbf4ddef816d2f19af4d462b3e158dfa9565ae98ac60be63b60a2464e3ca5f88c71697a199fc8411f_1280.jpg",
+      "credit": "Pixabay / boaphotostudio"
+    },
+    {
+      "url": "https://pixabay.com/get/gca1e46f1d6d7f6f2ee8766841cee1540027e4e6d0c81188ce012eec12d1deb7619603911fd0cf22ef14287b178254ce0b4319f2d55e14bf9554974e770aa803b_1280.jpg",
+      "credit": "Pixabay / nikolayhg"
+    },
+    {
+      "url": "https://pixabay.com/get/g0c397925ac69731007cbfedc990843dbfe1a4778cf6a1b981748c95db28b5ed0066334c42f46629ccfe7983bd967728334619e69e4d0e4dff44dc9e2851d6969_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20man%20in%20a%20blue-and-white%20national%20team%20tracksuit%20standing%20in%20a%20hotel%20conference%20hall%2C%20proudly%20holding%20a%20life-size%20cardboard%20cutout%20of%20a%20generic%20football%20coach%20in%20a%20suit%20and%20tie%2C%20the%20man%20looking%20straight%20at%20the%20camera%20with%20a%20serious%20expression%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20man%20in%20a%20blue-and-white%20national%20team%20tracksuit%20standing%20in%20a%20hotel%20conference%20hall%2C%20proudly%20holding%20a%20life-size%20cardboard%20cutout%20of%20a%20generic%20football%20coach%20in%20a%20suit%20and%20tie%2C%20the%20man%20looking%20straight%20at%20the%20camera%20with%20a%20serious%20expression%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20Israeli%20man%20in%20a%20blue-and-white%20national%20team%20tracksuit%20standing%20in%20a%20hotel%20conference%20hall%2C%20proudly%20holding%20a%20life-size%20cardboard%20cutout%20of%20a%20generic%20football%20coach%20in%20a%20suit%20and%20tie%2C%20the%20man%20looking%20straight%20at%20the%20camera%20with%20a%20serious%20expression%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / LoboStudioHamburg",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-14-v1.jpg",
+  "tg_message_ids": [
+    1914,
+    1915
+  ],
+  "active_message_id": 1914,
+  "kb": 4
 }
