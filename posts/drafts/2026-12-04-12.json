@@ -1,0 +1,17 @@
+{
+  "section": "צרכנות",
+  "headline": "מסעדה בתל אביב הוסיפה לחשבון \"דמי ישיבה\"; סועד שעמד חויב ב\"דמי עמידה\"",
+  "caption": "לפי המסעדה, התוספת נועדה לכסות את \"עלויות הכיסא\". סועד שאכל בחוץ, ליד הדלת, חויב גם ב\"דמי נוף\". בהנהלה מבחינים בין תשר לבין \"השתתפות בחוויה\" של 12%.",
+  "visual_brief": "restaurant bill long receipt",
+  "image_queries": [
+    "restaurant bill long receipt",
+    "man reading restaurant check shocked",
+    "diner standing at counter"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli man standing next to a restaurant table holding a very long receipt, looking at the camera in disbelief, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-04-12",
+  "status": "new",
+  "created": "2026-12-04T07:55:00+02:00",
+  "story_url": ""
+}

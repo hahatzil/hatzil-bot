@@ -1,0 +1,48 @@
+{
+  "layout": "social",
+  "section": "כלכלה",
+  "headline": "רואה החשבון המליץ לחסוך במס עד סוף השנה; הבנק המליץ על משהו אחר",
+  "banners": [
+    "רואה החשבון המליץ:",
+    "להפקיד לפני סוף השנה.",
+    "הבנק המליץ על משהו אחר."
+  ],
+  "social": {
+    "style": "notify",
+    "date": "יום שישי, 4 בדצמבר",
+    "clock": "08:12",
+    "notifications": [
+      {
+        "app": "וואטסאפ",
+        "time": "08:02",
+        "title": "יוסי רואה חשבון",
+        "text": "עד 31.12 תפקיד 16% מהפער לקרן. תחסוך 6,000 ש\"ח במס 💪",
+        "color": "#25a244"
+      },
+      {
+        "app": "הבנק",
+        "time": "08:05",
+        "title": "עדכון יתרה",
+        "text": "היתרה בחשבונך: 3,412- ש\"ח",
+        "color": "#c0392b"
+      },
+      {
+        "app": "וואטסאפ",
+        "time": "08:11",
+        "title": "יוסי רואה חשבון",
+        "text": "ראיתי. אז תפקיד 0%. גם זה חיסכון",
+        "color": "#25a244"
+      }
+    ]
+  },
+  "caption": "שנת המס מסתיימת בעוד פחות מחודש, ורואי החשבון ממליצים לנצל את ההטבות עד השקל האחרון. בקרב השכירים התברר שהשקל האחרון נוצל כבר באוקטובר.",
+  "image_queries": [
+    "desk with coffee and papers blurry",
+    "office desk morning"
+  ],
+  "ai_prompt": "a messy home desk in the morning with a coffee mug, bills and a calculator, softly out of focus, no people",
+  "id": "2026-12-04-10",
+  "status": "new",
+  "created": "2026-12-04T07:55:00+02:00",
+  "story_url": ""
+}

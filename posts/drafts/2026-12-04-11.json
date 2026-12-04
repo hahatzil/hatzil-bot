@@ -1,0 +1,17 @@
+{
+  "section": "בריאות",
+  "headline": "מטופל מחיפה קיבל תור לרופא עור לאוגוסט 2027; הפצע ביטל",
+  "caption": "לפי נתוני הקופה, זמן ההמתנה לרופא עור באזור הצפון עומד על 20 חודשים. הפצע, שהחלים בכוחות עצמו, מסר כי \"לא היה לו זמן לחכות\". המטופל נשאר בתור, \"ליתר ביטחון\".",
+  "visual_brief": "man showing arm bandage",
+  "image_queries": [
+    "man showing arm bandage",
+    "patient waiting room",
+    "man looking at small plaster on hand"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli man in his 50s in a clinic waiting room holding up his hand with a tiny healed scratch, looking at the camera, unimpressed, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-04-11",
+  "status": "new",
+  "created": "2026-12-04T07:55:00+02:00",
+  "story_url": ""
+}

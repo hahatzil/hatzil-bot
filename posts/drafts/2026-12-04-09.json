@@ -1,0 +1,35 @@
+{
+  "section": "חנוכה",
+  "headline": "פרשת הסביבון מנתניה: מה ידוע עד כה",
+  "caption": "החקירה נמשכת. הסבתא ביקשה שלא לפרסם את שמה, ואת סכום ההפסד.",
+  "carousel": [
+    {
+      "text": "פרשת הסביבון מנתניה: מה ידוע עד כה",
+      "query": "dreidel close up"
+    },
+    {
+      "text": "ילד בן 7 קיבל \"גימל\" 41 פעמים ברציפות. הקופה המשפחתית קרסה.",
+      "query": "boy smiling coins table"
+    },
+    {
+      "text": "הדוד, רואה חשבון, ביקש לבדוק את הסביבון. הילד ביקש עורך דין.",
+      "query": "man suspicious looking"
+    },
+    {
+      "text": "בבדיקה התגלה שעל כל ארבעת הצדדים כתוב \"ג\".",
+      "query": "spinning top wooden"
+    },
+    {
+      "text": "מטבעות השוקולד הוחרמו כראיה. רובם כבר נאכלו בידי החוקרים.",
+      "query": "chocolate coins gold"
+    }
+  ],
+  "image_queries": [
+    "dreidel close up"
+  ],
+  "ai_prompt": "a small plastic dreidel on a kitchen table next to a pile of chocolate coins, a kid's hand in frame, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-04-09",
+  "status": "new",
+  "created": "2026-12-04T07:55:00+02:00",
+  "story_url": ""
+}
