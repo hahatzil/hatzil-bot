@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-23",
-  "status": "sent",
+  "status": "published",
   "created": "2026-12-04T19:55:00+02:00",
   "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
   "section": "פוליטיקה",
@@ -42,5 +42,6 @@
     1937
   ],
   "active_message_id": 1937,
-  "kb": 4
+  "kb": 4,
+  "ig_post_id": "18027986180936939"
 }
