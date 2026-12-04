@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T07:45:00+02:00",
   "story_url": "",
   "headline": "תושב רמת גן מצא חניה מתחת לבית; מאז הוא עובד מהבית, וויתר על החתונה של אחיו",
@@ -13,5 +13,81 @@
     "crowded parking street"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A proud 40-year-old Israeli man standing next to his parked hatchback on a crowded residential street, one hand protectively on the car roof, wearing slippers and a robe, looking at the camera like a guard. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A proud 40-year-old Israeli man standing next to his parked hatchback on a crowded residential street, one hand protectively on the car roof, wearing slippers and a robe, looking at the camera like a guard. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g22431ba07c43b63f0b17e3d943fcdb6634e7f454d36fe53b62523bcf3f0cc30ab62495d8db483ec3b56229191ef9b3352d6a2dbdf94a324b17d412bf907947a8_1280.jpg",
+      "credit": "Pixabay / TheMoodcreator"
+    },
+    {
+      "url": "https://pixabay.com/get/g5d78fa8f0b3fb7c2d85a9afb0b454467708e0ff0707a29a646e2b69085e5fd2ec169c085ba5dc6c236861818e73af89071389d4034523f10bb62881dea4518c5_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g590585f4b7e0cada024238e12206c82b99c11a0e96318b015895f65478a6a12168674cd7a5ea1a686d1880270f8f51950a498b20fa102720c68b5b153fcc94f8_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g9980923b230176f37661421a4e20ffcb4e7ae9d69b2e694eb162e86f62cf2b5f21438abe970035f8aec6cc5847a983d124016c57d6d3f93fbc57ffa0b0339aa1_1280.jpg",
+      "credit": "Pixabay / GuentherDillingen"
+    },
+    {
+      "url": "https://pixabay.com/get/g48a57610184eb65bc438c06ae9973a2b256f6946971b4ff7d0f4a3e6e52885d1098fdb5270a2d049d6ead6cdf8e14e9293da6f5d4010f23d2d5e2e0ab66d77e1_1280.jpg",
+      "credit": "Pixabay / cordallman"
+    },
+    {
+      "url": "https://pixabay.com/get/g5698b85c5ccb5a9a10dabafecc0a86e418407cc0dd2ab48b0a43f4f3f1cdddc6a822130809f1cebe06e71bc429a7ff9637d3e433107b71dab8ba6532295c5786_1280.jpg",
+      "credit": "Pixabay / NickyPe"
+    },
+    {
+      "url": "https://pixabay.com/get/g09dafdaecdca75b743c7b43d0ab50a7b003c2956cd71797ecc2d148a65a1ccd2a0f3c662ca107545a655ffff0913a95ad67ef4bcef47b73b477a9be011f9e929_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g3a9c59a36dbc21f83ab470a87238eb33f688cd41e7d50cb807b932414881788e85dbd902ff8004567ae3bfeb8edc4993ce1e6faeddfd615e5c21e7198562b561_1280.jpg",
+      "credit": "Pixabay / donking55"
+    },
+    {
+      "url": "https://pixabay.com/get/gc217583d3a4c1aeafc17207bd6b957d8a2186eb641a244bb1db96dca38f0215807f77d69f101b4afcd1b722ebd52259e8358e6857fc2d2da8e654fbba37674a2_1280.jpg",
+      "credit": "Pixabay / scholacantorum"
+    },
+    {
+      "url": "https://pixabay.com/get/g8491c360a58bfc084d6e4d690e083dc9b71c1713f12f18abd8cb0bfd4c12cce1c7ef6d32b95b460ed98a12f7fce7a49b67e322e10b10d2d04ed8b055c96e565f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g280e52a50af5d821dee30a860670356dacde073596e3ab8c15054a5539afac7024ad577064b70617886aa844c8375e2f9b32c160a754bf386505971bbf70f53a_1280.jpg",
+      "credit": "Pixabay / shaniaculter"
+    },
+    {
+      "url": "https://pixabay.com/get/g791eaa86c9e967fe51ce95232b133343be98f485e60eb462c8bf3711ec3cae8cdf9631eb82760295d21c37e9dd69710355fb09ace1308783d568838cf3822ed9_1280.jpg",
+      "credit": "Pixabay / focusonpc"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%2040-year-old%20Israeli%20man%20standing%20next%20to%20his%20parked%20hatchback%20on%20a%20crowded%20residential%20street%2C%20one%20hand%20protectively%20on%20the%20car%20roof%2C%20wearing%20slippers%20and%20a%20robe%2C%20looking%20at%20the%20camera%20like%20a%20guard.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%2040-year-old%20Israeli%20man%20standing%20next%20to%20his%20parked%20hatchback%20on%20a%20crowded%20residential%20street%2C%20one%20hand%20protectively%20on%20the%20car%20roof%2C%20wearing%20slippers%20and%20a%20robe%2C%20looking%20at%20the%20camera%20like%20a%20guard.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%2040-year-old%20Israeli%20man%20standing%20next%20to%20his%20parked%20hatchback%20on%20a%20crowded%20residential%20street%2C%20one%20hand%20protectively%20on%20the%20car%20roof%2C%20wearing%20slippers%20and%20a%20robe%2C%20looking%20at%20the%20camera%20like%20a%20guard.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / TheMoodcreator",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-05-v1.jpg",
+  "tg_message_ids": [
+    1890,
+    1891
+  ],
+  "active_message_id": 1890,
+  "kb": 4
 }

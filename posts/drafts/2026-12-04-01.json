@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T07:41:00+02:00",
   "story_url": "https://www.timesofisrael.com/liveblog_entry/bennett-faction-mks-announce-independent-coalition-talks-with-eisenkot-breaking-away-from-leader/",
   "headline": "שישה חברי כנסת פרשו מהסיעה שלהם כדי לנהל משא ומתן קואליציוני עצמאי; ראש הסיעה פתח במגעים עם עצמו",
@@ -13,5 +13,81 @@
     "handshake suit"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A middle-aged Israeli politician in a slightly rumpled suit sitting alone at a long conference table with two identical name cards and two glasses of water in front of him, solemnly shaking his own hand, looking straight at the camera. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A middle-aged Israeli politician in a slightly rumpled suit sitting alone at a long conference table with two identical name cards and two glasses of water in front of him, solemnly shaking his own hand, looking straight at the camera. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g610b29b37f33046730bf3b083895f1d6238a6caff146a16c41f658683b2f6b7a5ea0603cd529fbe1a6b284f208498e53cf4717a10393b83eeb7c35d5bc12a5fe_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g61df0b48ebf00ebacb956a69b1c2047a659b3e2f79fa17b15700359aeaad5f8674836df7f8102e6883628d485ec967951fd01a9fed58e596cc5efb72c27d42ca_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g2b1fac0aeb5a9ddecae15102a67e2fec91eea1f6a1292f344961ec6dd702bf8de2ba5cd4fc11e8f86fc84b70c4465f2dc76dd9e01e322cbec000e6e7de565744_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://pixabay.com/get/g663c7d38bda9bd5a0be877e7597510dcc508db34784a5c1e2f6da5c426493de40b2b2e7b09d3bc2406b52b57b2af597da929d20d0c053a8e80a92d6fd435a430_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g4a82623c7cc1391129776bc6c0e8404e65fcfbf22138ccbb8c74f563240c1ca32477b398a25d951cf38008657d27e7616de793bfad46169ab891e0b1b5e06cc2_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/ge4f68b2c15b1be7cf2b9dac6b2bc16712519711e3a487f5bd5ff75bfdc2f814ebdd9e277b241b726bfda40fccfecb247c201e6175234a9519f79d4261b201e52_1280.jpg",
+      "credit": "Pixabay / flutie8211"
+    },
+    {
+      "url": "https://pixabay.com/get/g69b13132e06ff77a45c50ce7c8b6afd97a4cb2e368f87415f978318a98cb143a7c04b853fddf5449bf6ef90349a85501fd674eb5e936cc34e63447dd4cd42880_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g1c3338219c82958364b081a10d42e11f7829e2868f343e7d27cc95f5d370983d0d038ee942508d232170f839afdcd9e744bfa27aaf5b0564773cb5e0e900b922_1280.jpg",
+      "credit": "Pixabay / RonaldCandonga"
+    },
+    {
+      "url": "https://pixabay.com/get/g1334f90bc499773c5b719f64e0d3f03a5f1519fc22f0040a2d3f3b09d8d95a4f7ba9cb4dd0fa1b135e1ab2e7befd608aa044df6dae31d7dde1ab609bf9168434_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/ge7f99b717d6a839c87f372dd6a29eb248767f55672c685a0adbf68c241bfc5b982fec9e30eb3500e12ec6bb9a526e5b80ed0f0f8f5395da20cfc93b6cfbaac6a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g0a1b26be54c6ef70e98be11af563f199b48b67dc426d093151210b10de8cf22ba7bf0e5ea10ab407f6dc3436dbeb277fd6f70980aac80233a20fcd0f1f0ff2e4_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://pixabay.com/get/gf023cc6db9e4bf49e8cc722117f955ddc42a76c0867a4d4e2ded7277f205c9c6a05aaebbeeaa247f4cf4069a18f688c08558b680b0811a26ea8a9e8adbb1dd0f_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20politician%20in%20a%20slightly%20rumpled%20suit%20sitting%20alone%20at%20a%20long%20conference%20table%20with%20two%20identical%20name%20cards%20and%20two%20glasses%20of%20water%20in%20front%20of%20him%2C%20solemnly%20shaking%20his%20own%20hand%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20politician%20in%20a%20slightly%20rumpled%20suit%20sitting%20alone%20at%20a%20long%20conference%20table%20with%20two%20identical%20name%20cards%20and%20two%20glasses%20of%20water%20in%20front%20of%20him%2C%20solemnly%20shaking%20his%20own%20hand%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20politician%20in%20a%20slightly%20rumpled%20suit%20sitting%20alone%20at%20a%20long%20conference%20table%20with%20two%20identical%20name%20cards%20and%20two%20glasses%20of%20water%20in%20front%20of%20him%2C%20solemnly%20shaking%20his%20own%20hand%2C%20looking%20straight%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-01-v1.jpg",
+  "tg_message_ids": [
+    1882,
+    1883
+  ],
+  "active_message_id": 1882,
+  "kb": 4
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T07:46:00+02:00",
   "story_url": "",
   "headline": "שני חברים מהצבא שאמרו \"חייבים לקבוע\" ב-2009 נפגשו סוף סוף; אחרי 20 דקות שניהם אמרו \"חייבים לקבוע\"",
@@ -13,5 +13,81 @@
     "men coffee table"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Two Israeli men in their mid-30s sitting at a small cafe table with empty coffee cups, an awkward silence between them, both forcing a smile at the camera. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "Two Israeli men in their mid-30s sitting at a small cafe table with empty coffee cups, an awkward silence between them, both forcing a smile at the camera. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g9447e44a3c2189572fa5844cbda09b9a611613675355d84e22a16d48dc3f9fe26b4d2c35a47f2db458f9555d8eb07627079890a026d7a14b49bfc4ee23428af0_1280.jpg",
+      "credit": "Pixabay / PeterpenPhoto"
+    },
+    {
+      "url": "https://pixabay.com/get/g0c7fa1439235177ea786c913a167db87a0841f3c7e780c734af93182ef2846e219dc0c5b9b55e89940e8ff75c99019e4f4fa74c96e9294284b4d909d4d560872_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gfa6a622475e3c71ef685c6c43ee6f3019ccd84b496f48184f99ca18f7760d18d6de39065517893526f68a43f6fca4f164df26831cb5ec1bdbfbbebfeb6260dd8_1280.jpg",
+      "credit": "Pixabay / cocoparisienne"
+    },
+    {
+      "url": "https://pixabay.com/get/g82f23a7654826bd5288287c4f57d1218a5a0472a9161fe3c33369b0aeb41301fc422efdc6509860844f7c9f8c04eb69e644723965aee576563c2303df66d9c98_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gcfa216bab0a62fd7695e352fa3d418ea241f03c8003b32f43a3047d8daaa37b89f9d8260d49ddf0189fd1f44264b8a95f44606f5c477a2f1c8d9879d6204e822_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g20af0e60d4ab483d838bfc9385af5465f950aaf4f089d0b70ae42bb5f9375b2e1bbebbc94fd8818e9c6fa786010f59f560a2bbbc88dcb12e6c8ab54c8c52835e_1280.jpg",
+      "credit": "Pixabay / Engin_Akyurt"
+    },
+    {
+      "url": "https://pixabay.com/get/g1e13addb1ad7f387b1b75e71a8e6ca8c22e07f5f54512877cdb58705255721619df8274b0d3efb8e3683c739a792b2427efc7255839348be1d775fe009c582a9_1280.jpg",
+      "credit": "Pixabay / Monoar_CGI_Artist"
+    },
+    {
+      "url": "https://pixabay.com/get/g39b83497dff2bdd9cc0e7b7c48213cb873fb88d4e8fef04c235d35b326a723747c4f4e0c51fffdc57bf663ff14af8ca816676ec3acd83ab550fc36aa2de643e9_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gf80c76259a5c839f84f5139e7484f8a85ffe960ebad067c5d83c7c43d78449a530b47b737cf24f415d69ad8e7fee26562e003c2a7a2a53e5abad4f6b62813fae_1280.jpg",
+      "credit": "Pixabay / freephotocc"
+    },
+    {
+      "url": "https://pixabay.com/get/g97ee68fcc8bd698b1b0114bc2397b07cba64b50b28689ef741c2c2dbd3224c897ec6a270c14cac269c4e1cbabc329618bfc2d42623fe746833711bfbe5d35190_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gca53e1e0d03c20e3315e133b8d2c66b0433a48d9d57878bbda2a7434e187cd86dcda73034e68cbbe31397b06eb53724744946da62b65e336c00e23eb130d99c1_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g5ef271ef69408764cb2fb554f8ea45aeb7a2605777a5d4825a8327349386b35287e2e07a3b731d14fa76d93b711a5f64e9192a05bf814bbee7e7a2ec89aa4163_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Two%20Israeli%20men%20in%20their%20mid-30s%20sitting%20at%20a%20small%20cafe%20table%20with%20empty%20coffee%20cups%2C%20an%20awkward%20silence%20between%20them%2C%20both%20forcing%20a%20smile%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Two%20Israeli%20men%20in%20their%20mid-30s%20sitting%20at%20a%20small%20cafe%20table%20with%20empty%20coffee%20cups%2C%20an%20awkward%20silence%20between%20them%2C%20both%20forcing%20a%20smile%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Two%20Israeli%20men%20in%20their%20mid-30s%20sitting%20at%20a%20small%20cafe%20table%20with%20empty%20coffee%20cups%2C%20an%20awkward%20silence%20between%20them%2C%20both%20forcing%20a%20smile%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / PeterpenPhoto",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-06-v1.jpg",
+  "tg_message_ids": [
+    1892,
+    1893
+  ],
+  "active_message_id": 1892,
+  "kb": 4
 }

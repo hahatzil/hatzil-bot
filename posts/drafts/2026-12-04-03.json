@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T07:43:00+02:00",
   "story_url": "https://www.ynet.co.il/economy/article/yokra14681378",
   "headline": "בעל דירה בגבעתיים העלה את שכר הדירה ב-9% בגלל \"המצב\"; כשהשוכר שאל איזה מצב, העלה ב-4% נוספים",
@@ -13,5 +13,81 @@
     "apartment keys hand"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A 31-year-old Israeli man in a hoodie standing in a small cramped rented apartment holding a lease contract in shock, while a smiling 67-year-old landlord in a polo shirt stands behind him pointing at the wall, both looking at the camera. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A 31-year-old Israeli man in a hoodie standing in a small cramped rented apartment holding a lease contract in shock, while a smiling 67-year-old landlord in a polo shirt stands behind him pointing at the wall, both looking at the camera. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gbb981922894012a52764cfe1d2209184380e3411bc23a90d1e0899cf3a8c300fb1233fde180e10af107b9bcce3bf16809770804e8ad0bb7bc588e36bb3240a75_1280.jpg",
+      "credit": "Pixabay / Raman_Spirydonau"
+    },
+    {
+      "url": "https://pixabay.com/get/g9ab54eca3f0a996fc66c3938d2a6f549db728ef3dd8e4794946fe6f323889bb96a32c40a8e9911a739afa598a5edf15fd5bfa615e95d920b9461b078fdf3b7f7_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g1854232817ff150235893723d46015bcd6765be68c2fbfc398eea466e8d3da79edcf039fbe5e3ccaae0219e0a112bbaaeb75e0a8877dfdf2d03ab021fba326b8_1280.jpg",
+      "credit": "Pixabay / mastersenaiper"
+    },
+    {
+      "url": "https://pixabay.com/get/g925605accb3e5731f60882ad4dbf5e3598d9fe94c88263158c5166457f312e249e8acfd70b9eefa825b68b4754b274892862b39947514afef94d664e9046a059_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g0155edf3a3575c694b0c296144871648f32b60d5127fc9f182a39c1b665d52416f8f7b63673d31955c88686f8db0b0cfe7c466fcd8690f7ce52eeb6fc90eaeec_1280.jpg",
+      "credit": "Pixabay / AymaneJed"
+    },
+    {
+      "url": "https://pixabay.com/get/gabc1ce4f1e40ab820a6c4efb7e09afcbec660f72469f137429412ce3aef0e1120adb48897037e5329d0bbdd91ca5811ecf79827b0413b267d49bbe53786ca171_1280.jpg",
+      "credit": "Pixabay / Sephelonor"
+    },
+    {
+      "url": "https://pixabay.com/get/gb6ec6e3a0e9a667dd16714fbc5b3f999f8be53157836257d1d3002fc770c44b24a0708b518eda5387eb02bc6831540859f247af58f860671162c0324ec9378d0_1280.jpg",
+      "credit": "Pixabay / whitedaemon"
+    },
+    {
+      "url": "https://pixabay.com/get/g8a647e63c20b59aae8e7f51b693ab9b3a44bc8df8af8753a1ef53edff64f4b0d3dae79a3fcd2276b3c2a99ba2c55c2de9ab7b795c4590fe6af9d47e29e1a5d3e_1280.jpg",
+      "credit": "Pixabay / Maximilianovich"
+    },
+    {
+      "url": "https://pixabay.com/get/g3de6a517eab31a07775c6fdc1be44fcfe61c4a3e6f704bf94f14ebe83d2936f0b878d9eab5a2a99777f67084239d644524ab2c6cfa2de0e77bb8ad265d9f21b9_1280.jpg",
+      "credit": "Pixabay / Schluesseldienst"
+    },
+    {
+      "url": "https://pixabay.com/get/gc54fbba07f92d156b120e309e3a20fb8f95c5c111a73e0375daef06f35a7f4ceeaa857430811423d3aa8d3406bfa9e05e401e5ebf17423330a53ef64eba1d559_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://pixabay.com/get/g370c61f0a5f0b2d82c9f71edaec5c6c2a881341c6860058d5f8536d23dad992b97ecac398949371f0826286cdc19da9689a28152b284133998678cc85fce1766_1280.jpg",
+      "credit": "Pixabay / TierraMallorca"
+    },
+    {
+      "url": "https://pixabay.com/get/g06799b6235ce952d53bae5fac9e9d41d0b3e5a02777a4c40509bef5f718ed54946f54daeb18101a694959dc916f24a73c52e8f9ba89a7d4966695d36f512e393_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2031-year-old%20Israeli%20man%20in%20a%20hoodie%20standing%20in%20a%20small%20cramped%20rented%20apartment%20holding%20a%20lease%20contract%20in%20shock%2C%20while%20a%20smiling%2067-year-old%20landlord%20in%20a%20polo%20shirt%20stands%20behind%20him%20pointing%20at%20the%20wall%2C%20both%20looking%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2031-year-old%20Israeli%20man%20in%20a%20hoodie%20standing%20in%20a%20small%20cramped%20rented%20apartment%20holding%20a%20lease%20contract%20in%20shock%2C%20while%20a%20smiling%2067-year-old%20landlord%20in%20a%20polo%20shirt%20stands%20behind%20him%20pointing%20at%20the%20wall%2C%20both%20looking%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2031-year-old%20Israeli%20man%20in%20a%20hoodie%20standing%20in%20a%20small%20cramped%20rented%20apartment%20holding%20a%20lease%20contract%20in%20shock%2C%20while%20a%20smiling%2067-year-old%20landlord%20in%20a%20polo%20shirt%20stands%20behind%20him%20pointing%20at%20the%20wall%2C%20both%20looking%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Raman_Spirydonau",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-03-v1.jpg",
+  "tg_message_ids": [
+    1886,
+    1887
+  ],
+  "active_message_id": 1886,
+  "kb": 4
 }

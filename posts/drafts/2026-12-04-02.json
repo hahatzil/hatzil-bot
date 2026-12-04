@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T07:42:00+02:00",
   "story_url": "https://www.ynet.co.il/economy/article/sjc100rcyxg",
   "headline": "רשת לכלי בית החלה למכור מזון במחירים נמוכים; ישראלים נכנסו לקנות נוטלה ויצאו עם 11 קופסאות אחסון",
@@ -13,5 +13,81 @@
     "woman checkout store"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A 46-year-old Israeli woman at the checkout of a cheap housewares store next to a shopping cart overflowing with plastic storage boxes, laundry baskets and fake potted plants, holding a single jar of chocolate spread, looking at the camera confused. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A 46-year-old Israeli woman at the checkout of a cheap housewares store next to a shopping cart overflowing with plastic storage boxes, laundry baskets and fake potted plants, holding a single jar of chocolate spread, looking at the camera confused. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g30943108d04f45c2a981c46b6e183316ddead7e628751dc401abbd488bb4c678a31f2dff112828211b64e8b43219f5bff592c9425a5acaa65e8cca76be75bcc0_1280.jpg",
+      "credit": "Pixabay / TieuBaoTruong"
+    },
+    {
+      "url": "https://pixabay.com/get/gc53421e6a3cfe6c1d65878f062175296c4a4be7c7b69395c7535cf6ce0e8016c0f845a62a5cac34b17a9c61913d9ef94d583f1943a516893e3553b23092468b3_1280.jpg",
+      "credit": "Pixabay / webandi"
+    },
+    {
+      "url": "https://pixabay.com/get/g0d16e373e1f37f77e20b02aa991c994e26d01365ceee257a54a4e730fde7f1cab9cb81fb0f536ac8d9e4728b96a5375286ab73519266d73ba457558738ef0796_1280.jpg",
+      "credit": "Pixabay / Feygrace"
+    },
+    {
+      "url": "https://pixabay.com/get/ga8b4393cd2ae2c0a20419ff30c4df663858bedac114090674c0f040d3aa83b5e6070389466d48b9fc74de7347b05ce7010a23f44591bcd589145f8ab25add2c1_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g25f158988071c08fae7dcf4620ece4581be1d05678a5647520e083508a66fbb965846048a82f798fe47b93051b2d688568519dd8cda69331ae63330caf8dd346_1280.jpg",
+      "credit": "Pixabay / ryj1116"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd868decc3ef484c6c443cac452fdd38dea21bd57f87abdaf0cde362e512d61af4fe431de954f122e1f42a4878675cd6b9464f27f9b95dda8a1da9aa279b0f96_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g43ec8e2c12a8126a63bbcd3dc7a18dbdc97a4533ff29ca10263eac4d4447126474c61aede22fb5cf33547812cfee038db2c44643aef8998f1d00423a3862816e_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/ge80cadba04c5b39448164276c937bd4148e79845cfb2cec31abeefebfd7df75b31f2d8e76f3c74a0eb2c11513c3bd342aca3328230e82246276170dde3bbce33_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/ga4f33d87f2eac31272093509ea6f31650cf567ceef18b7898358a18c1f169d18660c3bd1063b53cc10ad2144ba927d6a381b80408b9fe12da747d1c0be59db5b_1280.jpg",
+      "credit": "Pixabay / em0rix"
+    },
+    {
+      "url": "https://pixabay.com/get/g42fa1dea9ab7627f217fc296dbfb42d0ba2d97054c3eb1d6da1ce0773c79854d4fab5a303cdd4edf4ff2d7175e964c6c5674ecdca668779d9974aa414b71a2a6_1280.jpg",
+      "credit": "Pixabay / athree23"
+    },
+    {
+      "url": "https://pixabay.com/get/g9752935d2328969c87d242086e46ae1f8eab71ffd0ea1d76da3ab5ca9462704ec80aa5c2c19f76cb76e47d682dc8053dbc2742300b9325e161f50bc454114d4b_1280.jpg",
+      "credit": "Pixabay / makamuki0"
+    },
+    {
+      "url": "https://pixabay.com/get/gd12294adc2dee15a269d9ed0e3a4e4c94fea01d31c904d146a4fce470adfcf8f9069c67ac5bcf9577653e8491076adc646ab607f97f91202119f7cb8c71c110e_1280.jpg",
+      "credit": "Pixabay / ccipeggy"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2046-year-old%20Israeli%20woman%20at%20the%20checkout%20of%20a%20cheap%20housewares%20store%20next%20to%20a%20shopping%20cart%20overflowing%20with%20plastic%20storage%20boxes%2C%20laundry%20baskets%20and%20fake%20potted%20plants%2C%20holding%20a%20single%20jar%20of%20chocolate%20spread%2C%20looking%20at%20the%20camera%20confused.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2046-year-old%20Israeli%20woman%20at%20the%20checkout%20of%20a%20cheap%20housewares%20store%20next%20to%20a%20shopping%20cart%20overflowing%20with%20plastic%20storage%20boxes%2C%20laundry%20baskets%20and%20fake%20potted%20plants%2C%20holding%20a%20single%20jar%20of%20chocolate%20spread%2C%20looking%20at%20the%20camera%20confused.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2046-year-old%20Israeli%20woman%20at%20the%20checkout%20of%20a%20cheap%20housewares%20store%20next%20to%20a%20shopping%20cart%20overflowing%20with%20plastic%20storage%20boxes%2C%20laundry%20baskets%20and%20fake%20potted%20plants%2C%20holding%20a%20single%20jar%20of%20chocolate%20spread%2C%20looking%20at%20the%20camera%20confused.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / TieuBaoTruong",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-02-v1.jpg",
+  "tg_message_ids": [
+    1884,
+    1885
+  ],
+  "active_message_id": 1884,
+  "kb": 4
 }

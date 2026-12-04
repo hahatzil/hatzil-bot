@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T07:44:00+02:00",
   "story_url": "https://themarker.com/news/transport/2026-12-02/ty-article/000001a2-3574-d445-a3ab-f7ff2cbe0000",
   "headline": "הרכבת הקלה בירושלים הושבתה בשל תקלת תקשורת; ההודעה לנוסעים נשלחה דרך אותה מערכת",
@@ -13,5 +13,81 @@
     "tram platform"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A 38-year-old Israeli woman standing on an empty light rail platform holding up her phone toward the camera with an unimpressed, disbelieving expression, a stopped tram in the background. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A 38-year-old Israeli woman standing on an empty light rail platform holding up her phone toward the camera with an unimpressed, disbelieving expression, a stopped tram in the background. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g58f625acc4cb8af5fa977d02689b1cdc58a79a6dbb681544be960777d175179bf37a5fd18865657f3c9d4db8463c66513cee04660ef1c4880a5bb4c43af3c8f8_1280.jpg",
+      "credit": "Pixabay / BruceEmmerling"
+    },
+    {
+      "url": "https://pixabay.com/get/g624b59041aee80ccca99f1183c8ae545e723303634e3a5d2826bea7508866f695d9cad5393b9292048182e7e04352160abf09b218a3d19cac81427418c4035db_1280.jpg",
+      "credit": "Pixabay / 2466146"
+    },
+    {
+      "url": "https://pixabay.com/get/g7dd2810ed6e093f4186a9df24c62626577203c004322d7128cea289d4ff4bde44a350907382914ee0783f02ba37950cbc94460cdf84998ae41e57dd5d308b121_1280.jpg",
+      "credit": "Pixabay / algorino"
+    },
+    {
+      "url": "https://pixabay.com/get/g1432b71d01454ce19a94b579e13a4b1accf596c539811833e4e22a7dd1289240804b541e94052c861f682e0c2023111508ed0cb838451ed9d9862f71ff4db2c6_1280.jpg",
+      "credit": "Pixabay / 17767288"
+    },
+    {
+      "url": "https://pixabay.com/get/ga5dbe496362ce65e75d30040e8656eab455c505660d31dbf2e47dad6377472033a1f3a059c02f12643e28bb39c6b3766348c0df57627e7d9e583c2f01b0c893a_1280.jpg",
+      "credit": "Pixabay / antonynjoro"
+    },
+    {
+      "url": "https://pixabay.com/get/gc49788cb38fff2c63df72efe5ff2df4add68c6d7abff66005303f4c60181ff8669f92072977dc7ff095b134a13f2ec6f21e29a106b9c41e408e3aa5337c819d4_1280.jpg",
+      "credit": "Pixabay / Didgeman"
+    },
+    {
+      "url": "https://pixabay.com/get/gae708df76b8730b7d75dd8ee4ff9ebd912cd4ef59ad0338e3b0dedaf5059102a40882919767192385c99b6aeb7585bab6f02a916bb737655df0d53014bb9511a_1280.jpg",
+      "credit": "Pixabay / pieterhdegroot"
+    },
+    {
+      "url": "https://pixabay.com/get/geffa0ad60d41291baff11819cbbddaae55dd14b0faae6ec499deceec98ccf88176a0ce043f269b31c9c5abc0c5934a8789c70474ca63813af5b65036c4088f0b_1280.jpg",
+      "credit": "Pixabay / antonynjoro"
+    },
+    {
+      "url": "https://pixabay.com/get/g415f3b2e848150a9ccbb0ae8ea5c7a1099514ffc0fb4fe34f21115f0e4ca82122bc2565dbc1346dcd14a833046a81a4f270306508428e755c4a0a04bfa7affef_1280.jpg",
+      "credit": "Pixabay / JOKER120YL"
+    },
+    {
+      "url": "https://pixabay.com/get/g88d1e4d668b2748559c333c0145473b3f0694157d0bf01369b1da69e68bfa5d335a6ead5d45b2a424179cdb4df3f45568e86a0b244a8e70a2e5f6ceadd25c00f_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g4de40d581a0fbad6fd02b1b4998ea02d9f742826cdbce90232948ea2231f396a44c9ba8fcfc31a469493250798530d43a5eac88753f6f0d1fbaff03d66b486ee_1280.jpg",
+      "credit": "Pixabay / kinkate"
+    },
+    {
+      "url": "https://pixabay.com/get/gf7113008851ee56c90e897e75adac3248aa9b2eb07d957475ce656d451f20f1230d30507739dd3af86b85aca699723d6f14e4cc51b990d33180eaae3aaa078c2_1280.jpg",
+      "credit": "Pixabay / MarcusvB"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2038-year-old%20Israeli%20woman%20standing%20on%20an%20empty%20light%20rail%20platform%20holding%20up%20her%20phone%20toward%20the%20camera%20with%20an%20unimpressed%2C%20disbelieving%20expression%2C%20a%20stopped%20tram%20in%20the%20background.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2038-year-old%20Israeli%20woman%20standing%20on%20an%20empty%20light%20rail%20platform%20holding%20up%20her%20phone%20toward%20the%20camera%20with%20an%20unimpressed%2C%20disbelieving%20expression%2C%20a%20stopped%20tram%20in%20the%20background.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2038-year-old%20Israeli%20woman%20standing%20on%20an%20empty%20light%20rail%20platform%20holding%20up%20her%20phone%20toward%20the%20camera%20with%20an%20unimpressed%2C%20disbelieving%20expression%2C%20a%20stopped%20tram%20in%20the%20background.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / BruceEmmerling",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-04-v1.jpg",
+  "tg_message_ids": [
+    1888,
+    1889
+  ],
+  "active_message_id": 1888,
+  "kb": 4
 }
