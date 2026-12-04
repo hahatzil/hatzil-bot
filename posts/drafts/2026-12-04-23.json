@@ -32,14 +32,15 @@
     }
   ],
   "image_index": 0,
-  "image_credit": "AI",
+  "image_credit": "user",
   "ai_image": true,
-  "version": 1,
-  "media": "media/2026-12-04-23-v1.jpg",
+  "version": 2,
+  "media": "media/2026-12-04-23-v2.jpg",
   "tg_message_ids": [
     1933,
-    1934
+    1934,
+    1937
   ],
-  "active_message_id": 1933,
+  "active_message_id": 1937,
   "kb": 4
 }
