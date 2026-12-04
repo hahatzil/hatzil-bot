@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-20",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T17:55:00+02:00",
   "needs_ai_image": false,
   "section": "ספורט",
@@ -13,5 +13,80 @@
     "news studio expert",
     "basketball hoop"
   ],
-  "ai_prompt": "a grave Israeli security analyst in his 60s in a suit standing in a cheap TV news studio, pointing with a pen at a basketball tactics whiteboard full of arrows as if it were a war map, looking straight at the camera, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+  "ai_prompt": "a grave Israeli security analyst in his 60s in a suit standing in a cheap TV news studio, pointing with a pen at a basketball tactics whiteboard full of arrows as if it were a war map, looking straight at the camera, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge911bc2441b9e4c2a9f7c72ec02cb016991fce4bd8c53a2e9bf26c142a9b4913799a25b65587026e9de00f546b469f66dc45c210eca7be23f60c3418ee8c83d5_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g96634b0012e1edc6c9e89cbc3bbfb07109872b71aa3a04039ce9ada627056ea16e97e33faf22113a6bf2e76b30e3c289ad7f69dfe7f92891dbaa302898e2f478_1280.jpg",
+      "credit": "Pixabay / granderboy"
+    },
+    {
+      "url": "https://pixabay.com/get/g3ebd0d9d1567f7483ee8e5daabfe26795eeb47dd17b7c9eeb7509628688ed1aef0a498624b991496806993d59f2be6531a201e4caea3a9875b99346b9db61c56_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://pixabay.com/get/gce19c36f347db5a02caa0b88c49f026557b84a3cfba7adae5f433bc74c9b486f1c79cb35bef3e06b123f4df17fb603e6760e16e22a512af6ffee7440739e04b5_1280.jpg",
+      "credit": "Pixabay / Felix-Mittermeier"
+    },
+    {
+      "url": "https://pixabay.com/get/g9bd23a44094824c62d2399b08e0e2dfb2758e694fe4c85fa6ae206e1d877b860f4488e7ec6cd913e1ed2561412e087e8f00c1622cf797e02a3c674cd2136cbe8_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb7fa735a74c1e3cf5f26b8817e0ad90d47b9c6131b846da28c648bf3a266d0703b8290b789f75f5737367bc12388442bd4be42bd668bfbe72c1455ffca71528_1280.jpg",
+      "credit": "Pixabay / Compose_the_Seen"
+    },
+    {
+      "url": "https://pixabay.com/get/gb66600d324a6a872f3d46d9624a0dcd6320eb24c9bfed12c94ac2b40eef4a774d3a50afc6f321ded9866398d67fcb8b90a61abbd9d5d0518868b8a9236fb5466_1280.jpg",
+      "credit": "Pixabay / Felix-Mittermeier"
+    },
+    {
+      "url": "https://pixabay.com/get/g1e5c359997edbf8852ef2c5bee9555c415a6807e68b3bca1b61c39b3b119683420189dc520cc918c8ba0f21bb93c5968d19347aea16779ea66d9b595a2c7290d_1280.png",
+      "credit": "Pixabay / AlLes"
+    },
+    {
+      "url": "https://pixabay.com/get/ga8aa60eec8630130c5d67cc88eba3689988f9b7c2dc2de51548e3c361c22b6d86bf11559a72c12ba161a519b72acdf4fe5d40ff1eefb958d273015dbeb97b9d3_1280.jpg",
+      "credit": "Pixabay / TruongDinhAnh"
+    },
+    {
+      "url": "https://pixabay.com/get/g546681f657207d23ae103e89f25d2efbbe1b744bdf3972e3bb42f835fc5ab79eecc0443a811a694b48f0279acc30712df3a6caf49fe5e1f304d5f10301a8ca45_1280.jpg",
+      "credit": "Pixabay / jplenio"
+    },
+    {
+      "url": "https://pixabay.com/get/g410f3c500183d27b8622aa6bc6aa297d02a4f4c04c57e9dd419e19697159532fe8eb5726ad407ce844665a02e167a0cc26df80b0bebdb051e0d236bede1840b5_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g4c61cd25e1a689facdaac793d885173eb6f6b45184dd3fb68bb04c6ba5f55c8dc1bf2005b292fe5767dfc25ae387dd2b23540c0c9ecd8f1b3fe88e5854c38ce3_1280.jpg",
+      "credit": "Pixabay / daschorsch"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20grave%20Israeli%20security%20analyst%20in%20his%2060s%20in%20a%20suit%20standing%20in%20a%20cheap%20TV%20news%20studio%2C%20pointing%20with%20a%20pen%20at%20a%20basketball%20tactics%20whiteboard%20full%20of%20arrows%20as%20if%20it%20were%20a%20war%20map%2C%20looking%20straight%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20grave%20Israeli%20security%20analyst%20in%20his%2060s%20in%20a%20suit%20standing%20in%20a%20cheap%20TV%20news%20studio%2C%20pointing%20with%20a%20pen%20at%20a%20basketball%20tactics%20whiteboard%20full%20of%20arrows%20as%20if%20it%20were%20a%20war%20map%2C%20looking%20straight%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20grave%20Israeli%20security%20analyst%20in%20his%2060s%20in%20a%20suit%20standing%20in%20a%20cheap%20TV%20news%20studio%2C%20pointing%20with%20a%20pen%20at%20a%20basketball%20tactics%20whiteboard%20full%20of%20arrows%20as%20if%20it%20were%20a%20war%20map%2C%20looking%20straight%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / stevepb",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-20-v1.jpg",
+  "tg_message_ids": [
+    1927
+  ],
+  "active_message_id": 1927,
+  "kb": 4
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-18",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T17:55:00+02:00",
   "needs_ai_image": false,
   "section": "חנוכה",
@@ -13,5 +13,81 @@
     "union protest megaphone",
     "workers strike sign"
   ],
-  "ai_prompt": "a stern Israeli labor union representative in his 60s wearing a reflective vest and holding a megaphone, standing next to a large Hanukkah menorah with only the tall middle candle lit, looking straight at the camera, a few union members with blank protest signs behind him, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+  "ai_prompt": "a stern Israeli labor union representative in his 60s wearing a reflective vest and holding a megaphone, standing next to a large Hanukkah menorah with only the tall middle candle lit, looking straight at the camera, a few union members with blank protest signs behind him, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gea9f767b34b714309a03582bd888592d3beff9be86da4e0b08346ec1da84a572c86a1c51a50a034df25defc879f1c6ab6ed23736ba1ad68fb7f2df79b5ba2ce1_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/gaba0a500e98229f8ab136fb4824bdf40bf6134622499126f9543768991de0c332b7f79e3e626a71344eb1639f310d59495687df23789ae56277cb92ee69683b9_1280.jpg",
+      "credit": "Pixabay / Nicajo"
+    },
+    {
+      "url": "https://pixabay.com/get/g3194cbf7100465051b8e2529497ab7f9f1bd75a57a2d1dd37022e1e2f1b28300d4b0c502794c0d20a92fa657dfd7af56c211223c291fef75692d4b6586e34671_1280.jpg",
+      "credit": "Pixabay / 19661338"
+    },
+    {
+      "url": "https://pixabay.com/get/gf579d47ed872dc6578096bd2c666b31c674b6be7d848dbadbf891b66bebcd579c78804b7183af8f70adae93ce5be9f173d72f769554030e4ebae59e21ceb39a0_1280.jpg",
+      "credit": "Pixabay / EvgeniT"
+    },
+    {
+      "url": "https://pixabay.com/get/g9f1eb3c4dce156157ee0d3fad990d41790508c35c3c269774fb9abb1490243dcbbecf868a239e5cedfbd080f3f285786a3d4714c00e964dcf4782217cb9918d9_1280.jpg",
+      "credit": "Pixabay / kirill_makes_pics"
+    },
+    {
+      "url": "https://pixabay.com/get/gd0e89fb892ddc17ddcf6c4ca4c8b6a8b82bb50b716e2ff98a2dc8e6d1c69ec1764ae6a6fe4b4eae9aeab6a6d1bdd0b6f2e95ce79725bbf987aa91ff7355b408b_1280.jpg",
+      "credit": "Pixabay / dmncwndrlch"
+    },
+    {
+      "url": "https://pixabay.com/get/g0a003efa7b3e419178db426b8bf52311b469bedfa0b4f2cbea760386a4bd6bf93756e869c82ee92bde61172b9e4bf0c70b8325e68f54df8d75f8b1d977402c28_1280.jpg",
+      "credit": "Pixabay / EvgeniT"
+    },
+    {
+      "url": "https://pixabay.com/get/g65969fc433ba0c3c3df760727adb7bf6fea04943fa24387037c13ac874d2f1bf7f4265c9e14d0b94823ad3bc0bd003c61955966b5420dfb62f865bb800e1cfc7_1280.jpg",
+      "credit": "Pixabay / terimakasih0"
+    },
+    {
+      "url": "https://pixabay.com/get/g407a7c793ccad8939c59a0bd2aa6563dc167f4c7475af998302789beadec5247aa3007785ab5ba870d55773268241cdd5e7f6f1b0a4ae6f96e49bb6730260f54_1280.jpg",
+      "credit": "Pixabay / Felix-Mittermeier"
+    },
+    {
+      "url": "https://pixabay.com/get/g36da3f83aae8638f5376b477463e883cc33369e3b6d1a2b4ba1230d4341b71ab1630d4e04b67668b05d4c40cb718bd713b245973b504e25158125ccfad89be30_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/g92313f4408ff98d327dc26be573af45d0cb0f86ecff32b0102a7eb68591d49829faafbc166367ce5449f6cc6cd8955aa6eca74510b53ee6b687c9b52696f7cd5_1280.jpg",
+      "credit": "Pixabay / fietzfotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g85ad736abed5bc44064b6100a8cff2935b7a450fc1db3d4e4cca359190c9746f0814cc57b56d59877b6cf80ada7e4946a180d4f9db9c7cfc08bf2ddd0decedff_1280.jpg",
+      "credit": "Pixabay / sethink"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20stern%20Israeli%20labor%20union%20representative%20in%20his%2060s%20wearing%20a%20reflective%20vest%20and%20holding%20a%20megaphone%2C%20standing%20next%20to%20a%20large%20Hanukkah%20menorah%20with%20only%20the%20tall%20middle%20candle%20lit%2C%20looking%20straight%20at%20the%20camera%2C%20a%20few%20union%20members%20with%20blank%20protest%20signs%20behind%20him%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20stern%20Israeli%20labor%20union%20representative%20in%20his%2060s%20wearing%20a%20reflective%20vest%20and%20holding%20a%20megaphone%2C%20standing%20next%20to%20a%20large%20Hanukkah%20menorah%20with%20only%20the%20tall%20middle%20candle%20lit%2C%20looking%20straight%20at%20the%20camera%2C%20a%20few%20union%20members%20with%20blank%20protest%20signs%20behind%20him%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20stern%20Israeli%20labor%20union%20representative%20in%20his%2060s%20wearing%20a%20reflective%20vest%20and%20holding%20a%20megaphone%2C%20standing%20next%20to%20a%20large%20Hanukkah%20menorah%20with%20only%20the%20tall%20middle%20candle%20lit%2C%20looking%20straight%20at%20the%20camera%2C%20a%20few%20union%20members%20with%20blank%20protest%20signs%20behind%20him%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Ri_Ya",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-18-v1.jpg",
+  "tg_message_ids": [
+    1923,
+    1924
+  ],
+  "active_message_id": 1923,
+  "kb": 4
 }

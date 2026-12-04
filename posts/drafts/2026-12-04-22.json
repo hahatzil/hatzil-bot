@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-22",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T17:55:00+02:00",
   "needs_ai_image": false,
   "section": "צרכנות",
@@ -13,5 +13,81 @@
     "small parcel envelope",
     "tired young man"
   ],
-  "ai_prompt": "a tired Israeli man in his mid-20s with a slightly receding hairline standing at his apartment door holding a tiny grey plastic parcel envelope, looking straight at the camera with a blank expression, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+  "ai_prompt": "a tired Israeli man in his mid-20s with a slightly receding hairline standing at his apartment door holding a tiny grey plastic parcel envelope, looking straight at the camera with a blank expression, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g68a2c49c7dd341c2b7a6319d60295ee0f41e864028aea3408d1041ea7a074f3aa4ea98e1934015258c5632fe1d7575d8814308296ce85979db729423a2e09822_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/gf68f856be8cc04192a4e2166e8a49d43b710801c306d44a71e3692528b5b0bbaa4d5940c8234767459ce8090a1629c94d6312879493961cfe4e3919f7d9223dc_1280.jpg",
+      "credit": "Pixabay / Ralphs_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g50a637d962e3848b4dd608a152a061dc9917884d3724ff6c3dc3b3e71f63bcd2b2cd3b3c76a33968739a293f51fe3400644d66a582d3cd17c69799e32e537f8e_1280.jpg",
+      "credit": "Pixabay / Leiver"
+    },
+    {
+      "url": "https://pixabay.com/get/g2ac81c664d64222eae0b330acc8bf20ad14a3b7839da776f7b9a2bedacf935c58fab3028e74a921f6755bd239db290f6403193203d519a85a81301554b80525d_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/g00ce404d14034b2d5fd8f05260db2db2ca288b19afd44a75c677ff4bba73633aebf1867136d5b2e02804959c4ce4ec4e4855892289c0d4904a29b3bce3c34a2e_1280.jpg",
+      "credit": "Pixabay / Daria-Yakovleva"
+    },
+    {
+      "url": "https://pixabay.com/get/ga1f1ae8c946732c0747d74fc45a1b0527ed960a5b1630d7dc358ea86070306bb5254789354de7c1b4d916b6fb2e5c28993962669d18edf223e1892be28085277_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g7606723434ca7c5421d787c0c494fda1d67c517d51580233b95aba0ad081efe201a52a562cc101d267961934850865bf977a1c980247aecb8bcc521ad14df2c2_1280.jpg",
+      "credit": "Pixabay / CHENA"
+    },
+    {
+      "url": "https://pixabay.com/get/gf3307852437a19101dca6e72bbc79a870be02dee156e05fd6959820ed67f76e05c699aacb3ea3018274a2d1649230dcbe2adb4add26ed2b00d425ffe26563b02_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g355751af9b0d58d36af277b1cc3165906e40b727da981cba0f4e78e8c3e0fcf3b774bc0211c9c25275d24976e3e815b0e3532afacf734b48f6abbe9bd5ffa6d2_1280.jpg",
+      "credit": "Pixabay / maitedorcas"
+    },
+    {
+      "url": "https://pixabay.com/get/ga9900d96cbb2399e477870eca4d899ae01583d12ccfd404605a6de6d5339f4a9011ccddac25a5640b3ff3208f95a7510d85193310bf1c7b27efd515dec5d985f_1280.jpg",
+      "credit": "Pixabay / RHDUCEJO"
+    },
+    {
+      "url": "https://pixabay.com/get/g1237000301399a7a8af7db77084236c5e7b6e25d6a9f8a0a189ff51854f702e2c7123a9a88df10369637fdebfa1a15ab2e59055650a58305cce25e2a641a495b_1280.jpg",
+      "credit": "Pixabay / Pezibear"
+    },
+    {
+      "url": "https://pixabay.com/get/g75f196a7fdd0dd2fac8123e0c92b1fb1ced97e266b04e8b33bd3f42c89959a661a1da30d75aa79fb014b80f5ddd34e82698fffcecb4d2482f66f00efe3e73bcb_1280.jpg",
+      "credit": "Pixabay / andreas160578"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20tired%20Israeli%20man%20in%20his%20mid-20s%20with%20a%20slightly%20receding%20hairline%20standing%20at%20his%20apartment%20door%20holding%20a%20tiny%20grey%20plastic%20parcel%20envelope%2C%20looking%20straight%20at%20the%20camera%20with%20a%20blank%20expression%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20tired%20Israeli%20man%20in%20his%20mid-20s%20with%20a%20slightly%20receding%20hairline%20standing%20at%20his%20apartment%20door%20holding%20a%20tiny%20grey%20plastic%20parcel%20envelope%2C%20looking%20straight%20at%20the%20camera%20with%20a%20blank%20expression%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20tired%20Israeli%20man%20in%20his%20mid-20s%20with%20a%20slightly%20receding%20hairline%20standing%20at%20his%20apartment%20door%20holding%20a%20tiny%20grey%20plastic%20parcel%20envelope%2C%20looking%20straight%20at%20the%20camera%20with%20a%20blank%20expression%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Tumisu",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-22-v1.jpg",
+  "tg_message_ids": [
+    1930,
+    1931
+  ],
+  "active_message_id": 1930,
+  "kb": 4
 }

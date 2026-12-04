@@ -14,7 +14,8 @@
   "result": "ok",
   "offset": 591262472,
   "warnings": [
-    "telegram updates: none"
+    "telegram updates: none",
+    "alternatives 2026-12-04-20: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   ],
-  "time": "2026-12-04T15:40:10.730871Z"
+  "time": "2026-12-04T15:44:12.996302Z"
 }

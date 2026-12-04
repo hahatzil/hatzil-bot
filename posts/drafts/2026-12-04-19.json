@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-19",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T17:55:00+02:00",
   "needs_ai_image": false,
   "section": "שוק ההון",
@@ -13,5 +13,81 @@
     "red stock chart",
     "confident investor home"
   ],
-  "ai_prompt": "a confident Israeli man in his late 30s sitting on a living-room couch in a T-shirt, holding up his phone toward the camera with a red falling chart on screen, smiling proudly and looking straight at the camera, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+  "ai_prompt": "a confident Israeli man in his late 30s sitting on a living-room couch in a T-shirt, holding up his phone toward the camera with a red falling chart on screen, smiling proudly and looking straight at the camera, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g10d4fddf5c4b967c0581cc810975528091a951faa9bfaf81e8d9ca6f93e3bfcf6b4cc5a657bdefb5550477528cb20994dc452c302c67e9788b01c2900b2c7549_1280.jpg",
+      "credit": "Pixabay / TheInvestorPost"
+    },
+    {
+      "url": "https://pixabay.com/get/gdf19da0f91d51698e3c80392cc469473dc7785f57caebc1b60efca418937bf742de876bd8d5db17d0c59274544ca69da871f1f8714b4c8b3401e232246cb3000_1280.jpg",
+      "credit": "Pixabay / chartlogic"
+    },
+    {
+      "url": "https://pixabay.com/get/g68ddeceb22718fcfec7373751e37933c227abbeb811947149376fdd927724e54c1ecf5bdfd0ba7de67934fc0c9aee03caf1d9f8d457c18c511b684f2a3c28852_1280.jpg",
+      "credit": "Pixabay / TheInvestorPost"
+    },
+    {
+      "url": "https://pixabay.com/get/gfee4be5035deaf1aec1f2aa5fc5a900a88591c1d9eec3e023b8d658d620015ba40f39ab1864682016a0a07fe7f11b930b9170a8c3b522ca74c4e412daba7da10_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g5815a8d0828d152d4bcd1fabe5643ab2d3b1fcc2990e051cafe116f60ee435a24f9aa6bc7da571103e65d5f765e45dfb8b54a3d1f51b303c1fc752b11377e399_1280.jpg",
+      "credit": "Pixabay / Gam-Ol"
+    },
+    {
+      "url": "https://pixabay.com/get/g40cd13d910a75d6994369d8e9ea3bb93ff6b3b1d2fecd3aa189d8adf4d40122dae7ed36ace4b181f1f579d8925a88dbce009eaf3ce95631feed5d8f85905dfcb_1280.jpg",
+      "credit": "Pixabay / em0rix"
+    },
+    {
+      "url": "https://pixabay.com/get/gd8cd67eb19ff310a42a112f2d8e542f42d2d0e3fcb94f63fc141176782c2900c566207d1f1ae818421993e1cd40a416b4b3e322676f2778758c67d90cd9d0323_1280.jpg",
+      "credit": "Pixabay / FunkyFocus"
+    },
+    {
+      "url": "https://pixabay.com/get/g98790803a3da059231f3ddd477e002520e0075994a46427161034d1d3b0b9903c9e065d95b79c6790ed2db5b35baf531e2e2aea85b33d7908f256eaf4700cccd_1280.jpg",
+      "credit": "Pixabay / ds_30"
+    },
+    {
+      "url": "https://pixabay.com/get/g95b11eedeea9b78176bac19b9174ee4c37b47718fc07d87149be0ce6f6b666c80a7f0fd7c2c991217f2160aab9d8259b135010086ed133b0caef2db693dbc56b_1280.jpg",
+      "credit": "Pixabay / moni_memoni"
+    },
+    {
+      "url": "https://pixabay.com/get/g357bd9a96452739daee3b63b37a73d8b9929ab6a449f5bf94a7e6d688122f10bb94f1c18b72a6bdbcd54c232505d93815a9d78295a7041669a9ffc14a84a4f7e_1280.jpg",
+      "credit": "Pixabay / PriismaDesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g49f6141d651108000e49658e0c3a079da6da2ae7ba9ef2263d037d329f8da5c358d5c1a90f02805b77581e9370dab188cd729dd1cc2a5c5fbb6b8b1d9db579d4_1280.jpg",
+      "credit": "Pixabay / sergeitokmakov"
+    },
+    {
+      "url": "https://pixabay.com/get/gf5e953122d2afff46b80e2e69cc8267abddf2aa58044018626f4aea3344d00e3a0ee0fbba094270c7fe91f1d38f242096c72807a804bff4c44feb9e7f3d8dffc_1280.jpg",
+      "credit": "Pixabay / OleksandrPidvalnyi"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20confident%20Israeli%20man%20in%20his%20late%2030s%20sitting%20on%20a%20living-room%20couch%20in%20a%20T-shirt%2C%20holding%20up%20his%20phone%20toward%20the%20camera%20with%20a%20red%20falling%20chart%20on%20screen%2C%20smiling%20proudly%20and%20looking%20straight%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20confident%20Israeli%20man%20in%20his%20late%2030s%20sitting%20on%20a%20living-room%20couch%20in%20a%20T-shirt%2C%20holding%20up%20his%20phone%20toward%20the%20camera%20with%20a%20red%20falling%20chart%20on%20screen%2C%20smiling%20proudly%20and%20looking%20straight%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20confident%20Israeli%20man%20in%20his%20late%2030s%20sitting%20on%20a%20living-room%20couch%20in%20a%20T-shirt%2C%20holding%20up%20his%20phone%20toward%20the%20camera%20with%20a%20red%20falling%20chart%20on%20screen%2C%20smiling%20proudly%20and%20looking%20straight%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / TheInvestorPost",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-19-v1.jpg",
+  "tg_message_ids": [
+    1925,
+    1926
+  ],
+  "active_message_id": 1925,
+  "kb": 4
 }

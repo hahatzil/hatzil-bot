@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-21",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T17:55:00+02:00",
   "needs_ai_image": false,
   "section": "נדל\"ן",
@@ -13,5 +13,81 @@
     "couple hard hats",
     "concrete pouring"
   ],
-  "ai_prompt": "a young Israeli couple in office clothes wearing yellow hard hats on a construction site, the woman holding a bucket of wet concrete and the man a shovel, a smiling contractor in a polo shirt with a clipboard next to them, all looking straight at the camera, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+  "ai_prompt": "a young Israeli couple in office clothes wearing yellow hard hats on a construction site, the woman holding a bucket of wet concrete and the man a shovel, a smiling contractor in a polo shirt with a clipboard next to them, all looking straight at the camera, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g308fa329fae1715350d12fbf26e0230493e264bdbfb45ee28f564dbb20dfb4128b8f4c47b886a93ecfe240fbd34252c1f6d3af9268a4fa6e03dcdefcacf16d1c_1280.jpg",
+      "credit": "Pixabay / borevina"
+    },
+    {
+      "url": "https://pixabay.com/get/gb0f4ca34aef17e8addd59ad2a9cbb6959b81c465079e0f3a4839986143c907ec8377e6ad943fddc56510c859a1423cfe626179d96e5357e53f95c83ba4cdc1b4_1280.jpg",
+      "credit": "Pixabay / mwitt1337"
+    },
+    {
+      "url": "https://pixabay.com/get/gc13d1650af774c606de07ef0976bcc1178f10bb3a027a2b16721332d839c86772dca97d8f1894fe8a321b0cac912c3036775fff50afa78df76f0c674c21cebf4_1280.jpg",
+      "credit": "Pixabay / annawaldl"
+    },
+    {
+      "url": "https://pixabay.com/get/g0856830d62886cd4e15953e938ca4a7f7e2449dad5ea2e956027e687e79b100c22aa2d90651cf02f3ca7af63dc494fcc2cd57c8eed093cfd9e4e6858f433c612_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g16496856f7172e1c99a612cb01c2827b561aa1be3b9e4681800500da1ff0ef21e5cb660ae9b26b49ce1c10e28ece9c827bed9f44fd81335c66955768a0aa2052_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g61cb6a3bb5a2f43b1ea0633c3455c711679e3c01cb79aa78fa5851a22288b88a540751576a269bb1fa29f164ab3d1f070f121ccf281f49d6382f260568e3de52_1280.jpg",
+      "credit": "Pixabay / Life-Of-Pix"
+    },
+    {
+      "url": "https://pixabay.com/get/geede8338484c255fa5d50a90eb3d860b69bcfd40e5c9e617af41ae1a64a93cbe2643b755fa5c50db900b1f542c2043812bd298ff1b92ac56e017775b871e1e7e_1280.jpg",
+      "credit": "Pixabay / joffi"
+    },
+    {
+      "url": "https://pixabay.com/get/gdb7c203db09612eab5b95d74b4a2198948129e500cdcfff608ad5e0f485399344647e6a0d70c9e2567497388e72751983f3df2cfa34eda3214ed28a1cba5da03_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g4b0769a33c30a493bb3c3836a22d632c10c66448fe28ccf3d1c6f8109ccf92e4b2e5f14169a0da1cbf9dca9189ae5f67609cb1c7c9932bb93d4386d5316b633e_1280.jpg",
+      "credit": "Pixabay / Nick_the_Photographer"
+    },
+    {
+      "url": "https://pixabay.com/get/g8bb055b43c387ec51d6a1e39f4a43251dedd030cf923b3ad1119f49c8e67e02415c06cd08660e34734a4872de8ece6385b5e479bfeac0bafee0621f9ce5011cc_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/gf9e317e8e10716be553ac7ded76b3dce76689e02f36af54ce1675b6ee36adb20c16e290e392d17f50dfa39f21f2600025ae0e5524f86f14b5c274898eab61acd_1280.jpg",
+      "credit": "Pixabay / qrzt"
+    },
+    {
+      "url": "https://pixabay.com/get/g8d122d61bde516b48b3d78e0540ce7fdd5e744c27f9f2292bd43d81569035e9029699b7bf30a767289f9dd690c8316e8367db1dbcd7ec9f3fe2f646a0d2b4f5c_1280.jpg",
+      "credit": "Pixabay / ymyphoto"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20in%20office%20clothes%20wearing%20yellow%20hard%20hats%20on%20a%20construction%20site%2C%20the%20woman%20holding%20a%20bucket%20of%20wet%20concrete%20and%20the%20man%20a%20shovel%2C%20a%20smiling%20contractor%20in%20a%20polo%20shirt%20with%20a%20clipboard%20next%20to%20them%2C%20all%20looking%20straight%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20in%20office%20clothes%20wearing%20yellow%20hard%20hats%20on%20a%20construction%20site%2C%20the%20woman%20holding%20a%20bucket%20of%20wet%20concrete%20and%20the%20man%20a%20shovel%2C%20a%20smiling%20contractor%20in%20a%20polo%20shirt%20with%20a%20clipboard%20next%20to%20them%2C%20all%20looking%20straight%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20in%20office%20clothes%20wearing%20yellow%20hard%20hats%20on%20a%20construction%20site%2C%20the%20woman%20holding%20a%20bucket%20of%20wet%20concrete%20and%20the%20man%20a%20shovel%2C%20a%20smiling%20contractor%20in%20a%20polo%20shirt%20with%20a%20clipboard%20next%20to%20them%2C%20all%20looking%20straight%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / borevina",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-21-v1.jpg",
+  "tg_message_ids": [
+    1928,
+    1929
+  ],
+  "active_message_id": 1928,
+  "kb": 4
 }
