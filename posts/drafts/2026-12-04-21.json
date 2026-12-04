@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-21",
+  "status": "new",
+  "created": "2026-12-04T17:55:00+02:00",
+  "needs_ai_image": false,
+  "section": "נדל\"ן",
+  "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
+  "headline": "קבלן בראשון לציון הוסיף לחוזה הדירה שלוש משמרות ביציקה",
+  "caption": "על רקע ההחלטה לעצור מ-2027 את גיוס עובדי הבניין מהודו ומסרי לנקה, הוסיף קבלן בראשון לציון לחוזי הרכישה בפרויקט החדש שלו את סעיף 14ג': כל רוכש מתחייב לשלוש משמרות עבודה באתר, בהן לפחות יציקה אחת. \"הלקוחות תמיד אומרים שהם רוצים להיות מעורבים בבנייה,\" אמר מנהל הפרויקט, שמעון דהן, 55. \"אז הנה.\"\n\nלפי החוזה, רוכשי דירות הגן יעבדו בחפירה, ורוכשי הפנטהאוז ב\"משמרת ניהול\" של שעתיים, כולל קפה. זוג שביקש לבטל את הסעיף קיבל הצעה חלופית: תוספת של 180 אלף שקל, או טפסנות.",
+  "visual_brief": "זוג צעיר בבגדים יפים עם קסדות, אחד מחזיק דלי בטון, ליד קבלן מחייך באתר בנייה",
+  "image_queries": [
+    "construction site helmet",
+    "couple hard hats",
+    "concrete pouring"
+  ],
+  "ai_prompt": "a young Israeli couple in office clothes wearing yellow hard hats on a construction site, the woman holding a bucket of wet concrete and the man a shovel, a smiling contractor in a polo shirt with a clipboard next to them, all looking straight at the camera, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+}

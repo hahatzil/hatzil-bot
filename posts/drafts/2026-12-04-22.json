@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-22",
+  "status": "new",
+  "created": "2026-12-04T17:55:00+02:00",
+  "needs_ai_image": false,
+  "section": "צרכנות",
+  "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
+  "headline": "חייל הזמין מעליאקספרס בטירונות; החבילה הגיעה אחרי השחרור",
+  "caption": "דואר ישראל מסר אתמול (חמישי) לתושב באר שבע חבילה מעליאקספרס שהזמין בשבוע השני של הטירונות: כיסוי לטלפון שכבר אין לו, בעלות של 6.40 שקל. לפי נתוני הדואר, בנובמבר הגיעו לישראל יותר מ-3 מיליון חבילות, כ-80% מהן מעליאקספרס. \"כשהזמנתי היה לי שיער,\" סיפר עידו, 24. \"עכשיו יש לי משכנתא.\"\n\nבדואר ישראל הדגישו כי מדובר בשיפור משמעותי בזמני המסירה: החבילה הקודמת שהזמין, בכיתה י', עדיין בדרך.",
+  "visual_brief": "גבר בן 24 עם קרחת מתחילה מחזיק שקית אפורה קטנה של חבילה, מסתכל למצלמה בעייפות",
+  "image_queries": [
+    "man holding package",
+    "small parcel envelope",
+    "tired young man"
+  ],
+  "ai_prompt": "a tired Israeli man in his mid-20s with a slightly receding hairline standing at his apartment door holding a tiny grey plastic parcel envelope, looking straight at the camera with a blank expression, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+}

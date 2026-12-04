@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-18",
+  "status": "new",
+  "created": "2026-12-04T17:55:00+02:00",
+  "needs_ai_image": false,
+  "section": "חנוכה",
+  "story_url": "",
+  "headline": "ההסתדרות הכריזה על סכסוך עבודה בשם השמשים בחנוכיות",
+  "caption": "ההסתדרות הכריזה היום (שישי) על סכסוך עבודה בשם השמשים בחנוכיות, שעות לפני הדלקת הנר הראשון. לפי ההסתדרות, השמש עובד בכל שמונת הלילות, מדליק את כל הנרות האחרים ונדרש לעמוד גבוה מהם, בלי שום הכרה. \"יש פה עובד אחד שעושה את כל העבודה, ובסוף כולם סופרים רק את האחרים,\" אמר יו\"ר ועד השמשים, אבי כהן, 61.\n\nאם לא תושג הסכמה עד הערב, השמשים יפתחו בעיצומים: הם ידליקו רק את הנר מצד ימין, ויכבו בשעה 18:00.",
+  "visual_brief": "נציג ועד עובדים עם אפוד זוהר ומגפון עומד ליד חנוכייה גדולה, מסתכל למצלמה ברצינות",
+  "image_queries": [
+    "hanukkah menorah candles",
+    "union protest megaphone",
+    "workers strike sign"
+  ],
+  "ai_prompt": "a stern Israeli labor union representative in his 60s wearing a reflective vest and holding a megaphone, standing next to a large Hanukkah menorah with only the tall middle candle lit, looking straight at the camera, a few union members with blank protest signs behind him, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+}

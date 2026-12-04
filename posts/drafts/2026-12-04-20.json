@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-20",
+  "status": "new",
+  "created": "2026-12-04T17:55:00+02:00",
+  "needs_ai_image": false,
+  "section": "ספורט",
+  "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
+  "headline": "איראן דרשה כינוס דחוף של מועצת הביטחון בעקבות דירוג פיב\"א",
+  "caption": "איראן פנתה היום (שישי) למועצת הביטחון של האו\"ם בדרישה לכינוס דחוף, אחרי שנבחרת הכדורסל של ישראל עקפה אותה בדירוג העולמי של פיב\"א ועלתה למקום ה-27. לפי המכתב, מדובר ב\"תוקפנות בוטה מתחת לסל\". בירושלים הגדירו את העקיפה \"הישג אסטרטגי\", ובכנסת כבר הוגשה הצעה להעביר את הדירוג לאחריות ועדת החוץ והביטחון.\n\n\"זה לא ספורט, זה מאזן כוחות,\" אמר מומחה לביטחון לאומי, ד\"ר עמוס שגיא, 67. במערכת הביטחון מעריכים כי איראן תנסה להשיב דרך שלוחות, ומעלים את הכוננות סביב הדירוג בכדורעף.",
+  "visual_brief": "מומחה ביטחוני בחליפה מצביע על לוח טקטיקה של כדורסל באולפן חדשות, מסתכל למצלמה",
+  "image_queries": [
+    "basketball tactics board",
+    "news studio expert",
+    "basketball hoop"
+  ],
+  "ai_prompt": "a grave Israeli security analyst in his 60s in a suit standing in a cheap TV news studio, pointing with a pen at a basketball tactics whiteboard full of arrows as if it were a war map, looking straight at the camera, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+}

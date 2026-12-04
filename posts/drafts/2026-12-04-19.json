@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-19",
+  "status": "new",
+  "created": "2026-12-04T17:55:00+02:00",
+  "needs_ai_image": false,
+  "section": "שוק ההון",
+  "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
+  "headline": "רשות ניירות ערך חוקרת איך משקיע מנתניה הפסיד בשבוע של שיא",
+  "caption": "רשות ניירות ערך הודיעה היום (שישי) על פתיחת בדיקה בעניין משקיע פרטי מנתניה, שהצליח להפסיד 11% מתיק ההשקעות שלו בשבוע שבו הבורסה בתל אביב שברה שיא כל הזמנים. לפי הרשות, מדובר בתוצאה \"שלא ניתן להסביר באמצעים סטטיסטיים רגילים\". \"בדקנו את כל המניות במדד, וכמעט כולן עלו,\" אמר גורם ברשות. \"הוא מצא את הכמעט.\"\n\nלפי הממצאים הראשונים, המשקיע, בן 38, קנה את כל המניות ביום רביעי בערב, אחרי שראה כתבה שהבורסה בשיא. כמה קרנות גידור כבר פנו אליו כדי לעשות בדיוק את ההפך.",
+  "visual_brief": "גבר בן 38 בסלון מחזיק טלפון עם גרף אדום, מחייך בביטחון למצלמה",
+  "image_queries": [
+    "man phone stocks",
+    "red stock chart",
+    "confident investor home"
+  ],
+  "ai_prompt": "a confident Israeli man in his late 30s sitting on a living-room couch in a T-shirt, holding up his phone toward the camera with a red falling chart on screen, smiling proudly and looking straight at the camera, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+}
