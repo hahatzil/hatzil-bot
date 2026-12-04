@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-17",
+  "status": "new",
+  "created": "2026-12-04T17:45:00+02:00",
+  "needs_ai_image": false,
+  "section": "כלכלה",
+  "story_url": "https://israelseen.com/ctech-latest-israeli-innovation-tech-news-dec-2026/",
+  "headline": "הבנקים הגיבו לכניסת רבולוט לישראל בעמלה חדשה: \"דמי נאמנות\"",
+  "caption": "על רקע ההיערכות של רבולוט לפעול בישראל, הודיעו אמש (חמישי) הבנקים הגדולים על צעד משותף לשמירת הלקוחות: עמלת נאמנות חודשית של 14.90 שקל, שתיגבה מכל לקוח שלא עזב. \"הלקוחות שלנו איתנו כבר 30 שנה, וזה שווה משהו,\" אמר גורם בכיר באחד הבנקים. \"בדקנו, וזה שווה 14.90.\"\n\nלקוחות שיבקשו לעבור לבנק דיגיטלי יחויבו ב\"עמלת פרידה\" חד פעמית. לקוחות שעדיין מתלבטים יחויבו ב\"עמלת שקילה\" של 4 שקלים לשבוע.",
+  "visual_brief": "פקיד בנק מחייך בעניבה מגיש ללקוח מבוגר מבולבל דף עמלות ארוך, שניהם מסתכלים למצלמה",
+  "image_queries": [
+    "bank clerk smiling",
+    "confused man bank",
+    "bank fees paper"
+  ],
+  "ai_prompt": "a smiling Israeli bank clerk in a tie sitting behind a desk at a bank branch, handing a very long printed list of fees to a confused man in his 60s, both looking straight at the camera, beige office decor, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+}

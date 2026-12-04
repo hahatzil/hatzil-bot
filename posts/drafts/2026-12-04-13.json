@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-13",
+  "status": "new",
+  "created": "2026-12-04T17:45:00+02:00",
+  "needs_ai_image": false,
+  "section": "עסקים",
+  "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
+  "headline": "מייסדי Wiz קנו את מקדונלד'ס אחרי שהצ'יפס הגיע קר",
+  "caption": "קבוצת משקיעים בהובלת מייסדי Wiz השלימה השבוע את רכישת מקדונלד'ס ישראל, כ-240 סניפים. לדברי גורם המעורב בעסקה, ההחלטה התקבלה בסניף הרצליה פיתוח, אחרי שהזמנה של שלוש ארוחות מקרויאל הגיעה עם צ'יפס פושר. \"בהתחלה הם ביקשו להחליף את הצ'יפס,\" סיפר הגורם. \"ואז מישהו שאל למה להחליף צ'יפס כשאפשר להחליף בעלים.\"\n\nלפי מסמכי העסקה, היעד הראשון של הבעלים החדשים הוא שמכונת הגלידה תעבוד. אנליסטים בשוק ההון מעריכים שמדובר ביעד שאפתני מדי, גם ל-20 שנות זיכיון.",
+  "visual_brief": "שני אנשי הייטק בקפוצ'ונים ליד שולחן בסניף מזון מהיר, אחד מחזיק צ'יפס רפוי אחד ומסתכל למצלמה",
+  "image_queries": [
+    "french fries tray",
+    "businessmen fast food",
+    "limp french fry"
+  ],
+  "ai_prompt": "two Israeli tech-founder types in their 40s wearing hoodies sitting at a fast-food restaurant table, one holding up a single limp french fry with a serious face, both looking straight at the camera, plastic tray with burger wrappers, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+}

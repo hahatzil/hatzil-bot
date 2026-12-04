@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-14",
+  "status": "new",
+  "created": "2026-12-04T17:45:00+02:00",
+  "needs_ai_image": false,
+  "section": "ספורט",
+  "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
+  "headline": "ההתאחדות לכדורגל שלחה להגרלת היורו מאמן מקרטון",
+  "caption": "ההתאחדות לכדורגל הודיעה היום (שישי) כי המשלחת להגרלת מוקדמות יורו 2028 בבלפסט תכלול, לראשונה זה זמן רב, מאמן נבחרת. בהיעדר מאמן קבוע, המשלחת תצטייד בדמות קרטון בגובה 1.82 מטר, בחליפה ועם עניבה בצבעי הנבחרת. \"הוא מגיע בזמן, לא מתווכח עם ההנהלה ולא דורש צוות מקצועי,\" אמר גורם בהתאחדות. \"היו לנו מאמנים שעשו פחות.\"\n\nעד הערב התקבלו 3 בקשות ראיון למאמן, ובהתאחדות כבר מנהלים איתו מגעים על חוזה ל-4 שנים, עם אופציה.",
+  "visual_brief": "איש משלחת בטרנינג של הנבחרת מחזיק דמות קרטון בגודל טבעי של מאמן בחליפה, בלובי של מלון",
+  "image_queries": [
+    "cardboard cutout man",
+    "hotel conference hall",
+    "football official suit"
+  ],
+  "ai_prompt": "a middle-aged Israeli man in a blue-and-white national team tracksuit standing in a hotel conference hall, proudly holding a life-size cardboard cutout of a generic football coach in a suit and tie, the man looking straight at the camera with a serious expression, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+}

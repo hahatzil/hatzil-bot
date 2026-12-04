@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-15",
+  "status": "new",
+  "created": "2026-12-04T17:45:00+02:00",
+  "needs_ai_image": false,
+  "section": "צרכנות",
+  "story_url": "https://www.mako.co.il/finances-magazine/money_week/Article-27ad2f1e9dca1a1026.htm",
+  "headline": "רשת אלקטרוניקה התנצלה על מוצר שהוזל בטעות בבלאק פריידיי",
+  "caption": "רשת אלקטרוניקה גדולה פרסמה היום (שישי) התנצלות רשמית, לאחר שמכונת קפה בסניף בראשון לציון נמכרה בבלאק פריידיי בהנחה אמיתית של 30%. לפי בדיקה שפורסמה לאחרונה, רק 13% מהמוצרים באמת הוזלו בנובמבר, ובחברה הבהירו כי הם \"מחויבים לנתון\". \"מדובר בטעות של עובד חדש, שהוריד את המחיר בלי להעלות אותו קודם,\" אמר סמנכ\"ל השיווק של הרשת, יורם בן חמו, 49. \"הוא הועבר לתפקיד אחר.\"\n\nלדברי הרשת, 412 הלקוחות שרכשו את המכונה יקבלו שיחה מנציג. מחיר המכונה הוחזר ל-1,299 שקל, וסומן כמבצע.",
+  "visual_brief": "עובד חנות בחולצת פולו עומד ליד מכונת קפה עם תווית מחיר גדולה, מבט מתנצל למצלמה",
+  "image_queries": [
+    "electronics store employee",
+    "coffee machine price",
+    "apologetic salesman"
+  ],
+  "ai_prompt": "a young Israeli electronics store employee in a company polo shirt standing next to a shelf with an espresso machine and a big blank price tag, hands clasped, apologetic face, looking straight at the camera, harsh fluorescent store lighting, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+}

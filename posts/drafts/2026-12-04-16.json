@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-16",
+  "status": "new",
+  "created": "2026-12-04T17:45:00+02:00",
+  "needs_ai_image": false,
+  "section": "מורשת",
+  "story_url": "",
+  "headline": "שלט \"חוזרת בעוד 5 דקות\" בסניף דואר בחדרה הוכרז אתר מורשת",
+  "caption": "המועצה לשימור אתרי מורשת הודיעה היום (שישי) כי השלט \"חוזרת בעוד 5 דקות\", התלוי על אשנב מספר 3 בסניף דואר במרכז חדרה מאז 1994, הוכרז אתר מורשת לאומי. לפי ההחלטה, אסור להזיז את השלט, לצבוע את האשנב או לפתוח אותו. \"זה אחד הממצאים הרציפים ביותר שיש לנו מתקופת השירות הציבורי,\" אמרה האוצרת, ד\"ר מיכל אלבז, 58. \"דורות של תושבים עמדו מולו וחיכו.\"\n\nבסניף כבר החלו סיורים מודרכים בימים א'–ה', בין 8:30 ל-12:00. הסיורים יוצאים כל שעה עגולה, והמדריכה חוזרת בעוד 5 דקות.",
+  "visual_brief": "מדריכת סיורים מבוגרת עם דגלון עומדת ליד אשנב ריק בסניף דואר עם שלט נייר, קבוצת מבקרים קטנה, כולם מסתכלים למצלמה",
+  "image_queries": [
+    "post office counter",
+    "tour guide flag",
+    "empty service window"
+  ],
+  "ai_prompt": "a cheerful Israeli woman in her late 50s acting as a tour guide, holding a small flag on a stick, standing next to an empty, closed post office service window with a small handwritten paper sign taped to the glass, a small group of retirees in windbreakers behind her, everyone looking straight at the camera, dull fluorescent office lighting, shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people"
+}
