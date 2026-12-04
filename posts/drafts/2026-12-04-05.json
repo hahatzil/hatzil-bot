@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-05",
+  "status": "new",
+  "created": "2026-12-04T07:45:00+02:00",
+  "story_url": "",
+  "headline": "תושב רמת גן מצא חניה מתחת לבית; מאז הוא עובד מהבית, וויתר על החתונה של אחיו",
+  "caption": "תושב רמת גן מצא חניה מתחת לבית; מאז הוא עובד מהבית, וויתר על החתונה של אחיו",
+  "section": "חיים",
+  "visual_brief": "גבר עומד בגאווה ליד רכב חונה ברחוב צפוף, יד על הגג, מסתכל למצלמה כאילו הוא שומר עליו",
+  "image_queries": [
+    "parked car street",
+    "man guarding car",
+    "crowded parking street"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A proud 40-year-old Israeli man standing next to his parked hatchback on a crowded residential street, one hand protectively on the car roof, wearing slippers and a robe, looking at the camera like a guard. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

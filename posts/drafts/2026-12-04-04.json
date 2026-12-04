@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-04",
+  "status": "new",
+  "created": "2026-12-04T07:44:00+02:00",
+  "story_url": "https://themarker.com/news/transport/2026-12-02/ty-article/000001a2-3574-d445-a3ab-f7ff2cbe0000",
+  "headline": "הרכבת הקלה בירושלים הושבתה בשל תקלת תקשורת; ההודעה לנוסעים נשלחה דרך אותה מערכת",
+  "caption": "הרכבת הקלה בירושלים הושבתה השבוע לכמה שעות בשל תקלה במערכת התקשורת, וההודעה על ההשבתה נשלחה לנוסעים דרך אותה מערכת בדיוק. כך עולה מבדיקה פנימית שערכה החברה המפעילה, שבה התברר כי ההודעה \"הרכבת מושבתת עקב תקלת תקשורת\" הגיעה לטלפונים של הנוסעים רק אתמול (חמישי) בערב, יום אחרי שהשירות חזר לפעול.\n\"בדרך כלל אני מתלוננת שהם לא מעדכנים,\" אמרה נוסעת קבועה, שרית אלון, 38. \"הפעם הם עדכנו. אני פשוט לא בטוחה שאני צריכה לדעת ביום חמישי מה קרה ביום רביעי.\" גורם בחברה המפעילה מסר כי בעקבות האירוע תוקם מערכת גיבוי, שתעדכן את הנוסעים על תקלות במערכת העדכונים.",
+  "section": "תחבורה",
+  "visual_brief": "נוסעת עומדת בתחנת רכבת קלה ריקה ומראה למצלמה את הטלפון שלה עם הודעה, בהבעה של חוסר אמון",
+  "image_queries": [
+    "empty tram station",
+    "woman phone frustrated",
+    "tram platform"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A 38-year-old Israeli woman standing on an empty light rail platform holding up her phone toward the camera with an unimpressed, disbelieving expression, a stopped tram in the background. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

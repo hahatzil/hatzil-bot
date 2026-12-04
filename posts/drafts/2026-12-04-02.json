@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-02",
+  "status": "new",
+  "created": "2026-12-04T07:42:00+02:00",
+  "story_url": "https://www.ynet.co.il/economy/article/sjc100rcyxg",
+  "headline": "רשת לכלי בית החלה למכור מזון במחירים נמוכים; ישראלים נכנסו לקנות נוטלה ויצאו עם 11 קופסאות אחסון",
+  "caption": "רשת לכלי בית הודיעה השבוע כי היא נכנסת לתחום המזון, עם נוטלה ב-10 שקלים ואקונומיקה ב-1.90 שקל. אלא שלפי נתוני הרשת, רק 4% מהלקוחות שנכנסו בשביל המבצע יצאו עם המוצר שבשבילו באו. \"באתי לקנות צנצנת אחת,\" סיפרה תושבת חולון, אורית מזרחי, 46. \"יצאתי עם 11 קופסאות אחסון, מתקן לשקיות, מברשת לבקבוקים ושלושה עציצים מפלסטיק. את הנוטלה שכחתי ליד הקופה.\"\nגורם בכיר ברשת אישר כי המהלך מתקדם לפי התוכנית. \"המזון לא אמור למכור את עצמו, הוא אמור להכניס אותך פנימה,\" אמר. \"שמנו את המדף של הנוטלה בסוף מסלול של 400 מטר בין סלסלות כביסה. מי שמגיע אליו מקבל תעודה.\"",
+  "section": "צרכנות",
+  "visual_brief": "אישה בקופה של חנות לכלי בית עם עגלה עמוסה בקופסאות אחסון מפלסטיק ועציצים, מחזיקה צנצנת שוקולד אחת ומסתכלת למצלמה מבולבלת",
+  "image_queries": [
+    "shopping cart full",
+    "plastic storage boxes",
+    "woman checkout store"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A 46-year-old Israeli woman at the checkout of a cheap housewares store next to a shopping cart overflowing with plastic storage boxes, laundry baskets and fake potted plants, holding a single jar of chocolate spread, looking at the camera confused. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}
