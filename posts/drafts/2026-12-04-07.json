@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a large wall calendar in a government office with many pages flipped forward, a man in a suit looking at it, seen from behind, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-04-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g1b041f1fe744d23820099145c108e227958d830c803e77aed077ec6c0f2572252a65734ed05b713d5f56ab9f36b081ece4f595537c2e662a840e79ea24c0e2c7_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e9bf81e356a016116f6448dfd9be9aaed671ba4b12ba845c5b5b5fa250801c1f30df112554737aa1e75a9ddf343b7996fa0d195e5b6c6829eac933b9eb01811_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/gca9056790ccd053282ecd9c7ac8f0041b3641535aaa05d38c5890d6dc4745b0fd0382790e286be619d993e083678b4dcd2754f98570b487e9284946b1b02a8f9_1280.jpg",
+      "credit": "Pixabay / MabelAmber"
+    },
+    {
+      "url": "https://pixabay.com/get/g4461804fa459a6eb7dc09a155b093e1605b6b667cbf4675d116cfc980b4d25b7d2fdb2b1166a083d852956ba7c283012540f695b82e204ca708e521c6e901fc8_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g3d57e72f2a0083aa09f3118f5ed167d547a03967df04a9d91f995b2b5507ba60fe010ddd6e9ca1b946245fb9ecbf2b2af3aa6393698f1765af9811dc3c471479_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g3d88a0e67eb5e800445470831b306c18e08ade3b9be49b11bffe06f6f84f924722467d3699d7006c06bcc1c85f12516bd7c57776de29d44f06853ce56cd90d7a_1280.jpg",
+      "credit": "Pixabay / yousafbhutta"
+    },
+    {
+      "url": "https://pixabay.com/get/g3b4d2e2fab30593d5de3c5c8ba379eda89842928de0a75186ae82df13e5d497e067155e9c7bd3c11ca303185a64d65b30f65b8ac3f12e112d3f7e54f85b923c1_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g18f8241f988d776bf3fcb7e1b7c32b7096a5917c20c42b56cc69d96633d4aa7303b66d53dd336c81b19912abbb86bead190499dbcb817c941da71dc0611d2a06_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gdaefcd90853c301e71cb628e5f6ac14152cb3d254ae1a3440eecc3502af5bc0aae5ab83902f424ff4c8814782e9d1e1f7aee41d9a193840c3550b02efa685d31_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/gf8ef5113b677305314427fd27d62b894f037f189136a2c4320ca98f65d1539d2ad0e7172cdbb539480f8919fd8796ab946d4e581216aa046279d7ae4aa146825_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/g88cdf29a2856fc17a829d20b11b384058404ed9caf880ae53ef2c184720017b083cc6db1773d28305455be6d123259daec88eb1945e873fe109c7ab9fe9df5ef_1280.jpg",
+      "credit": "Pixabay / 1857643"
+    },
+    {
+      "url": "https://pixabay.com/get/g752d10c57079cd498ca456e81d513ce88aef108c03de69828e6a02c2a26ece0b6c808c78f7104cee153ded0d1102cede7acc98ce42bce469de8a371155f0782c_1280.jpg",
+      "credit": "Pixabay / lilo401"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20large%20wall%20calendar%20in%20a%20government%20office%20with%20many%20pages%20flipped%20forward%2C%20a%20man%20in%20a%20suit%20looking%20at%20it%2C%20seen%20from%20behind%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20large%20wall%20calendar%20in%20a%20government%20office%20with%20many%20pages%20flipped%20forward%2C%20a%20man%20in%20a%20suit%20looking%20at%20it%2C%20seen%20from%20behind%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20large%20wall%20calendar%20in%20a%20government%20office%20with%20many%20pages%20flipped%20forward%2C%20a%20man%20in%20a%20suit%20looking%20at%20it%2C%20seen%20from%20behind%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StockSnap",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-07-v1.jpg",
+  "tg_message_ids": [
+    1895,
+    1896
+  ],
+  "active_message_id": 1895,
+  "kb": 4
 }

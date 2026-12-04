@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an exhausted Israeli father slumped on a sofa looking straight at the camera while two kids jump around him with a menorah on the table, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-04-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g4fa40c271da7df068b194330d6024e98026e158dbda0516ad9588482a892a482f1c735ed1adbf0f2e77f70d037f0870aa7133d385eb8027d9ef15a264d693f0a_1280.jpg",
+      "credit": "Pixabay / RachelBostwick"
+    },
+    {
+      "url": "https://pixabay.com/get/g6779db03b1c9170790ce0d2931fc883d2f5f507044cbe3e79f258d3506903a1f58c1f30befe790547e8ecadb440d7f48334d31a69cfd9f7ad9e50f55daf20822_1280.jpg",
+      "credit": "Pixabay / lukasbieri"
+    },
+    {
+      "url": "https://pixabay.com/get/gedf446348126f941c20a0816c1a58066601c406b546e4263c6dd349b13e27eaa6fc78f13813e141b703fc20b4465b8bfaf11831ea4fb13d9d178175e3d51acf2_1280.jpg",
+      "credit": "Pixabay / neildodhia"
+    },
+    {
+      "url": "https://pixabay.com/get/g349de09d892082463e1e40448b68190baf46b8fa0c1b5461fcdca850759dc8086a4d43a865e6e062cd23eea852edb267a14e08ab11894f1c1b2482905a517fd9_1280.jpg",
+      "credit": "Pixabay / 963797"
+    },
+    {
+      "url": "https://pixabay.com/get/g3bf722d280f18b3344fdb34db237942bb0d81e1a4b1913351f311c64d3c72813271e6cb7f63a43d96f04662aa422d9c4d4680f85dc3fa2875d0050aa47e36120_1280.jpg",
+      "credit": "Pixabay / daha3131053"
+    },
+    {
+      "url": "https://pixabay.com/get/g736d93f0bf8af435c8b9650eec9e689b5c86016bfef43a1fb7a45f37d02873d51fe7fb0e4d5a71e50525ad7fb59d382874902c058a191dd5bacf54fcbd16d051_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g7959da3dcd4472b83007b230d6045a413d54da348655eba5c6c6cbd8db6df15890c4b74e1e5959435e1fd289e371931ad3de3cd0dc970c8baaf0de4d7b44f5b7_1280.jpg",
+      "credit": "Pixabay / 5688709"
+    },
+    {
+      "url": "https://pixabay.com/get/g54a31ec968d2466807caba173f3e366e5efe0babbd751f137bfa62ae80203db382358276c1cfe5124f61fc217b182a6bc0e74196fd27f4e08d8e885c07546ea8_1280.jpg",
+      "credit": "Pixabay / sarahbernier3140"
+    },
+    {
+      "url": "https://pixabay.com/get/g1fcdc2b891c11ce2aed2eb01af9c8b9c5a1477a5b430310de9106b08777d996ee33f4b84a4094a131b601e23d261ea9756ea11b4dc4fc73238e30192d9a69037_1280.jpg",
+      "credit": "Pixabay / marvelmozhko"
+    },
+    {
+      "url": "https://pixabay.com/get/g684c1c4914140676757336e825cfbd734b052250795e0a4344653b01d3fa83e59855043da3d8a1e61dd64be54c8a3fafc78a05f8f0cdf8439b464ea1fd65c231_1280.jpg",
+      "credit": "Pixabay / WOKANDAPIX"
+    },
+    {
+      "url": "https://pixabay.com/get/g89cf672daa26487b8c481bd073087faf795cb421c79ae472933c2a58d1eb0e0c29b8923ff9257031a04024d0795c1efb360784193457b34ab8e62e600d9715d5_1280.jpg",
+      "credit": "Pixabay / ljcor"
+    },
+    {
+      "url": "https://pixabay.com/get/gde19b803a94c0daed474bd8fb27171b0723cf0361a0a1bf70487283d1a99b033eb9e68f3766739886efe362945d38b1da18e6b91820c500007ba1c5eb4759f19_1280.jpg",
+      "credit": "Pixabay / Shlomaster"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20Israeli%20father%20slumped%20on%20a%20sofa%20looking%20straight%20at%20the%20camera%20while%20two%20kids%20jump%20around%20him%20with%20a%20menorah%20on%20the%20table%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20Israeli%20father%20slumped%20on%20a%20sofa%20looking%20straight%20at%20the%20camera%20while%20two%20kids%20jump%20around%20him%20with%20a%20menorah%20on%20the%20table%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20Israeli%20father%20slumped%20on%20a%20sofa%20looking%20straight%20at%20the%20camera%20while%20two%20kids%20jump%20around%20him%20with%20a%20menorah%20on%20the%20table%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / RachelBostwick",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-08-v1.jpg",
+  "tg_message_ids": [
+    1897,
+    1898
+  ],
+  "active_message_id": 1897,
+  "kb": 4
 }

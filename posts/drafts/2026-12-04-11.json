@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli man in his 50s in a clinic waiting room holding up his hand with a tiny healed scratch, looking at the camera, unimpressed, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-04-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd17ee2bfe897a94c74baa674a53b871e822951ad9ce1d40993397f0bce13d5e35beb8d247f4b4962882dad6913f700659113bbbef32a587b60d1c9faf335b2e8_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g0e4df48aa82a1141227317125d56eaf56aef577456086612809fdefcaf5cc0d9094572b1c0eff12f9e5b79a77f77d30df92a80cd9144ea9786cd21f73bdc3161_1280.jpg",
+      "credit": "Pixabay / juancarlospacheco"
+    },
+    {
+      "url": "https://pixabay.com/get/g4ce9a67a6e852ffc21653e06de1056f4c57dfa81a12d93fdea120358e8dfa33d431dbf094f20dc67192bcd574e77377cf894414fca33c4f0c6c2c40721ee4831_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/gfbc68c46f9b04b6f022c615ce44655c2b8d6ab82dea59bd50b68b313c2a6349b5ab5f202cff4a161dc8b69bf2a99070b93e67d16bcb2c6316df648f9e7e995b2_1280.jpg",
+      "credit": "Pixabay / Schäferle"
+    },
+    {
+      "url": "https://pixabay.com/get/gf03728e97f223d02ad114c0ce296b1899c952ebce2b430d9fcd7252959e7a6aafb1bf83c23a1e89b9e80ea1a9d1f491d_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gd07da679fcf5089cb4b3528da64358c7eec1e69adbb7778bfa7af0a287443c9b9b3fafca8ab94c2f207f8f2e29f427ff8651e3b850c10c68e0b577ec6741eac2_1280.jpg",
+      "credit": "Pixabay / jump1987"
+    },
+    {
+      "url": "https://pixabay.com/get/g449c7dad5586c0ee4810334be5cea987cddf2dc06dd08f81342672d07dac86823d67e1096e16a7b615ed7c2eef0f8d99c0837e741a57e9b519c0bc5f9254fb24_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g5a950866a4265e0e7e2e6565c57060e42aa51de37c685d068d5b98d17fa242b4178776c8e6c5af8f5318cdc26e062a66321bf29105898669aa338249eaa6c35e_1280.jpg",
+      "credit": "Pixabay / doilersanjuan"
+    },
+    {
+      "url": "https://pixabay.com/get/g6e58e5e406d08eb551e9da384c30e50ab1e48edbf3d107004a01d8146427fa378f95d40325df5905ae6ece67fc558bebb1349855e1e0ce85f6aac44556925b7e_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd7a497f7a273fc3326986f1ce9a7792e9ba45fda2159fd0870086df6cfc680e0da9b740a2738f64c1d7cdceeacec26a59be1ad549ddb46b6e103b2f8b02806f6_1280.jpg",
+      "credit": "Pixabay / u_p66g98oss8"
+    },
+    {
+      "url": "https://pixabay.com/get/g09b6cc7ed4e5c5ed370fd54dae0b9eb9ad4c7d53f9fd12b62b52d5fbc3c4832a0fc0560e5bc753ce234f03c114ce35b990eb65343630b746a98d38619d132cb1_1280.jpg",
+      "credit": "Pixabay / aangq26"
+    },
+    {
+      "url": "https://pixabay.com/get/g2ee134075350e615e1ff8ed167388d2e3fdd0d110536f75f9d493e7a4ddc43091a0fcd692223b849dddb6f2e874befba7fa67387513403cc1f63483e64440416_1280.jpg",
+      "credit": "Pixabay / ernestflowerss"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%2050s%20in%20a%20clinic%20waiting%20room%20holding%20up%20his%20hand%20with%20a%20tiny%20healed%20scratch%2C%20looking%20at%20the%20camera%2C%20unimpressed%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%2050s%20in%20a%20clinic%20waiting%20room%20holding%20up%20his%20hand%20with%20a%20tiny%20healed%20scratch%2C%20looking%20at%20the%20camera%2C%20unimpressed%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%2050s%20in%20a%20clinic%20waiting%20room%20holding%20up%20his%20hand%20with%20a%20tiny%20healed%20scratch%2C%20looking%20at%20the%20camera%2C%20unimpressed%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / congerdesign",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-11-v1.jpg",
+  "tg_message_ids": [
+    1907,
+    1908
+  ],
+  "active_message_id": 1907,
+  "kb": 4
 }

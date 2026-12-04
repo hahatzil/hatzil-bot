@@ -42,7 +42,67 @@
   ],
   "ai_prompt": "a messy home desk in the morning with a coffee mug, bills and a calculator, softly out of focus, no people",
   "id": "2026-12-04-10",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gfc91773e9d5c6d624fcbc27be713745f42815227cafcfb715fbd2d747dc9ca436a28dd5fab3e3353cd6af21d2411bf9a98f001abb1e1f3486b0969eee199c21e_1280.jpg",
+      "credit": "Pixabay / kaboompics"
+    },
+    {
+      "url": "https://pixabay.com/get/gb2d191e1d6cd075276bae238e6df814bc2857095d11f339eb56373e6d7c36f0a00cef5555821859f754fe83fd30a54c35d2b1a6fd726c66f83449e8f287625e5_1280.jpg",
+      "credit": "Pixabay / TaniaRose"
+    },
+    {
+      "url": "https://pixabay.com/get/gf1e86e5e9a78b336272536b220a2d0910b8575ecc4b431179a09e0f9f2778b35ebe562564213793f264300b0a77b33f8a3d85fd0c8b67181d7f2a4ae90c64ddd_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8d246f3b81af18580526eca95b58850b72bb1ffcf26460e7e2ae8b3500a221dd6360f7d59de069730d64e139e00d7121baecd4ba38f1d21ae1f3d4468ef1bbc6_1280.jpg",
+      "credit": "Pixabay / freephotocc"
+    },
+    {
+      "url": "https://pixabay.com/get/g45cb5e5a0fab27fd8af2b592300c771cf2f2b9d59402add6226eaa00593f901a2b3d65f003da084c6d77b12b11667021e30bca124d77f2c6439121f3c9f9d55e_1280.jpg",
+      "credit": "Pixabay / kaboompics"
+    },
+    {
+      "url": "https://pixabay.com/get/g98f133a5b534ce459579c387c12b48de61a9377cb65c6a83ed730f540097cc32055fb9cebd2c15f65671b40e44755cf8d9b4716fd219782409a0bb56ac45d499_1280.jpg",
+      "credit": "Pixabay / monicore"
+    },
+    {
+      "url": "https://pixabay.com/get/gc1c36ac9c566b5e995320fcf14298b16a060243b88ef316cd0698778f1aa629d55c63dd9412e730cd33f557e787a095145af177c3d8d4ba95e659ab71afac0da_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g4d5a5b62033481016bd3bb636f7a91f1855263b7873b5437ab7fb0c673bdf2f8b51dd1e776c44e34d166080ccd6faf626d4baf64ab60d299b47927d746a8e85e_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20messy%20home%20desk%20in%20the%20morning%20with%20a%20coffee%20mug%2C%20bills%20and%20a%20calculator%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20messy%20home%20desk%20in%20the%20morning%20with%20a%20coffee%20mug%2C%20bills%20and%20a%20calculator%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20messy%20home%20desk%20in%20the%20morning%20with%20a%20coffee%20mug%2C%20bills%20and%20a%20calculator%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / kaboompics",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-04-10-v1.jpg",
+  "tg_message_ids": [
+    1905,
+    1906
+  ],
+  "active_message_id": 1905,
+  "kb": 4
 }

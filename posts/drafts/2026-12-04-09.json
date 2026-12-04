@@ -29,7 +29,26 @@
   ],
   "ai_prompt": "a small plastic dreidel on a kitchen table next to a pile of chocolate coins, a kid's hand in frame, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-04-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-04T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "slides": [
+    "media/formats/2026-12-04-09-1.jpg",
+    "media/formats/2026-12-04-09-2.jpg",
+    "media/formats/2026-12-04-09-3.jpg",
+    "media/formats/2026-12-04-09-4.jpg",
+    "media/formats/2026-12-04-09-5.jpg"
+  ],
+  "media": "media/formats/2026-12-04-09-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    1899,
+    1900,
+    1901,
+    1902,
+    1903,
+    1904
+  ],
+  "active_message_id": 1904,
+  "kb": 4
 }
