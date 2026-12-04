@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-23",
+  "status": "new",
+  "created": "2026-12-04T19:55:00+02:00",
+  "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
+  "section": "פוליטיקה",
+  "headline": "שישה חברי כנסת עזבו את בנט; בנט שוקל להצטרף אליהם",
+  "caption": "שישה חברי כנסת הודיעו השבוע על פרישה מסיעת \"ביחד\" בראשות נפתלי בנט. לפי גורם בסביבתו, בנט עוקב אחרי המהלך \"בעניין רב\" ובוחן את האפשרות להצטרף לסיעה החדשה כבר בשבוע הבא. \"יש שם ניסיון, יש שם אנרגיה, ויש שם שישה מנדטים,\" אמר הגורם. \"זה בדיוק מה שהוא מחפש.\"\n\nלפי ההערכות, אם המהלך יצא לפועל, הסיעה הישנה תישאר בלי אף חבר כנסת, אבל עם שלט, משרד בקומה 2 וחשבון של 5.4 מיליון שקל לקופת הכנסת.",
+  "visual_brief": "בנט סוחב קרטון משרדי ורץ אחרי שישה ח\"כים שגם הם סוחבים קרטונים במסדרון הכנסת, מסתכל למצלמה בחיוך מלא תקווה",
+  "image_queries": [
+    "office moving boxes",
+    "politicians corridor walking",
+    "man carrying cardboard box"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "Photorealistic photo of Naftali Bennett (use the attached reference photo for his face), walking in a Knesset corridor in a suit, carrying a cardboard office box with a desk plant and a mug, hurrying to catch up with six politicians in suits walking ahead of him who are also carrying cardboard boxes. Bennett looks straight at the camera with a hopeful, slightly sheepish smile. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos."
+}
