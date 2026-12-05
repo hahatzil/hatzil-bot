@@ -13,8 +13,15 @@
   "editor_note": "התמונה שלך, בכרטיס הרגיל",
   "media": "media/formats/2026-12-05-14-1.jpg",
   "tg_message_ids": [
-    1981
+    1981,
+    1983
   ],
   "active_message_id": 1981,
-  "kb": 4
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-05-14-r1.mp4",
+    "track": "upbeat-pop.mp3",
+    "msg": 1983
+  }
 }
