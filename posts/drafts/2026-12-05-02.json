@@ -1,6 +1,6 @@
 {
   "id": "2026-12-05-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-05T07:52:00+02:00",
   "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
   "headline": "הלמ\"ס: השכר הממוצע במשק עלה ל-14,197 שקל; הלשכה פתחה בחיפושים אחר העובד שמרוויח אותו",
@@ -13,5 +13,33 @@
     "office workers clipboard"
   ],
   "needs_ai_image": true,
-  "ai_prompt": "A search party of five middle-aged Israeli office workers in reflective vests and lanyards holding flashlights and clipboards, standing in a row in an empty field at dusk, looking at the camera seriously as if on a missing-person search. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A search party of five middle-aged Israeli office workers in reflective vests and lanyards holding flashlights and clipboards, standing in a row in an empty field at dusk, looking at the camera seriously as if on a missing-person search. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20search%20party%20of%20five%20middle-aged%20Israeli%20office%20workers%20in%20reflective%20vests%20and%20lanyards%20holding%20flashlights%20and%20clipboards%2C%20standing%20in%20a%20row%20in%20an%20empty%20field%20at%20dusk%2C%20looking%20at%20the%20camera%20seriously%20as%20if%20on%20a%20missing-person%20search.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20search%20party%20of%20five%20middle-aged%20Israeli%20office%20workers%20in%20reflective%20vests%20and%20lanyards%20holding%20flashlights%20and%20clipboards%2C%20standing%20in%20a%20row%20in%20an%20empty%20field%20at%20dusk%2C%20looking%20at%20the%20camera%20seriously%20as%20if%20on%20a%20missing-person%20search.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20search%20party%20of%20five%20middle-aged%20Israeli%20office%20workers%20in%20reflective%20vests%20and%20lanyards%20holding%20flashlights%20and%20clipboards%2C%20standing%20in%20a%20row%20in%20an%20empty%20field%20at%20dusk%2C%20looking%20at%20the%20camera%20seriously%20as%20if%20on%20a%20missing-person%20search.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "AI",
+  "ai_image": true,
+  "version": 1,
+  "media": "media/2026-12-05-02-v1.jpg",
+  "tg_message_ids": [
+    1941,
+    1942
+  ],
+  "active_message_id": 1941,
+  "kb": 4
 }

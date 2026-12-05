@@ -1,6 +1,6 @@
 {
   "id": "2026-12-05-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-05T07:55:00+02:00",
   "story_url": "",
   "headline": "חברים מרמת גן חילקו את החשבון לפי מה שכל אחד אכל; החשבון נסגר אחרי שלוש שעות, החברות אחרי 16 שנה",
@@ -13,5 +13,81 @@
     "calculator receipt"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Eight Israeli friends in their late thirties around a messy restaurant table at night, each holding a phone with a calculator open, a very long receipt covered in pen marks in the middle of the table, all looking at the camera with grim serious faces. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "Eight Israeli friends in their late thirties around a messy restaurant table at night, each holding a phone with a calculator open, a very long receipt covered in pen marks in the middle of the table, all looking at the camera with grim serious faces. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7a7b442fc7429bb9c991ca38cd43dbebba6f6f2d76ab9ae95a96eaade5a9001c8909629c4c3fcf67eb851bcdd309decfebdaafe0639853e6cbb3272845093dc4_1280.jpg",
+      "credit": "Pixabay / SLPix"
+    },
+    {
+      "url": "https://pixabay.com/get/g580fb389a1dfd663cee5aa4a7eb5992f910efa81e3dfa756966dd29e240584515ec731571565808381803426a4b50b92f74ad7933bbd81908ebccd36261f943b_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/g2633bc1ee2a5f8969abd1a22216bb9f26f501f5ee901e5878ca4d699c0660af8c150a034167c66aabba7d62c0a9a257866b363cf2d01eaa3887361802d1bb9b3_1280.jpg",
+      "credit": "Pixabay / 777546"
+    },
+    {
+      "url": "https://pixabay.com/get/g7a9b14989852e029dccb85605a4783e066fc40a13d0e6de522a5045b6510827473e45e05a162b98905a95529624808a6264e3ef57286e183f2f2b82a80f168be_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g4252f378bb57734dc95ea44efd0b6b412efb440494f0be6968032d73db48ebd9d1337ae79c5338169155845c85324df9d8f26d50952b8839afc61206bf239a87_1280.jpg",
+      "credit": "Pixabay / mairaali1121"
+    },
+    {
+      "url": "https://pixabay.com/get/gc9ac5ac940761ed8851cffac988974e5d196cec65df43829d4cd7e284931310e0bd7817001052f584fffec4b4c6f95ef5df45ab7fe190087308c7a582e2910f5_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g267e1ea416a4da6d1b24cf2e3bc8090c1790c25a20a814f87bf6da43ed42c3676dcefd7dc09443bf9b9eaac9523f42f70f5ea5422ce78f6a3eb440fff753b5bd_1280.jpg",
+      "credit": "Pixabay / karriezhu"
+    },
+    {
+      "url": "https://pixabay.com/get/gc4697ad234c1d0a2fb4eb94b367998d230d6acaf1b9952c02af19b4548acbd1ab42c2c2fba3a89b3cbbd8239d3798a17ee7c254cc53048905f086e73e52fe801_1280.jpg",
+      "credit": "Pixabay / vivienviv0"
+    },
+    {
+      "url": "https://pixabay.com/get/gc61ad94ebe1797e0d3574e49bbb850bb15e0fd26bb42e7571d217c88c3423f376b694854a16160bc70482996d4379c57bfc88578e1d8d61b75c0c2d5a4e62c99_1280.jpg",
+      "credit": "Pixabay / cloudhoreca"
+    },
+    {
+      "url": "https://pixabay.com/get/gd542699e02a2877ffa588e2a662d0c40f9b5b5f800a786c604029dbe3919d357793914f59901bf9f5e7c842bb372f2f5213975fee519996e144e505851aac07a_1280.jpg",
+      "credit": "Pixabay / felix_w"
+    },
+    {
+      "url": "https://pixabay.com/get/gfff8b17df5483ac321a0d8d3ad14d36efd8365b8d078841d073f92ca8ceb21cc1aa8bcf71a505aa34a12f4bbe9b39f5906b2abbdce414c1d24e0ad764b9518c0_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g5004112bb02ab064e9dfb041feabccd24be15c398af24f46991eca739e1aca5404c870958c785af965e198720d3e680f3391bce8c3ee8bb1344fc310fc59e48b_1280.jpg",
+      "credit": "Pixabay / sweetlouise"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Eight%20Israeli%20friends%20in%20their%20late%20thirties%20around%20a%20messy%20restaurant%20table%20at%20night%2C%20each%20holding%20a%20phone%20with%20a%20calculator%20open%2C%20a%20very%20long%20receipt%20covered%20in%20pen%20marks%20in%20the%20middle%20of%20the%20table%2C%20all%20looking%20at%20the%20camera%20with%20grim%20serious%20faces.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Eight%20Israeli%20friends%20in%20their%20late%20thirties%20around%20a%20messy%20restaurant%20table%20at%20night%2C%20each%20holding%20a%20phone%20with%20a%20calculator%20open%2C%20a%20very%20long%20receipt%20covered%20in%20pen%20marks%20in%20the%20middle%20of%20the%20table%2C%20all%20looking%20at%20the%20camera%20with%20grim%20serious%20faces.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Eight%20Israeli%20friends%20in%20their%20late%20thirties%20around%20a%20messy%20restaurant%20table%20at%20night%2C%20each%20holding%20a%20phone%20with%20a%20calculator%20open%2C%20a%20very%20long%20receipt%20covered%20in%20pen%20marks%20in%20the%20middle%20of%20the%20table%2C%20all%20looking%20at%20the%20camera%20with%20grim%20serious%20faces.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / SLPix",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-05-05-v1.jpg",
+  "tg_message_ids": [
+    1947,
+    1948
+  ],
+  "active_message_id": 1947,
+  "kb": 4
 }

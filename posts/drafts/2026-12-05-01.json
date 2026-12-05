@@ -1,6 +1,6 @@
 {
   "id": "2026-12-05-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-05T07:51:00+02:00",
   "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
   "headline": "בנק ישראל הקפיא לשנה את המעבר לדואר דיגיטלי בבנקים; ההודעה על ההקפאה תישלח ללקוחות במכתב רשום",
@@ -13,5 +13,81 @@
     "senior man letter"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A 71-year-old Israeli retired man standing next to an apartment-building mailbox overflowing with identical bank envelopes, holding a smartphone in one hand and an opened letter in the other, looking at the camera exasperated, fluorescent stairwell light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A 71-year-old Israeli retired man standing next to an apartment-building mailbox overflowing with identical bank envelopes, holding a smartphone in one hand and an opened letter in the other, looking at the camera exasperated, fluorescent stairwell light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g76e07a83c51ba68e3127e54b760832793562d0edc7fbe67dce74d1030c892e743d4e8521c6a25649fd9d3388e545fc33883c82fad8fcf35cc10f52aa18baefb8_1280.jpg",
+      "credit": "Pixabay / philippechazal"
+    },
+    {
+      "url": "https://pixabay.com/get/gca7a469cec1d01ca6f3b4129a4a1c5b3457dd4932da8739764fbda068d7d45f7a971c744e42ade310d27e4a8869d41c78f181d09058a0fa18f0915a5c4ab0802_1280.jpg",
+      "credit": "Pixabay / cocoparisienne"
+    },
+    {
+      "url": "https://pixabay.com/get/g81726cb0b53d44e9a9ac4bfb726482225c6dadbc8d1b3dbbe535a84b533d4e464898417214dc2cf0e5ffc3e3debb080a5d164476ac13f0b26eb07d19001975fe_1280.jpg",
+      "credit": "Pixabay / zafroy"
+    },
+    {
+      "url": "https://pixabay.com/get/g1ce48e2eb0afe771fd2f0b6131b1284d356ae8291562f6715c2a5342bb61d0e00459b3cd47db780576792896bec64bec28b02f83f374c4127f7e30317e430d48_1280.jpg",
+      "credit": "Pixabay / StefanHoffmann"
+    },
+    {
+      "url": "https://pixabay.com/get/gc9576c53e0e0ccd28af7ef149f388172382d9a4cf1798df25c0181cfbbb14d43d16cfef20d7c9ed1717a09a065de308aea2705a290883846816645f4f251d99b_1280.jpg",
+      "credit": "Pixabay / fotoerich"
+    },
+    {
+      "url": "https://pixabay.com/get/gbcfa74d2871178d0af1bfb1be2887a1a7219ad3e20529385e6cea5d5979201f8c422e0f3e705ca1781f200d11e7f1db1b838ef3af3a9c533d10896a7894d3265_1280.jpg",
+      "credit": "Pixabay / Sara32_jabar"
+    },
+    {
+      "url": "https://pixabay.com/get/gfa528b72e8e38a46677ca618bbd71cb1d7ad9187da5af4aa590810ed4141039de7ee9f86faf61039f483eb040e7a2388a262b051ccb611f284ce0d75bc599561_1280.jpg",
+      "credit": "Pixabay / MIH83"
+    },
+    {
+      "url": "https://pixabay.com/get/gd2dd04702e1bc88dbcdb260b98acf16a22e1fdfcc043526013b8bad108529dff2aaa595223130e9e00e93cacedc91ef2878877b0d6f0b155da7ec22e6d8c4cc4_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g0cd67b551c324bbba0a830c21529ad0460106e385e53cd0262d24141c8360b7b818a0c95a2838d0ed10f4e38085ae196444b1c9cbd1a1ee9ded4529fb813246f_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/g79545900efcffffd1c2316faba7c56aa074f82598e2601b0c367bc4e1fa218d5e5927515626db1f17ad0a3eddf64fc7981b1eeb4875c42429f7b97bb65e3ce2e_1280.jpg",
+      "credit": "Pixabay / ninita_7"
+    },
+    {
+      "url": "https://pixabay.com/get/g8dadfb243d293578b9c3588f0de34ba90a57d0781aef8387920e205e78cf40473a0e6dff3d925d2f103542098c34537c34cc3ef545a692c734e5e3a40b037f6f_1280.jpg",
+      "credit": "Pixabay / Daria-Yakovleva"
+    },
+    {
+      "url": "https://pixabay.com/get/g6002ddc1ae778d4b91dc5b105241ea193751fb7c2f1fa66cc4c1227e9398a5c58bdaff012b9a312755e2ed71bd88470b12d121ce32584b5b9b14842191b84764_1280.jpg",
+      "credit": "Pixabay / 13107714"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2071-year-old%20Israeli%20retired%20man%20standing%20next%20to%20an%20apartment-building%20mailbox%20overflowing%20with%20identical%20bank%20envelopes%2C%20holding%20a%20smartphone%20in%20one%20hand%20and%20an%20opened%20letter%20in%20the%20other%2C%20looking%20at%20the%20camera%20exasperated%2C%20fluorescent%20stairwell%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2071-year-old%20Israeli%20retired%20man%20standing%20next%20to%20an%20apartment-building%20mailbox%20overflowing%20with%20identical%20bank%20envelopes%2C%20holding%20a%20smartphone%20in%20one%20hand%20and%20an%20opened%20letter%20in%20the%20other%2C%20looking%20at%20the%20camera%20exasperated%2C%20fluorescent%20stairwell%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%2071-year-old%20Israeli%20retired%20man%20standing%20next%20to%20an%20apartment-building%20mailbox%20overflowing%20with%20identical%20bank%20envelopes%2C%20holding%20a%20smartphone%20in%20one%20hand%20and%20an%20opened%20letter%20in%20the%20other%2C%20looking%20at%20the%20camera%20exasperated%2C%20fluorescent%20stairwell%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / philippechazal",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-05-01-v1.jpg",
+  "tg_message_ids": [
+    1939,
+    1940
+  ],
+  "active_message_id": 1939,
+  "kb": 4
 }

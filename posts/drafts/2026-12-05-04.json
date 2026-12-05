@@ -1,6 +1,6 @@
 {
   "id": "2026-12-05-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-05T07:54:00+02:00",
   "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
   "headline": "קו רכבת קלה חדש נחנך בירושלים אחרי שנים של עבודות; העבודות על הקו הבא יתחילו מחר, על הפסים שלו",
@@ -13,5 +13,33 @@
     "red ribbon ceremony"
   ],
   "needs_ai_image": true,
-  "ai_prompt": "A smiling 58-year-old Israeli woman holding scissors next to a cut red ribbon in front of a brand-new light rail tram, while right behind her construction workers in orange vests are already breaking up the tracks with a jackhammer, daytime, looking at the camera. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A smiling 58-year-old Israeli woman holding scissors next to a cut red ribbon in front of a brand-new light rail tram, while right behind her construction workers in orange vests are already breaking up the tracks with a jackhammer, daytime, looking at the camera. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20smiling%2058-year-old%20Israeli%20woman%20holding%20scissors%20next%20to%20a%20cut%20red%20ribbon%20in%20front%20of%20a%20brand-new%20light%20rail%20tram%2C%20while%20right%20behind%20her%20construction%20workers%20in%20orange%20vests%20are%20already%20breaking%20up%20the%20tracks%20with%20a%20jackhammer%2C%20daytime%2C%20looking%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20smiling%2058-year-old%20Israeli%20woman%20holding%20scissors%20next%20to%20a%20cut%20red%20ribbon%20in%20front%20of%20a%20brand-new%20light%20rail%20tram%2C%20while%20right%20behind%20her%20construction%20workers%20in%20orange%20vests%20are%20already%20breaking%20up%20the%20tracks%20with%20a%20jackhammer%2C%20daytime%2C%20looking%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20smiling%2058-year-old%20Israeli%20woman%20holding%20scissors%20next%20to%20a%20cut%20red%20ribbon%20in%20front%20of%20a%20brand-new%20light%20rail%20tram%2C%20while%20right%20behind%20her%20construction%20workers%20in%20orange%20vests%20are%20already%20breaking%20up%20the%20tracks%20with%20a%20jackhammer%2C%20daytime%2C%20looking%20at%20the%20camera.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "AI",
+  "ai_image": true,
+  "version": 1,
+  "media": "media/2026-12-05-04-v1.jpg",
+  "tg_message_ids": [
+    1945,
+    1946
+  ],
+  "active_message_id": 1945,
+  "kb": 4
 }

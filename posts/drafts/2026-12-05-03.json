@@ -1,6 +1,6 @@
 {
   "id": "2026-12-05-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-05T07:53:00+02:00",
   "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
   "headline": "המשטרה תפסה בירושלים משאית ובה 15,120 ביצים עם חותמות מזויפות; החקירה מתמקדת בשאלה מי היה קודם",
@@ -13,5 +13,81 @@
     "eggs carton close"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A serious Israeli police officer standing in the back of a delivery truck stacked with hundreds of egg trays, holding up a single egg toward the camera like evidence, looking at the camera, harsh flashlight. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A serious Israeli police officer standing in the back of a delivery truck stacked with hundreds of egg trays, holding up a single egg toward the camera like evidence, looking at the camera, harsh flashlight. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gdf932afd787b080735405fb1cbdd4bde17cd78bc59d5219f3f72f6ebc2db1dc6eff88d172196ca4053e20575e3fa5545dabe537a169a57f7ec3793b8cb269a90_1280.jpg",
+      "credit": "Pixabay / Couleur"
+    },
+    {
+      "url": "https://pixabay.com/get/gb88bc737e1b8182bde83fd67991dced05120553fc7ea5eeb90e7d1152606caaffc2a761210cabdf8883dd7f2afdf8bd8407624d4497e5723e893b7eea6a66359_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g0f4e905889bb5735af35af0d72a19cb8fa9746cbac00bfac1e849f64d724c9f78e0c0a366bd065a9d4a283b5a188bac14798e17dff86d16fbbc7a222d7521f4e_1280.jpg",
+      "credit": "Pixabay / Couleur"
+    },
+    {
+      "url": "https://pixabay.com/get/g8dc1653512371dcb3963651409052bb8b38d52746dbc6a4fd29dee6774acd4ab6969f62095cafc092968ba9c9ecdbd183ad1e4f59667f435fba628cc617af3e2_1280.jpg",
+      "credit": "Pixabay / Hans"
+    },
+    {
+      "url": "https://pixabay.com/get/g860f630fa5ddb06ae7e6ee64f19bfedc6f2501dfde3142a0da899517e3a2471b29ef46bcdff5cc143f1853db07c4b5dd5c3183d7d0f26143c4baf81933c73da2_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/ge5b182d173eb0b5f188e97a5e387ae49632dd9b6bdcdd008df6ca0ba47e66c173074ce6a0e823b70885c17a19dff9087a31de48fc6101fcd650cc16b186d508d_1280.jpg",
+      "credit": "Pixabay / akirEVarga"
+    },
+    {
+      "url": "https://pixabay.com/get/g30e0ee3dd07d0cf181bc8d7e2d7e1a72c69677b91d13cd587c42d662cf6bc56e8373add53761682d07e5039950c8856f10658b2a607610dc50a8f311c2317447_1280.jpg",
+      "credit": "Pixabay / anaterate"
+    },
+    {
+      "url": "https://pixabay.com/get/g8dba61fd0b896b692fdcf575c77c5b91fd29e11eee7df39b9f388bdaad53753b292198988dcb1e73cc5143e9a7bd87e8b491ee56ab073b17fa258e2e7405c09e_1280.jpg",
+      "credit": "Pixabay / hobim"
+    },
+    {
+      "url": "https://pixabay.com/get/g268e6ab02ef44b044a02de8da42be0c9e1e78b514862c5af3d9aabcce3cdd22b11ace25722946c6862ac2bde88df321d4d79e27f4452513a0e60fc591ec63e83_1280.jpg",
+      "credit": "Pixabay / manfredrichter"
+    },
+    {
+      "url": "https://pixabay.com/get/g9c3b4149995ad7fae01522045c517a39a81ce38d6119a72c06485e79e1319da9625db41df351012610bc629664c3b72e61f8e0dc9cc6c0a05b62e0fb3cf7148b_1280.jpg",
+      "credit": "Pixabay / kaigraphick"
+    },
+    {
+      "url": "https://pixabay.com/get/g794b7af73249a4aa6b1d72295219a7d45827683e154503f6153c77bac894ddbed69fe79f2400cd14945c632cac3a9e9dd6bfdcb3399b977c79c25af4ec4605ef_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gbc2a598e3bfff4390d29753268b0e6315c3ef5471140c9277e1cff02746a59a032105025e4bd764c9731c095fee221cea2bd99584b516ad18d4ce4cde95ccc18_1280.jpg",
+      "credit": "Pixabay / manfredrichter"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20serious%20Israeli%20police%20officer%20standing%20in%20the%20back%20of%20a%20delivery%20truck%20stacked%20with%20hundreds%20of%20egg%20trays%2C%20holding%20up%20a%20single%20egg%20toward%20the%20camera%20like%20evidence%2C%20looking%20at%20the%20camera%2C%20harsh%20flashlight.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20serious%20Israeli%20police%20officer%20standing%20in%20the%20back%20of%20a%20delivery%20truck%20stacked%20with%20hundreds%20of%20egg%20trays%2C%20holding%20up%20a%20single%20egg%20toward%20the%20camera%20like%20evidence%2C%20looking%20at%20the%20camera%2C%20harsh%20flashlight.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20serious%20Israeli%20police%20officer%20standing%20in%20the%20back%20of%20a%20delivery%20truck%20stacked%20with%20hundreds%20of%20egg%20trays%2C%20holding%20up%20a%20single%20egg%20toward%20the%20camera%20like%20evidence%2C%20looking%20at%20the%20camera%2C%20harsh%20flashlight.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Couleur",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-05-03-v1.jpg",
+  "tg_message_ids": [
+    1943,
+    1944
+  ],
+  "active_message_id": 1943,
+  "kb": 4
 }

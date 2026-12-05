@@ -1,6 +1,6 @@
 {
   "id": "2026-12-05-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-05T07:56:00+02:00",
   "story_url": "",
   "headline": "מחקר: הלחיצה השביעית על כפתור המעלית מקצרת את ההמתנה ב-0 שניות; 91% מהישראלים ימשיכו ללחוץ",
@@ -13,5 +13,81 @@
     "apartment lobby elevator"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An impatient Israeli man in his forties in a shabby apartment-building lobby jamming his thumb hard into the elevator call button, holding grocery bags in the other hand, looking at the camera with total determination, fluorescent light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "An impatient Israeli man in his forties in a shabby apartment-building lobby jamming his thumb hard into the elevator call button, holding grocery bags in the other hand, looking at the camera with total determination, fluorescent light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge009ba1d2330819891500dcaec6e6c26850aebd2ec63d703bde1bcda19aef2cae67700bc880ff7a7a15c9a5f5546ac8e3138a2b2fde5f0d768cab015828c5f44_1280.jpg",
+      "credit": "Pixabay / jolimaison"
+    },
+    {
+      "url": "https://pixabay.com/get/g4b809e98c6dab41948df306c3b2229d0b1c3d6c2f3daea7514c33eb61e43553a8a2c214acfe936bf660ea6e37e9f45c8dd51eee71ffea4a9c4635a0412cbd795_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/ga62c44dcf57ec10bac683dea6b0c509f9480bfb336e5a2468aa16218d40ed944b2078f14220bd4eb15c6f1609691d0f8cf2834e8e8344082a74deffcc22af7d2_1280.jpg",
+      "credit": "Pixabay / nakataza02"
+    },
+    {
+      "url": "https://pixabay.com/get/gc126b3bf395dc4a04557820de98607dad6519850350099a8205d7e45862aa88b1631f6fae952a8fa47e88e3522a5beb65647e83cb05cd64eefce083d9c74f268_1280.jpg",
+      "credit": "Pixabay / nakataza02"
+    },
+    {
+      "url": "https://pixabay.com/get/g0e146bc8f2b70e104fc352431c43e90612f8a4668d7cee5ff53d82cc147953a2a2ed28ce1f875afa8b37b84aab3fe46106ada072cd7e35cc6c8f144650decd6f_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g19831b0a6933c4407c0193737d46815165dc6b89e8ee6daacdbf1f1a3363d29b7b6053063ad3482e9aee06eaca44a476ebdc5bba40d308f11aaf48c6228f4582_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g0e6ea4a908436ea9c660a29b6814d7e048dba1fa592c792a2a3d320b455a2adf22030e2050c66baa26658153a086d7b16b362825aaa24c6ae5bd75bd9d7e52aa_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/g0fda926ee79a1861464d3c759fbf195963992b1f8cd5ac23a53263ff958e154d2549e0b8b423a0c9dc6c42d655e97bd2b3a8f0ce93392ac43016c845161353c1_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gf501f97672a6f0582bdc36e64f8477af75a824c51953610fc7d1ce63316038e1b84cc854e18fe19df4dc88fb0fe7a402c8f8ceef726fc722b1e24764e229c867_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/g41422b4a46dccb7e67420850c89f507260d59956da64bafa4b630f3ad1d49d45c781f4d5e7c81c99352fb7ba4b16036a5fc1ec10f00d388bfe352c4e6aa63cce_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g2721f8f3b4265542a898c8f737ccb4ce3dc7ccbb00fc2c05f11a292607bf12d65bd2055eebf9debd52b699bdacd4a3b730c5bc561c8251b6494a5089032fa581_1280.jpg",
+      "credit": "Pixabay / venturaartist"
+    },
+    {
+      "url": "https://pixabay.com/get/g681ae77acfdabc3a4ab740edb7a8391eaaa4e751cea533ee696c786ab457e7b9b56acce6ab174d9b3c1e8e6531cfa8bcfcb330f4af551995e30ce296db15e180_1280.jpg",
+      "credit": "Pixabay / kaisender"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20impatient%20Israeli%20man%20in%20his%20forties%20in%20a%20shabby%20apartment-building%20lobby%20jamming%20his%20thumb%20hard%20into%20the%20elevator%20call%20button%2C%20holding%20grocery%20bags%20in%20the%20other%20hand%2C%20looking%20at%20the%20camera%20with%20total%20determination%2C%20fluorescent%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20impatient%20Israeli%20man%20in%20his%20forties%20in%20a%20shabby%20apartment-building%20lobby%20jamming%20his%20thumb%20hard%20into%20the%20elevator%20call%20button%2C%20holding%20grocery%20bags%20in%20the%20other%20hand%2C%20looking%20at%20the%20camera%20with%20total%20determination%2C%20fluorescent%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20impatient%20Israeli%20man%20in%20his%20forties%20in%20a%20shabby%20apartment-building%20lobby%20jamming%20his%20thumb%20hard%20into%20the%20elevator%20call%20button%2C%20holding%20grocery%20bags%20in%20the%20other%20hand%2C%20looking%20at%20the%20camera%20with%20total%20determination%2C%20fluorescent%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / jolimaison",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-05-06-v1.jpg",
+  "tg_message_ids": [
+    1949,
+    1950
+  ],
+  "active_message_id": 1949,
+  "kb": 4
 }
