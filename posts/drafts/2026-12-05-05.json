@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-05-05",
+  "status": "new",
+  "created": "2026-12-05T07:55:00+02:00",
+  "story_url": "",
+  "headline": "חברים מרמת גן חילקו את החשבון לפי מה שכל אחד אכל; החשבון נסגר אחרי שלוש שעות, החברות אחרי 16 שנה",
+  "caption": "ארוחה חגיגית לציון 16 שנה לחברות בין שמונה חברים מהתיכון ברמת גן הסתיימה אמש (שישי) בפירוק החבורה, אחרי שאחד מהם הציע לחלק את החשבון \"לפי מה שכל אחד הזמין, שיהיה הוגן\". לפי עדי ראייה, בשלב הראשון הוקם בשולחן צוות של שלושה סועדים שבדק את הקבלה, ובשלב השני נפתח גיליון אקסל משותף. \"אני לא אכלתי מהפוקאצ'ה, רק טבלתי בטחינה שהייתה לידה,\" אמר אחד הסועדים, עידו שרעבי, 38. \"זה הבדל של 9 שקל ואני לא מוותר עליו, על עיקרון.\"\nלדברי המלצרית, אחרי שעה וחצי נדרשה הכרעה בשאלה אם מי ששתה רק מים משתתף בטיפ, ואחרי שעתיים וחצי נאמרה לראשונה המילה \"תמיד\". בסופו של דבר חולק החשבון, 1,284 שקל, בהעברות בביט. יתרה של 4 שקלים נשארה פתוחה, וכל צד הודיע שיקזז אותה במתנה לחתונה של הצד השני.",
+  "section": "משפחה",
+  "visual_brief": "שולחן מסעדה עם שמונה חברים שכל אחד מחזיק טלפון עם מחשבון, באמצע קבלה ארוכה מסומנת בטוש, כולם מסתכלים למצלמה בפנים חמורות",
+  "image_queries": [
+    "restaurant bill table",
+    "friends dinner arguing",
+    "calculator receipt"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Eight Israeli friends in their late thirties around a messy restaurant table at night, each holding a phone with a calculator open, a very long receipt covered in pen marks in the middle of the table, all looking at the camera with grim serious faces. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

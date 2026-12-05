@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-05-01",
+  "status": "new",
+  "created": "2026-12-05T07:51:00+02:00",
+  "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
+  "headline": "בנק ישראל הקפיא לשנה את המעבר לדואר דיגיטלי בבנקים; ההודעה על ההקפאה תישלח ללקוחות במכתב רשום",
+  "caption": "בנק ישראל הודיע השבוע כי הוא מקפיא לשנה את טיוטת ההוראה שהייתה הופכת את הדואר הדיגיטלי לברירת המחדל עבור רוב לקוחות הבנקים. לדברי גורם בפיקוח על הבנקים, ההחלטה התקבלה אחרי ש\"הובהר לנו שחלק גדול מהציבור עדיין מחפש את הסיסמה לאזור האישי מ-2019\". בשבועות הקרובים יקבל כל לקוח מכתב רשום שבו יוסבר כי הבנק ממשיך לשלוח מכתבים.\nלקוחות שלא יאספו את המכתב מסניף הדואר יקבלו הודעת SMS שתפנה אותם לאזור האישי באתר, שם יוכלו לקרוא את המכתב בגרסה דיגיטלית. \"עשיתי בדיוק מה שביקשו ממני ועברתי לדיגיטלי,\" סיפר גמלאי מקריית אונו, שמעון ביטון, 71. \"עכשיו אני מקבל מכתב שאומר לי להיכנס לאתר כדי לקרוא מכתב שאומר לי שאני מקבל מכתבים.\"",
+  "section": "כלכלה",
+  "visual_brief": "גמלאי עומד ליד תיבת דואר מפוצצת במעטפות של הבנק, מחזיק טלפון ביד אחת ומכתב ביד השנייה, מסתכל למצלמה מיואש",
+  "image_queries": [
+    "overflowing mailbox",
+    "envelopes pile",
+    "senior man letter"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A 71-year-old Israeli retired man standing next to an apartment-building mailbox overflowing with identical bank envelopes, holding a smartphone in one hand and an opened letter in the other, looking at the camera exasperated, fluorescent stairwell light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

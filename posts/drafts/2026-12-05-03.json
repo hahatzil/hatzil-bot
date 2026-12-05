@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-05-03",
+  "status": "new",
+  "created": "2026-12-05T07:53:00+02:00",
+  "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
+  "headline": "המשטרה תפסה בירושלים משאית ובה 15,120 ביצים עם חותמות מזויפות; החקירה מתמקדת בשאלה מי היה קודם",
+  "caption": "המשטרה תפסה בירושלים משאית ובה 15,120 ביצים עם חותמות מזויפות; החקירה מתמקדת בשאלה מי היה קודם",
+  "section": "משטרה",
+  "visual_brief": "שוטר מחזיק ביצה אחת מול המצלמה, ברקע מגשי ביצים רבים בתוך משאית",
+  "image_queries": [
+    "egg trays stacked",
+    "police officer evidence",
+    "eggs carton close"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A serious Israeli police officer standing in the back of a delivery truck stacked with hundreds of egg trays, holding up a single egg toward the camera like evidence, looking at the camera, harsh flashlight. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

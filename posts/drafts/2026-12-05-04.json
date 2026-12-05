@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-05-04",
+  "status": "new",
+  "created": "2026-12-05T07:54:00+02:00",
+  "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
+  "headline": "קו רכבת קלה חדש נחנך בירושלים אחרי שנים של עבודות; העבודות על הקו הבא יתחילו מחר, על הפסים שלו",
+  "caption": "בטקס חגיגי בירושלים נחנך השבוע קו חדש של הרכבת הקלה, באורך של כעשרה קילומטרים ועם 22 תחנות, שמחבר בין תלפיות לגילו. ההתרגשות בקרב התושבים נמשכה כ-40 דקות, עד שבעירייה פורסמה הודעה לפיה העבודות על הקו הבא יחלו כבר מחר בבוקר ויכללו פירוק חלקי של הקו שזה עתה נחנך. \"זה לא סותר, זה משלים,\" הסביר גורם בכיר בצוות התכנון. \"תושבי ירושלים רגילים לעבודות. אם פתאום יהיה שקט, אנחנו עלולים לאבד אותם.\"\nלדברי הגורם, ההסטות הזמניות יימשכו כ-14 חודשים, ויכללו נסיעה ברכבת הקלה החדשה עד תחנה זמנית, שממנה יוצא אוטובוס חלופי לרכבת הקלה החדשה. \"חיכיתי לקו הזה מאז שהבן שלי היה בגן,\" סיפרה תושבת גילו, אורנה פרץ, 58. \"היום הוא מהנדס בפרויקט של הקו הבא.\"",
+  "section": "תחבורה",
+  "visual_brief": "תושבת עומדת חגיגית ליד רכבת קלה חדשה עם סרט אדום, ומאחוריה פועלים כבר חופרים בפסים עם פטיש אוויר",
+  "image_queries": [
+    "construction workers rails",
+    "light rail tram",
+    "red ribbon ceremony"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "A smiling 58-year-old Israeli woman holding scissors next to a cut red ribbon in front of a brand-new light rail tram, while right behind her construction workers in orange vests are already breaking up the tracks with a jackhammer, daytime, looking at the camera. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

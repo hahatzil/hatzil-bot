@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-05-02",
+  "status": "new",
+  "created": "2026-12-05T07:52:00+02:00",
+  "story_url": "https://www.wireisrael.com/news/day/2026-12-03",
+  "headline": "הלמ\"ס: השכר הממוצע במשק עלה ל-14,197 שקל; הלשכה פתחה בחיפושים אחר העובד שמרוויח אותו",
+  "caption": "כך עולה מנתונים שפרסמה הלשכה המרכזית לסטטיסטיקה השבוע, לפיהם השכר הממוצע במשק עלה ב-4.9% באוקטובר, הרבה מעל קצב האינפלציה. לדברי גורם בלשכה, מיד לאחר הפרסום התקבלו במוקד מאות פניות מאזרחים שביקשו לדעת איפה בדיוק נמצא הממוצע ואם אפשר לבקר אותו. \"אנחנו יודעים שהוא קיים, המספרים לא משקרים,\" אמר הגורם. \"יש עדויות שראו אותו בהרצליה פיתוח, כנראה עם קפוצ'ון ותיק גב.\"\nבלשכה הודיעו כי הוקם צוות מיוחד של 12 סטטיסטיקאים שיאתר את העובד בשטח, ואם הוא לא יימצא עד סוף החודש, השכר הממוצע יוכרז כמין בסכנת הכחדה. \"בינתיים מצאנו עובדת מחולון שמרוויחה בדיוק 14,197 שקל,\" סיפר אחד מחברי הצוות, יואב דהן, 44. \"אבל רק כשמחברים את המשכורת שלה ושל בעלה.\"",
+  "section": "כלכלה",
+  "visual_brief": "צוות של סטטיסטיקאים עם אפודים זוהרים ופנסים סורק שדה בלילה, אחד מחזיק תמונה של שטר",
+  "image_queries": [
+    "search party flashlights",
+    "people searching field",
+    "office workers clipboard"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "A search party of five middle-aged Israeli office workers in reflective vests and lanyards holding flashlights and clipboards, standing in a row in an empty field at dusk, looking at the camera seriously as if on a missing-person search. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}
