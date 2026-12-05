@@ -1,6 +1,6 @@
 {
   "id": "2026-12-05-14",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T00:50:00+02:00",
   "story_url": "",
   "headline": "מתמודד במאסטר שף הובהל לבית החולים אחרי ששם את הלב שלו על הצלחת",
@@ -10,5 +10,11 @@
     "media/formats/2026-12-05-14-1.jpg"
   ],
   "image_credit": "user",
-  "editor_note": "התמונה שלך, בכרטיס הרגיל"
+  "editor_note": "התמונה שלך, בכרטיס הרגיל",
+  "media": "media/formats/2026-12-05-14-1.jpg",
+  "tg_message_ids": [
+    1981
+  ],
+  "active_message_id": 1981,
+  "kb": 4
 }
