@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-24",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-05T09:45:00+02:00",
   "story_url": "",
   "headline": "ארכיון המדינה: בן גוריון נתקל בקופיקו לפחות ארבע פעמים",
@@ -11,5 +11,18 @@
   ],
   "image_credit": "user",
   "editor_note": "התמונה שלך, בכרטיס הרגיל",
-  "reel": true
+  "reel": true,
+  "media": "media/formats/2026-12-04-24-1.jpg",
+  "tg_message_ids": [
+    1972,
+    1973
+  ],
+  "active_message_id": 1972,
+  "kb": 4,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-04-24-r1.mp4",
+    "track": "upbeat-pop.mp3",
+    "msg": 1973
+  }
 }
