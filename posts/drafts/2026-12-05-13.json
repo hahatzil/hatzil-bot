@@ -1,6 +1,6 @@
 {
   "id": "2026-12-05-13",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T00:20:00+02:00",
   "story_url": "",
   "headline": "עיריית חולון שמה את התושב במרכז; 40 אלף איש תקועים בכיכר העיר",
@@ -10,5 +10,11 @@
     "media/formats/2026-12-05-13-1.jpg"
   ],
   "image_credit": "user",
-  "editor_note": "התמונה שלך, בכרטיס הרגיל"
+  "editor_note": "התמונה שלך, בכרטיס הרגיל",
+  "media": "media/formats/2026-12-05-13-1.jpg",
+  "tg_message_ids": [
+    1979
+  ],
+  "active_message_id": 1979,
+  "kb": 4
 }
