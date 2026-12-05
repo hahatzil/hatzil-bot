@@ -1,6 +1,6 @@
 {
   "id": "2026-12-04-24",
-  "status": "sent",
+  "status": "published",
   "created": "2026-12-05T09:45:00+02:00",
   "story_url": "",
   "headline": "ארכיון המדינה: בן גוריון נתקל בקופיקו לפחות ארבע פעמים",
@@ -24,5 +24,7 @@
     "media": "media/reels/2026-12-04-24-r1.mp4",
     "track": "upbeat-pop.mp3",
     "msg": 1973
-  }
+  },
+  "ig_post_id": "18111265187366511",
+  "published_as": "reel"
 }
