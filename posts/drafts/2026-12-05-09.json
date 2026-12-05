@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli woman standing by the front door holding car keys, looking at the camera, while behind her down the hallway a man is still putting on one sock, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-05-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-05T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gbd1e28f259699dd8d4cc101c56a1d9aa97e0d028eff48ceaf400f0bea5f99c3c009c7d3f4c43e79b372f43d0b054a8bea16ded6c2bca3a77284f4343f66d9429_1280.jpg",
+      "credit": "Pixabay / sonamabcd"
+    },
+    {
+      "url": "https://pixabay.com/get/g213ec5d8575052d0f718e6b7f59e26818fa68b4f1bc06a1cab415fad6c314bac587456fba01b9712cf85a6b7978be511cd0119f1c180ad8f8a5b2d0028036895_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/gf85c942e350e0b473048752bad93d7068209ee7b641fb8ebc7d673b50e2e55386b76d7fea778ad268ce1509e2ba938c222f26f2f2ef83947f6efa2ca2b73d3cf_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ge96ea03f7ae54fb27bbab808076f8ecc086ecb2dba587fb3aa6d7d9fddcc4f2be0f064f59c761d61a47ad1ed3099f0132f34378e37d33171d39895b9c0430f65_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g7e125798faeb8c6afd44e1e404ae72ea6eaa6219f55a8b01721804260337bd1684bd6d06c068d9ead3ed615604e5dd7449d38547f6a7435b32875cb715d6a9e9_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g89a8b2f0e8e873fbda77086831428ddec8b3a23994845bf991a34bb09f53923a9e32243a14ab1b7624df5f26cabba387ec75ef501eb594a90fa738b9ac73e5e8_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2cf79bff3860de981d5df246aeddd0ac93aec7b03de6c2622ab1c8d75d23b78fb93a6f2ab5875bd6731a312f68f4061a866d158fa47e96be4df60bb7dadbbab6_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/g24d4938c6dd46586574b7198785477d42c82bbe6b887c831ea8144606b83f66a760accce83ddfafcb432661ced6d090be2f33a3f37fa7432ead202805768d2ff_1280.jpg",
+      "credit": "Pixabay / FunkyFocus"
+    },
+    {
+      "url": "https://pixabay.com/get/ga87515105fca06f8aa8a9b3d4b2abacdc60b8c0407ef9bc875578f62835ca50683c9ef097a85a0095e979a86374877a5634671b6f1ea9255da2cf97b2ac0465a_1280.jpg",
+      "credit": "Pixabay / lpegasu"
+    },
+    {
+      "url": "https://pixabay.com/get/g09c15c6120e5044494dcae71964cfe172ff2e6908d43b709d3c3bac4a133c2c258931d7c4b82ffa14fe703d7c6a336537f0659f8a5340132cbcc665e28c36f7d_1280.jpg",
+      "credit": "Pixabay / KairosProducciones"
+    },
+    {
+      "url": "https://pixabay.com/get/g02574775bb7936a1fa0e128b4eee6178115efa9243f3e7d43fc852a75a4af254261c7b4e5972181ad48c7d2167bf462f907a0a681f2c8c2ccaf5f2d7c05b206e_1280.jpg",
+      "credit": "Pixabay / josealbafotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gaa7e18885093d6ba381f1183be60f99c3974106323d6b04dcb753b546cf5bd23513d3baaca81f267d3daa70566f459ee0f8bf43d9a15701ee59a34d6ab31a3f8_1280.jpg",
+      "credit": "Pixabay / _Mukula"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20woman%20standing%20by%20the%20front%20door%20holding%20car%20keys%2C%20looking%20at%20the%20camera%2C%20while%20behind%20her%20down%20the%20hallway%20a%20man%20is%20still%20putting%20on%20one%20sock%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20woman%20standing%20by%20the%20front%20door%20holding%20car%20keys%2C%20looking%20at%20the%20camera%2C%20while%20behind%20her%20down%20the%20hallway%20a%20man%20is%20still%20putting%20on%20one%20sock%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20woman%20standing%20by%20the%20front%20door%20holding%20car%20keys%2C%20looking%20at%20the%20camera%2C%20while%20behind%20her%20down%20the%20hallway%20a%20man%20is%20still%20putting%20on%20one%20sock%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / sonamabcd",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-05-09-v1.jpg",
+  "tg_message_ids": [
+    1956,
+    1957
+  ],
+  "active_message_id": 1956,
+  "kb": 4
 }

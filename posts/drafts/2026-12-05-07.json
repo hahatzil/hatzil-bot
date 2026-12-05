@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a young Israeli couple sitting at a bank clerk's desk signing papers, a single fancy doughnut on a plate in front of them, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-05-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-05T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge5b969148984e39f66d107c1dbf9fbac79ce913c86e6882333241e422146a3b6d046839fa33c7622bb01c68d8f956fc1a2003959b9f5af8032c47a9986109619_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/ga41ed3f58ddc02ee7cfb5290bf679c5666eb46bebbb0f6313cca78030c4cbbefc38d03bfaf89e50e32bbdc1d0ce44e66cab84ea48a7a6efe23ce68f4f4f7cf07_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/g51097a22a8936eb2661e4befc5e634306bdfcfa33f5b7326c51b20ee99ddc16baf4e958149e462d2fc8a024401ee3b2a_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g64d906a426f2807ff4ba7d0a964487143b04026ffad04decc045a466c01bd0d9ff72ffae17a208aedb0192331751eaa7609fbe8c5ecd7cc8b7f2b4afc4d659de_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g5ac4e0137df6b89d4bd29265c308607870fe392d511e037b7b8659cd88eb0bcd5f3a0dc6c92dbf097006d39044d0c5521c059a60c88c2935c5bf9b41303829c5_1280.jpg",
+      "credit": "Pixabay / dangkhoa1848"
+    },
+    {
+      "url": "https://pixabay.com/get/g59d5ae0b0d6dcf74e2f51844b868ca93fbea32f90706204c84e644b96167b5626dc465e5bc96ce2ed3f88bd427a76b67a7517a4a0d058a140aa19487fbba8f62_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gbbb500b6fdb2972a772a92f847fac150529c4e51d0cd880c0141f7c45fbae9a7857074548f57e14cc31bb21062122a46c2fefaab84c40d296507d5941227d90f_1280.jpg",
+      "credit": "Pixabay / Icsilviu"
+    },
+    {
+      "url": "https://pixabay.com/get/g5c49275d44ec26b89c482005dce0970c52330557e30dff7d3dcc2aae1c1e40d6577d4e4b861733db08b3ba2a7fb4a7abf834b687125d3315f7adab094dca4fb5_1280.jpg",
+      "credit": "Pixabay / 1103997"
+    },
+    {
+      "url": "https://pixabay.com/get/g82aa7354ea4350857bb93485de197caa349879f5cfad4453a9c6bec5007fc66d9d38125b24821cbd6fbc37123cecfa19345eac70e11e30f6cbb485cb8c6a9c3a_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g902aa95e678ed981b60154d429f3982e653ffced67d11bb79871684a81bcbda3173b1b1030039d1f59279d1c524d78167a49cdf9c746ef0a0a957437f0d432f1_1280.jpg",
+      "credit": "Pixabay / OmarMedinaFilms"
+    },
+    {
+      "url": "https://pixabay.com/get/g7cd868bdb36ae4a3dbf585a2571042d64dd3b58665e5e90ddd897928ca51419602eab9d03bca01c220ddb6e749a66680b701b8d918b69d4332d005412cb5771a_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gd9c731d0a4216cd7ed38d2760b7eb2eef9e6aa168f8e1b65adacd4c1a6ac646deccecb9e8800fac9fdf12ffa22825339_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20sitting%20at%20a%20bank%20clerk%27s%20desk%20signing%20papers%2C%20a%20single%20fancy%20doughnut%20on%20a%20plate%20in%20front%20of%20them%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20sitting%20at%20a%20bank%20clerk%27s%20desk%20signing%20papers%2C%20a%20single%20fancy%20doughnut%20on%20a%20plate%20in%20front%20of%20them%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20sitting%20at%20a%20bank%20clerk%27s%20desk%20signing%20papers%2C%20a%20single%20fancy%20doughnut%20on%20a%20plate%20in%20front%20of%20them%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StockSnap",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-05-07-v1.jpg",
+  "tg_message_ids": [
+    1952,
+    1953
+  ],
+  "active_message_id": 1952,
+  "kb": 4
 }

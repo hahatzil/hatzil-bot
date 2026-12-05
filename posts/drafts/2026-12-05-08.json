@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a crowded snowy mountain slope with dozens of Israeli families, the snow trampled to brown mud, a kid holding up a tiny snowball to the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-05-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-05T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g0fc4f28a5872ec9d10f7ee3da7a064c84d723f366237da2e24315bc235f99ef773df2ba3313daacb08f10422d4bb17e97a3d5042b9caee08f77ca97dd15e6372_1280.jpg",
+      "credit": "Pixabay / ahmetyuksek"
+    },
+    {
+      "url": "https://pixabay.com/get/g273d1a76869c9af810b2d21d21cdc43f22e62cc607b70b3a8dc351cad2367ac937a3a3d456f873cf5fb72d0e5d09cdb813e0fce1a216dd4609bef6d4cd24b939_1280.jpg",
+      "credit": "Pixabay / MariLari"
+    },
+    {
+      "url": "https://pixabay.com/get/g32b16cfb21e8688425fdbadd34776e720a2127413ddcb3f85eb1af192850f50b30a1d6e8120f963637a1646a4b0bcf1b67251ebfdcc09811f4db7cf6548e743a_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g5f8aba1a4e6d4908ad53976014d8f046ac26d93114c9761c73fc57446dad4e80d51ed4ba8d496402eff080ddf790ab814a245c31942782c6e32899f958e49f78_1280.jpg",
+      "credit": "Pixabay / Nick115"
+    },
+    {
+      "url": "https://pixabay.com/get/g6ec87e4d16d72535d0d6d8cc3579dd265f7c014e512f7ef25a3a9f905f87b527ac1a6adfe1410187160164c399c9ccf7895bbb913df3f93538623af30959e60e_1280.jpg",
+      "credit": "Pixabay / luxstorm"
+    },
+    {
+      "url": "https://pixabay.com/get/g1342c2540fcf563a60a88f74ab93e2edf43e8f0e8b774d86c046a18946034b0c96f896ef086aa6761a54f1f0666d6cdaed9be65cdc8f2dd0cc5db8ec7824e4b7_1280.jpg",
+      "credit": "Pixabay / jeejong58"
+    },
+    {
+      "url": "https://pixabay.com/get/g27fa7fc936dfb0efecdfdbfed3d3f7cd7298fd9022aeab032ff5204f2e0a8abbe924d2cb61201f84e29528256489e105988a30131e460e6f61903246c0f3d276_1280.jpg",
+      "credit": "Pixabay / Coretto_83"
+    },
+    {
+      "url": "https://pixabay.com/get/gc89119204737bf342bece0e353d48525c54167f00eeee98f0002b6904e4abf22c834afd6bc54ea6237a0edb3f291d62086372365e53680dbfaa4a9eb15186380_1280.jpg",
+      "credit": "Pixabay / Sponchia"
+    },
+    {
+      "url": "https://pixabay.com/get/g28d940b650f1ebb7d06d10f0992b27e2877f0a2f48b2e690613772dbb82f94578f73d13c25dcf36656bc7b57668ef9a5c898dc4f835e99a73799c8184e848ddb_1280.jpg",
+      "credit": "Pixabay / Squishycollars"
+    },
+    {
+      "url": "https://pixabay.com/get/gc1e3b303b5df33e80e347a3aaab67846d13de74e2a5e59cf0a717ff4e41c808a7b75da5b706056c531194d7206cb60cab794a09d5945d29f1c3f7d2e68d53119_1280.jpg",
+      "credit": "Pixabay / stills_by_suki"
+    },
+    {
+      "url": "https://pixabay.com/get/ge18a43dce7eeebab450750e4dd746bc000e0d503bbadac6cb61e78dbae22bcbedbfb9f1b76ec123829fbf0c4cc683eaf470e3cf7b914ae6abb2b4a0a5b2adaba_1280.jpg",
+      "credit": "Pixabay / MemoryCatcher"
+    },
+    {
+      "url": "https://pixabay.com/get/g8596fd46be97571db854b903e61afc7af6f5e5d5006c753501a468d81a764d44f042f52a6986ffd6cc82c4d5c8048b27fb5c52f4e0cbc1d48a71c07fe451eae3_1280.jpg",
+      "credit": "Pixabay / pasja1000"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20snowy%20mountain%20slope%20with%20dozens%20of%20Israeli%20families%2C%20the%20snow%20trampled%20to%20brown%20mud%2C%20a%20kid%20holding%20up%20a%20tiny%20snowball%20to%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20snowy%20mountain%20slope%20with%20dozens%20of%20Israeli%20families%2C%20the%20snow%20trampled%20to%20brown%20mud%2C%20a%20kid%20holding%20up%20a%20tiny%20snowball%20to%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20snowy%20mountain%20slope%20with%20dozens%20of%20Israeli%20families%2C%20the%20snow%20trampled%20to%20brown%20mud%2C%20a%20kid%20holding%20up%20a%20tiny%20snowball%20to%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ahmetyuksek",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-05-08-v1.jpg",
+  "tg_message_ids": [
+    1954,
+    1955
+  ],
+  "active_message_id": 1954,
+  "kb": 4
 }

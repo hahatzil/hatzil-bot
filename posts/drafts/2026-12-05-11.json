@@ -51,7 +51,67 @@
   ],
   "ai_prompt": "the lobby of an old Israeli apartment building with mailboxes and a small plate of doughnuts on a ledge, softly out of focus, no people",
   "id": "2026-12-05-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-05T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g53f4b9832d0747b756cca370eddd054ff7a80369beaff4c7e86bbc6fe2040a4a853760d0ac8d778700495d8cfc03f9056b90e4c99b00bc83078f110fec2aa060_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g78334a83686e581e4fab15b63ecfcf2f06b3d002a472a025d81be5e0f0d86ac8a5d2e74a1cdf0e88adb531e4735f3683bf71e994a3b5c2fefd032d121719ea9d_1280.jpg",
+      "credit": "Pixabay / MyriChagnon"
+    },
+    {
+      "url": "https://pixabay.com/get/gb17e6d4a47b0371256454a9abe206a1cb39baf871e0f6b59d2111e7442fbc24ef0bdd4b486ffe8b8128079fa748b8aeb92f26fbb065ccd0c28c2a543c23ee32e_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/gb46e48e8fe531456c662ac96935d119d612a256d3d9f327560c96788fcc74e7f7c26e2b273c0fdf8871a455e4088b1135bd5c7f44dc67242a3554fe1266cd889_1280.jpg",
+      "credit": "Pixabay / urbextrav"
+    },
+    {
+      "url": "https://pixabay.com/get/g419bb222fd124159588b589a574c4d25f65fd5887fe95b146e4ed6a2ec045f9612d22e7c8aeac2700642f12345fca6b37ebfdc97cb3b14b809540898291793bd_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/ga3452e401e0c429d52b78aece477f35efa709d5f72e453186636add07b4a236803de53aceccd9e1c1afca6b6682b0ecf96ad875238d3b308be9b6ef1275924da_1280.jpg",
+      "credit": "Pixabay / kerut"
+    },
+    {
+      "url": "https://pixabay.com/get/g11535433731ec3506c568da7476f2f375e49a0aad046a6237a9713233bef04a870ed1a6f1896ccc3bc54348d8f5292521eefa0c637a2a1761e46924db697b90a_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/gb6b83c51a7cbc8c8a3618cf321ad6a716455b070b06cd7c678d24caaefe7981de56a43abd945b422d1a09f326cd7b8773e2826a38ee6d9c2007a4d86970ac24e_1280.jpg",
+      "credit": "Pixabay / stokpic"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20lobby%20of%20an%20old%20Israeli%20apartment%20building%20with%20mailboxes%20and%20a%20small%20plate%20of%20doughnuts%20on%20a%20ledge%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20lobby%20of%20an%20old%20Israeli%20apartment%20building%20with%20mailboxes%20and%20a%20small%20plate%20of%20doughnuts%20on%20a%20ledge%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/the%20lobby%20of%20an%20old%20Israeli%20apartment%20building%20with%20mailboxes%20and%20a%20small%20plate%20of%20doughnuts%20on%20a%20ledge%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-05-11-v1.jpg",
+  "tg_message_ids": [
+    1964,
+    1965
+  ],
+  "active_message_id": 1964,
+  "kb": 4
 }

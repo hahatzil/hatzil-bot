@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli mother in her 60s in her kitchen pinching the cheek of her son, a young engineer in a hoodie holding a laptop, both looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-05-12",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-05T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g2b4b34d893e7736a2f5c2393f5703ddac2ef493d197224a5a8b074ad8106121bd630b2765cd879a3b192165cff05a21206013ad9ccd08b04c6f517bfd31dfcd7_1280.jpg",
+      "credit": "Pixabay / chillla70"
+    },
+    {
+      "url": "https://pixabay.com/get/gd235e843fb0858c2c7927928e93e72fe5ee2a6b6899f61598844acda4fa64fa13eaba355ec0f0973b4e9ab639aa4a643e7f33b2b10b5b54d81513b37476e8242_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g30930d1916c7431ea72973819917a8e0099f2b4ed4da54421b4cf4d9e7ad3a194c34491944e80e45a11ae4f13d4fc61d8ef90a9c795ba96921769a1d256b1cb1_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/gdaa9b70da38ebf1ae332da9b4e387826ae9f5133b4dcb33329e91e7ceadecc12c4091efbcf4913a32dee59feeab173d455bb02674c507b663ac715f72be2f65c_1280.jpg",
+      "credit": "Pixabay / marvelmozhko"
+    },
+    {
+      "url": "https://pixabay.com/get/g0afdda86697ddf4fb63017b8adff9502d44a07821b958ac3b6258eb7a99b52baca688bb99b08eb7d539ffab046464a80496538624603e93571dfb38cb6b780ed_1280.jpg",
+      "credit": "Pixabay / Carla_Manneh"
+    },
+    {
+      "url": "https://pixabay.com/get/g13315c645b6e3bf327c9f8a3a3f3099d0202a5471ea6e0e17f65039fd4cf4187a25019f5c723e40fc02b12c29adbc4abd8b158c14abe6e8e7b736a17a8ed0e0d_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/gd43815a2e70faa053af41e36cb3eb2b7ff34a61f36b64f28204c51a9c41281baf0a5a0d8488a5d1626ddc755b8caf7896e4bc75cb40b39b7a8710ee96d28e12c_1280.jpg",
+      "credit": "Pixabay / AlisaDyson"
+    },
+    {
+      "url": "https://pixabay.com/get/g90d3827aa012dc298b764caac0b556e920978610f6f5276b369bf7aa30c39d0991cfa36e6ba7dd060af5f97338cc8eb0f000d7ae9b0540db05d75bf557930bca_1280.jpg",
+      "credit": "Pixabay / neelam279"
+    },
+    {
+      "url": "https://pixabay.com/get/gc2db91d89ad5459e020b426884bfd61dc6c4307c6517519dfb9c0e0f3b47f9e7be356f6c176655c2ec277ead8bac4e29583ca5309e22dcc69f27c33a8046f975_1280.jpg",
+      "credit": "Pixabay / karriezhu"
+    },
+    {
+      "url": "https://pixabay.com/get/geb12361387e20122515193876bf6019d6d0a4028485d8d252b27b5bf2fa2b54a19473edb1cc770e4be203ffe13353e3584c4d2b2b7c495a9faa3d5ed77bfd203_1280.jpg",
+      "credit": "Pixabay / justamonster"
+    },
+    {
+      "url": "https://pixabay.com/get/ga2d83175e60c211072c3e1e988e356cb543a7764a54d1c80cc0ded7ea46206fc6748ca5af57b5462af0868e92102c68a79b3d5814230337dbf148d39ddf07b86_1280.jpg",
+      "credit": "Pixabay / ahmetyuksek"
+    },
+    {
+      "url": "https://pixabay.com/get/gc6351a2f91196bde99668aa410dc39d386907ab8855482d3ae20602f08074f1f4ac82ace4c5767a46eac23b1c9015fcd8f6ec4409c7adf4043d7f0501c432283_1280.jpg",
+      "credit": "Pixabay / kaboompics"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20mother%20in%20her%2060s%20in%20her%20kitchen%20pinching%20the%20cheek%20of%20her%20son%2C%20a%20young%20engineer%20in%20a%20hoodie%20holding%20a%20laptop%2C%20both%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20mother%20in%20her%2060s%20in%20her%20kitchen%20pinching%20the%20cheek%20of%20her%20son%2C%20a%20young%20engineer%20in%20a%20hoodie%20holding%20a%20laptop%2C%20both%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20mother%20in%20her%2060s%20in%20her%20kitchen%20pinching%20the%20cheek%20of%20her%20son%2C%20a%20young%20engineer%20in%20a%20hoodie%20holding%20a%20laptop%2C%20both%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / chillla70",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-05-12-v1.jpg",
+  "tg_message_ids": [
+    1966,
+    1967
+  ],
+  "active_message_id": 1966,
+  "kb": 4
 }

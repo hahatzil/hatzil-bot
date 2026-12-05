@@ -29,7 +29,26 @@
   ],
   "ai_prompt": "a tired man in a suit at a cluttered government desk late at night, a long handwritten to-do list taped to the lamp, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-05-10",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-05T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "slides": [
+    "media/formats/2026-12-05-10-1.jpg",
+    "media/formats/2026-12-05-10-2.jpg",
+    "media/formats/2026-12-05-10-3.jpg",
+    "media/formats/2026-12-05-10-4.jpg",
+    "media/formats/2026-12-05-10-5.jpg"
+  ],
+  "media": "media/formats/2026-12-05-10-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    1958,
+    1959,
+    1960,
+    1961,
+    1962,
+    1963
+  ],
+  "active_message_id": 1963,
+  "kb": 4
 }
