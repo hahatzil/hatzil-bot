@@ -1,0 +1,57 @@
+{
+  "layout": "social",
+  "section": "שכונה",
+  "headline": "שכנה השאירה סופגניות בלובי; הוועד פתח בחקירה",
+  "banners": [
+    "שכנה השאירה סופגניות בלובי;",
+    "ועד הבית פתח בחקירה,",
+    "ודירה 4 כבר בחשד."
+  ],
+  "social": {
+    "style": "chat",
+    "name": "ועד הבית רח' הגפן 8 🏢",
+    "subtitle": "24 משתתפים",
+    "messages": [
+      {
+        "name": "רותי דירה 2",
+        "text": "השארתי בלובי סופגנייה לכל דירה 🍩 חג שמח!",
+        "time": "18:02",
+        "color": "#e67e22"
+      },
+      {
+        "name": "משה דירה 9",
+        "text": "ספרתי 11. אנחנו 12 דירות",
+        "time": "18:40",
+        "color": "#2980b9"
+      },
+      {
+        "name": "אורית דירה 6",
+        "text": "ראיתי את דירה 4 עולה עם שתיים",
+        "time": "18:41",
+        "color": "#8e44ad"
+      },
+      {
+        "name": "דירה 4",
+        "text": "אחת שלי. השנייה של דירה 7, הם אף פעם לא עונים בקבוצה",
+        "time": "18:43",
+        "color": "#27ae60"
+      },
+      {
+        "name": "דירה 7",
+        "text": "אנחנו פה",
+        "time": "18:43",
+        "color": "#c0392b"
+      }
+    ]
+  },
+  "caption": "אחרי חקירה של 40 דקות הוחלט לחלק את הסופגנייה ה-12 שוויונית בין כל הדיירים. כל אחד קיבל פירור, ודירה 4 קיבלה שניים.",
+  "image_queries": [
+    "apartment building lobby mailboxes",
+    "stairwell israeli building"
+  ],
+  "ai_prompt": "the lobby of an old Israeli apartment building with mailboxes and a small plate of doughnuts on a ledge, softly out of focus, no people",
+  "id": "2026-12-05-11",
+  "status": "new",
+  "created": "2026-12-05T07:55:00+02:00",
+  "story_url": ""
+}

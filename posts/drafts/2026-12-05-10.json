@@ -1,0 +1,35 @@
+{
+  "section": "פוליטיקה",
+  "headline": "המשימות של איזנקוט עד שהמנדט פוקע ביום ראשון:",
+  "caption": "המנדט להרכבת הממשלה פוקע ביום ראשון. בלשכת איזנקוט מסרו שהם \"אופטימיים\", ומיד ביקשו לדעת איך כותבים את זה בלי שזה יישמע כמו הודעה על בחירות.",
+  "carousel": [
+    {
+      "text": "המשימות של איזנקוט עד שהמנדט פוקע ביום ראשון:",
+      "query": "man office checklist tired"
+    },
+    {
+      "text": "לשכנע את יהדות התורה להתגייס. לממשלה בלבד.",
+      "query": "empty government meeting table"
+    },
+    {
+      "text": "למצוא משרד לסיעת ביחד. מה שנשאר מהסיעה עדיין מחפש חניה.",
+      "query": "empty office room boxes"
+    },
+    {
+      "text": "פגישה שלישית עם נתניהו. הוא ביקש כמה שבועות להיערך אליה.",
+      "query": "calendar pages flipping"
+    },
+    {
+      "text": "אם הכל נכשל: בחירות. את הקלפיות מהפעם הקודמת עוד לא פירקו.",
+      "query": "ballot box polling station"
+    }
+  ],
+  "image_queries": [
+    "man office checklist tired"
+  ],
+  "ai_prompt": "a tired man in a suit at a cluttered government desk late at night, a long handwritten to-do list taped to the lamp, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-05-10",
+  "status": "new",
+  "created": "2026-12-05T07:55:00+02:00",
+  "story_url": ""
+}

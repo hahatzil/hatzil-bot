@@ -1,0 +1,17 @@
+{
+  "section": "חברה",
+  "headline": "תושב קריית אונו אמר \"אני כבר יוצא\" לפני 40 דקות; המשפחה הכריזה עליו כנעדר",
+  "caption": "לפי המשפחה, הוא נראה לאחרונה בחדר השינה, מחפש גרביים. מתנדבי זק\"א המשפחתי סרקו את המסדרון ומצאו אותו מול המראה. \"הוא כבר בדרך\", מסרה אשתו, \"מאז השבע\".",
+  "visual_brief": "man looking in mirror getting dressed",
+  "image_queries": [
+    "man looking in mirror getting dressed",
+    "woman waiting at door with keys",
+    "man putting on socks"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli woman standing by the front door holding car keys, looking at the camera, while behind her down the hallway a man is still putting on one sock, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-05-09",
+  "status": "new",
+  "created": "2026-12-05T07:55:00+02:00",
+  "story_url": ""
+}
