@@ -32,7 +32,7 @@ def buttons(draft_id, simple=False):
         {"text": "📝 תקן טקסט", "callback_data": f"edc:{draft_id}"},
         {"text": "🎨 החלף צבע", "callback_data": f"thm:{draft_id}"},
     ], [
-        {"text": "📷 שלח תמונה משלך", "callback_data": f"own:{draft_id}"},
+        {"text": "📷 תמונה משלי ופרסום", "callback_data": f"own:{draft_id}"},
     ], REEL_ROW(draft_id)]}
 
 
