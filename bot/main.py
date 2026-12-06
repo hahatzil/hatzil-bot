@@ -11,7 +11,8 @@ WARNINGS = []
 HELP = ("עריכה: השב (Reply) להודעה של הפוסט עם\n"
         "• טקסט חדש — מחליף את הכותרת\n"
         "• קפשן: ... — מחליף את הקפשן\n"
-        "• תמונה — מחליף את התמונה (או הכפתור 📷 שלח תמונה משלך)\n"
+        "• תמונה — מחליף את התמונה ומחכה לאישור\n"
+        "• 📷 תמונה משלי ופרסום — שולחים תמונה והפוסט עולה מיד\n"
         "• פרסם — מפרסם (עובד גם בתשובה לתמונה מתוך קרוסלה)\n"
         "• 🎬 רילז: הכפתור הופך את הפוסט לסרטון עם מוזיקה. "
         "שיר משלך: שלח קובץ אודיו כתשובה לפוסט או לרילז")
@@ -308,7 +309,7 @@ def send_alternatives(d, max_stock=5, max_ai=0):
     d.setdefault("tg_message_ids", []).append(mid)
 
 
-KEYBOARD_VERSION = 5  # 4: reel button, 5: own-photo button
+KEYBOARD_VERSION = 6  # 4: reel button, 5: own-photo button, 6: own photo publishes at once
 
 
 def refresh_keyboards():
@@ -595,7 +596,7 @@ def on_callback(cb):
         telegram.answer(cb["id"], "שלח את הטקסט החדש כתשובה")
     elif action == "own":
         mid = telegram.ask_photo("📷 שלח כאן את התמונה שלך כתשובה להודעה הזו (📎 ← תמונה). "
-                                 "אשים אותה בפוסט ואשלח לך את הגרסה החדשה עם כפתור ✅ פרסם.", reply_to=old_mid)
+                                 "אשים אותה בפוסט ואפרסם באינסטגרם מיד, בלי שלב בדיקה.", reply_to=old_mid)
         d.setdefault("tg_message_ids", []).append(mid)
         d.setdefault("edit_prompts", {})[str(mid)] = "image"
         telegram.answer(cb["id"], "מחכה לתמונה")
@@ -661,11 +662,12 @@ def on_message(msg):
         if make_version(d, new_image=telegram.download_photo(ifile)):
             if old_mid:
                 telegram.clear_buttons(old_mid)
-            send(d)
             if d.get("status") == "needs_image":
                 d["status"] = "sent"
-            done = telegram.send("✔ התמונה שלך בפוסט. אם זה נראה טוב, לחץ ✅ פרסם בהודעה שמעל.",
-                                 reply_to=d["active_message_id"])["message_id"]
+            # Instagram fetches the image from GitHub, so it is published right after this run saves it
+            d["publish_pending"] = True
+            done = telegram.send("✔ קיבלתי. הפוסט עם התמונה שלך עולה לאינסטגרם, אעדכן כאן כשיתפרסם.",
+                                 reply_to=reply["message_id"])["message_id"]
             d["tg_message_ids"].append(done)
         else:
             telegram.send("לא הצלחתי לפתוח את התמונה. נסה לשלוח אותה שוב.", reply_to=reply["message_id"])
@@ -714,6 +716,32 @@ def on_message(msg):
         if d.get("status") == "needs_image":
             d["status"] = "sent"
     store.save(d)
+
+
+def publish_pending(wait=90):
+    """Posts whose image the editor sent with the 📷 button: publish as soon as the image is online."""
+    import time
+    for d in store.load_all():
+        if not d.get("publish_pending") or d.get("status") not in ("sent", "needs_image"):
+            continue
+        url = config.raw_url(d["media"])
+        deadline = time.time() + wait
+        while True:
+            try:
+                ok = requests.head(url, timeout=20).status_code == 200
+            except Exception:
+                ok = False
+            if ok or time.time() > deadline:
+                break
+            time.sleep(10)
+        if not ok:
+            continue   # not online yet: the next run tries again
+        d.pop("publish_pending")
+        try:
+            publish(d, None)
+        except Exception as e:
+            telegram.send(f"שגיאה בפרסום:\n{str(e)[:300]}", reply_to=d.get("active_message_id"))
+        store.save(d)
 
 
 def poll():
@@ -781,6 +809,11 @@ def write_status(**kw):
 
 
 if __name__ == "__main__":
+    import sys
+    if "--publish-pending" in sys.argv:   # second step of the workflow, after the new images were pushed
+        if config.TELEGRAM_TOKEN and config.TELEGRAM_CHAT_ID:
+            publish_pending()
+        raise SystemExit(0)
     status = {"token_set": bool(config.TELEGRAM_TOKEN), "chat_id_set": bool(config.TELEGRAM_CHAT_ID),
               "pexels_set": bool(config.PEXELS_KEY), "pixabay_set": bool(config.PIXABAY_KEY), "instagram_set": config.ig_enabled()}
     if not config.TELEGRAM_TOKEN:
@@ -791,6 +824,7 @@ if __name__ == "__main__":
         status["bot"] = telegram.whoami()
         poll()
         if config.TELEGRAM_CHAT_ID:
+            publish_pending(wait=0)   # leftovers from a run whose image was not online in time
             process_new()
             refresh_keyboards()
             process_rerenders()

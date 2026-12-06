@@ -60,3 +60,19 @@ jobs:
             git pull --rebase
             git push
           fi
+
+      - name: Publish posts that got the editor's photo
+        if: success()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          python -m bot.main --publish-pending
+          git add posts state media
+          if ! git diff --cached --quiet; then
+            git commit -m "bot: publish editor-photo posts"
+            git pull --rebase
+            git push
+          fi
