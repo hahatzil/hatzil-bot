@@ -1,6 +1,6 @@
 {
   "id": "2026-12-07-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-07T01:35:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -13,5 +13,81 @@
     "woman eating fries",
     "man empty plate"
   ],
-  "ai_prompt": "An Israeli couple in their 30s at a casual Tel Aviv restaurant table: the woman, smiling innocently, holds a fork overloaded with food taken from the man's plate, while he looks straight at the camera with a tired, resigned face over his nearly empty plate of steak and fries; her own plate holds only a small salad. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people."
+  "ai_prompt": "An Israeli couple in their 30s at a casual Tel Aviv restaurant table: the woman, smiling innocently, holds a fork overloaded with food taken from the man's plate, while he looks straight at the camera with a tired, resigned face over his nearly empty plate of steak and fries; her own plate holds only a small salad. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gba6b54979128911dfbbb858a0d7366c51b6020e9ca385cd3a101b0d9b2ab0d17908e25d1adddc47b8901b670d3265c4e98adebddf55da714f23c1c746b9c6add_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/gc40c757e48f8a48587669812ad638ffc6e0631b6aa1778021bae07356c08e9dc31cced93b27dbf675e7c5421bb6e719a2aea553b35ceff99d073c0dcbe957ae3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga3408ea90262b02ff94abd093205500ea56eb2c62abd35b6c8e52484c9cd23c8f4fb1cfc8e5bdb51a5fb3f03e9a3bde7dca510d4637170d9f84a5ebf81027d26_1280.jpg",
+      "credit": "Pixabay / wgbieber"
+    },
+    {
+      "url": "https://pixabay.com/get/g3f7a35a4d96395c716b14af94158dfc5180e60a5982629522fa69fca508a93b073681c8a0b5c05c402f7629600ea18c4f1e4abde50c2564f567acf3cca93e12d_1280.jpg",
+      "credit": "Pixabay / ua_Bob_Dmyt_ua"
+    },
+    {
+      "url": "https://pixabay.com/get/gf6f8b111a0d5bcf132a498ca48056483de79cd6a4ed8e7cc9ca3cfc5bef8366a06ffc496df8d49f4add1f533683b9f780a7a7f71ab069f4f78d277ee919e3b68_1280.jpg",
+      "credit": "Pixabay / agence-jaweb"
+    },
+    {
+      "url": "https://pixabay.com/get/g9e83c32fe00e4cf7382a05bd81f86190e8b8ffde2e10c521357700dea5bdb5b95c58388c6ccde8320a36f2d20b851f2642b2dc297b5e1986696522eec10ec238_1280.jpg",
+      "credit": "Pixabay / laurentvalentinjospi0"
+    },
+    {
+      "url": "https://pixabay.com/get/g40be0b0cf210220f7f698053479972bf5a2a8747a98f7a2042a432d40266455fafb099a09287ade84794a3f95114688d4d2f57469e692809de87d53e0992005c_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gb983502b87dd3bc1bf8b8991d4a42575b7333bb7bc32cd3f8e560269e88b8f2bae1a855ef1bc6c4b7b2b3d52731d312e82e5c2379a2d5e643c1428808ed5d774_1280.jpg",
+      "credit": "Pixabay / 47313974"
+    },
+    {
+      "url": "https://pixabay.com/get/g90171fff7ef751e5f990f89462c66a94915f156b320729c5fdc1c3b0e24801686ab5054e4cc06cf2e4b346acf546abdc55e2d3f7fb5325643f6ed6d6cf190d2b_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g0cd09a33eb49c91e0bd0f49bfc486dddac538bd71cbc4ebe4d1dd1637466136603f5ea6175387c47519e0048e5394fe64fd4224920b5818bbd0aae0c820a80a5_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g098355e4bc3da4899fb97c6387f6a5a5b046066415a413e1c6dc469cf67b48b2cb8edb95c6ab6ddb0d14f7cfebc9bbbfa1208fccd43ab55c2291d4ea1be36960_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g7e96b57a67d6fce111e079675a41a480b3453e878fe8829279e12c475db8fdb7baaa9cd0bf2aaa42362dc6571c01eee0f58452aaa17acc7190d51e1c924e44fc_1280.jpg",
+      "credit": "Pixabay / Hans"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20couple%20in%20their%2030s%20at%20a%20casual%20Tel%20Aviv%20restaurant%20table%3A%20the%20woman%2C%20smiling%20innocently%2C%20holds%20a%20fork%20overloaded%20with%20food%20taken%20from%20the%20man%27s%20plate%2C%20while%20he%20looks%20straight%20at%20the%20camera%20with%20a%20tired%2C%20resigned%20face%20over%20his%20nearly%20empty%20plate%20of%20steak%20and%20fries%3B%20her%20own%20plate%20holds%20only%20a%20small%20salad.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20couple%20in%20their%2030s%20at%20a%20casual%20Tel%20Aviv%20restaurant%20table%3A%20the%20woman%2C%20smiling%20innocently%2C%20holds%20a%20fork%20overloaded%20with%20food%20taken%20from%20the%20man%27s%20plate%2C%20while%20he%20looks%20straight%20at%20the%20camera%20with%20a%20tired%2C%20resigned%20face%20over%20his%20nearly%20empty%20plate%20of%20steak%20and%20fries%3B%20her%20own%20plate%20holds%20only%20a%20small%20salad.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20couple%20in%20their%2030s%20at%20a%20casual%20Tel%20Aviv%20restaurant%20table%3A%20the%20woman%2C%20smiling%20innocently%2C%20holds%20a%20fork%20overloaded%20with%20food%20taken%20from%20the%20man%27s%20plate%2C%20while%20he%20looks%20straight%20at%20the%20camera%20with%20a%20tired%2C%20resigned%20face%20over%20his%20nearly%20empty%20plate%20of%20steak%20and%20fries%3B%20her%20own%20plate%20holds%20only%20a%20small%20salad.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Surprising_Media",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-07-01-v1.jpg",
+  "tg_message_ids": [
+    2028,
+    2029
+  ],
+  "active_message_id": 2028,
+  "kb": 5
 }

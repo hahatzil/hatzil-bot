@@ -1,6 +1,6 @@
 {
   "id": "2026-12-07-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-07T01:35:00+02:00",
   "story_url": "",
   "needs_ai_image": true,
@@ -13,5 +13,33 @@
     "bohemian woman scarf",
     "twins awkward meeting"
   ],
-  "ai_prompt": "A woman in her early 40s in a loose bohemian dress, beaded necklace and scarf standing in line at a coffee stall in a rustic Israeli village market, face to face with an identical copy of herself holding a small paper bag; both women turn to look straight at the camera with the same awkward, embarrassed half-smile. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people."
+  "ai_prompt": "A woman in her early 40s in a loose bohemian dress, beaded necklace and scarf standing in line at a coffee stall in a rustic Israeli village market, face to face with an identical copy of herself holding a small paper bag; both women turn to look straight at the camera with the same awkward, embarrassed half-smile. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people.",
+  "candidates": [
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20woman%20in%20her%20early%2040s%20in%20a%20loose%20bohemian%20dress%2C%20beaded%20necklace%20and%20scarf%20standing%20in%20line%20at%20a%20coffee%20stall%20in%20a%20rustic%20Israeli%20village%20market%2C%20face%20to%20face%20with%20an%20identical%20copy%20of%20herself%20holding%20a%20small%20paper%20bag%3B%20both%20women%20turn%20to%20look%20straight%20at%20the%20camera%20with%20the%20same%20awkward%2C%20embarrassed%20half-smile.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20woman%20in%20her%20early%2040s%20in%20a%20loose%20bohemian%20dress%2C%20beaded%20necklace%20and%20scarf%20standing%20in%20line%20at%20a%20coffee%20stall%20in%20a%20rustic%20Israeli%20village%20market%2C%20face%20to%20face%20with%20an%20identical%20copy%20of%20herself%20holding%20a%20small%20paper%20bag%3B%20both%20women%20turn%20to%20look%20straight%20at%20the%20camera%20with%20the%20same%20awkward%2C%20embarrassed%20half-smile.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20woman%20in%20her%20early%2040s%20in%20a%20loose%20bohemian%20dress%2C%20beaded%20necklace%20and%20scarf%20standing%20in%20line%20at%20a%20coffee%20stall%20in%20a%20rustic%20Israeli%20village%20market%2C%20face%20to%20face%20with%20an%20identical%20copy%20of%20herself%20holding%20a%20small%20paper%20bag%3B%20both%20women%20turn%20to%20look%20straight%20at%20the%20camera%20with%20the%20same%20awkward%2C%20embarrassed%20half-smile.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "AI",
+  "ai_image": true,
+  "version": 1,
+  "media": "media/2026-12-07-02-v1.jpg",
+  "tg_message_ids": [
+    2030,
+    2031
+  ],
+  "active_message_id": 2030,
+  "kb": 5
 }
