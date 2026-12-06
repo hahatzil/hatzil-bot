@@ -1,6 +1,6 @@
 {
   "id": "2026-12-06-04",
-  "status": "sent",
+  "status": "published",
   "created": "2026-12-06T07:40:00+02:00",
   "story_url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-06",
   "headline": "11 מעלות וגשם בירושלים; משרד החוץ פרסם אזהרת מסע לתושבי תל אביב",
@@ -98,5 +98,7 @@
     "media": "media/reels/2026-12-06-04-r1.mp4",
     "track": "drama-tension.mp3",
     "msg": 2019
-  }
+  },
+  "ig_post_id": "17981217048154728",
+  "published_as": "reel"
 }
