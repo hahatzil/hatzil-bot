@@ -1,0 +1,17 @@
+{
+  "section": "פוליטיקה",
+  "headline": "איזנקוט מתכוון להשביע ממשלה השבוע; הכיסאות כבר הוזמנו, הרוב עוד לא",
+  "caption": "בלשכת ראש הממשלה המיועד מסרו כי השולחן בחדר הממשלה כבר נמדד והשמות על הכרטיסים הודפסו בעיפרון. ספק הריהוט הבהיר שאפשר להחזיר כיסאות עד 14 יום, \"כמו בכל פעם\".",
+  "visual_brief": "empty chairs conference table",
+  "image_queries": [
+    "empty chairs conference table",
+    "government meeting room empty",
+    "workers carrying chairs"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "two workers carrying stacked office chairs into an empty government meeting room with a long table, one looks at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-06-07",
+  "status": "new",
+  "created": "2026-12-06T07:55:00+02:00",
+  "story_url": ""
+}

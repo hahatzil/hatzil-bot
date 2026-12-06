@@ -1,0 +1,55 @@
+{
+  "layout": "social",
+  "section": "כלכלה",
+  "headline": "המשכורת נכנסה ב-08:00; עד 08:04 היא כבר יצאה לחופשה",
+  "banners": [
+    "המשכורת נכנסה ב-08:00;",
+    "עד 08:04 היא כבר",
+    "הספיקה לצאת לחופשה."
+  ],
+  "social": {
+    "style": "notify",
+    "date": "יום ראשון, 6 בדצמבר",
+    "clock": "08:05",
+    "notifications": [
+      {
+        "app": "הבנק",
+        "time": "08:00",
+        "title": "הפקדה",
+        "text": "המשכורת נכנסה: 11,240 ש\"ח 🎉",
+        "color": "#2e86de"
+      },
+      {
+        "app": "הבנק",
+        "time": "08:01",
+        "title": "חיוב",
+        "text": "משכנתא: 6,180 ש\"ח",
+        "color": "#2e86de"
+      },
+      {
+        "app": "הבנק",
+        "time": "08:02",
+        "title": "חיוב",
+        "text": "קייטנת חנוכה: 1,400 ש\"ח",
+        "color": "#2e86de"
+      },
+      {
+        "app": "הבנק",
+        "time": "08:04",
+        "title": "עדכון יתרה",
+        "text": "היתרה בחשבונך: 212- ש\"ח",
+        "color": "#c0392b"
+      }
+    ]
+  },
+  "caption": "לפי נתוני הבנקים, משך החיים הממוצע של משכורת בחשבון של ישראלי עומד על ארבע דקות. בבנק ישראל בוחנים אם להאריך אותו לחמש.",
+  "image_queries": [
+    "coffee cup morning kitchen blurry",
+    "kitchen table morning"
+  ],
+  "ai_prompt": "a kitchen table in the morning with a coffee mug and a pile of bills, softly out of focus, no people",
+  "id": "2026-12-06-11",
+  "status": "new",
+  "created": "2026-12-06T07:55:00+02:00",
+  "story_url": ""
+}

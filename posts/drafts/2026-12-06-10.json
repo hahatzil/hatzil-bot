@@ -1,0 +1,35 @@
+{
+  "section": "חנוכה",
+  "headline": "היום הראשון של חופשת חנוכה, לפי שעות:",
+  "caption": "משרד החינוך מזכיר כי החופשה תימשך עד 12 בדצמבר. ההורים מזכירים למשרד החינוך שהם זוכרים.",
+  "carousel": [
+    {
+      "text": "היום הראשון של חופשת חנוכה, לפי שעות:",
+      "query": "kids jumping on sofa"
+    },
+    {
+      "text": "06:40: הילדים התעוררו. בימי לימודים אי אפשר להעיר אותם עד 07:30.",
+      "query": "child awake early morning bed"
+    },
+    {
+      "text": "09:30: הוצאות עד כה 340 שקל. עוד לא יצאו מהבית.",
+      "query": "father wallet empty"
+    },
+    {
+      "text": "12:00: הילד שאל \"מה עושים היום?\" בפעם ה-41.",
+      "query": "bored child couch"
+    },
+    {
+      "text": "16:30: הדליקו נר ראשון. נשארו עוד שבעה, ואפס סבלנות.",
+      "query": "family menorah candle tired"
+    }
+  ],
+  "image_queries": [
+    "kids jumping on sofa"
+  ],
+  "ai_prompt": "an exhausted Israeli mother sitting on the floor of a messy living room while kids jump on the sofa behind her, she looks straight at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-06-10",
+  "status": "new",
+  "created": "2026-12-06T07:55:00+02:00",
+  "story_url": ""
+}

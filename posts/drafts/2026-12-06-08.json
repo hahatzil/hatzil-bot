@@ -1,0 +1,17 @@
+{
+  "section": "תחבורה",
+  "headline": "נהג באיילון אותת לפני שעבר נתיב; הנהגים מאחוריו הזעיקו משטרה",
+  "caption": "לפי עדי ראייה, האיתות נמשך שלוש שניות שלמות. \"חשבנו שקרה לו משהו\", סיפרה נהגת שעצרה בשול. במשטרה הבהירו כי האיתות אינו עבירה, אבל \"מעורר חשד\".",
+  "visual_brief": "car blinker close up highway",
+  "image_queries": [
+    "car blinker close up highway",
+    "police car highway traffic",
+    "drivers looking out window traffic jam"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli driver in a traffic jam leaning out of his car window, staring with suspicion at the car in front of him that has its turn signal on, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-06-08",
+  "status": "new",
+  "created": "2026-12-06T07:55:00+02:00",
+  "story_url": ""
+}
