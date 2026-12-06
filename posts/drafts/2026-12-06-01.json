@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-06-01",
+  "status": "new",
+  "created": "2026-12-06T07:40:00+02:00",
+  "story_url": "https://www.zman.co.il/747751/",
+  "headline": "בעקבות התקדים הפוליטי: תושב פתח תקווה הודיע לבנק שעלה בידו להחזיר את המשכנתא; את הכסף יציג בשבוע הבא",
+  "caption": "תושב פתח תקווה הודיע היום (ראשון) לסניף הבנק שלו כי \"עלה בידו\" לפרוע את יתרת המשכנתא, בהיקף של 1.2 מיליון שקל, והבטיח להציג את הכסף עצמו בשבוע הבא. לדבריו, ההודעה נמסרה \"דקה לפני חצות, כמו שעושים היום במדינה\". \"אין לי את הכסף כרגע, אבל יש לי מסגרת, יש לי תוכנית ויש לי נכונות לפעול מתוך אחריות לאומית,\" אמר הלקוח, עופר דהן, 46. \"הכסף עצמו זה פרט טכני.\"\nלדברי גורם בבנק, דהן ביקש לאשר את הפירעון ב\"רוב רגיל\", כלומר שיותר פקידים יצביעו בעד מאשר נגד. \"בסניף יש שלושה פקידים: אחד בעד, אחד נגד ואחד בהפסקת סיגריה, שנספר כנמנע,\" הסביר הגורם. דהן הוסיף כי אם הפירעון לא יאושר, הוא ייאלץ להעביר את המשכנתא לגיסו, שיקבל 28 ימים בלי אפשרות הארכה.",
+  "section": "פוליטיקה",
+  "visual_brief": "גבר בחולצה מכופתרת יושב מול פקידת בנק בסניף, מגיש לה דף אחד מקופל בביטחון מלא, מסתכל למצלמה בחיוך של מי שסגר עסקה",
+  "image_queries": [
+    "bank teller desk",
+    "man handshake bank",
+    "signing papers"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A confident 46-year-old Israeli man in a button-down shirt sitting across from a skeptical bank teller at a branch desk, proudly handing her a single folded sheet of paper with no money in sight, both looking at the camera, fluorescent bank lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

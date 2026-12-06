@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-06-06",
+  "status": "new",
+  "created": "2026-12-06T07:40:00+02:00",
+  "story_url": "",
+  "headline": "חברת סלולר הודיעה ללקוח כי \"השיחה מוקלטת לשיפור השירות\"; הלקוח ביקש לשמוע את ההקלטות מ-2014 כדי לבדוק אם זה עובד",
+  "caption": "לקוח של חברת סלולר גדולה פנה היום (ראשון) למוקד השירות בבקשה לקבל את כל הקלטות השיחות שלו עם החברה מאז 2014, לאחר שבכל שיחה נאמר לו כי היא מוקלטת \"לשיפור השירות\". \"12 שנה הם מקליטים אותי כדי לשפר את השירות. אני רוצה לראות איפה זה עומד,\" אמר הלקוח, יגאל אברהם, 58, מאשקלון. \"אם הם עדיין לא הקשיבו, שלפחות יגידו.\"\nלדברי גורם בחברה, בארכיון נשמרו 1,140 שעות של שיחות עם הלקוח, מהן 1,090 שעות של מוזיקת המתנה. אחרי שלוש שעות ו-20 דקות בקו הודיעה לו הנציגה כי לא ניתן למסור את ההקלטות מטעמי הגנת הפרטיות. \"של מי?\" שאל אברהם. \"שלנו,\" השיבה.",
+  "section": "צרכנות",
+  "visual_brief": "גבר בן 58 יושב ליד שולחן מטבח עם טלפון על רמקול, מחזיק ערימת קלטות ישנות, מסתכל למצלמה בעייפות",
+  "image_queries": [
+    "man phone waiting",
+    "old cassette tapes",
+    "call center headset"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A tired 58-year-old Israeli man at his kitchen table with a phone on speaker, surrounded by a pile of old cassette tapes and handwritten notes, looking at the camera with weary determination, harsh overhead kitchen light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

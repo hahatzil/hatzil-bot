@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-06-02",
+  "status": "new",
+  "created": "2026-12-06T07:40:00+02:00",
+  "story_url": "https://www.ynetnews.com/business/article/by00wkoj1qe",
+  "headline": "הלמ\"ס: חלק גדול מהצמיחה של 8% נרשם בחו\"ל; האוצר בוחן לממן לאזרחים טיסה כדי שיוכלו להרגיש אותה",
+  "caption": "בעקבות הנתונים שלפיהם קצב הצמיחה של המשק ברבעון השלישי, 8% במונחים שנתיים, נבע במידה רבה מייצור של חברת שבבים מחוץ לישראל, הודיעו היום (ראשון) באוצר כי הם בוחנים מתווה חדש: כל אזרח יקבל כרטיס טיסה הלוך ושוב כדי לחוות את הצמיחה במקום שבו היא מתרחשת בפועל. \"הצמיחה קיימת, היא אמיתית, והיא פשוט לא כאן,\" הסביר גורם בכיר במשרד. \"אי אפשר לבקש מהציבור להרגיש משהו שקורה בחו\"ל בלי לתת לו להגיע לשם.\"\nלפי המתווה, הנוסעים יוכלו לבקר במפעל, לגעת בקיר ולהצטלם עם הגרף. בשלב הראשון יוקצו 4,000 מושבים, ועובדי הייטק שפוטרו מאז אוקטובר כבר נרשמו ראשונים. \"אני לא צריך צמיחה, אני צריך משכורת,\" אמר אחד מהם, אלון שמואלי, 39. \"אבל אם יש ארוחה בטיסה, אני בפנים.\"",
+  "section": "כלכלה",
+  "visual_brief": "קבוצת ישראלים עם מזוודות עומדים ליד גרף עולה ענק מקרטון בשדה תעופה ומצטלמים איתו, מחייכים למצלמה",
+  "image_queries": [
+    "tourists airport selfie",
+    "rising chart arrow",
+    "group travelers luggage"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "A group of ordinary Israeli adults with rolling suitcases posing for a souvenir photo next to a giant cardboard upward-trending growth chart in a factory lobby abroad, grinning at the camera like tourists at a landmark. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

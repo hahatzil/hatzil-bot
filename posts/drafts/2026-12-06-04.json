@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-06-04",
+  "status": "new",
+  "created": "2026-12-06T07:40:00+02:00",
+  "story_url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-06",
+  "headline": "11 מעלות וגשם בירושלים; משרד החוץ פרסם אזהרת מסע לתושבי תל אביב",
+  "caption": "11 מעלות וגשם בירושלים; משרד החוץ פרסם אזהרת מסע לתושבי תל אביב",
+  "section": "מזג אוויר",
+  "visual_brief": "תל אביבי בכפכפים, מכנסיים קצרים ומעיל פוך ענק עומד בגשם ברחוב ירושלמי, עטוף בצעיף, מסתכל למצלמה מבוהל",
+  "image_queries": [
+    "man rain jacket",
+    "cold rainy street",
+    "umbrella winter street"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A shivering man in flip-flops, shorts and a huge puffer coat with a scarf wrapped to his nose standing on a rainy Jerusalem stone street, holding a broken umbrella and staring at the camera in alarm, gray afternoon light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}
