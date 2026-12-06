@@ -1,6 +1,6 @@
 {
   "id": "2026-12-06-14",
-  "status": "sent",
+  "status": "published",
   "created": "2026-12-06T13:35:00+02:00",
   "story_url": "https://www.ynet.co.il/news/article/hy6cbn11l7g",
   "headline": "קריאות בימין לפסול את אייזנקוט: \"לא אמר קלף אחרון בידי\"",
@@ -23,5 +23,7 @@
     "media": "media/reels/2026-12-06-14-r1.mp4",
     "track": "drama-tension.mp3",
     "msg": 2026
-  }
+  },
+  "ig_post_id": "17899382694614832",
+  "published_as": "reel"
 }
