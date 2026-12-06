@@ -1,6 +1,6 @@
 {
   "id": "2026-12-06-14",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T13:35:00+02:00",
   "story_url": "https://www.ynet.co.il/news/article/hy6cbn11l7g",
   "headline": "קריאות בימין לפסול את אייזנקוט: \"לא אמר קלף אחרון בידי\"",
@@ -10,5 +10,11 @@
     "media/formats/2026-12-06-14-1.jpg"
   ],
   "image_credit": "user",
-  "editor_note": "התמונה שלך, בכרטיס הרגיל"
+  "editor_note": "התמונה שלך, בכרטיס הרגיל",
+  "media": "media/formats/2026-12-06-14-1.jpg",
+  "tg_message_ids": [
+    2024
+  ],
+  "active_message_id": 2024,
+  "kb": 5
 }
