@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-06-13",
+  "status": "new",
+  "created": "2026-12-06T08:55:00+02:00",
+  "story_url": "",
+  "headline": "השירות המטאורולוגי הודה: \"אנחנו פשוט מסתכלים מהחלון\"",
+  "caption": "השירות המטאורולוגי פרסם היום (ראשון) הודעה חריגה, ולפיה התחזיות שלו מבוססות מאז 1994 על חלון אחד בבניין בבית דגן, שפונה לכיוון צפון. \"יש לנו לוויינים ומודלים, אבל אף אחד לא יודע להפעיל אותם,\" אמר גורם בשירות. \"אז מישהו מסתכל החוצה, ואם יש עננים אנחנו אומרים 'גשם מקומי'.\"\n\nלפי ההודעה, התחזיות לאילת מבוססות על שיחת טלפון עם בן דוד של אחד העובדים. בשבוע הבא יוחלף החלון בחלון חדש עם זכוכית נקייה, ובשירות מעריכים ש\"תהיה התבהרות\".",
+  "section": "מזג אוויר",
+  "visual_brief": "שלושה חזאים בחולצות מכופתרות עומדים צמודים לחלון במשרד ישן, אחד מצביע החוצה על עננים ואחר רושם בפנקס, ומסתכלים למצלמה ברצינות",
+  "image_queries": [
+    "office window looking",
+    "clouds window office",
+    "man notebook window"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Three middle-aged Israeli meteorologists in short-sleeved button-down shirts and ID badges crowded around a single dusty window in a shabby 1990s government office, one pointing outside at grey clouds, one writing in a small notebook, one holding a cheap plastic rain gauge, all turning to look straight at the camera with completely serious faces; behind them an old computer and a dusty satellite map poster nobody uses. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people."
+}
