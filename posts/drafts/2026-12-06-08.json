@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli driver in a traffic jam leaning out of his car window, staring with suspicion at the car in front of him that has its turn signal on, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-06-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gdbd46f6b82ea46a435ef73c8c41b6f8c0b8938737fcc87e9cc882270b4505467f0784a906ddf938cb8e94b28b2ec6783d9378c495f26f61428a0855f4493e643_1280.jpg",
+      "credit": "Pixabay / MarcinZ83"
+    },
+    {
+      "url": "https://pixabay.com/get/gdf85d46fd71a9a06ed5cb0e5175e3173a46d08b3d256a5f7b90ed82bfb9bdfb857a2619163896308a2154c0cb7325e98847bb0838bf38fe693b9d996938cac63_1280.jpg",
+      "credit": "Pixabay / klimkin"
+    },
+    {
+      "url": "https://pixabay.com/get/g672d71dd374e464f70c873fc56ccf27364e3ac98adccec9b666ac791da99edbdfe757933b6d1f6e231bdac67cff61ffe6753de13d76f915875297ce92c5005dc_1280.jpg",
+      "credit": "Pixabay / Whitechappel79"
+    },
+    {
+      "url": "https://pixabay.com/get/g1222fd5b0b26ce7a2a1be18f4e72e8407d757eefd84e5b44f7f3d00d10f581ad4977430e28a2badf9a9b76ed5a08c5c1b040d2b673c635973fa0414b8fcddb77_1280.jpg",
+      "credit": "Pixabay / zdrsoft"
+    },
+    {
+      "url": "https://pixabay.com/get/gcd4ec332a24e92a695c5062700dead339d1de97c278ae9ecadd707d7c4e0d352413d8f38d09bf69c644d7559d1cb2930c9b52cc079472ec7796dd7df5878d472_1280.jpg",
+      "credit": "Pixabay / Kollinger"
+    },
+    {
+      "url": "https://pixabay.com/get/g5409c116a7228a44f9759270f118ee585a4d57e70649b680b2167384e6f8b85f095850ef89f1ccbf3bfbfb58179ce7a2cb1c8d403cdd7ae923b0f730903aa05e_1280.jpg",
+      "credit": "Pixabay / Chuotanhls"
+    },
+    {
+      "url": "https://pixabay.com/get/g342d6eb4a8ae228e41710a2525200387f267957fee7014e9d1f9d9573948cd67ae8c3f9c99409f08ea0b1895362d5ade9ee465e31dfbda7a0ae4ed24144d9961_1280.jpg",
+      "credit": "Pixabay / Schwoaze"
+    },
+    {
+      "url": "https://pixabay.com/get/gebde88ac8fc69728e5192ba32854b5f0718e53c0de759c48374817421f82fd8dd5ad2712b6564d0251da440681dc361ce8b577ddcbc5d73ecb7f752691e71fc8_1280.jpg",
+      "credit": "Pixabay / expresselblag"
+    },
+    {
+      "url": "https://pixabay.com/get/ge73267cd0d16b3b3202d441b956fdc17718e1bfc193f474df7dd15080a1e7021a4bde02dc04b11a2666a70ae33f11d8ddef261f7f824406294ab5a527f68616b_1280.jpg",
+      "credit": "Pixabay / EdMv"
+    },
+    {
+      "url": "https://pixabay.com/get/g566367729d7c2196cda22e814cdc080ce7d3fd60a0d2224f44b507cbae6b12ae080c155b493ed5cf9eee9d20bcf5700145256da2d11a75a74b6d332f9fb5b786_1280.jpg",
+      "credit": "Pixabay / donking55"
+    },
+    {
+      "url": "https://pixabay.com/get/g59f21b7e2c223f792bf385146950ce7c9d1e87e9df6a29e96b9ee264cb3bb650565c04e36d35ecbfa136f92ac74f1b05f69c7b09aaff87ec65cf5545a819e27f_1280.jpg",
+      "credit": "Pixabay / 422737"
+    },
+    {
+      "url": "https://pixabay.com/get/g337296a6bf0e0e9c9fe3746c8eb4b79bbc1c6a011e784b58de4b781b72cf0d5530f5d768d7a84ee7c01cb1c8fae210c2a6db3a3f0fc143baddc725045f1cec2b_1280.jpg",
+      "credit": "Pixabay / valeriiiiiiiiiiiiiiii"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20driver%20in%20a%20traffic%20jam%20leaning%20out%20of%20his%20car%20window%2C%20staring%20with%20suspicion%20at%20the%20car%20in%20front%20of%20him%20that%20has%20its%20turn%20signal%20on%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20driver%20in%20a%20traffic%20jam%20leaning%20out%20of%20his%20car%20window%2C%20staring%20with%20suspicion%20at%20the%20car%20in%20front%20of%20him%20that%20has%20its%20turn%20signal%20on%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20driver%20in%20a%20traffic%20jam%20leaning%20out%20of%20his%20car%20window%2C%20staring%20with%20suspicion%20at%20the%20car%20in%20front%20of%20him%20that%20has%20its%20turn%20signal%20on%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / MarcinZ83",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-06-08-v1.jpg",
+  "tg_message_ids": [
+    2000,
+    2001
+  ],
+  "active_message_id": 2000,
+  "kb": 4
 }

@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "two workers carrying stacked office chairs into an empty government meeting room with a long table, one looks at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-06-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gcde59c04fc225cf83d998fc897d4e5340f4d5e73483b7983f004d782398cfb0df77cc80bf2c1f45a856529f4b92d1aed00a3a522b9365850a10b393a6c70b58c_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g571dd0aa6e9ac628206eb6ed6555f2a07b4507eb6cdf8de387a09560b048f27fe8d624df0555762bc0e37a46963855959b45d0f5bb08d58526028e397510a705_1280.jpg",
+      "credit": "Pixabay / LoboStudioHamburg"
+    },
+    {
+      "url": "https://pixabay.com/get/gb94cbd84aa6f904f9ca3509277b32e615de746978b8e321c42a82d73764f67b72ef31d68e4352e5060f89f961b293def106eb1549cce63e705201982f53b5ebb_1280.png",
+      "credit": "Pixabay / dhatchina"
+    },
+    {
+      "url": "https://pixabay.com/get/g1da4be06a40644eb6245b72b5902ea99f97c6c82edc08eed8a720756d2ab0c0eae2b1a50e023935feaf145397e81db8d9932590d184c609f852643caf4460dcb_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g933b13037ca801293c391fddd396e41cc7377baa108ff873b637dc234ce86802390ed2a9a0d87c731efd844d1757a03e8554c7d27085376619f261853ce1aeee_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g085f7bfd123ea0c4a5c23924a836057a14794bb54d081991867a3765745d004025cd3ab10326110fcc74cdc1c2e0bfa97418203139540d112830251a2de35635_1280.jpg",
+      "credit": "Pixabay / TruongDinhAnh"
+    },
+    {
+      "url": "https://pixabay.com/get/gaab544ffb1f95050fac84594783719dd73ba9b4fdb2c8b73d3bac53e3c1f9c4b2eb6ef20a872cdbc8d99104f7f989e33fcc72cf4b99e83a457118ee01b8e61c3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g10f793c84154e3b27f4c453741e106e39540e141bf6597c81538cd18ba1ad144950b14ba633c8475fe96eb2183bf56a75df73d0a06760e8729849a1477285908_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2c59af4cdc331313e409cb7b6a2fa0ed300249a77fd11631c5c5dd9465f3db5e85eb2d43c96f82a43ca72f4a02d6af06c5f264c709c88bbc4063a72a4f68c19f_1280.jpg",
+      "credit": "Pixabay / datn"
+    },
+    {
+      "url": "https://pixabay.com/get/g8db7e8d067fa2cb7e9c06cf8a8b3f1cc47f2eeeac2fad872ab510cc061e20551ad615e7c907945284ff678dfa47a3ef645b018854d9eead3c717c556d795897a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g60b94be2f3fb2379798307ad6b2526e566366356cb6169b8f045d3b2f3a65078d60bc621c37bae98f434bdf5c1ff847c1d32b0233de3442e773e42432ad4adb5_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga1f8d63b12e6509d5a70e2ad708a4903be753e124699ac4c78a262b492ab6352df5a63b1fd18cecb2bc1a1df95d4a9b7025e6bca6fb304e037ff97aadb724ccd_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20workers%20carrying%20stacked%20office%20chairs%20into%20an%20empty%20government%20meeting%20room%20with%20a%20long%20table%2C%20one%20looks%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20workers%20carrying%20stacked%20office%20chairs%20into%20an%20empty%20government%20meeting%20room%20with%20a%20long%20table%2C%20one%20looks%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20workers%20carrying%20stacked%20office%20chairs%20into%20an%20empty%20government%20meeting%20room%20with%20a%20long%20table%2C%20one%20looks%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-06-07-v1.jpg",
+  "tg_message_ids": [
+    1998,
+    1999
+  ],
+  "active_message_id": 1998,
+  "kb": 4
 }

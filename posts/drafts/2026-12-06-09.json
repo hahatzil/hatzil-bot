@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a football referee standing at the pitch-side video monitor, one hand cupped to his ear toward the shouting crowd, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-06-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g68d024eb4f740fe6e50deddb4d5d5d1f5a0121f862ed85c2b95a661d83a47f62772a97ba23675c06f81dd5e114dc90cf9a6860015ec01f78cdd7db94d75d6a00_1280.jpg",
+      "credit": "Pixabay / lecreusois"
+    },
+    {
+      "url": "https://pixabay.com/get/g7ba707218adabc3df62122352a8a1eca0d32ee6eb6e1d228fb32ced4535dd74ac5df72ead676845fccf02f8e96f86c63b153205d136ac7c314979718be2c8847_1280.jpg",
+      "credit": "Pixabay / KeithJJ"
+    },
+    {
+      "url": "https://pixabay.com/get/g6d54af3ba36331cdb8d3f738e6b66b3381a15644425ef982c0b43594dfbcc52c023a1beedfb23f8e773dfc8771e8f66366399628fafbdcc66dcf2c1781bbc1b7_1280.jpg",
+      "credit": "Pixabay / KeithJJ"
+    },
+    {
+      "url": "https://pixabay.com/get/g0cc2223a9fb9ba7e9ab914c9a64e15ba4b4adb7cdef27ebc8daecb7a4010d6a8d050ba49fc1af4b65d7b877912f028ca8af6265a702efbe3601ab94d85399e80_1280.jpg",
+      "credit": "Pixabay / Storme22k"
+    },
+    {
+      "url": "https://pixabay.com/get/gb97b3299e0598469d0797944bb996c78ab447da9e00a75eaa4c5a839313c26390753aeeab3ed728db9ec611dd5ce678bd4c47aee81b413605796a129f4f8a253_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd4f4f6405b85b7d4f282397b42bd7ec68dac310e63af5d721d99229ef0fdbcb018c2031973ed7878864db180d58cb6933283a0b1d612d3bd78a56585b24366e7_1280.jpg",
+      "credit": "Pixabay / 3093594"
+    },
+    {
+      "url": "https://pixabay.com/get/g0604cd21fefb43477bdcf38a80f29b426f12128b2881b45e06711d821fd5cfb92f7440983fe871942ef4cffaca16621ee751fe6da3e0eeca7fed77d5e7aa9cc9_1280.jpg",
+      "credit": "Pixabay / KeithJJ"
+    },
+    {
+      "url": "https://pixabay.com/get/g108bd080b396a4ca2348f61ab298d7026205cc86f58539857397d70539207997ddedff9779508bb5811764190521928a3181ab759d872cec5583f0ba04c4546f_1280.jpg",
+      "credit": "Pixabay / tookapic"
+    },
+    {
+      "url": "https://pixabay.com/get/g429ead67f0746c517a167302c355bb6cf6e796e7a3c6bf8c22035cbf9b95c28c312242778ae2d6b1d481d5f04128dd9b378f619e8d840cc66ec39f31e2b79afa_1280.jpg",
+      "credit": "Pixabay / milmascaras"
+    },
+    {
+      "url": "https://pixabay.com/get/g738ef4fa49b6d418a84509922095eb0ca3ea11c9c153d8a079a2e6927377d6ef05cf54edd42a63e474d9a8882fda127ba05951df0810283d1ce21daaff68eeae_1280.jpg",
+      "credit": "Pixabay / Storme22k"
+    },
+    {
+      "url": "https://pixabay.com/get/g12484114813085130bb38defa71fc41c7f5be37b606288a65716036c1990594a0c1364083160e297721cb0cb4e387a516b390d87d350a8b3ee8cfbb6c7b97398_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gcf087a4dbafcef55d4993ec61ecfdd034648873c5d4cabd23f36616308435bd8248919ab7d289254e366dbfaef48cb1f35f58f59855695d25cbddbe68ff992a3_1280.jpg",
+      "credit": "Pixabay / KelvinStuttard"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20football%20referee%20standing%20at%20the%20pitch-side%20video%20monitor%2C%20one%20hand%20cupped%20to%20his%20ear%20toward%20the%20shouting%20crowd%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20football%20referee%20standing%20at%20the%20pitch-side%20video%20monitor%2C%20one%20hand%20cupped%20to%20his%20ear%20toward%20the%20shouting%20crowd%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20football%20referee%20standing%20at%20the%20pitch-side%20video%20monitor%2C%20one%20hand%20cupped%20to%20his%20ear%20toward%20the%20shouting%20crowd%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / lecreusois",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-06-09-v1.jpg",
+  "tg_message_ids": [
+    2002,
+    2003
+  ],
+  "active_message_id": 2002,
+  "kb": 4
 }

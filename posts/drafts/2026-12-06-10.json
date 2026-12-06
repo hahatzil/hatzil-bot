@@ -29,7 +29,26 @@
   ],
   "ai_prompt": "an exhausted Israeli mother sitting on the floor of a messy living room while kids jump on the sofa behind her, she looks straight at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-06-10",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "slides": [
+    "media/formats/2026-12-06-10-1.jpg",
+    "media/formats/2026-12-06-10-2.jpg",
+    "media/formats/2026-12-06-10-3.jpg",
+    "media/formats/2026-12-06-10-4.jpg",
+    "media/formats/2026-12-06-10-5.jpg"
+  ],
+  "media": "media/formats/2026-12-06-10-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009
+  ],
+  "active_message_id": 2009,
+  "kb": 4
 }

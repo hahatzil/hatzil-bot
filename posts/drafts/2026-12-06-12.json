@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli man in his 50s holding a paper electricity bill in shock, next to an old electric menorah glowing on his windowsill, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-06-12",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb04e924aa8ff42e73f487567e3f9003bba1328e9d8f9b095f2faab572ae7a341ffe388d837b192f0557126026c8625b961c086f8d72c1d45ced7953c14e66b59_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/g13501e7dd5d2601978d052fa647cbbaec11f0080a43272ef9f510808637e4ac96303f63eaf9f533214f100ae7e3c464387400ccafb740aa299e53375240df55d_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/gdae6bee7a38b75961a08125a37afad5e7f63dc5934f8776c8dd1bb8ab203dbe68127ed424cc1e5503c85db02308cb600f7bdd478e114ec58b87a7c3f84e3a5f9_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/gb9abc64a563bb54d2bb6252fe600cd6b3ebb95cdda10c511d24091ea6e230604ad59c4a85fff8b723c7599ce8623a617dd159ba60f3de84aee57b9bcd3e92a29_1280.jpg",
+      "credit": "Pixabay / Fotorech"
+    },
+    {
+      "url": "https://pixabay.com/get/gc4a7faaf01052b9d482a84773d7fde2d75ba2df583d7af5ed2aa1e8e3a8e1c36730a8fdcddf0d0b7f36014c1a5ac98cc34a255fad3712e66220957eddc60337d_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g86d889a92c6a3fd7cdebb98bf6689f26e72697f727aa776de7e66a104a7eb098ca462ec2656e4208abe1174fef2beaf6e7ffd2d89474b03e850e8cd0fc4d791f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g01362ed06aee22501f086d556a7d6682a79e6789b0724475a906700d034e59b8865e2412e8c5eac466691261f7414dc645e04e1311fdbdc0eebf7fd36bf5e820_1280.jpg",
+      "credit": "Pixabay / 752910"
+    },
+    {
+      "url": "https://pixabay.com/get/gee46252a57ef2c408bafab31b6cb3f75096e30f1723d371f7d9b97adeca750b8890013696cd4ce21eb36e4f873fce0106586390e77066af664f9e9ee0747cebc_1280.jpg",
+      "credit": "Pixabay / JACLOU-DL"
+    },
+    {
+      "url": "https://pixabay.com/get/ga10e0c326b2f9bd2bd5e9f90fa3c3ccb46d4b614ae3a29e7d88e94078c39ebf401b67498610ff7ab558c7b23215e201d60c864f26595b4cfe19a7da6f67c6e74_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g078bef227543d3d2f52590e7593966f98b1559f4d560e5c81ee010df76c535d5957e2bfbfccecf03a714ce12b4f8cfb612328915f690f983806013ac6470e7fc_1280.jpg",
+      "credit": "Pixabay / CHENA"
+    },
+    {
+      "url": "https://pixabay.com/get/gab88d6c55ee82acf29c673e7477bdece1a34cb43841388844f0ef635fbc3c8f316318673b5f74b72e2b97c84d3dec5b2d5263eeda85d0ce97505839e7e702749_1280.jpg",
+      "credit": "Pixabay / DyeAnnaBee"
+    },
+    {
+      "url": "https://pixabay.com/get/gf7714348bd7f7520f65ea10c62030de57a70f02dabf3c1602215462c327bcfb54288bc5b089e520a77d56173689220e19fc24c16fbd3f1e361c478a6cf3929d1_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%2050s%20holding%20a%20paper%20electricity%20bill%20in%20shock%2C%20next%20to%20an%20old%20electric%20menorah%20glowing%20on%20his%20windowsill%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%2050s%20holding%20a%20paper%20electricity%20bill%20in%20shock%2C%20next%20to%20an%20old%20electric%20menorah%20glowing%20on%20his%20windowsill%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%2050s%20holding%20a%20paper%20electricity%20bill%20in%20shock%2C%20next%20to%20an%20old%20electric%20menorah%20glowing%20on%20his%20windowsill%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / birgl",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-06-12-v1.jpg",
+  "tg_message_ids": [
+    2012,
+    2013
+  ],
+  "active_message_id": 2012,
+  "kb": 4
 }

@@ -49,7 +49,67 @@
   ],
   "ai_prompt": "a kitchen table in the morning with a coffee mug and a pile of bills, softly out of focus, no people",
   "id": "2026-12-06-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g83b3967e0a1cea8621bb80a12b36dd36661d551e46e885755273e1f3a35505b01b033026a4a73fc4bac366124e20aa4ebe794f5ee79f141f5c07e2c24f11fc10_1280.jpg",
+      "credit": "Pixabay / RuslanSikunov"
+    },
+    {
+      "url": "https://pixabay.com/get/gec301a0dcfa60282807031f0870bf551c35ae558f7405e14da91e05554d166678da86f8653a3e89f3a448dbe901047fd7a866ea642ccaa84116529da4d357051_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g57dc03b4a4b29c8f6cab02bdef6a089c9e9e166657901c5a43624fa346ccef9f305346dd39720db0ed9dc3a9f39518f0ff4f969d17e4f8ac1d34bde486a81ab1_1280.jpg",
+      "credit": "Pixabay / fancycrave1"
+    },
+    {
+      "url": "https://pixabay.com/get/ge96445eeb55ab479fc4e8001f8bc0b23cf124244423a353415b61d0a66dbc0981c5f93817707c5943c03603ca0470997bff2f57fc43aadd80a7b03de6c215341_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/g2e99ab8473328f4f624650427594c1c33afbb77eac79c08ac4ca90b3e93fcc50a206fcf89d2f56727dbb37b4b54ad5b9009ba400a1430e060671e06ba11f1618_1280.jpg",
+      "credit": "Pixabay / RuslanSikunov"
+    },
+    {
+      "url": "https://pixabay.com/get/g4e78a454ee0d4f500e4a37953073279d1e7184deeea887ac95eee2e27443304765880a308f5e34b490e1a61bfe4642a16c27d89f7622084371a530e34485de27_1280.jpg",
+      "credit": "Pixabay / lishuang111"
+    },
+    {
+      "url": "https://pixabay.com/get/g02b33810227e7bb962091646c53e0e06e4ad1f33df112efb88b0e0dfaa1a1d66cf041c31d637eff5cc16513f44442e66cabe865e48eaf3bab45a656a71be0db5_1280.jpg",
+      "credit": "Pixabay / cocoparisienne"
+    },
+    {
+      "url": "https://pixabay.com/get/g4881911581006afb273ab6d46f216286741be08a23cc923291d071afb6c9f58905e34e0cde9b169041de6cd471e30e260c459205fe920e25372d7decd5ff734c_1280.jpg",
+      "credit": "Pixabay / rahulsankraft"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20kitchen%20table%20in%20the%20morning%20with%20a%20coffee%20mug%20and%20a%20pile%20of%20bills%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20kitchen%20table%20in%20the%20morning%20with%20a%20coffee%20mug%20and%20a%20pile%20of%20bills%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20kitchen%20table%20in%20the%20morning%20with%20a%20coffee%20mug%20and%20a%20pile%20of%20bills%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / RuslanSikunov",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-06-11-v1.jpg",
+  "tg_message_ids": [
+    2010,
+    2011
+  ],
+  "active_message_id": 2010,
+  "kb": 4
 }
