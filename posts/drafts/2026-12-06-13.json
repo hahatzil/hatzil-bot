@@ -1,6 +1,6 @@
 {
   "id": "2026-12-06-13",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T08:55:00+02:00",
   "story_url": "",
   "headline": "השירות המטאורולוגי הודה: \"אנחנו פשוט מסתכלים מהחלון\"",
@@ -13,5 +13,81 @@
     "man notebook window"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Three middle-aged Israeli meteorologists in short-sleeved button-down shirts and ID badges crowded around a single dusty window in a shabby 1990s government office, one pointing outside at grey clouds, one writing in a small notebook, one holding a cheap plastic rain gauge, all turning to look straight at the camera with completely serious faces; behind them an old computer and a dusty satellite map poster nobody uses. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people."
+  "ai_prompt": "Three middle-aged Israeli meteorologists in short-sleeved button-down shirts and ID badges crowded around a single dusty window in a shabby 1990s government office, one pointing outside at grey clouds, one writing in a small notebook, one holding a cheap plastic rain gauge, all turning to look straight at the camera with completely serious faces; behind them an old computer and a dusty satellite map poster nobody uses. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8665f8cd70d20120898bedaae572b22595d516fb52c4a23d5061eacae8716a7de1bef998dbeffccd84300943297476bb4a6e1139121e9f0c1a47c53b19532e31_1280.jpg",
+      "credit": "Pixabay / mhouge"
+    },
+    {
+      "url": "https://pixabay.com/get/gf0ff73a31ca8f3682879f18605350d577a3ca49ebdaff4cc91d4eac7b44dcbfeda8de26a82430449183e3e20309027173090938026568927a0c9188f79ac4369_1280.jpg",
+      "credit": "Pixabay / jplenio"
+    },
+    {
+      "url": "https://pixabay.com/get/ga0bd9f9335f8e539d1048f5b0dead01a509d05f4dd3ed713b890da39458ab1fbb5468d34fd3691ae3d75725bacca940173be3756bcc21c71add787e8f12f09a8_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g6c006a3bcb975da44c4915d0f6cdf2d8b599f1e748efa8a9ed1c1cfc3f274a59780b746188d752a58ba6e9592c4e56dfcdc56466ec0a5fcc59849553596babef_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g918087335735fb76164d5540db0916ac9ef7f15db8e4a13687426c58a0464befa4ecc15749d27923178cf70d589024bfbcafe6731434504d1737d9f200c56048_1280.jpg",
+      "credit": "Pixabay / hunt-er"
+    },
+    {
+      "url": "https://pixabay.com/get/g68a4d90f2df039d59389fbdfa5b24e99b0dcbd55d872766d922357ed6b7cc6613d87a995049eb82e93c8e7819f6798e095de3dbb2038fcd0db9bc56a84f6d07d_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gc1764ab0b07eee7782e28779a46a6ae0e73ae1933f6ecb8d460f2e9c58028aaca22b8620421d9764394a117b01ebf7e6ac201410870f1425280efaea4b20b643_1280.jpg",
+      "credit": "Pixabay / melissajuarez0"
+    },
+    {
+      "url": "https://pixabay.com/get/g7a83fe942b044359a34a0023d823c2f3af233be3f5cd4a7cc0e87a05de1ba88bb9a867a134db5a0ac6f39299b55187cf67c24a252ebecc27cf25b75edccc63f2_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g1b61fa66bef1f69349bf89a0062795bc05f6933131ad302ea494e0457fa0ef76adff4113f6df11e571f7f8b3f1a24d22ac3b98bb0373c7f1d775cd9b001a2373_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/ga06cdb2f6fe8ba89e0291411cc93f05895e2a78da343d5f78c909f2c4b0bc089ab60a68fb808246143ae3c66679b54dca7f37234aca9427e0f84173121d8cf9e_1280.jpg",
+      "credit": "Pixabay / Chepearroyo"
+    },
+    {
+      "url": "https://pixabay.com/get/g2a6c1bebb14ddf7e7f10c3c85438429b772547993a607f9c69f282836102ef20fb7c1cf8d3b531761645919b264b0e6e96bc4f5fccd3de5e2b3a3743d676a73f_1280.jpg",
+      "credit": "Pixabay / jplenio"
+    },
+    {
+      "url": "https://pixabay.com/get/g783c90373ed73061a41f1a8f50f7a5cad52832ea9b72c59fcac31b5eaca67cfadd66298403207a03f8d55d7c28eb40f0ae570d873c725b0449ab8900ef5b75aa_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Three%20middle-aged%20Israeli%20meteorologists%20in%20short-sleeved%20button-down%20shirts%20and%20ID%20badges%20crowded%20around%20a%20single%20dusty%20window%20in%20a%20shabby%201990s%20government%20office%2C%20one%20pointing%20outside%20at%20grey%20clouds%2C%20one%20writing%20in%20a%20small%20notebook%2C%20one%20holding%20a%20cheap%20plastic%20rain%20gauge%2C%20all%20turning%20to%20look%20straight%20at%20the%20camera%20with%20completely%20serious%20faces%3B%20behind%20them%20an%20old%20computer%20and%20a%20dusty%20satellite%20map%20poster%20nobody%20uses.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Three%20middle-aged%20Israeli%20meteorologists%20in%20short-sleeved%20button-down%20shirts%20and%20ID%20badges%20crowded%20around%20a%20single%20dusty%20window%20in%20a%20shabby%201990s%20government%20office%2C%20one%20pointing%20outside%20at%20grey%20clouds%2C%20one%20writing%20in%20a%20small%20notebook%2C%20one%20holding%20a%20cheap%20plastic%20rain%20gauge%2C%20all%20turning%20to%20look%20straight%20at%20the%20camera%20with%20completely%20serious%20faces%3B%20behind%20them%20an%20old%20computer%20and%20a%20dusty%20satellite%20map%20poster%20nobody%20uses.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Three%20middle-aged%20Israeli%20meteorologists%20in%20short-sleeved%20button-down%20shirts%20and%20ID%20badges%20crowded%20around%20a%20single%20dusty%20window%20in%20a%20shabby%201990s%20government%20office%2C%20one%20pointing%20outside%20at%20grey%20clouds%2C%20one%20writing%20in%20a%20small%20notebook%2C%20one%20holding%20a%20cheap%20plastic%20rain%20gauge%2C%20all%20turning%20to%20look%20straight%20at%20the%20camera%20with%20completely%20serious%20faces%3B%20behind%20them%20an%20old%20computer%20and%20a%20dusty%20satellite%20map%20poster%20nobody%20uses.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / mhouge",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-06-13-v1.jpg",
+  "tg_message_ids": [
+    2021,
+    2022
+  ],
+  "active_message_id": 2021,
+  "kb": 5
 }
