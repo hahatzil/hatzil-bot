@@ -738,7 +738,12 @@ def publish_pending(wait=90):
             continue   # not online yet: the next run tries again
         d.pop("publish_pending")
         try:
-            publish(d, None)
+            if d.get("publish_as_reel"):   # the editor asked for this post to go out as a reel
+                if not d.get("reel_video"):
+                    make_reel(d, send_preview=False)
+                publish_reel(d, None)
+            else:
+                publish(d, None)
         except Exception as e:
             telegram.send(f"שגיאה בפרסום:\n{str(e)[:300]}", reply_to=d.get("active_message_id"))
         store.save(d)
