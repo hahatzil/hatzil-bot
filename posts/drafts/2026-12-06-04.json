@@ -87,9 +87,16 @@
   "tg_message_ids": [
     1991,
     1992,
-    2018
+    2018,
+    2019
   ],
   "active_message_id": 2018,
   "kb": 5,
-  "publish_as_reel": true
+  "publish_as_reel": true,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-06-04-r1.mp4",
+    "track": "drama-tension.mp3",
+    "msg": 2019
+  }
 }
