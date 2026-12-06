@@ -31,6 +31,8 @@ def buttons(draft_id, simple=False):
         {"text": "✏️ תקן כותרת", "callback_data": f"edh:{draft_id}"},
         {"text": "📝 תקן טקסט", "callback_data": f"edc:{draft_id}"},
         {"text": "🎨 החלף צבע", "callback_data": f"thm:{draft_id}"},
+    ], [
+        {"text": "📷 שלח תמונה משלך", "callback_data": f"own:{draft_id}"},
     ], REEL_ROW(draft_id)]}
 
 
@@ -162,6 +164,15 @@ def ask_edit(title, current, reply_to=None):
     data = {"chat_id": TELEGRAM_CHAT_ID, "parse_mode": "HTML",
             "text": f"{html.escape(title)}\n\n<code>{html.escape(current)}</code>",
             "reply_markup": json.dumps({"force_reply": True, "input_field_placeholder": "הטקסט החדש"})}
+    if reply_to:
+        data["reply_to_message_id"] = reply_to
+    return _post("sendMessage", data=data)["message_id"]
+
+
+def ask_photo(title, reply_to=None):
+    """Prompt with a forced reply box, waiting for the editor's own photo. Returns message id."""
+    data = {"chat_id": TELEGRAM_CHAT_ID, "text": title,
+            "reply_markup": json.dumps({"force_reply": True, "input_field_placeholder": "צרף תמונה 📎"})}
     if reply_to:
         data["reply_to_message_id"] = reply_to
     return _post("sendMessage", data=data)["message_id"]

@@ -11,7 +11,7 @@ WARNINGS = []
 HELP = ("עריכה: השב (Reply) להודעה של הפוסט עם\n"
         "• טקסט חדש — מחליף את הכותרת\n"
         "• קפשן: ... — מחליף את הקפשן\n"
-        "• תמונה — מחליף את התמונה\n"
+        "• תמונה — מחליף את התמונה (או הכפתור 📷 שלח תמונה משלך)\n"
         "• פרסם — מפרסם (עובד גם בתשובה לתמונה מתוך קרוסלה)\n"
         "• 🎬 רילז: הכפתור הופך את הפוסט לסרטון עם מוזיקה. "
         "שיר משלך: שלח קובץ אודיו כתשובה לפוסט או לרילז")
@@ -308,7 +308,7 @@ def send_alternatives(d, max_stock=5, max_ai=0):
     d.setdefault("tg_message_ids", []).append(mid)
 
 
-KEYBOARD_VERSION = 4  # 4: reel button
+KEYBOARD_VERSION = 5  # 4: reel button, 5: own-photo button
 
 
 def refresh_keyboards():
@@ -546,7 +546,7 @@ def on_callback(cb):
         telegram.answer(cb["id"], "הטיוטה כבר טופלה")
         return
     old_mid = d.get("active_message_id")
-    if d.get("slides") and action in ("thm", "edh", "pick", "img", "ai"):
+    if d.get("slides") and action in ("thm", "edh", "pick", "img", "ai", "own"):
         telegram.answer(cb["id"], "בפוסט מעוצב אפשר רק לפרסם, לגנוז או לתקן את הטקסט")
         return
     if action in ("rel", "rmus"):
@@ -593,6 +593,12 @@ def on_callback(cb):
         d.setdefault("tg_message_ids", []).append(mid)
         d.setdefault("edit_prompts", {})[str(mid)] = field
         telegram.answer(cb["id"], "שלח את הטקסט החדש כתשובה")
+    elif action == "own":
+        mid = telegram.ask_photo("📷 שלח כאן את התמונה שלך כתשובה להודעה הזו (📎 ← תמונה). "
+                                 "אשים אותה בפוסט ואשלח לך את הגרסה החדשה עם כפתור ✅ פרסם.", reply_to=old_mid)
+        d.setdefault("tg_message_ids", []).append(mid)
+        d.setdefault("edit_prompts", {})[str(mid)] = "image"
+        telegram.answer(cb["id"], "מחכה לתמונה")
     elif action == "pick":
         d["image_index"] = int(arg)
         telegram.answer(cb["id"], "מרנדר עם התמונה שבחרת…")
@@ -644,6 +650,26 @@ def on_message(msg):
         d["caption"] = text
         store.save(d)
         telegram.send("הטקסט עודכן ✔ זה מה שיעלה לאינסטגרם מתחת לפוסט.", reply_to=old_mid)
+        return
+    if field == "image":   # answer to the 📷 button: this photo becomes the post's image
+        idoc = msg.get("document") or {}
+        ifile = (msg["photo"][-1]["file_id"] if msg.get("photo")
+                 else idoc.get("file_id") if idoc.get("mime_type", "").startswith("image/") else None)
+        if not ifile:
+            telegram.send("כאן צריך תמונה: צרף אותה (📎 ← תמונה) כתשובה להודעה.", reply_to=reply["message_id"])
+            return
+        if make_version(d, new_image=telegram.download_photo(ifile)):
+            if old_mid:
+                telegram.clear_buttons(old_mid)
+            send(d)
+            if d.get("status") == "needs_image":
+                d["status"] = "sent"
+            done = telegram.send("✔ התמונה שלך בפוסט. אם זה נראה טוב, לחץ ✅ פרסם בהודעה שמעל.",
+                                 reply_to=d["active_message_id"])["message_id"]
+            d["tg_message_ids"].append(done)
+        else:
+            telegram.send("לא הצלחתי לפתוח את התמונה. נסה לשלוח אותה שוב.", reply_to=reply["message_id"])
+        store.save(d)
         return
     if text.strip(" .!") in ("פרסם", "לפרסם", "תפרסם", "✅"):
         publish(d, None)
