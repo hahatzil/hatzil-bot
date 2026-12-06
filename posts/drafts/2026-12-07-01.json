@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-07-01",
+  "status": "new",
+  "created": "2026-12-07T01:35:00+02:00",
+  "story_url": "",
+  "needs_ai_image": false,
+  "section": "זוגיות",
+  "headline": "מחקר: \"רק טעימה\" מהצלחת של בן הזוג היא בממוצע 38% מהמנה",
+  "caption": "לפי מחקר חדש של המכון הישראלי לתזונה, שעקב אחרי 600 זוגות במסעדות בתל אביב, \"רק טעימה\" מהמנה של בן הזוג היא בממוצע 38% מהמנה, ו\"רק צ'יפס אחד\" הוא 14 צ'יפסים. עוד עולה מהמחקר כי 92% מהנבדקים שאמרו \"אני לא רעב, אני רק אטעם ממך\" הזמינו בסוף קינוח. \"אנחנו לא שופטים,\" אמרה החוקרת הראשית. \"אבל זה כבר לא טעימה. זו ארוחה ששניים אוכלים.\"\n\nהחוקרים ממליצים לזוגות להזמין מעכשיו שלוש מנות, אחת לכל אחד ואחת ל\"רק טעימה\".",
+  "visual_brief": "זוג במסעדה: היא מחזיקה מזלג עמוס מהצלחת שלו, הוא מסתכל למצלמה עם צלחת כמעט ריקה",
+  "image_queries": [
+    "couple restaurant sharing",
+    "woman eating fries",
+    "man empty plate"
+  ],
+  "ai_prompt": "An Israeli couple in their 30s at a casual Tel Aviv restaurant table: the woman, smiling innocently, holds a fork overloaded with food taken from the man's plate, while he looks straight at the camera with a tired, resigned face over his nearly empty plate of steak and fries; her own plate holds only a small salad. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, no text, no logos, no real or famous people."
+}
