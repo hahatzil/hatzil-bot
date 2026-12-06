@@ -1,6 +1,6 @@
 {
   "id": "2026-12-06-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T07:40:00+02:00",
   "story_url": "",
   "headline": "חברת סלולר הודיעה ללקוח כי \"השיחה מוקלטת לשיפור השירות\"; הלקוח ביקש לשמוע את ההקלטות מ-2014 כדי לבדוק אם זה עובד",
@@ -13,5 +13,81 @@
     "call center headset"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A tired 58-year-old Israeli man at his kitchen table with a phone on speaker, surrounded by a pile of old cassette tapes and handwritten notes, looking at the camera with weary determination, harsh overhead kitchen light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A tired 58-year-old Israeli man at his kitchen table with a phone on speaker, surrounded by a pile of old cassette tapes and handwritten notes, looking at the camera with weary determination, harsh overhead kitchen light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g105f7b15c9dccfe7eb95a2efcca430a9ef377933f029681f01547b838ddc2cd6b97b660d808d73a1408d75acfd9a6ef2cf210b4fece6ce286da795c04f6c85c1_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/ge1190b3f9e154eb85e10471bb42cbfade1991983071fe42b88f8299cc7e732e3994317a37b40c451cf6039cdbd623c6d044fc051b241db52fe8d75b5072315f5_1280.jpg",
+      "credit": "Pixabay / Bru-nO"
+    },
+    {
+      "url": "https://pixabay.com/get/g18a84c11b0101a8b7be810f5ec46bfee806a9d6b4eae4d755c5d90dee96a2c5f38212eea94ba0e0dfb563422b5c92bd344795bef69a1a78ba5f6695d9950fb99_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g18bff2e61f16fd36a0c3f754423428532b20c8ea76074ee8b26a0fba5e8a1f36be0e7a7772fd4e509bcf4c89353cdfeecb64c17f0849c955815a7b2966772d58_1280.jpg",
+      "credit": "Pixabay / anaterate"
+    },
+    {
+      "url": "https://pixabay.com/get/g63e88dfb1ddc7dcd0662ee0357bbaf69951d13d2f984655ea62ef0dff06b58e33d439bf2dd2f51a37d18ff39c7ec54dde298c8cd00a39bf96384ea81ca24d8f4_1280.jpg",
+      "credit": "Pixabay / sapto7"
+    },
+    {
+      "url": "https://pixabay.com/get/g0873e541a1d8d68cf045d7efe1000663d010ecb4172cfdbc4de4ea05ca9cf0d4fd6fc6f1b2a5082551c4e64b688bc7d582429c6852d1dbeee07f75d02795b571_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g9b627ad2bad87e5509333abd41ad8c62602bedc933407f1a84880fb518234dae4d6c630e62b30023e1e064107d3cedab09159d2ad2595d36775f712f6b8c1881_1280.jpg",
+      "credit": "Pixabay / Joergelman"
+    },
+    {
+      "url": "https://pixabay.com/get/g1b645ab6a6d1af57ac94df38a36e01196bce4fc80fefd36fac57cddaf4b679993a056a9d0532ec38a37c47b5fdc82804430f1cd40b978a14981c3820e86b748e_1280.jpg",
+      "credit": "Pixabay / BRRT"
+    },
+    {
+      "url": "https://pixabay.com/get/g2f1647041d593d4331b9c988df3ef7d49d3b007d95d0a2a47cd289888585ac574cbdabac2467c0480d787772ff220b418d391aaf312c024da0ef1e3724a48012_1280.png",
+      "credit": "Pixabay / MV-Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g3745aeb43551fee62b99e5c1dc65041c09977f8ffedbf6098db72c0cc91fdc3efed2a63f2679a8d6cff1c226350ddba001e336b573f507dd39dfb343f4816f18_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g7c702ebcf12c47f9f4414cddb8adc348ea03da1cf07fa2d5eebfd66ae5c122802cf9d551e11cdef4032929aca38024177e29f6d0df896f5e5c7c82ce4b968c67_1280.jpg",
+      "credit": "Pixabay / Ratfink1973"
+    },
+    {
+      "url": "https://pixabay.com/get/gc042cd6de3539a53f3899177a074db3be34635cef84e36763e82c70721701fdb19239eed298861ffe05e78ea5d69411b5e036d4c27fb89cc897a541d993c28fe_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%2058-year-old%20Israeli%20man%20at%20his%20kitchen%20table%20with%20a%20phone%20on%20speaker%2C%20surrounded%20by%20a%20pile%20of%20old%20cassette%20tapes%20and%20handwritten%20notes%2C%20looking%20at%20the%20camera%20with%20weary%20determination%2C%20harsh%20overhead%20kitchen%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%2058-year-old%20Israeli%20man%20at%20his%20kitchen%20table%20with%20a%20phone%20on%20speaker%2C%20surrounded%20by%20a%20pile%20of%20old%20cassette%20tapes%20and%20handwritten%20notes%2C%20looking%20at%20the%20camera%20with%20weary%20determination%2C%20harsh%20overhead%20kitchen%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%2058-year-old%20Israeli%20man%20at%20his%20kitchen%20table%20with%20a%20phone%20on%20speaker%2C%20surrounded%20by%20a%20pile%20of%20old%20cassette%20tapes%20and%20handwritten%20notes%2C%20looking%20at%20the%20camera%20with%20weary%20determination%2C%20harsh%20overhead%20kitchen%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ClickerHappy",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-06-06-v1.jpg",
+  "tg_message_ids": [
+    1995,
+    1996
+  ],
+  "active_message_id": 1995,
+  "kb": 4
 }

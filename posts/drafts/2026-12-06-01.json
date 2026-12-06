@@ -1,6 +1,6 @@
 {
   "id": "2026-12-06-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T07:40:00+02:00",
   "story_url": "https://www.zman.co.il/747751/",
   "headline": "בעקבות התקדים הפוליטי: תושב פתח תקווה הודיע לבנק שעלה בידו להחזיר את המשכנתא; את הכסף יציג בשבוע הבא",
@@ -13,5 +13,81 @@
     "signing papers"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A confident 46-year-old Israeli man in a button-down shirt sitting across from a skeptical bank teller at a branch desk, proudly handing her a single folded sheet of paper with no money in sight, both looking at the camera, fluorescent bank lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A confident 46-year-old Israeli man in a button-down shirt sitting across from a skeptical bank teller at a branch desk, proudly handing her a single folded sheet of paper with no money in sight, both looking at the camera, fluorescent bank lighting. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g0d5f39cfd357e27687da153f5da605b921e8617ff22d8a8082e9548b9606eea7ba3be20ccb53cb5319dca87aeab9007aee5c373095427029e4a6292743b95eb8_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/gf99d7c4cb7fe6e889ea7fc9ca747e7284316e54b05b542760834215bc293d88aaa23070d6903e2df98ad18ddd8fbc2efda17836c9d5921cceeabf2355be353f9_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://pixabay.com/get/ge14e7d89179ee8320d8ac57eeaedf1454e6c78bb1a4368d3dd1a75d82ba7355bdd24ef8f2d71ef4180d41923aaa7eabf9dd346ad45aeaa785999fca84064b997_1280.jpg",
+      "credit": "Pixabay / Maximilianovich"
+    },
+    {
+      "url": "https://pixabay.com/get/g60d9d285fd6c6ab2d42125748a1fee44d6f47c4089fee91b4881db330ada5dc567933dfd69c06f5735cc28ea82c72082c3c02079f9c7c3b3afc40ccc8ba7948c_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/gbe82c7d8f81ec5e91fd472a354ef9b5424510177cdc58e51915b90a1b9c8c8c831570acb0982deebd4280094f41b07b04667a086b703abdad21ab6b7aeebe183_1280.jpg",
+      "credit": "Pixabay / Ralphs_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gd01619b5fa490fb554e66de12022f22615323c2fa397c453860b58d9090627543404acf0ee252fca5510aaf9c129dff3228eb399de8733c0d048379c4bce9e1a_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g80336124578f5f89a3c2635939c2717a6694410bbd950c92ca222fd6c2eba420f93e326ab650f5bc24ca8566a9b725d72fae5c5da1cdb5ba19dc92ddca4ae559_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://pixabay.com/get/g54128aefbfbd93338a32df00b15a61f39a15a136307d714d0c69894e9936530abe75d4293e1813e95af1233f158cf09953ad1647bd3b0c5a58006a2b48258c99_1280.jpg",
+      "credit": "Pixabay / fietzfotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g5a1c4d49f8de82d4c028ebb3e123de21c098859e56c5b09b34345e27850a09547b6cb14ce0342eacdc414bc26c1cf4ead8f7dbb0bf4b726d9f4ef773a08ac4af_1280.jpg",
+      "credit": "Pixabay / Edar"
+    },
+    {
+      "url": "https://pixabay.com/get/g6eb40c1f0211e41790c153e81337f8cc9596022b87f60da8ceca3ca485c08d35a5ffff2e960523d1f7bda3fb9728fee77bb80b2d30ef5a75f74dddca2d84d69a_1280.jpg",
+      "credit": "Pixabay / lukasbieri"
+    },
+    {
+      "url": "https://pixabay.com/get/g8da79d9592345b84a353051bb8a690a3358bbbd8846ebaed6252eea746f915eef20a58c7ed47adf389465e5fe475e294884ae5857937c6bb9874ea270052b9fa_1280.jpg",
+      "credit": "Pixabay / Georg_Wietschorke"
+    },
+    {
+      "url": "https://pixabay.com/get/g6c6d7338a082c0dca1e88d653831f7357a71a98b16357da9d9b5c37b245f96eb4083bc510a29feccf1c4f8e4823ba119a4f174a70ff449ea7a29a6bb1efb5b94_1280.jpg",
+      "credit": "Pixabay / delphinmedia"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20confident%2046-year-old%20Israeli%20man%20in%20a%20button-down%20shirt%20sitting%20across%20from%20a%20skeptical%20bank%20teller%20at%20a%20branch%20desk%2C%20proudly%20handing%20her%20a%20single%20folded%20sheet%20of%20paper%20with%20no%20money%20in%20sight%2C%20both%20looking%20at%20the%20camera%2C%20fluorescent%20bank%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20confident%2046-year-old%20Israeli%20man%20in%20a%20button-down%20shirt%20sitting%20across%20from%20a%20skeptical%20bank%20teller%20at%20a%20branch%20desk%2C%20proudly%20handing%20her%20a%20single%20folded%20sheet%20of%20paper%20with%20no%20money%20in%20sight%2C%20both%20looking%20at%20the%20camera%2C%20fluorescent%20bank%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20confident%2046-year-old%20Israeli%20man%20in%20a%20button-down%20shirt%20sitting%20across%20from%20a%20skeptical%20bank%20teller%20at%20a%20branch%20desk%2C%20proudly%20handing%20her%20a%20single%20folded%20sheet%20of%20paper%20with%20no%20money%20in%20sight%2C%20both%20looking%20at%20the%20camera%2C%20fluorescent%20bank%20lighting.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Peggy_Marco",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-06-01-v1.jpg",
+  "tg_message_ids": [
+    1985,
+    1986
+  ],
+  "active_message_id": 1985,
+  "kb": 4
 }

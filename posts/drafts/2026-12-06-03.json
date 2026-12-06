@@ -1,6 +1,6 @@
 {
   "id": "2026-12-06-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T07:40:00+02:00",
   "story_url": "https://www.ynetnews.com/real-estate/article/rkab11o8azx",
   "headline": "מחירי הדירות ירדו ב-0.8%; זוג צעיר מרמת גן חישב שבקצב הזה יוכל לקנות דירה ב-2189",
@@ -13,5 +13,81 @@
     "apartment keys"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A young Israeli couple in their early thirties sitting on a worn couch in a small rented apartment with a laptop showing a spreadsheet and a calculator, smiling hopefully at the camera as if they just got good news, cluttered living room. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A young Israeli couple in their early thirties sitting on a worn couch in a small rented apartment with a laptop showing a spreadsheet and a calculator, smiling hopefully at the camera as if they just got good news, cluttered living room. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7ef63722731021ef756ac89fc119574bf5edb4a7da18b4b71d864c94d82aaf417fa25680684fc15914b87e2f10e52c7d2977c4aee953c7f02ab04ea7878f53b8_1280.jpg",
+      "credit": "Pixabay / Mohamed_hassan"
+    },
+    {
+      "url": "https://pixabay.com/get/gb8d481ed47c2d511f7c91760eb53c44c5411fb4229b583674f4179581f8545cdf00aec73b8921eacd6f4196ddd1632719be7a4d1f52357a003d25d1bdc59961f_1280.jpg",
+      "credit": "Pixabay / Icsilviu"
+    },
+    {
+      "url": "https://pixabay.com/get/g2a801d80317d9aa367e2d509a6830884c47da112eb90c904d9134910cd02bb1f1aba3a236539cfbdd0c17c5635973881f9645b66a82921ddd6e121a953d6f67c_1280.jpg",
+      "credit": "Pixabay / Anestiev"
+    },
+    {
+      "url": "https://pixabay.com/get/g7bbccf719829e1ddcc0c106e29477e0baf727031c6802dd6fe74191a5c4fa4a0b9cb4c767c0d8b98ead2d86ad1183370419be0ba6869f810df14ea355fcd91ad_1280.jpg",
+      "credit": "Pixabay / OmarMedinaFilms"
+    },
+    {
+      "url": "https://pixabay.com/get/g893d429233e0ec16dcb2a632186ccd2f54e434f3664dc6bdedf163f7cfcc8f64c4c93f2d3c7b94aaf06cf407d1694d6a1ca92c40c05b92219d933567a0e96544_1280.jpg",
+      "credit": "Pixabay / OmarMedinaFilms"
+    },
+    {
+      "url": "https://pixabay.com/get/g03ddb2dbf73f3214fe74d31ba88dbbf556e7b74bc2f75d2c0f65f0a5be4326c05696cc4a13903e88b1618e846da684c01d0baf8eea577cb995542ee5a80fa003_1280.jpg",
+      "credit": "Pixabay / Sephelonor"
+    },
+    {
+      "url": "https://pixabay.com/get/g1d497f75a26d7aa923e2677cca71a609e4b21e5e0e158fd7effdbe3e6387df3b78e34b837c206cd0d1b031cf5fd19fd85645ca0a01e47e18edc5c87cb6697a7f_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/g46b391b831f3447ab5e53b47bffd369eca9ff3c1604620b07681d22cc2c009ba8cf25dcde67abfe3d7266ceac82dd2110f1f175bc011323b50686e430dec0cc8_1280.jpg",
+      "credit": "Pixabay / Toan_Le"
+    },
+    {
+      "url": "https://pixabay.com/get/g33c2bb3f71949749611608d23bc93353e4f8897567ae3964c442785758c995bf2c3b907bf0fee71d9cf3d6c6a4ccf5ffcf7ee9460abf837ec9b55d4a1223af78_1280.jpg",
+      "credit": "Pixabay / mastersenaiper"
+    },
+    {
+      "url": "https://pixabay.com/get/g1acc27a373d3052c940b6314f9e13a1de865d21f890b0b071d880afed8b78250db4d415697e2bd7aadab971f7f124bb8031061fb4ced96697dbd069dc9e62c91_1280.jpg",
+      "credit": "Pixabay / TheAngryTeddy"
+    },
+    {
+      "url": "https://pixabay.com/get/g73bb9ea66537f9a08c2569674610595d16c4b90579dcd0ed5eee60c5226181371079fcec7b8271e560001f367194f7dc843692e0b96530e535ee79932fed57cf_1280.jpg",
+      "credit": "Pixabay / nattanan23"
+    },
+    {
+      "url": "https://pixabay.com/get/g54c4f400fd50f21582681aa5421a9f03ce19cf7ef7537f63e9cf004931c8536d07e3a59c5f32b215549d1ed2bd5b12aa443aeb86714ca1b32429d045f09f1133_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20young%20Israeli%20couple%20in%20their%20early%20thirties%20sitting%20on%20a%20worn%20couch%20in%20a%20small%20rented%20apartment%20with%20a%20laptop%20showing%20a%20spreadsheet%20and%20a%20calculator%2C%20smiling%20hopefully%20at%20the%20camera%20as%20if%20they%20just%20got%20good%20news%2C%20cluttered%20living%20room.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20young%20Israeli%20couple%20in%20their%20early%20thirties%20sitting%20on%20a%20worn%20couch%20in%20a%20small%20rented%20apartment%20with%20a%20laptop%20showing%20a%20spreadsheet%20and%20a%20calculator%2C%20smiling%20hopefully%20at%20the%20camera%20as%20if%20they%20just%20got%20good%20news%2C%20cluttered%20living%20room.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20young%20Israeli%20couple%20in%20their%20early%20thirties%20sitting%20on%20a%20worn%20couch%20in%20a%20small%20rented%20apartment%20with%20a%20laptop%20showing%20a%20spreadsheet%20and%20a%20calculator%2C%20smiling%20hopefully%20at%20the%20camera%20as%20if%20they%20just%20got%20good%20news%2C%20cluttered%20living%20room.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Mohamed_hassan",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-06-03-v1.jpg",
+  "tg_message_ids": [
+    1989,
+    1990
+  ],
+  "active_message_id": 1989,
+  "kb": 4
 }

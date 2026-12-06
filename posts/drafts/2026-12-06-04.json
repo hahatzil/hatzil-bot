@@ -1,6 +1,6 @@
 {
   "id": "2026-12-06-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T07:40:00+02:00",
   "story_url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-06",
   "headline": "11 מעלות וגשם בירושלים; משרד החוץ פרסם אזהרת מסע לתושבי תל אביב",
@@ -13,5 +13,81 @@
     "umbrella winter street"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A shivering man in flip-flops, shorts and a huge puffer coat with a scarf wrapped to his nose standing on a rainy Jerusalem stone street, holding a broken umbrella and staring at the camera in alarm, gray afternoon light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A shivering man in flip-flops, shorts and a huge puffer coat with a scarf wrapped to his nose standing on a rainy Jerusalem stone street, holding a broken umbrella and staring at the camera in alarm, gray afternoon light. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gfc6cc86ebe8f351b92d1529cb60a6748292db4cafb0114388431fd64248acbb1079fb36c1fb076aed3522e78a48f82a8c5397c9ae916539a37af844bde476a6a_1280.jpg",
+      "credit": "Pixabay / chris_muschard"
+    },
+    {
+      "url": "https://pixabay.com/get/g3432250d6cb2f3834cc8a42f61b69956c0b8bbfe432c2a8a5d701c93a2099cd94dc29b68ebf84939ddf0badb6a2caf7879706558379cfc65825c265abf54c164_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/gd20e22aab596bb9c596243bbeb3d18a94d910e8bd093e7935cdbfddc9693a445e2ddad6a6ba629cfbb7a67319aae3ffb445c07ba84b8cfd66b1d211260eeea7d_1280.jpg",
+      "credit": "Pixabay / rmsep4"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb2d4f6950ac9bf86397356c7bea632e49b6dd855a12963ab67dd140a313d1c41e6910064cb0451e157a907af851721bc08006ae8cf8661444d82637877e1fab_1280.jpg",
+      "credit": "Pixabay / bdcbethebest"
+    },
+    {
+      "url": "https://pixabay.com/get/g0d6f4b5c49a0df45cc260ba245e493c45560aaca1d27c98972682e52338abe5df85266ae4f830410283224aac632cde34f45ad7419d344adb1ee4f38d948e9aa_1280.jpg",
+      "credit": "Pixabay / SaraVaccari"
+    },
+    {
+      "url": "https://pixabay.com/get/gf7182841875de1127b0f18dec9089326bccf6f68376cf29ac803ad34b70628ad5f0752f30c89bd1e6d32ee3030baf7f5d2f93183ed07a3af07e26de5649f4517_1280.jpg",
+      "credit": "Pixabay / marmax"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e94ce7968308bb971bea5f1e472e419a9a65cb03fc7c21a2835faeed0fad33ce0f9ff32c8e09c39b34866f3fb2f3b5831b50b11b5851df6ef6e82d46044a7c1_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://pixabay.com/get/gc3aacb516f72c0c49319fa3dc5c742b71fc6419b366124cea0b263ed4a95ddd46fbf0c35da4bab495a3a4784fde2dc40f357be32afbb572207c0bae55ebe0211_1280.jpg",
+      "credit": "Pixabay / 7000920"
+    },
+    {
+      "url": "https://pixabay.com/get/g33f82fc10921e3e9feb071da6613a290e2a1a28ecdbf14af9e4bbfbe980f626c899edb4753032d5497603175712e483baee7c69d506c8b020534eb83fbdd8f16_1280.jpg",
+      "credit": "Pixabay / cskkkk"
+    },
+    {
+      "url": "https://pixabay.com/get/geb63289fc760898cd2d09361e28ed053c4ad30e316bd47dd2b1903b21aaffa98db64d1302f0e76cef62e26656502b47436cbdb8581b88ca0835e7943c7286faa_1280.jpg",
+      "credit": "Pixabay / Dimhou"
+    },
+    {
+      "url": "https://pixabay.com/get/gb0e2169620aab0d187766b8ffb0158a1fa651aef8f6810f05aff5d227fb98c6bb5c4f52e3f7eb368d5dd1a3863198b27b9ad968c4cac7589234e921c61f0abfd_1280.jpg",
+      "credit": "Pixabay / foursummers"
+    },
+    {
+      "url": "https://pixabay.com/get/ge40222f57ba801a62fb3ce93d817e5113cb0426a60aa5a857a706ee0a9200536706c408606a74eb3c7e83826989405dccf5cf7cf4f395a1b2895a6c680cc1b47_1280.jpg",
+      "credit": "Pixabay / marmax"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20shivering%20man%20in%20flip-flops%2C%20shorts%20and%20a%20huge%20puffer%20coat%20with%20a%20scarf%20wrapped%20to%20his%20nose%20standing%20on%20a%20rainy%20Jerusalem%20stone%20street%2C%20holding%20a%20broken%20umbrella%20and%20staring%20at%20the%20camera%20in%20alarm%2C%20gray%20afternoon%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20shivering%20man%20in%20flip-flops%2C%20shorts%20and%20a%20huge%20puffer%20coat%20with%20a%20scarf%20wrapped%20to%20his%20nose%20standing%20on%20a%20rainy%20Jerusalem%20stone%20street%2C%20holding%20a%20broken%20umbrella%20and%20staring%20at%20the%20camera%20in%20alarm%2C%20gray%20afternoon%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20shivering%20man%20in%20flip-flops%2C%20shorts%20and%20a%20huge%20puffer%20coat%20with%20a%20scarf%20wrapped%20to%20his%20nose%20standing%20on%20a%20rainy%20Jerusalem%20stone%20street%2C%20holding%20a%20broken%20umbrella%20and%20staring%20at%20the%20camera%20in%20alarm%2C%20gray%20afternoon%20light.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / chris_muschard",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-06-04-v1.jpg",
+  "tg_message_ids": [
+    1991,
+    1992
+  ],
+  "active_message_id": 1991,
+  "kb": 4
 }

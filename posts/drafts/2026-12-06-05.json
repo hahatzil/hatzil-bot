@@ -1,6 +1,6 @@
 {
   "id": "2026-12-06-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-06T07:40:00+02:00",
   "story_url": "",
   "headline": "אב לשלושה מנס ציונה עמד מול החנוכייה בנר השלישי ושכח מאיזה צד מדליקים; המשפחה ממתינה בחושך מאז 17:10",
@@ -13,5 +13,81 @@
     "family dark living room"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A confused 43-year-old Israeli father holding a burning match in front of a menorah with three unlit candles, his wife and three kids standing behind him in a dim living room looking at the camera with exhausted impatience, evening. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A confused 43-year-old Israeli father holding a burning match in front of a menorah with three unlit candles, his wife and three kids standing behind him in a dim living room looking at the camera with exhausted impatience, evening. Cheap stock-photo look from a simple digital camera, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ga64259b8061b802df8333cbd755d798300e8eeac0c71bfce967ed3936ff1354ea26c58d9c933fa9ac9e22d293739565cdef9d344a1f99302b7b18a0c7947b50d_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/g81fb6c3bd8bee3ea0bcea37fa47251f6b9bffcb0c9e954c8ad86ba3c0a0bb7d3609bf15db7d0d2400ee61bc451f5697cfa955b479310fcbd48d4de3e64e35cc9_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g348c1d5c2045804077ac9dcc8c1bec4b98c0020323f83aa6335f75ec34c122c46a67cdf8bd46f8e2c3441e3f36d671843d5dd69a46854b71199b3b38ea6270d3_1280.jpg",
+      "credit": "Pixabay / OurWhiskyFoundation"
+    },
+    {
+      "url": "https://pixabay.com/get/gd7cc910de8b5c2756c15d0b52e3e288309db4a47143372f6684a6d12c3d8a6fe0e8edbf338efda1bf790ef7dc7706167b1c81a8d432b3a5df44d4487722d7d91_1280.jpg",
+      "credit": "Pixabay / EvgeniT"
+    },
+    {
+      "url": "https://pixabay.com/get/g1cd4a52ff15af409ee2c328b74588315d59ada18d6d6d13785664d4dc92aaa0fd974ff2ff8ec970e451e48335ec4fa3850d4f4123eea44c62b64af48fd3b202a_1280.jpg",
+      "credit": "Pixabay / Pavlofox"
+    },
+    {
+      "url": "https://pixabay.com/get/g0c0ebfe63cb37416d912767a7a0002de74c42b34296e09dd4ddaa974b803da856d49dee7bb9e9e8472cc3ac0be7ad48329d160176456eb2b908e71aa0fe98708_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gccb73070f6478088a8163be4df328e2b422bb6ce8ae06e2259b106022dc4145d7263c5fc4c0e98e173caf7ecf2012f5f714a1335511eb5f3fe07c6d89328cf5a_1280.jpg",
+      "credit": "Pixabay / EvgeniT"
+    },
+    {
+      "url": "https://pixabay.com/get/g90c766661a090651f594bf8f5431e4d14a9ac1df94033cba6ca7c9994e89952c256f614509d25e5e0af6ed5a8f8ce0785fd8d74579a38835ad88acfb22e73879_1280.jpg",
+      "credit": "Pixabay / Pavlofox"
+    },
+    {
+      "url": "https://pixabay.com/get/gb40dc19d8b8189ecf6d8476da6a3eabb3f4e4c0e2ee47b5f5863527f3905186d1bdef71989a12f61402f6229041a66c390778d5b74efa12ea56fa70841e42244_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g9bd0c691467bc9ad84b4c778363e5b0c560b048111308449a3476007915eb9ea0717ef9edb5a52b1edf0ea1a9011c9ee710a79923d8a335012787653ff2e2b2b_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/gb078faf6cc4d93274616d942bacd6b67b259487a4582c9d124d9f8f4b15d3b4fd586c8db0518b32f1529d96787a3de190d3ed5308f8f4d89bc36b18e4436b636_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g70fa5a5b70d6084611051bc0166ebd0c25a471683ed103cb2697f4642a68a4f189192b005f661cd0b3ad685da59db11b335587e0d134fbd01a9642f6778f0b43_1280.jpg",
+      "credit": "Pixabay / Monoar_CGI_Artist"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20confused%2043-year-old%20Israeli%20father%20holding%20a%20burning%20match%20in%20front%20of%20a%20menorah%20with%20three%20unlit%20candles%2C%20his%20wife%20and%20three%20kids%20standing%20behind%20him%20in%20a%20dim%20living%20room%20looking%20at%20the%20camera%20with%20exhausted%20impatience%2C%20evening.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20confused%2043-year-old%20Israeli%20father%20holding%20a%20burning%20match%20in%20front%20of%20a%20menorah%20with%20three%20unlit%20candles%2C%20his%20wife%20and%20three%20kids%20standing%20behind%20him%20in%20a%20dim%20living%20room%20looking%20at%20the%20camera%20with%20exhausted%20impatience%2C%20evening.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20confused%2043-year-old%20Israeli%20father%20holding%20a%20burning%20match%20in%20front%20of%20a%20menorah%20with%20three%20unlit%20candles%2C%20his%20wife%20and%20three%20kids%20standing%20behind%20him%20in%20a%20dim%20living%20room%20looking%20at%20the%20camera%20with%20exhausted%20impatience%2C%20evening.%20Cheap%20stock-photo%20look%20from%20a%20simple%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Ri_Ya",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-06-05-v1.jpg",
+  "tg_message_ids": [
+    1993,
+    1994
+  ],
+  "active_message_id": 1993,
+  "kb": 4
 }
