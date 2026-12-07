@@ -1,6 +1,6 @@
 {
   "id": "2026-12-07-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-07T07:50:00+02:00",
   "story_url": "https://www.makorrishon.co.il/news/tech/article/398419",
   "headline": "משרד העבודה: הבינה המלאכותית עלולה להחליף מיליון עובדים; המודל שהוצב בלשכת התעסוקה כבר יצא להפסקת צהריים",
@@ -13,5 +13,81 @@
     "bored people queue"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A government office service counter where a computer monitor sits on an empty clerk's chair with a handwritten 'back in two hours' note taped to the screen, while a long line of frustrated Israelis holding number tickets stare at the camera under fluorescent lights. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, people looking at the camera, no text, no logos, no real or famous people."
+  "ai_prompt": "A government office service counter where a computer monitor sits on an empty clerk's chair with a handwritten 'back in two hours' note taped to the screen, while a long line of frustrated Israelis holding number tickets stare at the camera under fluorescent lights. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, people looking at the camera, no text, no logos, no real or famous people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gdcc5436f23ec0051173d4e8bc26d9d80c7c9a957299b44fc35f6b8377b877a7514f7966bfc1f3d2ffe709c3c57a1a4de2296114ea35c668192da043b5d36d5eb_1280.jpg",
+      "credit": "Pixabay / RichardMc"
+    },
+    {
+      "url": "https://pixabay.com/get/g2f20812dda318f6742ffaf18b0d8be06969b107ac62856c6498a7d8365c2fe60d61578d9c28bb42359b1eee673be6eb8630bddcef0f921c03ba93d84264eb118_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://pixabay.com/get/ga26f89a78fe25926d66239532dece0d3b308033d924222c58a4163ce7d0846f5e02d6f6d3bc93f0e7fe855eacfca91cfc12810259d5d79ea65d34a10066c9bd6_1280.jpg",
+      "credit": "Pixabay / alibon05"
+    },
+    {
+      "url": "https://pixabay.com/get/g268364a2c09a0b5ad9652c0f10da6e7c96387de111b190d82028296ac7411d4f828a25942cc8e17ad457f8cff55264501e5776300601b3049c01f3a99e31e931_1280.jpg",
+      "credit": "Pixabay / jhenning"
+    },
+    {
+      "url": "https://pixabay.com/get/gf3de4e6f42a7d2760967b219054ba57fbc9a69d3d7dce6f8bcc13ec57ab87f2f7d8a39f4a080994528ff9c1639156b20b8dc16616326fbbd77a71d0a2f63a6de_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g2f76b5719a8a0d7a73fcbf25c4beaa1e3f423936200524be4ee69f45ba9497d3c334c8a1de2f6203d2b84779791ecf00c9393241066c05634e658745107fdb0d_1280.jpg",
+      "credit": "Pixabay / Shlomaster"
+    },
+    {
+      "url": "https://pixabay.com/get/g5247c84572e7332ff183eea5d94f02f65810bfa53d28a582b59298f9ff75154189f6f581ac1dc85daa417af64a54dcb167a47b9d723a8c448fd4abfde3696fed_1280.jpg",
+      "credit": "Pixabay / tobiaswahl"
+    },
+    {
+      "url": "https://pixabay.com/get/ge5857cee63fde485032ec049f45f8e7801a50953c6a2945cc38dbf3b5ba5a133143122febd71b9d1c322344e2a33f27e52dd78751eeed42f617e166c3f1692ef_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd19b7cd5d03265b662e566dffebd2d19648c20f1d1a13f189e531dbcaaab6caf1eed008b70300d4b5739dec25e8f48b0c5c39fabff1fdff5d3e223a9eeaa061_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gb8143d90a358c596f96f111ed43e8efc2882313ff6932031c5ad151b4dab006b7319553d8a898530ca14aef196331225532b9cf6362579dc4bc5e1e807994319_1280.jpg",
+      "credit": "Pixabay / IqbalStock"
+    },
+    {
+      "url": "https://pixabay.com/get/gfbff43d6a3eb721341cb27f11fb061803585627b07be9c715bc0938c96be7ec7b2c664301244bf37e7dc890434840a22445b9e5feba5f80333dc67606045de33_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gce18708ec38108845a336b6429a36ebdf55b198b92bf19698314f86d9308a8d551c7850cb024771978652213521e8b2a6c33a49c39515afb96c6ffe2f7934db9_1280.jpg",
+      "credit": "Pixabay / Pitsch"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20government%20office%20service%20counter%20where%20a%20computer%20monitor%20sits%20on%20an%20empty%20clerk%27s%20chair%20with%20a%20handwritten%20%27back%20in%20two%20hours%27%20note%20taped%20to%20the%20screen%2C%20while%20a%20long%20line%20of%20frustrated%20Israelis%20holding%20number%20tickets%20stare%20at%20the%20camera%20under%20fluorescent%20lights.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20government%20office%20service%20counter%20where%20a%20computer%20monitor%20sits%20on%20an%20empty%20clerk%27s%20chair%20with%20a%20handwritten%20%27back%20in%20two%20hours%27%20note%20taped%20to%20the%20screen%2C%20while%20a%20long%20line%20of%20frustrated%20Israelis%20holding%20number%20tickets%20stare%20at%20the%20camera%20under%20fluorescent%20lights.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20government%20office%20service%20counter%20where%20a%20computer%20monitor%20sits%20on%20an%20empty%20clerk%27s%20chair%20with%20a%20handwritten%20%27back%20in%20two%20hours%27%20note%20taped%20to%20the%20screen%2C%20while%20a%20long%20line%20of%20frustrated%20Israelis%20holding%20number%20tickets%20stare%20at%20the%20camera%20under%20fluorescent%20lights.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / RichardMc",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-07-06-v1.jpg",
+  "tg_message_ids": [
+    2039,
+    2040
+  ],
+  "active_message_id": 2039,
+  "kb": 5
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-07-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-07T07:50:00+02:00",
   "story_url": "https://ynet.co.il/news/article/hyiv1e7gxe",
   "headline": "תחליף חלב לתינוקות יתייקר ב-9% בינואר; היבואנית הבהירה שזה רק חלק מההתייקרות, ואת השאר יחזירו התינוקות כשיתחילו לעבוד",
@@ -13,5 +13,33 @@
     "baby high chair"
   ],
   "needs_ai_image": true,
-  "ai_prompt": "A chubby baby in a high chair holding a milk bottle, while a serious bank clerk in a cheap suit leans in and hands the baby a thick loan contract and a pen; the baby stares at the camera, a tired mother stands in the background of a small Israeli kitchen. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, people looking at the camera, no text, no logos, no real or famous people."
+  "ai_prompt": "A chubby baby in a high chair holding a milk bottle, while a serious bank clerk in a cheap suit leans in and hands the baby a thick loan contract and a pen; the baby stares at the camera, a tired mother stands in the background of a small Israeli kitchen. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, people looking at the camera, no text, no logos, no real or famous people.",
+  "candidates": [
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20chubby%20baby%20in%20a%20high%20chair%20holding%20a%20milk%20bottle%2C%20while%20a%20serious%20bank%20clerk%20in%20a%20cheap%20suit%20leans%20in%20and%20hands%20the%20baby%20a%20thick%20loan%20contract%20and%20a%20pen%3B%20the%20baby%20stares%20at%20the%20camera%2C%20a%20tired%20mother%20stands%20in%20the%20background%20of%20a%20small%20Israeli%20kitchen.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20chubby%20baby%20in%20a%20high%20chair%20holding%20a%20milk%20bottle%2C%20while%20a%20serious%20bank%20clerk%20in%20a%20cheap%20suit%20leans%20in%20and%20hands%20the%20baby%20a%20thick%20loan%20contract%20and%20a%20pen%3B%20the%20baby%20stares%20at%20the%20camera%2C%20a%20tired%20mother%20stands%20in%20the%20background%20of%20a%20small%20Israeli%20kitchen.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20chubby%20baby%20in%20a%20high%20chair%20holding%20a%20milk%20bottle%2C%20while%20a%20serious%20bank%20clerk%20in%20a%20cheap%20suit%20leans%20in%20and%20hands%20the%20baby%20a%20thick%20loan%20contract%20and%20a%20pen%3B%20the%20baby%20stares%20at%20the%20camera%2C%20a%20tired%20mother%20stands%20in%20the%20background%20of%20a%20small%20Israeli%20kitchen.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "AI",
+  "ai_image": true,
+  "version": 1,
+  "media": "media/2026-12-07-04-v1.jpg",
+  "tg_message_ids": [
+    2035,
+    2036
+  ],
+  "active_message_id": 2035,
+  "kb": 5
 }

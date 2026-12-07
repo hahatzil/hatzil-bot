@@ -1,6 +1,6 @@
 {
   "id": "2026-12-07-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-07T07:50:00+02:00",
   "story_url": "https://www.ynet.co.il/news/article/rk007177exg",
   "headline": "החוק קובע שהממשלה צריכה רק יותר תומכים ממתנגדים; מטה הקואליציה שולח לח\"כים מהאופוזיציה שוברים לספא ליום ההצבעה",
@@ -13,5 +13,81 @@
     "jacuzzi hotel spa"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A middle-aged Israeli politician in a white spa bathrobe and a towel on his head, still wearing a tie underneath, sitting by a hotel jacuzzi holding a gift voucher envelope and grinning awkwardly at the camera. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, people looking at the camera, no text, no logos, no real or famous people."
+  "ai_prompt": "A middle-aged Israeli politician in a white spa bathrobe and a towel on his head, still wearing a tie underneath, sitting by a hotel jacuzzi holding a gift voucher envelope and grinning awkwardly at the camera. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, people looking at the camera, no text, no logos, no real or famous people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge7e7af2693acff7cacd0c88fe9e5430d4a5952e96fd53c306ca8f6dcd9b6451a6dcac4a15ec219b9a49d9dc569423745901d2af22db964ce7b5da1b059b24e0f_1280.jpg",
+      "credit": "Pixabay / Icons8_team"
+    },
+    {
+      "url": "https://pixabay.com/get/gb9fcee0a19dd463064713659b0b62acb59098222f5a0c0b9774787086017821d4eb7929f52fc6397ec96f4744be7dfe5c03194938010a65f4ee0b937c586de7a_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/gf88d6746040580a0c128b8ce1148691e2e5125eae0cfca1d493e05d8fac5f45b79101ab267c220bade6dcf4cbdc5990b97ffcc58edf81acb68ee355826a6caf5_1280.jpg",
+      "credit": "Pixabay / rvbdallas"
+    },
+    {
+      "url": "https://pixabay.com/get/g783451cab8bc2e88b29188192cf4fac27312110d34470b143b3a6415719d492c7fef6ecbf34bbf6d1a6b7cd775c90072e2e0b6952d034e0dc3532009d8f9fd83_1280.jpg",
+      "credit": "Pixabay / u_nhl3lpgs70"
+    },
+    {
+      "url": "https://pixabay.com/get/g62a55e864603d245673b797245b8c74d7cbbff1dab984f4c50d6ef5fa78f4818fced0e9984877000bd768ca2a977e159cb567082a28c6a36f79118ea13ae05c5_1280.jpg",
+      "credit": "Pixabay / Daria-Yakovleva"
+    },
+    {
+      "url": "https://pixabay.com/get/gd7ab0412832b9b4d1011a9562cd784344e9351e182de32c41c3dbc8ef213634ffcf6aa852fe894669381582100125312bad5f1ae76ca9f20e6d652f31813130f_1280.jpg",
+      "credit": "Pixabay / Michelle-Maria"
+    },
+    {
+      "url": "https://pixabay.com/get/gbfbca894f20fe668ebcb4442aa266c3a3aad6dc339dd3d8e35a7d1d1b61828cbf604759cbfa218a68759931d9b23ddb9776bccb859e0ab3a0c9163e61a0c55ae_1280.jpg",
+      "credit": "Pixabay / ThuyHaBich"
+    },
+    {
+      "url": "https://pixabay.com/get/g1e0ea15f75116d1979ccff6256a623884bd0cb2b94d104a9347e512186a130051532ec2d5e5fb5aa22ab6b1b18a1ace72796576727729576a05d0b9a03834200_1280.jpg",
+      "credit": "Pixabay / Ylanite"
+    },
+    {
+      "url": "https://pixabay.com/get/g3315dbd3fc85c35ce0baae8d94f507f02d9c53ec6c9b4fce7f4cb511296e02aa4415f18bfc8e6f0886ce4cb50b2c29c0ad1f27435a81285497b5a3ea7fe3621d_1280.jpg",
+      "credit": "Pixabay / izabelatrojan"
+    },
+    {
+      "url": "https://pixabay.com/get/gdccda50e5ac93955ecb35dadda527369719f23d498dd0d3d19c93f277ae98f190c8b498083afa5efef39956cadcd99124259e90424666381fcb1cc488ec26751_1280.jpg",
+      "credit": "Pixabay / jpeter2"
+    },
+    {
+      "url": "https://pixabay.com/get/g73278bc89f90e361bcbd888583c7d4bea9e6c54652df66c2616245e59db62c456ddf800057da3de20845b15dac8df7a0ba208f396eb0ca61ef38b28bf98455ca_1280.jpg",
+      "credit": "Pixabay / Bru-nO"
+    },
+    {
+      "url": "https://pixabay.com/get/g7bb4d0921fe7f99e2325cbe95326584dd050566e8b6e59ab5fd8acd5972c2dc79b2bd5603b100967b5c04a128b39293b70a20c247ccd367ea5551d8b496d21e2_1280.jpg",
+      "credit": "Pixabay / Olielo"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20politician%20in%20a%20white%20spa%20bathrobe%20and%20a%20towel%20on%20his%20head%2C%20still%20wearing%20a%20tie%20underneath%2C%20sitting%20by%20a%20hotel%20jacuzzi%20holding%20a%20gift%20voucher%20envelope%20and%20grinning%20awkwardly%20at%20the%20camera.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20politician%20in%20a%20white%20spa%20bathrobe%20and%20a%20towel%20on%20his%20head%2C%20still%20wearing%20a%20tie%20underneath%2C%20sitting%20by%20a%20hotel%20jacuzzi%20holding%20a%20gift%20voucher%20envelope%20and%20grinning%20awkwardly%20at%20the%20camera.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20politician%20in%20a%20white%20spa%20bathrobe%20and%20a%20towel%20on%20his%20head%2C%20still%20wearing%20a%20tie%20underneath%2C%20sitting%20by%20a%20hotel%20jacuzzi%20holding%20a%20gift%20voucher%20envelope%20and%20grinning%20awkwardly%20at%20the%20camera.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Icons8_team",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-07-03-v1.jpg",
+  "tg_message_ids": [
+    2033,
+    2034
+  ],
+  "active_message_id": 2033,
+  "kb": 5
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-07-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-07T07:50:00+02:00",
   "story_url": "",
   "headline": "תושב חולון שבילה שבוע במינוס 15 בלפלנד הבהיר כי שם זה \"קור יבש\"; כאן, ב-14 מעלות, הוא לא יוצא מהשמיכה",
@@ -13,5 +13,81 @@
     "winter hat indoors"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli man in his 40s on a couch in a typical Israeli apartment with stone floor tiles, wrapped head to toe in a thick duvet, wearing a wool hat and ski gloves, a small electric heater glowing next to him and a souvenir reindeer mug in his hand, looking at the camera miserably. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, people looking at the camera, no text, no logos, no real or famous people."
+  "ai_prompt": "An Israeli man in his 40s on a couch in a typical Israeli apartment with stone floor tiles, wrapped head to toe in a thick duvet, wearing a wool hat and ski gloves, a small electric heater glowing next to him and a souvenir reindeer mug in his hand, looking at the camera miserably. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, people looking at the camera, no text, no logos, no real or famous people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ga91cd70b09b1672e281a7900f2e5236bfb4f487fe450b9b6004a99cd80fea1fd2c4489481712be44c44149d3535b4ab75a1f2fad66a49b12996dad7c2aaec20a_1280.jpg",
+      "credit": "Pixabay / alllessandro_"
+    },
+    {
+      "url": "https://pixabay.com/get/g1bf012a41c3b86a1d514289147ef00c72dee8e414bda33d66ea5cb2bd18b7f36ea2c119052d502bbf45b3fe01a368a3c21f55d9542d7cae3cebc409a80921b5e_1280.jpg",
+      "credit": "Pixabay / reverent"
+    },
+    {
+      "url": "https://pixabay.com/get/gcf0973c51a3c07a74ea96aca266cdad57258ad8a4b07f512b7da5de2f16bd7f272f3d0b910afc5d7b857ea2146a5a6457793854d9e7c155e3f1c67b6e98e09cc_1280.jpg",
+      "credit": "Pixabay / 6979608"
+    },
+    {
+      "url": "https://pixabay.com/get/g38bc0107ee41457a1f7a3a32e3a1d5da8963d8d3a5c96a5aa494682b8c5a1c6dcd4ca6a267bb186bec4a13aab99e448d8ea963cd0a62846bb179eae65da5896a_1280.jpg",
+      "credit": "Pixabay / elizabethannphotolv"
+    },
+    {
+      "url": "https://pixabay.com/get/g35cd8e21405e2b91422867098f1a80c836be7eeeb36874d7b2f48e1b7a5cf25e5711f9e22427bde0180dd212a18015f8c00f564f380dae59a4eaff093daa4adf_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g765f540ffd586039786eff06c3e8d0d1aac243faca0a25380dc9fa0f64078c35b2ab2dfc09999a6ceeeb250fe25530f80c431be08bf8b4ef5318c03d11f9d281_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g3ef2c75595fad22214e24c1c59ff0a95eaa578f8dec209a0d7217c9c9ed85150dad175ae7106223520f26c89215b5a951f07868ceb1232030bdef61a76a5c092_1280.jpg",
+      "credit": "Pixabay / bongbabyhousevn"
+    },
+    {
+      "url": "https://pixabay.com/get/g2b3d7e93811a48fcedecd04daf28cec85918db8eee8bc2b5db248f6226c71c0332a5e654b9c1a2abd1986f0046613089bd015b3b1e1ad1cfde7eb1c7311a50d0_1280.jpg",
+      "credit": "Pixabay / rahucare"
+    },
+    {
+      "url": "https://pixabay.com/get/g23ac26ab22c48d13bb383edb22c0082bdc7e8fb3ae4af463533c712a538ae0c9e48092d0c7018552d5d5caf4a0d7a78a22b3625dc19fb257aefc6a64a26baff0_1280.jpg",
+      "credit": "Pixabay / bongbabyhousevn"
+    },
+    {
+      "url": "https://pixabay.com/get/g1384d6918baec9171224600863c99ba38a106842b1be689a9250329c9e2b146563da841eff6ff974243181e2f8fb793556bd0464408ff9cd9eafa77a3f999ea6_1280.jpg",
+      "credit": "Pixabay / christianabella"
+    },
+    {
+      "url": "https://pixabay.com/get/ga12617a6c1db556ac72ef4816af81c3ce231977c1d0896c3ea552c7d9e78c1602f9c43563561e4c6174d98b878f92aae4ec8e01db70e0fb10cd007340113ed18_1280.jpg",
+      "credit": "Pixabay / yueban"
+    },
+    {
+      "url": "https://pixabay.com/get/gdbdacd291f61909846ecf69e5c82bfc36bee6b1e5614e1a2211605eb1d54d8774f6b06131814e0baeb2834868033a8ca81abda7377e38e55075b72e10f25ec84_1280.jpg",
+      "credit": "Pixabay / tookapic"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%2040s%20on%20a%20couch%20in%20a%20typical%20Israeli%20apartment%20with%20stone%20floor%20tiles%2C%20wrapped%20head%20to%20toe%20in%20a%20thick%20duvet%2C%20wearing%20a%20wool%20hat%20and%20ski%20gloves%2C%20a%20small%20electric%20heater%20glowing%20next%20to%20him%20and%20a%20souvenir%20reindeer%20mug%20in%20his%20hand%2C%20looking%20at%20the%20camera%20miserably.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%2040s%20on%20a%20couch%20in%20a%20typical%20Israeli%20apartment%20with%20stone%20floor%20tiles%2C%20wrapped%20head%20to%20toe%20in%20a%20thick%20duvet%2C%20wearing%20a%20wool%20hat%20and%20ski%20gloves%2C%20a%20small%20electric%20heater%20glowing%20next%20to%20him%20and%20a%20souvenir%20reindeer%20mug%20in%20his%20hand%2C%20looking%20at%20the%20camera%20miserably.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%2040s%20on%20a%20couch%20in%20a%20typical%20Israeli%20apartment%20with%20stone%20floor%20tiles%2C%20wrapped%20head%20to%20toe%20in%20a%20thick%20duvet%2C%20wearing%20a%20wool%20hat%20and%20ski%20gloves%2C%20a%20small%20electric%20heater%20glowing%20next%20to%20him%20and%20a%20souvenir%20reindeer%20mug%20in%20his%20hand%2C%20looking%20at%20the%20camera%20miserably.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / alllessandro_",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-07-08-v1.jpg",
+  "tg_message_ids": [
+    2043,
+    2044
+  ],
+  "active_message_id": 2043,
+  "kb": 5
 }

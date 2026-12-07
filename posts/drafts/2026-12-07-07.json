@@ -1,6 +1,6 @@
 {
   "id": "2026-12-07-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-07T07:50:00+02:00",
   "story_url": "",
   "headline": "אחרי 11 שנים של \"צריך לקבוע\", שני חברים מגבעתיים קבעו סוף סוף; שניהם ביטלו באותה דקה",
@@ -13,5 +13,81 @@
     "friends cheers bar"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli man in his late 30s in sweatpants sprawled on a living room couch at night, holding his phone with a guilty, relieved expression and looking straight at the camera, a TV remote and a bowl of snacks beside him. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, people looking at the camera, no text, no logos, no real or famous people."
+  "ai_prompt": "An Israeli man in his late 30s in sweatpants sprawled on a living room couch at night, holding his phone with a guilty, relieved expression and looking straight at the camera, a TV remote and a bowl of snacks beside him. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, people looking at the camera, no text, no logos, no real or famous people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g3345e3c211251d647a0541d057134b7b755e33810d4b734f48442f0eb01d92e74974e575d49cb9b184b033641fa205982d3c8893dd262784af7a715cb12b3ba7_1280.jpg",
+      "credit": "Pixabay / Alexandra_Koch"
+    },
+    {
+      "url": "https://pixabay.com/get/g596e83122943c43d1cb1942cce7cf37b913ca7c4eac66eb20f58a14aec549b77e5e0ebc27a30e030be328278ce0de6cc02b41fbb2707b7a4f623832060bd6a74_1280.jpg",
+      "credit": "Pixabay / niekverlaan"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f0666f027ff06be7bdb3b2aa17b36dca63edf02d72b7a17eb2b7c699866ca625435d013a737d9e14575077e656418ff1c04bed09c0831aa521dcf37346f61b1_1280.jpg",
+      "credit": "Pixabay / riashah12"
+    },
+    {
+      "url": "https://pixabay.com/get/g531373ac55a41578b4b072a871e3f99635f442cbd91b6c569412e1c947b6ca8fc7567ad1261228434dadc1f7d0e5ae86e7bccc38659aa4add48ba0b23842092d_1280.jpg",
+      "credit": "Pixabay / 1139623"
+    },
+    {
+      "url": "https://pixabay.com/get/ga7ae11a64ee9512dc4016ca552e877aa5fa19901a9e4b72d9859906dc7a03baeebf6b8c43b62553926d824ce23a2c7ac26f371b584fed410cd94c9ec625b18b8_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g663c71844a734b9e5d76ffd5dcd0a07ad3b15a803f9422b03ec85e966fb4c14a1eb95a110068490eb4eed27cb8a0a34034b4066572c50a5eb3ace60f0e6680e2_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g3077ccb278f6c7e79e3fb71875baaffb0ab3482c87c4e69ce12bb96c5fe656894afde0b3816354c0a64a2c049686a21adbfb0c156ea0dc64a9a77fdb3eb55f86_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g508b76759c8af45844b4cbf74e7bbcb91745974437d92e0f185d81a0beceba3e135af692aa863993ff220214adc3051165f8b42fb29c5f76c0158f723d8cbb34_1280.jpg",
+      "credit": "Pixabay / niekverlaan"
+    },
+    {
+      "url": "https://pixabay.com/get/gd13b9afd0fae723895350481b9ff3d65424f782b305394bfa66d85c527839d587ca313dcaae1e15683150b28e99f13eff29aba5bf73c54f679f008978da0f47f_1280.jpg",
+      "credit": "Pixabay / DomPixabay"
+    },
+    {
+      "url": "https://pixabay.com/get/g4a120c8c0f76054b1d3232460ab0f951ddcef9a0465394d8bd2b51fd3bf1d81df9f161eb1d4142f08e0f654154db2b96ec37e951b3639b98eecafe49aefa9f34_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g86336f583dcd50f6ccdbd26ee49c95e7c0bde826725d9cccc045c14b46a0502835a8b88d0b1f57c5a9ac1b863937d9966367df204c07895afb484900d983d961_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g0c43ee65fd8177c65a78e29aaa6b17354ce498c60e3405aaee74da465ec5d3a3a3f0b0b8b228ab26dfd41976ac95351ddcd8bfbcb9b34ee746f13be453075c1c_1280.jpg",
+      "credit": "Pixabay / mynorbejarano"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%20late%2030s%20in%20sweatpants%20sprawled%20on%20a%20living%20room%20couch%20at%20night%2C%20holding%20his%20phone%20with%20a%20guilty%2C%20relieved%20expression%20and%20looking%20straight%20at%20the%20camera%2C%20a%20TV%20remote%20and%20a%20bowl%20of%20snacks%20beside%20him.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%20late%2030s%20in%20sweatpants%20sprawled%20on%20a%20living%20room%20couch%20at%20night%2C%20holding%20his%20phone%20with%20a%20guilty%2C%20relieved%20expression%20and%20looking%20straight%20at%20the%20camera%2C%20a%20TV%20remote%20and%20a%20bowl%20of%20snacks%20beside%20him.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%20late%2030s%20in%20sweatpants%20sprawled%20on%20a%20living%20room%20couch%20at%20night%2C%20holding%20his%20phone%20with%20a%20guilty%2C%20relieved%20expression%20and%20looking%20straight%20at%20the%20camera%2C%20a%20TV%20remote%20and%20a%20bowl%20of%20snacks%20beside%20him.%20Shot%20on%20a%20cheap%20point-and-shoot%20digital%20camera%2C%20direct%20flash%2C%20slightly%20washed-out%20colors%2C%20cheap%20stock-photo%20look%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20or%20famous%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Alexandra_Koch",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-07-07-v1.jpg",
+  "tg_message_ids": [
+    2041,
+    2042
+  ],
+  "active_message_id": 2041,
+  "kb": 5
 }
