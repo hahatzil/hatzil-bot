@@ -103,8 +103,9 @@ def clear_buttons(message_id):
         print("clear buttons error:", e)
 
 
-def updates(offset):
-    r = requests.get(f"{API}/getUpdates", params={"offset": offset, "timeout": 0}, timeout=60)
+def updates(offset, wait=0):
+    """wait > 0: long-poll, i.e. Telegram holds the request open until a button is pressed (up to wait seconds)."""
+    r = requests.get(f"{API}/getUpdates", params={"offset": offset, "timeout": wait}, timeout=wait + 60)
     data = r.json()
     if not data.get("ok"):
         raise RuntimeError(f"Telegram rejected the bot token or request: {data.get('description')}")
