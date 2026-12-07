@@ -90,12 +90,19 @@
     2066,
     2069,
     2070,
-    2071
+    2071,
+    2072
   ],
   "active_message_id": 2071,
   "kb": 5,
   "edit_prompts": {
     "2069": "caption",
     "2070": "caption"
+  },
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-07-07-r1.mp4",
+    "track": "lofi-chill.mp3",
+    "msg": 2072
   }
 }
