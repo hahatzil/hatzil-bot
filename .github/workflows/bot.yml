@@ -5,7 +5,7 @@ on:
     branches: [main]          # only main talks to Telegram; pushes to other branches must not resend drafts
     paths: ["posts/drafts/**"]
   schedule:
-    - cron: "*/10 * * * *"   # check Telegram for your approvals
+    - cron: "*/10 * * * *"   # GitHub really fires this about once an hour; each run then stays awake ~55 min (see "Run bot")
   workflow_dispatch:
 
 permissions:
@@ -18,7 +18,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,7 +47,27 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           CHROME_PATH: /usr/bin/google-chrome   # preinstalled on GitHub runners
           REMBG_HOME: /home/runner/.rembg
-        run: python -m bot.main
+          POLL_WAIT: "25"   # long-poll: a button press wakes the bot within seconds
+        # Stay awake for ~55 minutes so buttons answer right away instead of waiting for the next
+        # scheduled run (GitHub runs the 10-minute schedule only about once an hour). The next scheduled
+        # run waits in the queue (concurrency group) and takes over when this one ends.
+        # Each round: pick up new drafts from main, answer Telegram, save state.
+        run: |
+          git config user.name "hatzil-bot"
+          git config user.email "hatzil-bot@users.noreply.github.com"
+          end=$(( $(date +%s) + 55*60 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            git pull --rebase --autostash --quiet || { git rebase --abort || true; }
+            if ! python -m bot.main; then
+              echo "round failed"; sleep 30
+            fi
+            # save real changes (not just the heartbeat in state/last_run.json)
+            if [ -n "$(git status --porcelain -- posts state media ':!state/last_run.json')" ]; then
+              git add posts state media
+              git commit -q -m "bot: update drafts/state"
+              git pull --rebase --quiet && git push --quiet || echo "push failed, will retry next round"
+            fi
+          done
 
       - name: Save state
         if: always()

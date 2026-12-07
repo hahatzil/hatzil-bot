@@ -1,4 +1,4 @@
-"""Entry point, run by GitHub Actions every ~10 minutes and on every new draft.
+"""Entry point, run by GitHub Actions in a loop (~every 25 seconds, see bot.yml) and on every new draft.
 
 1. New drafts  -> find image -> render -> send to Telegram with buttons.
 2. Telegram updates -> publish / next image / reject / edit headline / edit caption / own photo.
@@ -717,8 +717,9 @@ def on_message(msg):
 
 
 def poll():
+    import os
     offset = store.get_offset()
-    ups = telegram.updates(offset)
+    ups = telegram.updates(offset, wait=int(os.environ.get("POLL_WAIT", "0") or 0))
     WARNINGS.append("telegram updates: " + (", ".join(
         ("callback:" + (u.get("callback_query") or {}).get("data", "")) if u.get("callback_query")
         else ("reply" if (u.get("message") or {}).get("reply_to_message") else "message" if u.get("message") else "other")
