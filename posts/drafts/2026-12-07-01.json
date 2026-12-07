@@ -1,6 +1,6 @@
 {
   "id": "2026-12-07-01",
-  "status": "sent",
+  "status": "published",
   "created": "2026-12-07T01:35:00+02:00",
   "story_url": "",
   "needs_ai_image": false,
@@ -90,5 +90,6 @@
     2065
   ],
   "active_message_id": 2065,
-  "kb": 5
+  "kb": 5,
+  "ig_post_id": "18210427831373182"
 }
