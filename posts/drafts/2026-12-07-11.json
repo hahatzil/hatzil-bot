@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli man in his 40s sitting on a sofa staring at his phone with deep existential doubt, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-07-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-07T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g954ed8d23c5a57474e2e69594878a2f7a2eb154c0cd8d31969e742a0bfdd8dae748b4abb69784d7f34425414b5f466254c1be2c63f3a1d104e3b9ace0671809d_1280.jpg",
+      "credit": "Pixabay / FunkyFocus"
+    },
+    {
+      "url": "https://pixabay.com/get/g9c1f9dfca86c45c65dec1ad93a69d9feb365bad107fca2b85fc382c5a871b1138159b9715c64559c4abb9d3557876d006a7f520d858b640d918a5af4830c9052_1280.jpg",
+      "credit": "Pixabay / FunkyFocus"
+    },
+    {
+      "url": "https://pixabay.com/get/gd37128f67d60a39e4551b4b7cdea4aadc444f538fa5ae2c0c0ef58d3819cac1a509598af94b9735252115bdfd0d07c9a0df84af7bd5ffd38f4e7288fd9fb277f_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g486cdf5671a26b44bb977e29a4cc2907317c83191440a56f341d0c29f5a2e8b30b10016170b0b994e27158f288ffdff7cbd7249edf572229a8c91ea4f3d8255a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gcd652d8afcf1d97f10fc69dac073b8e002eadec82b5fc61a7941bfd9203b86c1525ee58d101ef4993b2d3febe8e42a2ca5201a135a183b7ccfcd28d48bfc19ad_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/g7abf8cda7e8f89c9be50636994cc32186063d2b6ed1cf8a51b5d4898249c36dbbcde6673b4bd1caf062875b9734f604016e8caa5cc25655e3d268ad6dcb346d1_1280.jpg",
+      "credit": "Pixabay / Icsilviu"
+    },
+    {
+      "url": "https://pixabay.com/get/g83b4dad62ab5253c77bfe36e981f8ebc3f481367107dd146b4d1a17f9dd614a98282b8e0192ca0866766c5ef958d87a32b705f7709de943d60a8288bc22aad89_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/ge35924617c256b2ad58434eb50797a6098e2d7f53a07bdbc8d1c40c7c8f8aae7a440923403415307fc740b93edf3dc182fbd5dfbfd7dcbc028c06bf229152b36_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g6da3881419279d5b254ec00352d12d7d8ea5815320da69c2b25985688f4f3c370bd64504dbc8369d5bc48afe3edb499caf846a70a59b495ecfc36878aa84adf8_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g803cb6f344c0e2f6d0d114ebe1408dfdf270b97a736c8cc154ce49a61428f8ab33f4bc7b35b9c641ad6c037c527c2fc3d85ed25fd54a015f5d0597311d6e5d15_1280.jpg",
+      "credit": "Pixabay / HarryJBurgess"
+    },
+    {
+      "url": "https://pixabay.com/get/gf51bc26a7a0c7537036553710934e56a4b72f1d39dc427e45cd96557ac79db729a5f762cb728261010d48e98375f54d7ea0490d22ea5250c5c89c87429ed25e9_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/ga546df64a7fe30c2709e6f13b5753143a109bfb9b59b44af12ec3cf83d5a904c6e746832cc22212695ea6b38bc5ebae1171a3413a4fda771ed3be33a608fa6a0_1280.jpg",
+      "credit": "Pixabay / Lifecamnature"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%2040s%20sitting%20on%20a%20sofa%20staring%20at%20his%20phone%20with%20deep%20existential%20doubt%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%2040s%20sitting%20on%20a%20sofa%20staring%20at%20his%20phone%20with%20deep%20existential%20doubt%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%2040s%20sitting%20on%20a%20sofa%20staring%20at%20his%20phone%20with%20deep%20existential%20doubt%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / FunkyFocus",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-07-11-v1.jpg",
+  "tg_message_ids": [
+    2050,
+    2051
+  ],
+  "active_message_id": 2050,
+  "kb": 5
 }

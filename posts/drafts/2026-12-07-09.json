@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an elderly official in a suit holding a document up to the light to check it, sitting across from a man in a suit, editorial news photo, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-07-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-07T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc5d6cd04a6f6c541fbda9cc707a63cc8690031895e77998444744225a38a7004f7b567d07d01ffc1e7adb410ab4c7640c7b171dc48b0c8e02a8494d5b8a56b62_1280.jpg",
+      "credit": "Pixabay / TheDigitalArtist"
+    },
+    {
+      "url": "https://pixabay.com/get/gc5e6451fe797f0259f361cc215edc569e3f6e5e0631767807ade477fdb413d84f897cb785b3bc1ffecba4961d931ee875223b5750e4fc8be640fd09d3b656ba5_1280.jpg",
+      "credit": "Pixabay / moshehar"
+    },
+    {
+      "url": "https://pixabay.com/get/ge0e1f9a2c95e3fc7ade27cb4ab659341f02f54c127b9991bb130c12546f7b78fa4128588bca8a17635e3888a4fedeb3f9cc09f73ccbfcfdf785eb09e95b824c6_1280.jpg",
+      "credit": "Pixabay / felix_w"
+    },
+    {
+      "url": "https://pixabay.com/get/g150e305c225546ea9e8377bb045ac2696d6c3e610d21b27479bb6a8712b3f7df3c1e668848d0f29038e441beb520d85d416a424e2d63998ec92c693402d523b1_1280.jpg",
+      "credit": "Pixabay / Karlee-J-Photography"
+    },
+    {
+      "url": "https://pixabay.com/get/g71032c397a2fbad380f707c699d55e6b080e8815d150ef9e2ebf2a3edb0904467ab29a5cdbae1d993daa8b223e9bc266bf19b0fd29e3e0e92ec1cd090a61d107_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/ga3582dba0bab62284582616f0c1a381a1457ede91c2b23a95baa64f1bbb5a9aadeec66fcce78512c274277b6fca59fc9d23a100f62669849e25f0618cb1fa135_1280.jpg",
+      "credit": "Pixabay / stempow"
+    },
+    {
+      "url": "https://pixabay.com/get/gaf40b2420888b42e972a7531b260d686f044d674618ced261450ca00e648ae65f3d951af82402b67b9979065e09af7e76174587a1bf936fa04ff4a47db84b1d1_1280.jpg",
+      "credit": "Pixabay / myrfa"
+    },
+    {
+      "url": "https://pixabay.com/get/g870008f3bf4c5a1b12eed9da64f05126776da0bd3b82949d4d05817f129ef11d93b86655836d9941bfdd745aca3761c65799e1527d15657581951db8d88f0955_1280.jpg",
+      "credit": "Pixabay / andibreit"
+    },
+    {
+      "url": "https://pixabay.com/get/g1af34003f8574396abb33b8b4b45c2509e0d2d3ae1926d57f0fcbf9ac8f95f886da4fffb0acef08dfd2e31deec3d1e8331945738ca7b0e62c9ce0f370ff0a065_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g90b62f2490acae170eb8bd709b67178f1cc72c3dfdfb56eaf9e3307f93b1f2f7b8033ec0edf67f43d882d00c562321a19623a3c250df605b09a4979622e08a0c_1280.jpg",
+      "credit": "Pixabay / AymaneJed"
+    },
+    {
+      "url": "https://pixabay.com/get/g062dd7ffd5e66153fd2eff261ae3b05b96ce091906675f10ee35b86268e806819ad8d443f913b0f241d38c37efd86949afa6ea14fea5e7ff0c8a73eba7d37017_1280.jpg",
+      "credit": "Pixabay / TayebMEZAHDIA"
+    },
+    {
+      "url": "https://pixabay.com/get/g405a8e06db9e27a0555581c0b27378aeec05b387767de9d0543ccb9b4ad95dd596406976bd3805c66290f167abcf95d40efcacfae0db1870935e31d2cb6ed5fa_1280.jpg",
+      "credit": "Pixabay / TayebMEZAHDIA"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20elderly%20official%20in%20a%20suit%20holding%20a%20document%20up%20to%20the%20light%20to%20check%20it%2C%20sitting%20across%20from%20a%20man%20in%20a%20suit%2C%20editorial%20news%20photo%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20elderly%20official%20in%20a%20suit%20holding%20a%20document%20up%20to%20the%20light%20to%20check%20it%2C%20sitting%20across%20from%20a%20man%20in%20a%20suit%2C%20editorial%20news%20photo%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20elderly%20official%20in%20a%20suit%20holding%20a%20document%20up%20to%20the%20light%20to%20check%20it%2C%20sitting%20across%20from%20a%20man%20in%20a%20suit%2C%20editorial%20news%20photo%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / TheDigitalArtist",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-07-09-v1.jpg",
+  "tg_message_ids": [
+    2046,
+    2047
+  ],
+  "active_message_id": 2046,
+  "kb": 5
 }

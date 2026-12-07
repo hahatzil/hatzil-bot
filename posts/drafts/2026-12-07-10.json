@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an American military pilot in a flight suit standing on a ship deck after a rescue, holding his helmet, looking at the camera with a confused face, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-07-10",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-07T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd3476c44d626b15e6ec69fada99dc9aa88761ca3f022dec2febb5fd25e9b754804c68adc2896ab3422dc194e2bc64e06588df98f2a49cd35ca75b3de315a6e60_1280.jpg",
+      "credit": "Pixabay / ArtTower"
+    },
+    {
+      "url": "https://pixabay.com/get/g350de4225023bd7e3b71a5e38ae4505105fa25b142d2993278b20f23f0f707b8ddba75a2d0e011e14bd320e0f961ce6eb3892c19f89c7858bea771d1ee5a3a33_1280.jpg",
+      "credit": "Pixabay / IzzE"
+    },
+    {
+      "url": "https://pixabay.com/get/gde8dd616a76e14c70dc76b7366e789fae019d74fa15c657e0edc3cbba11c2ab2ecf319f2b84124d232a84f5935896ddc6bf5a63a4cb0259bf90543296365e251_1280.jpg",
+      "credit": "Pixabay / damianlopjus"
+    },
+    {
+      "url": "https://pixabay.com/get/g20e2e28d622482bfae71ecf7a536f0c283c2aa3efc81e39b82146fad6e1a88412f8d0a7b68958138a287b7f71a497850876e73452dc2b9721e05fb4ebeb69862_1280.jpg",
+      "credit": "Pixabay / Lenzatic"
+    },
+    {
+      "url": "https://pixabay.com/get/gbe7b38cdffc5aa5d1c373db4a8b8d91595e1f0c624ebd2158c2d3e625ec25ab5485ac202849bcd40d268362f2e56adaa0029f5c54eb4342927242ba5010ec2b3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g40e4b562a43d93cb6ce1bc4b90bdae4f52c50886fdeb545875ebb2fc116e5b884407950470c7bda185e27f44652914287b31c3f81a8bb4839f7383dcb8bb3ff4_1280.jpg",
+      "credit": "Pixabay / thekurupi"
+    },
+    {
+      "url": "https://pixabay.com/get/g63292d9ea67e0c1304c67e64c092fa6d7c6cea0a3be60d7ad9253b2720e6a9fdebb9ddeb8494250e099a1e9ed958e4ed_1280.jpg",
+      "credit": "Pixabay / WikiImages"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd09e7adb73672f3f98ca7f81de565c503bbd080f479df40be1771880e4f051ef54a70d5505a94c5692c5ea25048949af44b166b3dd54dc4fc59e1315c61f00c_1280.jpg",
+      "credit": "Pixabay / StudioKlick"
+    },
+    {
+      "url": "https://pixabay.com/get/g8dfa95242a9703e9cb0e4b87e6f969ee1362f2d419e9eb2817f40d6cfca0774bdc325d92e37c3023184aef5996732f4c3a0a9bbf829c5ce4ff5ca570dc15be51_1280.jpg",
+      "credit": "Pixabay / H031175"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f71041d8cb19ca58d55b8fd5d834ca8c5ee91eaef447cb5fafd88531be8552c74bd110256f382729e7ede05b35ba02b_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/g48a001e026f21a3ec85f89ef46fd7e9f1f659d3d83058766ff241624e5ab23995ceac2689942fc27d279fb8d0fcadfeaad53f72043790c4c73d3e76844b43f79_1280.jpg",
+      "credit": "Pixabay / Military_Material"
+    },
+    {
+      "url": "https://pixabay.com/get/gc47fec8fccff06bb8cb904589f62366ed75644118379cd15f7d3f65310243fc6b5b85bfe6d3c3acfbada08ac6a24caa68f467190fe4e92c85f79d4e56eeaa9b4_1280.jpg",
+      "credit": "Pixabay / ChristopherPluta"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20American%20military%20pilot%20in%20a%20flight%20suit%20standing%20on%20a%20ship%20deck%20after%20a%20rescue%2C%20holding%20his%20helmet%2C%20looking%20at%20the%20camera%20with%20a%20confused%20face%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20American%20military%20pilot%20in%20a%20flight%20suit%20standing%20on%20a%20ship%20deck%20after%20a%20rescue%2C%20holding%20his%20helmet%2C%20looking%20at%20the%20camera%20with%20a%20confused%20face%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20American%20military%20pilot%20in%20a%20flight%20suit%20standing%20on%20a%20ship%20deck%20after%20a%20rescue%2C%20holding%20his%20helmet%2C%20looking%20at%20the%20camera%20with%20a%20confused%20face%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ArtTower",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-07-10-v1.jpg",
+  "tg_message_ids": [
+    2048,
+    2049
+  ],
+  "active_message_id": 2048,
+  "kb": 5
 }

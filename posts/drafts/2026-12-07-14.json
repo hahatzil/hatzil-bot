@@ -35,7 +35,67 @@
   ],
   "ai_prompt": "a long traffic jam at night seen through a car windshield, a sea of red tail lights, softly out of focus, no people",
   "id": "2026-12-07-14",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-07T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd1cfed3bdbd96faa70fc80793a4ae2b4f1b36f5d96cadc74cf1ecfa6b72010bc7e1324602af7262ff2a4661aa923197f45e35d26979340cb7efafed976e99e41_1280.jpg",
+      "credit": "Pixabay / tathanhtuan"
+    },
+    {
+      "url": "https://pixabay.com/get/g686ef9e2e45a53cb328d227b4f6ec23a5561103633991be5cee546d75e6f92b3db1d5b07cc3507467ced290693ca46412fa245584d6ca134c42f66a55ce7f331_1280.jpg",
+      "credit": "Pixabay / ulleo"
+    },
+    {
+      "url": "https://pixabay.com/get/g7b7c8aba00c6a7d50725b5e06a25d87b5122ca87710cc072ddf8e54b3e2146aa3005dfefc9eb5fc65cf3ce265d4b6145c9b8d83c0ff7fe7999c90539a52c9ff9_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/gb34520169942f35804c69d113a3542427515e93db9b82a29f8fa087556b13cb719dd200602e84af5aacb8bd94b78978f5871801b15adbb70fc94d2bed66a657c_1280.jpg",
+      "credit": "Pixabay / chulmin1700"
+    },
+    {
+      "url": "https://pixabay.com/get/g056e90544bb8fc8247ebd016a98e662a9a5a5e43f89b0b3e5e70d0369e7fa1f052627461675800fcedc4946bcc9107ae8fc31237421372e3a80961dbe9283392_1280.jpg",
+      "credit": "Pixabay / sippakorn"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb82dbee79c1b4edfe2087824816efed2656d4b2bd7744a8e30bfe7b1c81b01003ea84263eaeb4955bd989a66e4eb2dc2ac5537f9882b6760db7e0452178b6d7_1280.jpg",
+      "credit": "Pixabay / Philippsaal"
+    },
+    {
+      "url": "https://pixabay.com/get/gd8524f44065c7b79be81acce452bcb7caac82a6ae40a67657e81b66a64c062253c0d22caec4d65a22daca5ef2ac3b4d308a32053d508d2de30c3af7063ccb455_1280.jpg",
+      "credit": "Pixabay / eneacsu13"
+    },
+    {
+      "url": "https://pixabay.com/get/g5666cbab9527191896df1ead1fb66a50d45c10abd8d911584bf772230e6eb7ba4150582fb74b07ce1778ea69e067f897a5f3ebc20152a5a03af48710a70eb26e_1280.jpg",
+      "credit": "Pixabay / JoshuaWoroniecki"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20long%20traffic%20jam%20at%20night%20seen%20through%20a%20car%20windshield%2C%20a%20sea%20of%20red%20tail%20lights%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20long%20traffic%20jam%20at%20night%20seen%20through%20a%20car%20windshield%2C%20a%20sea%20of%20red%20tail%20lights%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20long%20traffic%20jam%20at%20night%20seen%20through%20a%20car%20windshield%2C%20a%20sea%20of%20red%20tail%20lights%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / tathanhtuan",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-07-14-v1.jpg",
+  "tg_message_ids": [
+    2060,
+    2061
+  ],
+  "active_message_id": 2060,
+  "kb": 5
 }

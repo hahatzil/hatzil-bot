@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a crowded tiny Tel Aviv apartment during an open house, a young couple in front looking at the camera in despair, dozens of people behind them, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-07-12",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-07T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7031e07ca173f79f8e2625844788b9eb1a2415260a22887af1f978ca4603783dccda7f455866777fef3c4ab60f8a3de473466435e4538bf32ecda482efce29b3_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g69b7145dd4d5fca9eb1cbdeedfc5e0ebc37cc5ee127caaa5753f4af27f9fc8e0297480163a72d3a14c498f714dcf6441aa4443815d7586a5c41268b77ee053bf_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga81ca13ceeda0849631d2ff79be45c30a4034e66496a2e5330b88e47b8aa27611a898ccdae9a5703b12435c089ba5aa750723e2c28ac72378ecd7635fe89cf41_1280.jpg",
+      "credit": "Pixabay / moshehar"
+    },
+    {
+      "url": "https://pixabay.com/get/g5004b85eb8bc54610bf401c3606858141ddafd00fb8c5dccf89283f5ea1e6b24b4992f230af2aea57e471d431c1d53368b8b0e6569224e9efa0e365764e3dd4f_1280.jpg",
+      "credit": "Pixabay / yamabon"
+    },
+    {
+      "url": "https://pixabay.com/get/g23978570342775af0ebc608f98e8fe4fedcd960abf023d0c726ab22e4d4671a9fdecf19f2845cdc966acbbc661a0af21579bd5e3e5aefe9f4d9271f56b645d5b_1280.jpg",
+      "credit": "Pixabay / 3194556"
+    },
+    {
+      "url": "https://pixabay.com/get/gac1f130d7ec8b702da90c4444561f5ffce3ba16678619d320f4d961897c41ae2e3ba5c90bf2c1e08e2f8005e74bf25a9c5b149ddb8d83caa261a9b761bcd3a3d_1280.jpg",
+      "credit": "Pixabay / Life-Of-Pix"
+    },
+    {
+      "url": "https://pixabay.com/get/g9c4270d515573bcd828ac8fde88de25bca53c5a1df9dddd21ea43583367851362c98f24f679ae286ff836766b3b7770302351dd635637b5d5e0c708f8a0eb3a5_1280.jpg",
+      "credit": "Pixabay / ptthanh0710"
+    },
+    {
+      "url": "https://pixabay.com/get/gf684b04c46a086fa69e1a5ad77d1b3fd5c25af33dda09372e0611496d447e46d406bde3e6015a15ad9284d45007c427e8c438c86e51601de814c8614771220e5_1280.jpg",
+      "credit": "Pixabay / TheDigitalChronicles"
+    },
+    {
+      "url": "https://pixabay.com/get/g68aa7b5c0d27a558287c769076e70182f93c2d3c333ba32fbe9b436b2687662e0d13dfb53adae3244091abcdcd42d0a99637750ff62a26b942dab51c8030bbcc_1280.jpg",
+      "credit": "Pixabay / hasogr"
+    },
+    {
+      "url": "https://pixabay.com/get/ge08556c19ff5fb691e04eaeb2735c33fee86cd10a473f7a8400709203490fbd7572c139f834f429f7b17bd9a10f0931a4c113e284a1c7a50fe5ba9a1948e31df_1280.jpg",
+      "credit": "Pixabay / erwinbosman"
+    },
+    {
+      "url": "https://pixabay.com/get/g593c32f796ab857460b9c454177963633e26bca40cfb8c77b31b31dcd1c844a38e7a3be03793e20c52109dc82c06995373d169af53ee4f41b14e81e6095f46ee_1280.jpg",
+      "credit": "Pixabay / IlonaBurschl"
+    },
+    {
+      "url": "https://pixabay.com/get/g00ff2d0fd3e5fee666599e82db0b210ec99c77077e5645334565c9d0fd79b941a67726a44bc7f500731423aa1cc85c0fd9ae0d6bc1d010368a666e159c521fee_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20tiny%20Tel%20Aviv%20apartment%20during%20an%20open%20house%2C%20a%20young%20couple%20in%20front%20looking%20at%20the%20camera%20in%20despair%2C%20dozens%20of%20people%20behind%20them%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20tiny%20Tel%20Aviv%20apartment%20during%20an%20open%20house%2C%20a%20young%20couple%20in%20front%20looking%20at%20the%20camera%20in%20despair%2C%20dozens%20of%20people%20behind%20them%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20crowded%20tiny%20Tel%20Aviv%20apartment%20during%20an%20open%20house%2C%20a%20young%20couple%20in%20front%20looking%20at%20the%20camera%20in%20despair%2C%20dozens%20of%20people%20behind%20them%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StockSnap",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-07-12-v1.jpg",
+  "tg_message_ids": [
+    2052,
+    2053
+  ],
+  "active_message_id": 2052,
+  "kb": 5
 }

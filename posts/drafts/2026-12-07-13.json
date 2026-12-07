@@ -29,7 +29,26 @@
   ],
   "ai_prompt": "a sad office Hanukkah party in an open-space office, a few employees standing around an empty doughnut box under blue-and-white decorations, one looks at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-07-13",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-07T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "slides": [
+    "media/formats/2026-12-07-13-1.jpg",
+    "media/formats/2026-12-07-13-2.jpg",
+    "media/formats/2026-12-07-13-3.jpg",
+    "media/formats/2026-12-07-13-4.jpg",
+    "media/formats/2026-12-07-13-5.jpg"
+  ],
+  "media": "media/formats/2026-12-07-13-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    2054,
+    2055,
+    2056,
+    2057,
+    2058,
+    2059
+  ],
+  "active_message_id": 2059,
+  "kb": 5
 }
