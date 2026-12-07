@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-07-04",
+  "status": "new",
+  "created": "2026-12-07T07:50:00+02:00",
+  "story_url": "https://ynet.co.il/news/article/hyiv1e7gxe",
+  "headline": "תחליף חלב לתינוקות יתייקר ב-9% בינואר; היבואנית הבהירה שזה רק חלק מההתייקרות, ואת השאר יחזירו התינוקות כשיתחילו לעבוד",
+  "caption": "מותג תחליף החלב הפופולרי בישראל יתייקר ב-9% החל מינואר, כך נמסר אתמול (ראשון) מהחברה המשווקת אותו. לדברי החברה, העלייה משקפת \"רק חלק\" מההתייקרות שהטיל היצרן, ואת היתרה הוחלט לגבות מהצרכנים עצמם, בפריסה ארוכת טווח. \"אנחנו לא רוצים להעמיס על ההורים,\" הסביר גורם בכיר בחברה. \"לכן כל תינוק שנולד מעכשיו יקבל בלידה שטר חוב אישי, צמוד למדד, שייפרע מהמשכורת הראשונה שלו.\"\n\nבחברה הדגישו כי מדובר בהסדר הוגן, שכן לפי חישוביהם תינוק צורך בשנה הראשונה שלו תחליף חלב בכ-7,400 שקל. \"אם הוא יעבוד כמלצר מגיל 16, החוב ייסגר עד גיל 31,\" אמר הגורם. \"אם יילך להייטק, תוך שבוע. אם הוא ילמד תיאטרון, החוב יעבור לאחים שלו.\"",
+  "section": "צרכנות",
+  "visual_brief": "תינוק בכיסא אוכל עם בקבוק, מולו איש בחליפה מגיש לו מסמך לחתימה ועט",
+  "image_queries": [
+    "baby bottle feeding",
+    "signing contract pen",
+    "baby high chair"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "A chubby baby in a high chair holding a milk bottle, while a serious bank clerk in a cheap suit leans in and hands the baby a thick loan contract and a pen; the baby stares at the camera, a tired mother stands in the background of a small Israeli kitchen. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, people looking at the camera, no text, no logos, no real or famous people."
+}

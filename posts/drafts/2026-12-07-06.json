@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-07-06",
+  "status": "new",
+  "created": "2026-12-07T07:50:00+02:00",
+  "story_url": "https://www.makorrishon.co.il/news/tech/article/398419",
+  "headline": "משרד העבודה: הבינה המלאכותית עלולה להחליף מיליון עובדים; המודל שהוצב בלשכת התעסוקה כבר יצא להפסקת צהריים",
+  "caption": "כמעט מיליון משרות בישראל, כרבע מכלל המשרות במשק, שייכות למקצועות שהביקוש להם עלול לרדת בעקבות התפשטות הבינה המלאכותית, כך עולה מדוח שפרסם משרד העבודה. בין המקצועות בסיכון: פקידות, שירות לקוחות והנהלת חשבונות. כדי להיערך, הוצב בשבוע שעבר מודל בינה מלאכותית בפיילוט באחת מלשכות התעסוקה במרכז. לדברי גורם במקום, ביום הראשון טיפל המודל ב-1,400 פניות בשעה. \"ביום השני הוא כבר ביקש צילום תעודת זהות עם ספח,\" סיפר. \"ביום השלישי הוא יצא להפסקת צהריים של שעתיים, ולפני זה אמר לפונה 'זה לא אצלי, תלך לחלון 4'. אין חלון 4.\"\n\nלדברי הגורם, ביום חמישי הודיע המודל שהוא עובר ל\"משרה מותאמת\", ומאז הוא פעיל בימים א'-ג' בין 8:30 ל-12:00. \"אנחנו לא בטוחים אם הבינה המלאכותית החליפה את הפקידים או שהפקידים החליפו את הבינה המלאכותית,\" אמר. \"בכל מקרה, התור לא זז.\"",
+  "section": "הייטק",
+  "visual_brief": "מסך מחשב עם שלט 'הפסקה' מודבק עליו בדלפק פקידות, ותור ארוך של אנשים מחכים",
+  "image_queries": [
+    "office waiting line",
+    "computer screen desk",
+    "bored people queue"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A government office service counter where a computer monitor sits on an empty clerk's chair with a handwritten 'back in two hours' note taped to the screen, while a long line of frustrated Israelis holding number tickets stare at the camera under fluorescent lights. Shot on a cheap point-and-shoot digital camera, direct flash, slightly washed-out colors, cheap stock-photo look, not cinematic, people looking at the camera, no text, no logos, no real or famous people."
+}
