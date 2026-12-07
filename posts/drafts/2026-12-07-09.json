@@ -1,0 +1,17 @@
+{
+  "section": "פוליטיקה",
+  "headline": "איזנקוט הודיע לנשיא \"עלה בידי\"; הנשיא ביקש לראות קבלה",
+  "caption": "שעות לפני שפקע המנדט עדכן ראש הממשלה המיועד את בית הנשיא כי הצליח להרכיב ממשלה. בבית הנשיא ביקשו את רשימת התומכים \"בכתב, חתומה, ועדיף עם תעודות זהות\". ביהדות התורה מסרו כי הם עדיין בודקים אם הם ברשימה.",
+  "visual_brief": "president receiving document",
+  "image_queries": [
+    "president receiving document",
+    "man handing papers official",
+    "official reading document skeptical"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an elderly official in a suit holding a document up to the light to check it, sitting across from a man in a suit, editorial news photo, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-07-09",
+  "status": "new",
+  "created": "2026-12-07T07:55:00+02:00",
+  "story_url": ""
+}

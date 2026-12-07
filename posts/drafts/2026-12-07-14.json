@@ -1,0 +1,41 @@
+{
+  "layout": "social",
+  "section": "חנוכה",
+  "headline": "משפחה יצאה לפסטיבל האורות; ראתה בעיקר את האורות של הרכב שלפניה",
+  "banners": [
+    "משפחה יצאה לפסטיבל האורות;",
+    "ראתה בעיקר את האורות",
+    "של הרכב שלפניה בפקק."
+  ],
+  "social": {
+    "style": "post",
+    "name": "אורנה ש.",
+    "handle": "@orna_sh",
+    "text": "שלוש שעות בדרך לפסטיבל האורות. הילדים אומרים שזה היה הכי יפה שראו. הם התכוונו לפנסים האחוריים של המאזדה שלפנינו 🙃",
+    "time": "21:47 · 6 בדצמבר",
+    "views": "18.2K",
+    "stats": [
+      "412",
+      "88",
+      "2.1K",
+      "64"
+    ],
+    "color": "#8e44ad",
+    "reply": {
+      "name": "רועי מהמאזדה",
+      "handle": "@roy_k",
+      "text": "היינו לפניכם. נופפנו לכם כל הדרך",
+      "color": "#2980b9"
+    }
+  },
+  "caption": "לפי המארגנים, הפסטיבל היה הצלחה גדולה. לפי הנתונים, רוב המבקרים חוו אותו ממרחק של 4 קילומטר.",
+  "image_queries": [
+    "traffic jam night red lights",
+    "car tail lights night traffic"
+  ],
+  "ai_prompt": "a long traffic jam at night seen through a car windshield, a sea of red tail lights, softly out of focus, no people",
+  "id": "2026-12-07-14",
+  "status": "new",
+  "created": "2026-12-07T07:55:00+02:00",
+  "story_url": ""
+}

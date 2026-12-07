@@ -1,0 +1,35 @@
+{
+  "section": "עבודה",
+  "headline": "דוח המבקר על מסיבת החנוכה במשרד בהרצליה: הממצאים העיקריים",
+  "caption": "ההנהלה מסרה כי היא \"לומדת את הדוח\", וכי מסיבת הפורים תתקיים כמתוכנן.",
+  "carousel": [
+    {
+      "text": "דוח המבקר על מסיבת החנוכה במשרד בהרצליה: הממצאים העיקריים",
+      "query": "office party sad decorations"
+    },
+    {
+      "text": "הסופגניות הוזמנו ל-120 עובדים. הגיעו 30. נשארו 0.",
+      "query": "empty donut box office"
+    },
+    {
+      "text": "בהגרלת השי זכו שלושה עובדים. כולם מההנהלה.",
+      "query": "raffle office manager smiling"
+    },
+    {
+      "text": "המנכ\"ל נאם 40 דקות על \"משפחה אחת\". אחר כך ביטל את בונוס סוף השנה.",
+      "query": "ceo speech office"
+    },
+    {
+      "text": "הממצא החמור ביותר: מישהו לקח הביתה את החנוכייה מהקבלה. החקירה נמשכת.",
+      "query": "menorah office reception"
+    }
+  ],
+  "image_queries": [
+    "office party sad decorations"
+  ],
+  "ai_prompt": "a sad office Hanukkah party in an open-space office, a few employees standing around an empty doughnut box under blue-and-white decorations, one looks at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-07-13",
+  "status": "new",
+  "created": "2026-12-07T07:55:00+02:00",
+  "story_url": ""
+}

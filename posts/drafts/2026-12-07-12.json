@@ -1,0 +1,17 @@
+{
+  "section": "תרבות",
+  "headline": "ערוץ 12 מכריז על ריאליטי חדש: מתמודדים מחפשים דירה בתל אביב; הזוכה של העונה הקודמת עוד מחפש",
+  "caption": "בתוכנית יתחרו 14 זוגות על דירת שלושה חדרים בפלורנטין. הפרס הגדול: הזכות לשלם עליה שכר דירה. ההפקה מסרה שהעונה צפויה להימשך \"עד שמישהו ימצא\".",
+  "visual_brief": "couple apartment viewing crowded",
+  "image_queries": [
+    "couple apartment viewing crowded",
+    "young couple looking at small apartment",
+    "crowd apartment open house"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a crowded tiny Tel Aviv apartment during an open house, a young couple in front looking at the camera in despair, dozens of people behind them, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-07-12",
+  "status": "new",
+  "created": "2026-12-07T07:55:00+02:00",
+  "story_url": ""
+}

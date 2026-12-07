@@ -1,0 +1,17 @@
+{
+  "section": "עולם",
+  "headline": "צבא ארה\"ב אישר שמטוס אמריקאי הפיל F-16 אמריקאי; טראמפ הטיל מכס על ארה\"ב",
+  "caption": "המטוס הופל בסוף השבוע ליד מצרי הורמוז, והטייס חולץ בשלום. לפי הבית הלבן, המכס על ארה\"ב יעמוד על 25%, ו\"ישולם על ידי ארה\"ב\". כלכלנים ציינו שזו הפעם הראשונה שהמכסים פוגעים במי שהתכוונו.",
+  "visual_brief": "fighter jet sky",
+  "image_queries": [
+    "fighter jet sky",
+    "military pilot rescued",
+    "white house press briefing"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an American military pilot in a flight suit standing on a ship deck after a rescue, holding his helmet, looking at the camera with a confused face, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-07-10",
+  "status": "new",
+  "created": "2026-12-07T07:55:00+02:00",
+  "story_url": ""
+}
