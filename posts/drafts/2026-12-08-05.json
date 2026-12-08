@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-08-05",
+  "status": "new",
+  "created": "2026-12-08T07:45:00+02:00",
+  "story_url": "",
+  "headline": "קופה בשירות עצמי בסופר ברחובות הודיעה על \"פריט לא מזוהה באזור האריזה\"; אחרי 25 דקות הלקוחה הסכימה להישקל",
+  "caption": "קופה בשירות עצמי בסניף רשת שיווק ברחובות עצרה אתמול (שני) את התשלום של לקוחה, לאחר שזיהתה \"פריט לא מזוהה באזור האריזה\". \"הורדתי את השקית, הורדתי את הארנק, הורדתי את המעיל,\" סיפרה הלקוחה, רונית אלבז, 47. \"היא המשיכה לצפצף. בסוף העובד אמר לי בשקט: גברתי, נראה לי שזה את.\"\nלדברי מנהל המשמרת, דודי ששון, 31, הלקוחה סירבה בתחילה, אך התרצתה לאחר שהתור מאחוריה הגיע לקופה הסמוכה. \"זה קורה בערך פעמיים בשבוע,\" אמר. \"בסוף כולם עולים על המשקל.\" אלבז שוחררה מהסניף לאחר שהעובד סרק אותה ידנית תחת \"ירקות במשקל\", ושילמה 412 שקל.",
+  "section": "צרכנות",
+  "visual_brief": "אישה עומדת בתוך אזור האריזה של קופה בשירות עצמי בסופר, עובד בווסט מסתכל עליה",
+  "image_queries": [
+    "self checkout supermarket",
+    "grocery scale",
+    "annoyed woman supermarket"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "A middle-aged Israeli woman with her coat over her arm stands awkwardly on the bagging area of a supermarket self-checkout machine while a young employee in a vest holds a handheld scanner next to her, both looking at the camera, fluorescent supermarket lighting. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-08-01",
+  "status": "new",
+  "created": "2026-12-08T07:45:00+02:00",
+  "story_url": "https://globes.co.il/news/article.aspx?did=1001565110",
+  "headline": "עיריית תל אביב תתחיל בינואר לפרק את גשרי התחנה המרכזית; נוסע שנכנס אליה ב-1993 ביקש שיחכו עד שימצא את היציאה",
+  "caption": "עיריית תל אביב הודיעה כי עבודות הפירוק של הזרוע המערבית בגשרי התחנה המרכזית יחלו בינואר, כשלב ראשון בפינוי המבנה. לדברי גורם בעירייה, העבודות יתבצעו \"בהדרגה ובזהירות, כדי לא לפגוע במי שעדיין בפנים\". \"נכנסתי לקנות כרטיס לאוטובוס לחיפה,\" סיפר יגאל חדד, 58, שמתגורר מאז 1993 בקומה הרביעית. \"עליתי במדרגות נעות, ירדתי ברמפה, ומצאתי את עצמי שוב ליד אותה חנות כיסויים לטלפון. אחרי שלוש שנים הפסקתי לשאול אנשים, כי גם הם חיפשו.\"\nחדד, שבינתיים פתח דוכן פלאפל, התחתן ורשם את התחנה ככתובת הקבועה שלו במשרד הפנים, הגיש לעירייה בקשה לדחות את הפירוק בשבועיים. \"יש לי תחושה שאני קרוב,\" אמר. \"אתמול ראיתי שלט 'יציאה לרחוב לוינסקי'. הלכתי אחריו ארבע שעות והגעתי לקומה השביעית.\"",
+  "section": "תחבורה",
+  "visual_brief": "גבר מבוגר עם תיק גב ושקית, מבולבל, במסדרון בטון ישן ומוזנח עם שלטים ישנים וחנויות סגורות",
+  "image_queries": [
+    "lost man corridor",
+    "abandoned shopping mall",
+    "old escalator"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A tired Israeli man in his late 50s with a backpack and a plastic bag stands in a dim, dated concrete shopping-mall corridor with old escalators and shuttered shops, looking at the camera, confused. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+}
