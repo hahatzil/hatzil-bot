@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli man in his 50s shouting at his laptop at a kitchen table, looking at the camera in frustration, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-08-12",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g07199dccae005f24680a82aa280d97d1b216709f5fedcbe751c6bec302cd421d23eb774f66215a5794f1bc6938c20cb5f08e6a28242a6bbc2e14a1bba944d1db_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g356b34b21ad4ebcf6a7fe3449cecfe1a26e76df8fcc62718e5ba2e1b3e312fafd3667a80b1c4a97b6ccaffd96dbad50ccd7697678f97a4a09ccd24b8a12371b3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8ad61f62a9ce2b1e177f0f4c10de042a55c4609ed7cd64e96552a29d153478750baefcca740dd91c1f01455e8464c18d495bfa10f556613ddfdb9a1da15a31d1_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/g336cbf35f07942977d2c78fc63853e50ddeffc199470139b348935a08b6539846ae11bf934184137cdb919d5c692188e69e0c395310781ac6bc3f390e2e5d4f4_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g84d25c4c8692b0ae1d0fd2939a7013127e3dd459a3f1f7312f6b833aa2176f8ffae62c4fdc1f85367de3aed47df33a60e489e4a1b75cd2fa3af8bd377f7b0c8a_1280.jpg",
+      "credit": "Pixabay / Rodrigo_SalomonHC"
+    },
+    {
+      "url": "https://pixabay.com/get/gc064b58b67149d5636f7993f6cf90262a8bce18a410b8c9bfff9a16db9675b79317c4099dd454679d288bedc9806cfc9713bd11c4efa6b3b345ec77f72dd9d5b_1280.jpg",
+      "credit": "Pixabay / FunkyFocus"
+    },
+    {
+      "url": "https://pixabay.com/get/g3d43b0a681d44aa852fdffc94c5492a770a0a302b1e364fd8a893a64aeeb9b1b87d9009de98a5a684e877d5f409c0022703ec8731ff4b094918649832ebb6e8f_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gce1b8ccb1338fae895ac400a7b5442e8cfbe322310dd5b33249144e1311a1fb2723aa20c1b53eb2e6bf4729c4e71c89946f0bcf3347641921794af879885dbff_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/gaee96f9d1ab5ecc6b802da054fb5bb076f93bc33943d360df717a6b8d85759bd023fc512d7cf26daf0a76e755b310e4ce406f6ba718258e6493ad271a775bc03_1280.jpg",
+      "credit": "Pixabay / michael_schueller"
+    },
+    {
+      "url": "https://pixabay.com/get/g384c35177af373725dde84588392b534f2934e5a0ce9c428908f4572866e4fbb79fe11bcca07b2add78bbde5da0ecfd1badf0ebe22b2241eb54553d746a09330_1280.jpg",
+      "credit": "Pixabay / 51581"
+    },
+    {
+      "url": "https://pixabay.com/get/g12595ad051946204b5748dd37363d92e8e496ea3d04913188c16d4e561c85dcdc2bcf4b1057716ef68e955bcc2b7f3828ab9eaddd3ecdada21a52678e02e037e_1280.jpg",
+      "credit": "Pixabay / kinkate"
+    },
+    {
+      "url": "https://pixabay.com/get/gaaa2bcb91987459ffa20240692d2a8968fdfb264891cd0aaeb4dd87078546942acb6d202bb2b81ca02599d303758586ffb913ebe7da5bea2f7544f7ec9e8ad70_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%2050s%20shouting%20at%20his%20laptop%20at%20a%20kitchen%20table%2C%20looking%20at%20the%20camera%20in%20frustration%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%2050s%20shouting%20at%20his%20laptop%20at%20a%20kitchen%20table%2C%20looking%20at%20the%20camera%20in%20frustration%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20his%2050s%20shouting%20at%20his%20laptop%20at%20a%20kitchen%20table%2C%20looking%20at%20the%20camera%20in%20frustration%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StockSnap",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-12-v1.jpg",
+  "tg_message_ids": [
+    2100,
+    2101
+  ],
+  "active_message_id": 2100,
+  "kb": 5
 }

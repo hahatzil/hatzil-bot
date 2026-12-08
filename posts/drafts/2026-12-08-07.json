@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli office worker on the phone, smiling politely with a shrug, a calendar on the wall behind him, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-08-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g85b869856c05655c30d87dc2aa7738d407a8e1b80e20007e01827037d024fbb7d9c235f3e97618e9b0d3c834dc4fd0272df3c58ae7ffc64762740508272ed7ee_1280.jpg",
+      "credit": "Pixabay / VinzentWeinbeer"
+    },
+    {
+      "url": "https://pixabay.com/get/g887f597dddeb8afdc0d05f6130def67dc9015ea4b6ab2884964376f01a0bc009c7d696bfc42435f0a5f0a7e21d912002437e737d755af0cbfdb7e53cffaea5d7_1280.jpg",
+      "credit": "Pixabay / DT"
+    },
+    {
+      "url": "https://pixabay.com/get/ga39f249cea06c3937a7a16744c9245bc31a1a1aa8d7c1616d79f342f6c9dd6b4570bbd4cf3d6df8ae97cdfff80efd7f6e6a3cafc9aaa3a4e167a020f38d4f3a1_1280.jpg",
+      "credit": "Pixabay / SnapwireSnaps"
+    },
+    {
+      "url": "https://pixabay.com/get/ga69abe18a0b22a58f21b308b8cca562988388cc864d7eb5a28e07701c6f6dffcd187287d8a1570d107481b2d34934924c6b736db265965e0aa5f6b8d7c2d48f3_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/g53c4d552a13f24cc1a46048056404c4cff903926ed228abf14d6f6bd0e78f2cc00d3939a483e6c4ab7e51942f1ddca081c263db39bc2ceffab11ec5814d50c3a_1280.jpg",
+      "credit": "Pixabay / espartgraphic"
+    },
+    {
+      "url": "https://pixabay.com/get/g1139b0c5a1e9180632350c192a7faf42838ca168f017802274f0c58bf5c9c86668c5e4c63bb63a2fd6ce8e82ed33b45f7bec538d0f13a403649436f1837c1173_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g1940db94f9fd2129fe91d841bf746b18e743e5853d6502813a4c9de2dec143647f555d61d2575c707db7e73d3120962d394376276184eb7742571f917f9eccc7_1280.jpg",
+      "credit": "Pixabay / niekverlaan"
+    },
+    {
+      "url": "https://pixabay.com/get/g86ae224957d6f0d9b2b83c442140ae1011255e306cb0fcebcbddeefb754bed8faa2175a327176bb8e7967b6b18858b2732eac857108a92d37ca0477f4af65943_1280.jpg",
+      "credit": "Pixabay / 16544962"
+    },
+    {
+      "url": "https://pixabay.com/get/g5784513c7aac64e20a359565d19d41e78ff3015decdd66fe17a6225f6a575bd1a6a73403cc2c9cf966039479bde0596de47ae37d99d6e20e00b72b2f6bf8de04_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gd73d9a180f750c060d737dc7f7327d53a34ef3751b2806cf8fa48c500ed388ed41b8606856b6daab50b4889d35037954bfaa3efba42f292958f606958ed82e4d_1280.jpg",
+      "credit": "Pixabay / Fotorech"
+    },
+    {
+      "url": "https://pixabay.com/get/g132668189a82c187d8cd9c786f65a6a69a7985c5825b77ffdc14284e409de04df9d2af7f64760430907f9f6712a38eaafa6bab2bd3cd671cd004d2d62c092f79_1280.jpg",
+      "credit": "Pixabay / michael_schueller"
+    },
+    {
+      "url": "https://pixabay.com/get/g4d574eeb4373f07f5159c6262597083bb45c1e9d480cdab928ea8fc836ff7c4e9feb0a99a3db6c74ec303ff8e861dbdc1bd60b1ec48930748133a2afc96bcd01_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20office%20worker%20on%20the%20phone%2C%20smiling%20politely%20with%20a%20shrug%2C%20a%20calendar%20on%20the%20wall%20behind%20him%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20office%20worker%20on%20the%20phone%2C%20smiling%20politely%20with%20a%20shrug%2C%20a%20calendar%20on%20the%20wall%20behind%20him%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20office%20worker%20on%20the%20phone%2C%20smiling%20politely%20with%20a%20shrug%2C%20a%20calendar%20on%20the%20wall%20behind%20him%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / VinzentWeinbeer",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-07-v1.jpg",
+  "tg_message_ids": [
+    2086,
+    2087
+  ],
+  "active_message_id": 2086,
+  "kb": 5
 }

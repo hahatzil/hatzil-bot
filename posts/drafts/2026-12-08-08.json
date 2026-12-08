@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli man at a government office counter holding a thick binder of documents, the clerk behind the glass shaking her head, he looks at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-08-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g5f89a9b3dde70d3da411d1bab923e5228f29c977f6f2f2399f4c1aacb81a1762fefb19b42cff1f93d03346a3912ec39accc36aa35c9d613341fb0a2c42672900_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g715743322afae2b0e1c525be87cfd4447dd846ae3fe27147ae66099d68d21d89cae22808ec5fc7a8fcc2d73599b4ea896ba48292ea061f819e441cba606d804b_1280.jpg",
+      "credit": "Pixabay / LoboStudioHamburg"
+    },
+    {
+      "url": "https://pixabay.com/get/g75d54fea27a7e6586726726789e21d4b54a16f64e7e93cdb0fc68aa808f2fcbf017abb38d51e81f9052e776da806116beaedbddb3e8a32805eba21492c1ff354_1280.jpg",
+      "credit": "Pixabay / F1Digitals"
+    },
+    {
+      "url": "https://pixabay.com/get/gf90cf9163a837dfd2c193d1f60a1c480e07b4203cac532485a627b4ce3b0dc77fb87ea56c44f09ce508df235be302d7e591a7a4b432f7bd38e12aa1929eeb27f_1280.jpg",
+      "credit": "Pixabay / myrfa"
+    },
+    {
+      "url": "https://pixabay.com/get/gd09d0d7bb3dd44bd5c23ad71d284678324c94951072b06177d4f0f9cc92d2f5f6ddc33679443fe3865088101582c9f88b2d891c82d81235950de99b3b25d2938_1280.jpg",
+      "credit": "Pixabay / cskkkk"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd3274298de3d0a2824d4814145a4c7c2c2d8058b21ca5c61e180aef585b12af7b1ecd71162bdaada73c5bec70f9e568ab5fba6c1e207457a1ce9aceaa282154_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g1440ad8f99c857f841db19dc1cac5d69092f35cd707c7a22a4736a9f3e441ac12e5289087f51d2bc68b50a3aee06f77f78c27a2e15bc931cb2f1bb1edf833360_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/g7159424a65ccd50b182812b57ff814880e2f428da7a1c54a036d9702a98c0da63f9dfa514a8048cdecec123c94bb891f_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g96f6d5c51aaca4e71e2414e4ecf4958f1965c5bf8346dcc787d87e187993134939c1771617df5fe85145edc58d0174d6459be326385c90c48f92fe7ebe31ed70_1280.jpg",
+      "credit": "Pixabay / kinkate"
+    },
+    {
+      "url": "https://pixabay.com/get/ga1e08c4d6a490dae2655a4c7a6f633ac2b6b04c031365f9fa72e02c7b41a211cded0fb930fd48dae6cefdedbbb27a1e27827ca47b1b3daec509b958aa759bd7a_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g16513fda08ea0fbbed82d657302e2b4e07c218855a1fda65904e1f94820fac961d4efbcf58bb5adf25e9e8846941012b8eae391f0d8acf2d037e89b83c124e8d_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g89386ef31447b7f00432fc65f6a3114ccf245db01eea6cc51c822dade6aa7af948e832529b3eeb66c9b5ef1f93d5be365f239954db75c145aae5112a430ceb71_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20at%20a%20government%20office%20counter%20holding%20a%20thick%20binder%20of%20documents%2C%20the%20clerk%20behind%20the%20glass%20shaking%20her%20head%2C%20he%20looks%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20at%20a%20government%20office%20counter%20holding%20a%20thick%20binder%20of%20documents%2C%20the%20clerk%20behind%20the%20glass%20shaking%20her%20head%2C%20he%20looks%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20at%20a%20government%20office%20counter%20holding%20a%20thick%20binder%20of%20documents%2C%20the%20clerk%20behind%20the%20glass%20shaking%20her%20head%2C%20he%20looks%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-08-v1.jpg",
+  "tg_message_ids": [
+    2088,
+    2089
+  ],
+  "active_message_id": 2088,
+  "kb": 5
 }

@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a stern Israeli teacher in a classroom holding a stack of exam papers, looking straight at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-08-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g1f1022e16f028fae7492491a30bd6dea3df0cd777ba47ab8726bf91dd8c1d13d8cc76f0a5b3bf7d8fa8bff2fc63afeca911ef9a75235fb4b66ef923d4c3dbc57_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g34738fbdfe6091b35e0562fa15df1e957a0cf2339122fa4cd44879690ca9717f8c184e96a381ccd978fc829fca6a76302d387401332343fd7dff28e0f757ea9c_1280.jpg",
+      "credit": "Pixabay / jessica45"
+    },
+    {
+      "url": "https://pixabay.com/get/g081986ee2ae8e0ab6f14e4765e1fe3a7e76b0eb500bda5c719d51332c66dc3e90624449e287222b5c0e67e40cdcb0a6e918084fab1c0f22580ce1572decce63f_1280.jpg",
+      "credit": "Pixabay / andros1234"
+    },
+    {
+      "url": "https://pixabay.com/get/g0b8097f7a7416b33b81f374c43bebc4cce2644607682a5c0506480b9d069fc23cb61cfa56887c967ae73307dfb4d97d91743a8544fe7e1ee8df5e3871ce9953b_1280.jpg",
+      "credit": "Pixabay / akshayapatra"
+    },
+    {
+      "url": "https://pixabay.com/get/g22590c4388fb4b295d0735d10f164fdefb257f73afe8289adfc9f19c5aa3281577cba08d33a6763bcc8e362b1f715ac4793446b0222a1c37ef727dd35f5a1f38_1280.jpg",
+      "credit": "Pixabay / herbinisaac"
+    },
+    {
+      "url": "https://pixabay.com/get/g32209a33b3bf3cb6c6580191bdded7f33036ba605b4347d4d57b10b4c077fb8a0e87fd2e3186a2e91f566c412ecb1c1719b4377a77f748956faa326e93e5f0bd_1280.jpg",
+      "credit": "Pixabay / HarinathR"
+    },
+    {
+      "url": "https://pixabay.com/get/g07bbd81be122a48702de2046b1d8b0ecef264bf09dbcbc09fdf7cdbfbb65f53a59c4fa52466cc31bbdf91f70259b847c8d4225338c78fce3a26db52015cde895_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://pixabay.com/get/gb3f8907fe309e68e4f612c9cf0cc5d54bb94fce18acd81b670fb4ce10acc0b7d48dd38085eaadd8cb8a7f5766fe5256ba378d4616df58f8a7e1281f817b9b5ef_1280.jpg",
+      "credit": "Pixabay / succo"
+    },
+    {
+      "url": "https://pixabay.com/get/g5cf5b74de877e2ab49539d25455c5771207c6b62c8909dace11c59255797439be7364dc5817e41992a45c2d1796248e74bc714d48e9efa43a8cf3fb542e3d46f_1280.png",
+      "credit": "Pixabay / laj987"
+    },
+    {
+      "url": "https://pixabay.com/get/gc4eb9f8bbac55ef27a27a96b399613265444cd8c9793d3bcbab762ef28e9cc7c28e0bdc6184271d1ee45815f5f10ea1684529a25381fd26d99d257e29f5123e3_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g7186db74355fc28f59a2ae46986c354d0a7832bf2b478d0e17f55e44fcee745845d8a0a033146a54877dbe2f6dd5c85b495a310a62222d7b9d82e73b9da5e5e4_1280.jpg",
+      "credit": "Pixabay / succo"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd9dbba304b7c505a3f4add499704d1441bf08236b49bfaddb1a8389b0dd6558c3b807b5b250c0c8f11484ce385cf8b585a97a9099a13e96a2c28b8f0b525e3c_1280.jpg",
+      "credit": "Pixabay / sandid"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20stern%20Israeli%20teacher%20in%20a%20classroom%20holding%20a%20stack%20of%20exam%20papers%2C%20looking%20straight%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20stern%20Israeli%20teacher%20in%20a%20classroom%20holding%20a%20stack%20of%20exam%20papers%2C%20looking%20straight%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20stern%20Israeli%20teacher%20in%20a%20classroom%20holding%20a%20stack%20of%20exam%20papers%2C%20looking%20straight%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / jarmoluk",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-09-v1.jpg",
+  "tg_message_ids": [
+    2090,
+    2091
+  ],
+  "active_message_id": 2090,
+  "kb": 5
 }

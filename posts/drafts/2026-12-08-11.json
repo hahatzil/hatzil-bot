@@ -35,7 +35,67 @@
   ],
   "ai_prompt": "a work laptop with a company sticker sitting on a home kitchen table next to a cardboard box of office stuff, softly out of focus, no people",
   "id": "2026-12-08-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g86750fc9d77bf5c889b426a534a86bd81f11737d235860e8cc75c5e3a2cada7f7dca2b84c60cd2c62ce82b522db32fff810ad0f5cc6f2b14c986744d5a0d0bdd_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g20602829754d4366b5f691888986abdabd945af7257597a196e7583aa98111a908091c74f80a60190acc3bee659e9312f387f9ab8f36da294f46318d76657a8c_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/g1f5ab4adec4d40085ff2ca28838e34f3db61b47ba70a271c291d63564c56574c30f7e25836e57a2c818a739fc01510d9ab9a84bd70962191023f17c5e2baf78f_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gb0b1517f085cbd4bd6a59fe56f4875c1038f7d5bfb2f96d70d633281c6d8bb1cdf56d3f84ac4fb05cd43316c3e50740de9c590175e91798a664926151959a4db_1280.jpg",
+      "credit": "Pixabay / ricardorv30"
+    },
+    {
+      "url": "https://pixabay.com/get/gd03584c714bb26dee5340d01424e97f327e3a7e1151e99dfa2afa52010b772cb1a357f03d63b1e608c3868dba24848ae03bffcf176252929dce59077ddb284d8_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g7b23621771fcdfa86e07499b7ededb1cabf61f5bbc3b5b12e16b8969436a9f00d5aa7914bfd248a886d366c7581e7e74d79dc6bf334ff5fcef5ba43e7f19d324_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gf7f303eb0b4df1f8f3e80b1cee16981779dc9287683954d70e83c68fa987afd2f3ffba78b27d86f804b2236c1c16e4d390a2ee890fcf542b091ece17c20c416b_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g11ac727a0e694467cedb2a6ba51fde08c5563687a1f571e84dc2a91810a8a372debccb0653d19c7a95978485164e5ed6bfb82d5c9ad0f90522617ce75fe1f5aa_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20work%20laptop%20with%20a%20company%20sticker%20sitting%20on%20a%20home%20kitchen%20table%20next%20to%20a%20cardboard%20box%20of%20office%20stuff%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20work%20laptop%20with%20a%20company%20sticker%20sitting%20on%20a%20home%20kitchen%20table%20next%20to%20a%20cardboard%20box%20of%20office%20stuff%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20work%20laptop%20with%20a%20company%20sticker%20sitting%20on%20a%20home%20kitchen%20table%20next%20to%20a%20cardboard%20box%20of%20office%20stuff%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-11-v1.jpg",
+  "tg_message_ids": [
+    2098,
+    2099
+  ],
+  "active_message_id": 2098,
+  "kb": 5
 }
