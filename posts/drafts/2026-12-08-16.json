@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-08-16",
+  "status": "new",
+  "created": "2026-12-08T23:45:00+02:00",
+  "section": "ספורט",
+  "story_url": "https://www.jpost.com/sports/article-917291",
+  "headline": "בסקוניה, האחרונה בטבלה, הודתה למכבי תל אביב על התמיכה בתקופה הקשה",
+  "caption": "מועדון הכדורסל הספרדי בסקוניה, שהגיע למשחק מול מכבי תל אביב מהמקום האחרון ביורוליג, פרסם השבוע מכתב תודה רשמי לקבוצה הישראלית אחרי ניצחון 89–64. במכתב, שנשלח גם בתרגום לעברית, נכתב כי מכבי \"הייתה שם בשבילנו כשאף אחד אחר לא היה מוכן להפסיד לנו\". \"אנחנו לא שוכחים את מי שעוזר,\" אמר גורם במועדון. \"שלחנו להם סל פירות וטבלה מעודכנת, שיראו איפה הם עכשיו.\"\nמכבי, שירדה למקום ה-19 עם מאזן של 4 ניצחונות ו-11 הפסדים, הודיעה כי היא בוחנת בקשות דומות מקבוצות נוספות בתחתית.",
+  "visual_brief": "שחקן כדורסל עצוב על הספסל מחזיק סל פירות עם סרט, מסתכל למצלמה",
+  "image_queries": [
+    "sad basketball player",
+    "fruit basket gift",
+    "basketball bench"
+  ],
+  "ai_prompt": "a tall dejected basketball player in a yellow jersey sitting on a locker-room bench holding a big cellophane-wrapped fruit basket with a ribbon, looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
+  "needs_ai_image": false
+}

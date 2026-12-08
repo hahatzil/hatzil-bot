@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-08-14",
+  "status": "new",
+  "created": "2026-12-08T23:45:00+02:00",
+  "section": "עולם",
+  "story_url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-08",
+  "headline": "טראמפ הדפיס כובעי ניצחון לפני שהפנטגון הספיק להגדיר מה זה ניצחון",
+  "caption": "מפקד פיקוד המרכז של צבא ארה\"ב ביקש מצוותו לגבש אפשרויות להגדרת \"ניצחון\" במלחמה מול איראן, שנמשכת מאז פברואר, כך דיווחה השבוע CNN. במקביל, לפי מסמכי הזמנה שהגיעו לידי החציל, הבית הלבן כבר קיבל 400 אלף כובעים אדומים עם הכיתוב \"WE WON\", בשלושה צבעים ובמידה אחת. \"ביקשנו מהם לחכות שבוע,\" אמר קצין בפנטגון שביקש להישאר בעילום שם. \"אמרו לנו שתמיד אפשר להדפיס הגדרה שתתאים לכובע.\"\nלפי אותם מסמכים, כל חבר בצוות ההגדרה בפנטגון כבר קיבל כובע אחד, \"כדי שיהיה להם כיוון\".",
+  "visual_brief": "קצין אמריקאי ליד שולחן עם ערימת כובעים אדומים, מסתכל למצלמה במבוכה",
+  "image_queries": [
+    "red caps pile",
+    "military officer office",
+    "boxes of hats"
+  ],
+  "ai_prompt": "a middle-aged American military officer in uniform standing in a plain office next to stacked cardboard boxes overflowing with red baseball caps, holding one cap awkwardly, looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
+  "needs_ai_image": false
+}

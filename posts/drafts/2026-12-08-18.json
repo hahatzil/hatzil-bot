@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-08-18",
+  "status": "new",
+  "created": "2026-12-08T23:45:00+02:00",
+  "section": "מזג אוויר",
+  "story_url": "https://www.israelhayom.com/2026/12/06/israel-winter-storm-ashdod-kayak-hadera-rescue-rainfall/",
+  "headline": "מדריך החציל לשבוע של 224 מ\"מ גשם:",
+  "caption": "לפי השירות המטאורולוגי, בניצן נמדדו בסוף השבוע 224 מ\"מ גשם. בתל אביב נמדדו בעיקר סטוריז.",
+  "carousel": [
+    {
+      "text": "מדריך החציל לשבוע של 224 מ\"מ גשם:",
+      "query": "rain window apartment"
+    },
+    {
+      "text": "תלו כביסה במרפסת. היא לא תתייבש, אבל תהיה נקייה מאוד.",
+      "query": "wet laundry balcony"
+    },
+    {
+      "text": "אם הרכב שקע בבוץ, עלו על הגג וחכו לכבאים. בחדרה זה עבד.",
+      "query": "car flooded road"
+    },
+    {
+      "text": "פתחו בקבוצת הבניין דיון על מי אחראי למרזב. החורף ייגמר לפני הדיון.",
+      "query": "neighbors arguing stairs"
+    },
+    {
+      "text": "ביום חמישי, כשתצא השמש, התלוננו שהכנרת עדיין לא מלאה.",
+      "query": "man complaining sunny"
+    }
+  ],
+  "visual_brief": "קרוסלה, תמונה לכל שקופית",
+  "image_queries": [
+    "rain window apartment"
+  ],
+  "ai_prompt": "an Israeli man in his 40s standing on a sunny balcony next to a drying rack of laundry, shrugging and complaining, looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
+  "needs_ai_image": false
+}

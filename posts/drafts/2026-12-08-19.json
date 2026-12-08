@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-08-19",
+  "status": "new",
+  "created": "2026-12-08T23:45:00+02:00",
+  "section": "הייטק",
+  "layout": "social",
+  "story_url": "https://www.thejc.com/news/israel/israeli-tech-exits-set-to-hit-33-billion-in-second-best-year-in-a-decade-dvuz2i7o",
+  "headline": "יזם בישר ברשת שהחברה שלו נמכרה; בעל הדירה בירך ועדכן את שכר הדירה",
+  "banners": [
+    "יזם בישר שהחברה נמכרה;",
+    "בעל הדירה שלו בירך אותו",
+    "ועדכן את שכר הדירה."
+  ],
+  "social": {
+    "style": "post",
+    "name": "עידו רבינוביץ",
+    "handle": "@ido_rabi",
+    "text": "אחרי 4 שנים של לילות לבנים, שמח לבשר שהחברה שלנו נרכשה 🚀 תודה לצוות המטורף, למשקיעים ולמשפחה. זו רק ההתחלה",
+    "time": "10:41 · 8 בדצמבר",
+    "views": "12K",
+    "stats": [
+      "212",
+      "48",
+      "1.9K",
+      "31"
+    ],
+    "color": "#1f6f8b",
+    "reply": {
+      "name": "שמעון (בעל הדירה)",
+      "handle": "@shimon_nehasim",
+      "text": "מזל טוב עידו!! גאה בך. מינואר 9,800 במקום 6,500. בהצלחה בהמשך 🙏",
+      "color": "#c0392b"
+    }
+  },
+  "caption": "לפי רשות החדשנות, ההייטק הישראלי צפוי לסיים את 2026 עם אקזיטים של 33 מיליארד דולר. לפי בעלי הדירות, זו רק ההתחלה.",
+  "characters": [
+    "יזם צעיר בקפוצ'ון עם לפטופ, מחייך",
+    "בעל דירה בן 70 עם מחברת וחיוך רחב"
+  ],
+  "characters_en": [
+    "a young Israeli startup founder in a hoodie holding a laptop, smiling",
+    "a 70-year-old Israeli landlord holding a small notebook, grinning widely"
+  ],
+  "visual_brief": "יזם צעיר בדירה שכורה מוזנחת",
+  "image_queries": [
+    "young man laptop apartment",
+    "small rented apartment",
+    "startup founder hoodie"
+  ],
+  "ai_prompt": "a young Israeli startup founder in a hoodie sitting with a laptop on a worn sofa in a small shabby rented apartment, while a grinning elderly landlord stands behind him holding a notebook, both looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
+  "needs_ai_image": false
+}

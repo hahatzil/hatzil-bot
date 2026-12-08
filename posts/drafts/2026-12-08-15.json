@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-08-15",
+  "status": "new",
+  "created": "2026-12-08T23:45:00+02:00",
+  "section": "פוליטיקה",
+  "story_url": "https://www.timesofisrael.com/liveblog-december-08-2026/",
+  "headline": "חילי טרופר יצא מקבוצת הוואטסאפ של הבניין כדי לא להצביע על צבע הלובי",
+  "caption": "יום אחרי שהתפטר מהכנסת כדי שלא יצטרך להצביע נגד הממשלה של איזנקוט, יצא חילי טרופר גם מקבוצת הוואטסאפ של הבניין, דקות לפני שנסגר הסקר על צבע הקירות בלובי. לפי דיירת בקבוצה, הסקר הציע שלוש אפשרויות: לבן שמנת, אפור יוקרתי, או \"להשאיר ככה, זה בסדר\". \"הוא היה הקול המכריע,\" סיפרה נטע אלמוג, 38, מהקומה השלישית. \"אחרי שיצא נשארנו 13 מול 13.\"\nבוועד הבית מעריכים כי הדייר יצטרף שוב לקבוצה אחרי שתתקבל ההחלטה, ויציע להשתתף בתשלום \"למען האחדות\".",
+  "visual_brief": "לובי בניין עם דוגמאות צבע על הקיר ודיירים מתווכחים, מסתכלים למצלמה",
+  "image_queries": [
+    "paint samples wall",
+    "apartment building lobby",
+    "neighbors arguing"
+  ],
+  "ai_prompt": "three Israeli apartment neighbors in their 40s and 60s standing in a shabby building lobby in front of a wall with several paint swatches, arms crossed, looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
+  "needs_ai_image": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-08-20",
+  "status": "new",
+  "created": "2026-12-08T23:45:00+02:00",
+  "section": "צרכנות",
+  "layout": "collage",
+  "story_url": "https://www.ynet.co.il/economy/article/yokra14197937",
+  "headline": "יצרנית חטיפים השיקה אריזה שמתאימה ליוקר המחיה: במבה אחת",
+  "caption": "על רקע ההתייקרויות הצפויות ברשתות השיווק בשבוע הבא, השיקה יצרנית חטיפים גדולה היום (שלישי) אריזה חדשה שמכילה יחידת במבה אחת, במחיר 4.90 שקל. לדברי החברה, מדובר ב\"התאמה של המוצר לסל הקניות של המשפחה הישראלית\". \"שמענו את הצרכנים,\" אמר גורם בכיר בחברה. \"הם ביקשו מחיר נמוך יותר. הורדנו את הבמבות.\"\nבחברה מדגישים כי משקל האריזה לא השתנה, בזכות \"כמות אוויר מוגברת\", וכי האריזה המשפחתית, עם שלוש במבות, תושק לקראת פסח.",
+  "visual_brief": "מדף בסופר, ובמרכז שקית חטיף נפוחה ובתוכה חטיף בודד",
+  "image_queries": [
+    "supermarket snack aisle",
+    "grocery shelf",
+    "shopping cart supermarket"
+  ],
+  "cutout_prompt": "a single yellow puffed peanut snack stick, isolated",
+  "ai_prompt": "an Israeli mother in her 30s in a supermarket aisle holding up a big inflated snack bag with a single puffed snack visible inside, looking at the camera, puzzled, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
+  "needs_ai_image": false
+}

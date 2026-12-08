@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-08-22",
+  "status": "new",
+  "created": "2026-12-08T23:45:00+02:00",
+  "section": "אורח חיים",
+  "story_url": "",
+  "headline": "תושב חולון ממשיך לשלם 249 שקל בחודש לחדר כושר כדי להרגיש שהוא שוקל ללכת",
+  "caption": "רונן מזרחי, 36, מחולון, מנוי בחדר כושר בעיר מאז מרץ 2024 ומשלם 249 שקל בחודש בהוראת קבע. לפי רישומי הכניסה הוא ביקר בו פעמיים: ביום ההרשמה, וביום שבו חזר לחפש את המפתחות שאיבד ביום ההרשמה. \"זה לא בשביל הכושר,\" הסביר. \"זה בשביל המחשבה. כל בוקר אני מתעורר, נזכר שיש לי מנוי ומרגיש כמו מישהו שאולי ילך. זה שווה כל שקל.\"\nמזרחי הוסיף כי הוא שוקל לשדרג למנוי פרימיום ב-389 שקל, \"שכולל גם בריכה שאליה לא אלך\".",
+  "visual_brief": "גבר בן 36 על הספה עם חטיף, כרטיס מנוי לחדר כושר ביד, מסתכל למצלמה בסיפוק",
+  "image_queries": [
+    "man couch snacks",
+    "gym membership card",
+    "lazy man sofa"
+  ],
+  "ai_prompt": "a slightly chubby Israeli man in his mid-30s lounging on a living-room sofa in sweatpants with a bag of chips, proudly holding up a gym membership card, looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
+  "needs_ai_image": false
+}
