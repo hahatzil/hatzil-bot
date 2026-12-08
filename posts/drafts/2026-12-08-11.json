@@ -1,0 +1,41 @@
+{
+  "layout": "social",
+  "section": "עבודה",
+  "headline": "עובד הודיע ברשת שהוא עוזב אחרי 7 שנים; המנהל הזכיר לו שפוטר לפני שבועיים",
+  "banners": [
+    "עובד הודיע ברשת שהוא עוזב;",
+    "המנהל הזכיר לו שפוטר",
+    "לפני שבועיים, ושיחזיר לפטופ."
+  ],
+  "social": {
+    "style": "post",
+    "name": "אלון ברק",
+    "handle": "@alon_barak",
+    "text": "אחרי 7 שנים מדהימות החלטתי שהגיע הזמן לאתגר הבא 🚀 תודה לכל מי שהיה איתי בדרך. מחכה לראות מה הלאה!",
+    "time": "09:12 · 8 בדצמבר",
+    "views": "3.4K",
+    "stats": [
+      "47",
+      "12",
+      "318",
+      "9"
+    ],
+    "color": "#2c3e50",
+    "reply": {
+      "name": "שגיא (המנהל)",
+      "handle": "@sagi_m",
+      "text": "אלון, פיטרנו אותך ב-24 בנובמבר. הלפטופ עדיין אצלך",
+      "color": "#c0392b"
+    }
+  },
+  "caption": "לפי נתוני הרשת, 92% מהודעות \"החלטתי שהגיע הזמן לאתגר הבא\" נכתבות אחרי שמישהו אחר כבר החליט.",
+  "image_queries": [
+    "laptop on kitchen table",
+    "home office desk laptop"
+  ],
+  "ai_prompt": "a work laptop with a company sticker sitting on a home kitchen table next to a cardboard box of office stuff, softly out of focus, no people",
+  "id": "2026-12-08-11",
+  "status": "new",
+  "created": "2026-12-08T07:55:00+02:00",
+  "story_url": ""
+}

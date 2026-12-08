@@ -1,0 +1,17 @@
+{
+  "section": "טכנולוגיה",
+  "headline": "חברת ביטוח השיקה צ'אטבוט שזמין 24/7; הוא ענה ללקוח \"זה לא בתחום האחריות שלי\"",
+  "caption": "לפי החברה, הבוט עבר הכשרה מלאה על בסיס שיחות של נציגים אמיתיים. בבדיקה נמצא שהוא כבר יודע להעביר שיחות למחלקה אחרת, לנתק באמצע ולבקש \"לחזור אחרי החגים\".",
+  "visual_brief": "man arguing with laptop",
+  "image_queries": [
+    "man arguing with laptop",
+    "frustrated customer computer",
+    "man shouting at phone"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli man in his 50s shouting at his laptop at a kitchen table, looking at the camera in frustration, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-08-12",
+  "status": "new",
+  "created": "2026-12-08T07:55:00+02:00",
+  "story_url": ""
+}

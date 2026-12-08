@@ -1,0 +1,35 @@
+{
+  "section": "ספורט",
+  "headline": "הסימנים שהחבר שלך התחיל לרוץ מרתונים:",
+  "caption": "לפי איגוד האתלטיקה, מספר הרצים בישראל עלה השנה. מספר האנשים שמוכנים לשמוע עליהם נשאר אפס.",
+  "carousel": [
+    {
+      "text": "הסימנים שהחבר שלך התחיל לרוץ מרתונים:",
+      "query": "man running street early morning"
+    },
+    {
+      "text": "הוא כבר לא אומר \"בוקר טוב\". הוא אומר \"עשיתי 12 קילומטר\".",
+      "query": "runner sweating smiling"
+    },
+    {
+      "text": "השעון שלו יודע עליו יותר מאשתו.",
+      "query": "sports watch wrist close up"
+    },
+    {
+      "text": "בכל ארוחה הוא מסביר מה זה פחמימות. ואז אוכל את כל הלחם.",
+      "query": "man eating bread restaurant"
+    },
+    {
+      "text": "ביום המרתון הוא נפצע בקרסול. בדרך לאוטו.",
+      "query": "man ankle injury sitting curb"
+    }
+  ],
+  "image_queries": [
+    "man running street early morning"
+  ],
+  "ai_prompt": "an Israeli man in his 40s in full running gear sitting on a sidewalk curb holding his ankle in pain next to his parked car, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-08-10",
+  "status": "new",
+  "created": "2026-12-08T07:55:00+02:00",
+  "story_url": ""
+}
