@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-15",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T23:45:00+02:00",
   "section": "פוליטיקה",
   "story_url": "https://www.timesofisrael.com/liveblog-december-08-2026/",
@@ -13,5 +13,81 @@
     "neighbors arguing"
   ],
   "ai_prompt": "three Israeli apartment neighbors in their 40s and 60s standing in a shabby building lobby in front of a wall with several paint swatches, arms crossed, looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7f7c9e2d849e73efea346685a452b8421c89127a891d2a6a442602f88515a9a929d0f816a7321d282a59675dcc53a8c3fdee477c233b8558e6263767d7d38112_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://pixabay.com/get/g07a1bc6bdbef9d6f4b0ea836579dd25b71d38d8a5a2a09733d3c71c4d4c5d46f677657347aba54a7998ac7121a02ee2746e02076d7cd78a6fe0fd11052967f3e_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc8a0fd611f031e3700f479b0bea9d0888b138c9a60b1af4aa02909a797459cca8a4b0fa7818febcd8ee84062331e2c1b4fa3f337e482f6512ed529a4580ecb11_1280.jpg",
+      "credit": "Pixabay / 1139623"
+    },
+    {
+      "url": "https://pixabay.com/get/g41d1214b6d0c640017debd0dd5cff671cc9caef3ee8c69c5bb8726b707d220602048256bc4157094be55d90c216643086ed1e1fae9ff5fed7e07925a84f62b48_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://pixabay.com/get/g0a3e04a33f1708f93085b98b65a6ef4412f2b961efe3560c18f81367a344ee1bd9e230413c58aca186a34eaf804f04b612a9d95e0b848b6ea725c0e186056694_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/ga05add0dee7ef4612ab44316522c193a9bf7d9368ad0a3e6c3c87717ff080a4d87bdd644806d1ef0a68875b1880edb9465b942fe2a23807fcaa466b8c6e590ef_1280.jpg",
+      "credit": "Pixabay / goodlynx"
+    },
+    {
+      "url": "https://pixabay.com/get/gce83809f4e4f0dc3715078ae72e61814fb550aa2ed35497040ed8a89a9c8e91a25ab540ac4976f52cb6180b1cccf26cb329946c39245b99a9fca983aab9c2dee_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://pixabay.com/get/g494a340dcc2bdc9de31329fce57b5625bb3b758341001642dbc6c4d2b3b6ef4f094e8f4ca33bc967f7077cabec922561fe3247c5af9562a08f27febbcca75caf_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/gf214f273c6e278a602324525e2a84041e825b6eb868bba80f468c2af0c42bd5b6a03f6e3bf0eac11a34695362261f2b670ebeb5d6ceaa6a89cfe560c1a43b6ba_1280.jpg",
+      "credit": "Pixabay / 20252177"
+    },
+    {
+      "url": "https://pixabay.com/get/gf2ee4977673f82907d8198c7ba0cf9edabd6a7554b32d0af39ceab93e3684965fdcb2c2f1442139c21352bf76bbde1349005cac5e995b3d00c279865277d9547_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://pixabay.com/get/g25581ac09f292e33d85d42699e262b77e82a48f6ebaee99d2f9c5aadb5ece5dd2eba40da3ec7e35d8c5e88aa7a9137a64541fe4f8cec3e82ad99060730ef558c_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/gfba0a4575569447a2582fb64b6f19d1ff2c05c8e30cc3c3af3408d1bf2102ae046d190d125b451bc512027d6e3f8e892_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/three%20Israeli%20apartment%20neighbors%20in%20their%2040s%20and%2060s%20standing%20in%20a%20shabby%20building%20lobby%20in%20front%20of%20a%20wall%20with%20several%20paint%20swatches%2C%20arms%20crossed%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/three%20Israeli%20apartment%20neighbors%20in%20their%2040s%20and%2060s%20standing%20in%20a%20shabby%20building%20lobby%20in%20front%20of%20a%20wall%20with%20several%20paint%20swatches%2C%20arms%20crossed%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/three%20Israeli%20apartment%20neighbors%20in%20their%2040s%20and%2060s%20standing%20in%20a%20shabby%20building%20lobby%20in%20front%20of%20a%20wall%20with%20several%20paint%20swatches%2C%20arms%20crossed%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / stux",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-15-v1.jpg",
+  "tg_message_ids": [
+    2107,
+    2108
+  ],
+  "active_message_id": 2107,
+  "kb": 5
 }

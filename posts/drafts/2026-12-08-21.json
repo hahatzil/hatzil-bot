@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-21",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T23:45:00+02:00",
   "section": "נדל\"ן",
   "story_url": "",
@@ -13,5 +13,81 @@
     "mother doorway"
   ],
   "ai_prompt": "a young Israeli couple around 30 sitting squeezed together on a narrow single bed in a girl's childhood bedroom with old pop posters and stuffed animals, her mother standing in the doorway with arms folded, all looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge89ecf8f854c693153b973bee919f36243872234ba6b843fd67b24f96d1f1f9d8caed4817cc77c34955a6a67ff7174ac197d6149fa7e26c9c48c716d47e9b7ff_1280.jpg",
+      "credit": "Pixabay / 13107714"
+    },
+    {
+      "url": "https://pixabay.com/get/g1f8471f5ac5d23510b88c4fb452459bb9590ae8ca8bafb0ac8ba8a482081e5566a5acfdda9587822e3803f839507474b49ff787101b6bd96ec0abeea0f6c3f1a_1280.jpg",
+      "credit": "Pixabay / 23555986"
+    },
+    {
+      "url": "https://pixabay.com/get/g9315886d79f12bd7325892d26583842e1ac0065a2bfbe23c45c2d199f63679061aab51b019f3616bb6eecbbc3271ea1c6c9f268f98e866eb80d8252380977cc0_1280.jpg",
+      "credit": "Pixabay / Jupilu"
+    },
+    {
+      "url": "https://pixabay.com/get/g11eac5a53f8b27362a4e60b11fa13d7ad63b0a9badc8925b025c94313e9f3baee319c15f0e362437e435908cd097e103ea9cbeb80db253ae753f82c90c250fa0_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g5b0e4b4be47ac9f3e70366afccbfc75d9216265a1ca9551397c7361a2674a5e55cb0c1e46daabfea6a592b1ff7fdc73649c0ea880fbfd3655e106c92f9e5d6f6_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g2841cad1587c476266b20a94ff9a91da668c9b6b0bedf60ba2e7e9aab6edd31228ad6609b96013c1a3f16f8d0210e0ae3082e16a3fc4f8a3676b524c5b50aec3_1280.jpg",
+      "credit": "Pixabay / Irina_Amsterdam"
+    },
+    {
+      "url": "https://pixabay.com/get/gd8a9e79671a2dbe9b6a703f0da962d8de8713d278a402a3a6dde5e979a81ac8bcae1cc795469cad7f4d7b94ca696a19df53b2956d1c0b94064c18ba2bf1c44cd_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/gcea097f99ec91cf4800d3326a6fcaa531a366104c6d53db5bb8d6f0d9beabd5a3c0bdf51c53137994927d60289081b30db2dc9917fb7235dae100b4e011f250b_1280.jpg",
+      "credit": "Pixabay / Claudio_Scott"
+    },
+    {
+      "url": "https://pixabay.com/get/g3ef75d36da23c583427b5791d459d7fedb3e8d1e8643c7496e92f5ee63cf680d9f96d5459d365a76968b3a201dfe013d59753e3a30021ac414d43c386b96fe2a_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/g0fca2a55836f55453a1472067a0a08f71aa860f47468d54161ae1f7a51fa259c29ec9235694f8a95919972466e498e2aa2ff73197904b3c40e29629ba14d0e09_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gd773b7197d63bba69bee1d79a73a3cae168178cb79718acfa30686b63b355b2729c03064ac01be2388ef76ccfe027d3014e028fc58a37583dcf66b0247204a88_1280.jpg",
+      "credit": "Pixabay / cuncon"
+    },
+    {
+      "url": "https://pixabay.com/get/ga654deb90f11237d43ccace6de698df6e3ed1aa320609bc72bedc0240611ffce28b668bc5072beaed072b0267bcc7d13124b7b295f4768396830b3a29489d6db_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20around%2030%20sitting%20squeezed%20together%20on%20a%20narrow%20single%20bed%20in%20a%20girl%27s%20childhood%20bedroom%20with%20old%20pop%20posters%20and%20stuffed%20animals%2C%20her%20mother%20standing%20in%20the%20doorway%20with%20arms%20folded%2C%20all%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20around%2030%20sitting%20squeezed%20together%20on%20a%20narrow%20single%20bed%20in%20a%20girl%27s%20childhood%20bedroom%20with%20old%20pop%20posters%20and%20stuffed%20animals%2C%20her%20mother%20standing%20in%20the%20doorway%20with%20arms%20folded%2C%20all%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20couple%20around%2030%20sitting%20squeezed%20together%20on%20a%20narrow%20single%20bed%20in%20a%20girl%27s%20childhood%20bedroom%20with%20old%20pop%20posters%20and%20stuffed%20animals%2C%20her%20mother%20standing%20in%20the%20doorway%20with%20arms%20folded%2C%20all%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 13107714",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-21-v1.jpg",
+  "tg_message_ids": [
+    2123,
+    2124
+  ],
+  "active_message_id": 2123,
+  "kb": 5
 }

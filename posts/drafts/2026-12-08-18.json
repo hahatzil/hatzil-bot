@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-18",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T23:45:00+02:00",
   "section": "מזג אוויר",
   "story_url": "https://www.israelhayom.com/2026/12/06/israel-winter-storm-ashdod-kayak-hadera-rescue-rainfall/",
@@ -33,5 +33,24 @@
     "rain window apartment"
   ],
   "ai_prompt": "an Israeli man in his 40s standing on a sunny balcony next to a drying rack of laundry, shrugging and complaining, looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "slides": [
+    "media/formats/2026-12-08-18-1.jpg",
+    "media/formats/2026-12-08-18-2.jpg",
+    "media/formats/2026-12-08-18-3.jpg",
+    "media/formats/2026-12-08-18-4.jpg",
+    "media/formats/2026-12-08-18-5.jpg"
+  ],
+  "media": "media/formats/2026-12-08-18-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    2113,
+    2114,
+    2115,
+    2116,
+    2117,
+    2118
+  ],
+  "active_message_id": 2118,
+  "kb": 5
 }

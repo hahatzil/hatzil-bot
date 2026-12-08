@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-17",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T23:45:00+02:00",
   "section": "מזג אוויר",
   "story_url": "https://www.israelhayom.com/2026/12/06/israel-winter-storm-ashdod-kayak-hadera-rescue-rainfall/",
@@ -13,5 +13,81 @@
     "man rain boots"
   ],
   "ai_prompt": "a smiling Israeli man in his 60s in rubber boots standing on the steps of a plain 1970s Tel Aviv apartment building, the street in front of him flooded with brown water, giving a thumbs up, looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ga3c4963033135ed4440e9f90dd69d1a14f023abc803c32543ebd4e616464e501e4f7c3244a8f108c74cd18773dc6880aefe099eebfaa8eb98b754f3346398591_1280.jpg",
+      "credit": "Pixabay / trilemedia"
+    },
+    {
+      "url": "https://pixabay.com/get/g60af3ab4a388bc1f01c82b302391ce1bfb78b1e19cc67fb54578e7b14578c979035e1a2bfb7f4c5c014cae6022a9310c7bf008cc69a797081cb1a8f2346b7719_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/gfe0d039ae34d9f10dab89e990345339001b2e89a768701cb1c269cc44b082ef226442e969ebe9ca585f418956de70a1e2e4309975dfa91271d60cd59fbb85b4d_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/gca2db54ceb98e72f26f996fe84019c73beda3417bace4928dab74d0845b698493098146dc3b74c6f778b7bdcfc96723731300b5a4475065fd8e009aff37cb30f_1280.jpg",
+      "credit": "Pixabay / trilemedia"
+    },
+    {
+      "url": "https://pixabay.com/get/g44aa4e0aae7331afe2de22259ab68b946b976ec501e5c85e95c9e7322de099d320b5bfefa7ab010d111979648cf04454df5fd4488e0a70c791175f0a272cc4a0_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/g6f49ead9bf0156ecb9cbddda6a8ab66199ce8b17cba2d79618ee7059397f16ef81e5622c9fa56f8b668b90f1f813e4f51f695e47738904348c700f4cc3c4cb3e_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g0dad0f6c69b5b9b043328f3e78e864e9b4721959995273c3781d736097fed31099393a927d829a45229c10d1d95b29c873d69e6f4d858ef335883ee1ee0ee3c9_1280.jpg",
+      "credit": "Pixabay / 3935302"
+    },
+    {
+      "url": "https://pixabay.com/get/g76a50eb3c0072dd665bc471f17def1e21994d01add2489deb414eb6572e0f4bcca81e2f092a6f16997f00afe07a9c8d13a7b45e5c6a3b7e7770c266c78b70fec_1280.jpg",
+      "credit": "Pixabay / antonin77"
+    },
+    {
+      "url": "https://pixabay.com/get/g2d4d5d8d070abded2939595c78edd1fb28b1dcdaddeb2d1004d5b5d79b9cb961f0546fccf75415569893c2f0f67c7094cb1937dc02f38549d091533ea74c9855_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g57c7d0227db5d7d6ecbcfe7357554ec10ccfb25b37d89305e356db6e996a755059ca16ed26b3682acb0fa1be9824a6a3d14ffa352a1138b2422d48940c20fb8a_1280.jpg",
+      "credit": "Pixabay / BMeyendriesch"
+    },
+    {
+      "url": "https://pixabay.com/get/g09600415b61413eb1eac52ca6b7a5b3206716c08dc03054839df21f9a47fb4b10d8ded1edc6163a3c407310b5c46b317feacd14af08a33100bb77af44f9eb8fb_1280.jpg",
+      "credit": "Pixabay / antonin77"
+    },
+    {
+      "url": "https://pixabay.com/get/g186f608e96a626afd0b3969d633282c9b8f080266f7f1c76446a95aad357718e9e4fe7456f942b951aaccc0e35c26c7496fb2c0dbc6f850d988cfe30f69dc381_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smiling%20Israeli%20man%20in%20his%2060s%20in%20rubber%20boots%20standing%20on%20the%20steps%20of%20a%20plain%201970s%20Tel%20Aviv%20apartment%20building%2C%20the%20street%20in%20front%20of%20him%20flooded%20with%20brown%20water%2C%20giving%20a%20thumbs%20up%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smiling%20Israeli%20man%20in%20his%2060s%20in%20rubber%20boots%20standing%20on%20the%20steps%20of%20a%20plain%201970s%20Tel%20Aviv%20apartment%20building%2C%20the%20street%20in%20front%20of%20him%20flooded%20with%20brown%20water%2C%20giving%20a%20thumbs%20up%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smiling%20Israeli%20man%20in%20his%2060s%20in%20rubber%20boots%20standing%20on%20the%20steps%20of%20a%20plain%201970s%20Tel%20Aviv%20apartment%20building%2C%20the%20street%20in%20front%20of%20him%20flooded%20with%20brown%20water%2C%20giving%20a%20thumbs%20up%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / trilemedia",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-17-v1.jpg",
+  "tg_message_ids": [
+    2111,
+    2112
+  ],
+  "active_message_id": 2111,
+  "kb": 5
 }

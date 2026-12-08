@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-16",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T23:45:00+02:00",
   "section": "ספורט",
   "story_url": "https://www.jpost.com/sports/article-917291",
@@ -13,5 +13,81 @@
     "basketball bench"
   ],
   "ai_prompt": "a tall dejected basketball player in a yellow jersey sitting on a locker-room bench holding a big cellophane-wrapped fruit basket with a ribbon, looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gcf38d16ce3db0148a07f136b0331e9210790f5601e306f6c8d15e2f66ba6c95e1be1f4f5066eb466b279e4109841e0aff8f8333607a5e812418681279cde8b7b_1280.jpg",
+      "credit": "Pixabay / TruongDinhAnh"
+    },
+    {
+      "url": "https://pixabay.com/get/ga64a7d1ebb58eef6fafec2a7e8bd3b510e1b7733398dfcdce4fe3304cddcf793f0f85925e437908c30e973030cb1a4d64ae59c969f31f8008ed05d31610fe6b9_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/g4d817e8d9c83785c544e32bd95c33f867a2affbc285192c592269fbc497b027280f830a257516175d2d88ad6fb9ea10f110b398d82d49e90626660a030f8cfd3_1280.jpg",
+      "credit": "Pixabay / pride1979"
+    },
+    {
+      "url": "https://pixabay.com/get/g2bffa36ad2493041c3b43444dd0b412407d2101166631e19295cf536af71c655aeb30c14b4f15bacf31eac3286fcb2bfa60041b7c9f156353e7884f4094955be_1280.jpg",
+      "credit": "Pixabay / tortugamediaservices"
+    },
+    {
+      "url": "https://pixabay.com/get/g85244bee706085ff64394a1a4820e55f0d847303e9cb28fddfef261b9a4aebf550f55ab087a24845bcb12dabdd0671f8f3b806d0d0c9824527c67c51eaa61a53_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/gfc7facf1e5b5ed4f4dbd9636c39d593bed1fb1abb71ba85715174087a5d070d212d42353c64d504920651e8756b020de97e7cc0b6c30afa6fcd3bd462882ac49_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/gc41be730bd5d133ce4ec2ef67cff0e7fbef43f3454b4e306aee72c47e1d4b80c437510ff6cb82fa8833fbc97549dc2e89fec47170bc486b7789b78b2a28eeedf_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/gdf2f25a502c4a7657de58b62f8b6ceaf212e3a261a7cbc4a01ed2c51fafd9b03e867baee06484ca028f1686fafcfe6396c79f05453d7fe0c664cba84360530fb_1280.jpg",
+      "credit": "Pixabay / Bru-nO"
+    },
+    {
+      "url": "https://pixabay.com/get/g1df4ac805a9a5e9c2938f0a5171955758b6411c0591055f54beba916962c1eb98b4989db19bd321c2283934e00a79909d387f27fe405bdb0c111c72eada1436c_1280.jpg",
+      "credit": "Pixabay / KeithJJ"
+    },
+    {
+      "url": "https://pixabay.com/get/gcfb40ffedf38ab7e1f4a8e8d3ca5b01a810828b6cf7b4ac52a0f0e20252e0128be8af2ed2cab565f77b94c30ddbd6264_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/g190a346b93849763f01105866d925d764b75651bdb59b5d93fdcbb8f5b7e1e6fd89ffc6c3f77d8cc160ededf4fcbab29a1121a0a1f663e4e93f89c852373f9c6_1280.jpg",
+      "credit": "Pixabay / ua_Bob_Dmyt_ua"
+    },
+    {
+      "url": "https://pixabay.com/get/gafc1a20894c9f8132a5185ff682d60a46744edbe5fc5bfdef50aeb8fc1dd206a3d3f663b23832d0eed5078173694a843b1aa5613048a026cf66c062e4a7b6874_1280.jpg",
+      "credit": "Pixabay / pride1979"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20tall%20dejected%20basketball%20player%20in%20a%20yellow%20jersey%20sitting%20on%20a%20locker-room%20bench%20holding%20a%20big%20cellophane-wrapped%20fruit%20basket%20with%20a%20ribbon%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20tall%20dejected%20basketball%20player%20in%20a%20yellow%20jersey%20sitting%20on%20a%20locker-room%20bench%20holding%20a%20big%20cellophane-wrapped%20fruit%20basket%20with%20a%20ribbon%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20tall%20dejected%20basketball%20player%20in%20a%20yellow%20jersey%20sitting%20on%20a%20locker-room%20bench%20holding%20a%20big%20cellophane-wrapped%20fruit%20basket%20with%20a%20ribbon%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / TruongDinhAnh",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-16-v1.jpg",
+  "tg_message_ids": [
+    2109,
+    2110
+  ],
+  "active_message_id": 2109,
+  "kb": 5
 }

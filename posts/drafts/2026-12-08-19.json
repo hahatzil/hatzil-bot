@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-19",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T23:45:00+02:00",
   "section": "הייטק",
   "layout": "social",
@@ -48,5 +48,84 @@
     "startup founder hoodie"
   ],
   "ai_prompt": "a young Israeli startup founder in a hoodie sitting with a laptop on a worn sofa in a small shabby rented apartment, while a grinning elderly landlord stands behind him holding a notebook, both looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf6d52fe4223901fe12906a77ab74a7856c3ffb828c88975803bf9a94fcbcc846646e74db1fab0cd6fdccee14e5dedb464516b5d9310115b497ee89ea3ea1da7f_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/gfbdde4fc7372ce91eb113396ab998760561811e0098eaf15f86287f9a8b9272a5592107d3e43d1a816de5a97abdabc203ae6723451691842b018dca0165b1b53_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g9c6f5edb8dd69031c97ed9abc390cd38f652b558dd80de05fa4ac02558732a755980d47972b68b4f5d9defe3d01c497afef5c6eb48d886c31b0d74191b9fb17f_1280.jpg",
+      "credit": "Pixabay / fh_media"
+    },
+    {
+      "url": "https://pixabay.com/get/g2920df1492034adfd6ad61ff634ee88c654aa93f2cfaef4b1bf1e797a98af4acd5899d3dd810c2fdb28c0c23c03c468ae53ebf64914c36a6539a4c76e11663b4_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g22d6dd7dcdd07374cb318a61b0cfa5c908fa540b5a625ca2b9d91290bbc6c48634cee5c75dfd3c17773da93a10016635b9f8599af3f7df1fa947f76aba89156d_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/gfe5e0a6c79c0a05b85cf1ef2305961f881eaa0ae1395413c50a81a5adb2ea4e1abffdbbb2c0d4fd8c837f839774169b629df08090460c3849b3c2ac131a0900e_1280.jpg",
+      "credit": "Pixabay / viarami"
+    },
+    {
+      "url": "https://pixabay.com/get/gcd5fe24385583209fb33ebfec3b174d4e08ccc3d28c0c4d2a5fb5ae9b88a85433e43f110dddd0e5a9dc4bbe4a6bb321cfe8b21c304c1c946fdb0631216bbcbd3_1280.jpg",
+      "credit": "Pixabay / jothamsutharson"
+    },
+    {
+      "url": "https://pixabay.com/get/gd9eb6282a69eebd64a0b4a2a8527c3e4d2da3e823bc4bf05b100f0b811397c654a9b7d2589a3febd41b6c225f1c6a43e7f1043afc3085a82edf847a4eccbb398_1280.jpg",
+      "credit": "Pixabay / ThorstenF"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f41b20fccd60c19dbb75471580670f76cf1e119682be4c6d49f6144bf947c9cf2b60272b12805b3491dd648e0ba895e1003deeab234b2b4ee47b4de422b9098_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/ge740350ad9ce34c0a9458f0b6d5300e1886dc5db81e64a68b3941ea088ce926af9c855adeda3e9676afba2bf9fb28f5ca2174947ac61ce0b357246cf0b523b92_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g459fcee94af2df4d6d0e1ab43f2c121b91a346c0d80b1890ec8676ee7598a4de859cfed0dfb63c7fde6e79849a9cee61be92f7e6022a2a7338823bda1dc8b717_1280.jpg",
+      "credit": "Pixabay / manbob86"
+    },
+    {
+      "url": "https://pixabay.com/get/g7dae02ae68eec1c224f1efe2f58420e0b239e28ff690ed54ddcb63da38b27d9f2b0f28307fa6be97eb2f68c3c1ab350a9c3f5c4f1f5ae14f8edc80243a9d8277_1280.jpg",
+      "credit": "Pixabay / RonaldCandonga"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20startup%20founder%20in%20a%20hoodie%20sitting%20with%20a%20laptop%20on%20a%20worn%20sofa%20in%20a%20small%20shabby%20rented%20apartment%2C%20while%20a%20grinning%20elderly%20landlord%20stands%20behind%20him%20holding%20a%20notebook%2C%20both%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20startup%20founder%20in%20a%20hoodie%20sitting%20with%20a%20laptop%20on%20a%20worn%20sofa%20in%20a%20small%20shabby%20rented%20apartment%2C%20while%20a%20grinning%20elderly%20landlord%20stands%20behind%20him%20holding%20a%20notebook%2C%20both%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20young%20Israeli%20startup%20founder%20in%20a%20hoodie%20sitting%20with%20a%20laptop%20on%20a%20worn%20sofa%20in%20a%20small%20shabby%20rented%20apartment%2C%20while%20a%20grinning%20elderly%20landlord%20stands%20behind%20him%20holding%20a%20notebook%2C%20both%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / sasint",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-19-v1.jpg",
+  "tg_message_ids": [
+    2119,
+    2120,
+    2128,
+    2129
+  ],
+  "active_message_id": 2119,
+  "kb": 5,
+  "people_asked": true
 }

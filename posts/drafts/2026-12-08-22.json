@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-22",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T23:45:00+02:00",
   "section": "אורח חיים",
   "story_url": "",
@@ -13,5 +13,81 @@
     "lazy man sofa"
   ],
   "ai_prompt": "a slightly chubby Israeli man in his mid-30s lounging on a living-room sofa in sweatpants with a bag of chips, proudly holding up a gym membership card, looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gca2f3df05c99714ceb14a029d35cf37661b1f7d8a392d9c755d21660faca0f045b9e98f8ea017317ecab64d24b7e8d1f91f1a19628d7bed0d6194f51dce44e40_1280.jpg",
+      "credit": "Pixabay / shanecc"
+    },
+    {
+      "url": "https://pixabay.com/get/gf5f3a30d5417eeff4853bee6402a9a35c5157774e1428cf7cde47e177d77596894f87b1af000e2b544f725693668d89ed15643f8b437f471fd52ccc4b8df9ae8_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g9c95cb55ed93c584e890f2041a42d985ab063459f2283964511a6f1a2e2e1af2e43f4c1b929fbb155fb8ff3dff24e9eedc6b9e33f4b23607bd475d0d38178d52_1280.jpg",
+      "credit": "Pixabay / 20252177"
+    },
+    {
+      "url": "https://pixabay.com/get/g8dbcd17ee17f28ef281dfd338f4a1201f16dd242dc8d484b63eb1eab843c32a6e2965afca3d0a2e55e47d47b535cf46730b5a5ea3872138df9d971bbb270278c_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g6dc1b963adc9e52408a3984855b6880f8f3229841efa990f4a6ca68c0714dc03bb3610261174af0006f677d98555737442790c611a7e843d2cd94281264060ad_1280.jpg",
+      "credit": "Pixabay / TheDigitalWay"
+    },
+    {
+      "url": "https://pixabay.com/get/g4b3b4207ae7ee8bbe01c594939430929c773868ca9757b2ed6d961ab1f50e23b4f02ab261f88e3aabc4d75b82c4542ba1a221f8f5a5884b7b97781442f16f1d2_1280.png",
+      "credit": "Pixabay / RalfDesigns"
+    },
+    {
+      "url": "https://pixabay.com/get/g63130b78320f5a847e76b635eba1cfe152f0b35ce73031b190551e7323f3b3effec6c1b65d6b1340dc14adfde877af6865f8630a958f7980d5b0708b45b80eac_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/ga5bdc6bc3d6fb1ca1c2013a6c6b1c501f2297a9434e3d530fab072888cc594dcf58317ee6c5d42382aead4cbe9b7e122ee287d2e46403c6a5e2b2b6edc687f0b_1280.png",
+      "credit": "Pixabay / Rosiette-Stock"
+    },
+    {
+      "url": "https://pixabay.com/get/ga3821c462e8a96d89c9e48b5a113e03b0dc93136f97d162a9711b2561e091025951801160936f3e8703dfb4b11319fef995436023349a4dc0803c392413098c2_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g028792fb7eb8a81ccb0cae3a2433d87b63442aa126ffcd3853c34903398d5529491b5c97d2cde9e47471e64aca562caa7962f4574789fbaf84782025f875e36d_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/g2268b054ef56ebac11f1553494d00cb4cefb0677f6c75f93deeeb3c4d3e435cfc1370c73984b43aee19524f306af3fc27c809248497f227b2969f9f7dbc3a78e_1280.jpg",
+      "credit": "Pixabay / jlaso"
+    },
+    {
+      "url": "https://pixabay.com/get/gef2c94210e7fa4e2993e08a9329250519b2036f74f27374fb1d8a7b5684b1d4dc538af6d4267c47c4928258485201e296c88913a3c285efeb9221d707dd4f55a_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20slightly%20chubby%20Israeli%20man%20in%20his%20mid-30s%20lounging%20on%20a%20living-room%20sofa%20in%20sweatpants%20with%20a%20bag%20of%20chips%2C%20proudly%20holding%20up%20a%20gym%20membership%20card%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20slightly%20chubby%20Israeli%20man%20in%20his%20mid-30s%20lounging%20on%20a%20living-room%20sofa%20in%20sweatpants%20with%20a%20bag%20of%20chips%2C%20proudly%20holding%20up%20a%20gym%20membership%20card%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20slightly%20chubby%20Israeli%20man%20in%20his%20mid-30s%20lounging%20on%20a%20living-room%20sofa%20in%20sweatpants%20with%20a%20bag%20of%20chips%2C%20proudly%20holding%20up%20a%20gym%20membership%20card%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / shanecc",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-22-v1.jpg",
+  "tg_message_ids": [
+    2125,
+    2126
+  ],
+  "active_message_id": 2125,
+  "kb": 5
 }

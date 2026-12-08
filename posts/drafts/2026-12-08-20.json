@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-20",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T23:45:00+02:00",
   "section": "צרכנות",
   "layout": "collage",
@@ -15,5 +15,81 @@
   ],
   "cutout_prompt": "a single yellow puffed peanut snack stick, isolated",
   "ai_prompt": "an Israeli mother in her 30s in a supermarket aisle holding up a big inflated snack bag with a single puffed snack visible inside, looking at the camera, puzzled, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc98a3780013c3100d3b54e8e7ae276aa85c462ae30c99c26277a65de0c708b157e5a5374b760fa5751c99b8da2de6db83f69a8d14cd22f2bd61a7d61e12db885_1280.jpg",
+      "credit": "Pixabay / ccipeggy"
+    },
+    {
+      "url": "https://pixabay.com/get/gff729e1f93ee85504d256efc5590ec3e5f260553e038bba171235a0da952ead3441f57a99e26f6e6e6c67f36d71176712e14e84e7be2cc929728914c66e28935_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g225af9cffbb1a840238694180aef4416463bfa7c04dd6797432e67325d51f87a2e564255d8f1e2383c0d7d841d1fe47c3f74aecd6380f4d49ceeadddae18679c_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g3b72f4439fdca38e93accb37ee40d5f59d7936a77f4918efe7fcf912abe4f6b6704457d6121eb7715daae0531b720976943b196624d578871c8cc4a6115a3074_1280.jpg",
+      "credit": "Pixabay / itkannan4u"
+    },
+    {
+      "url": "https://pixabay.com/get/g9dd21fa9eaddc8cfb9abcff244c6a8c29e18ac005293bdcd6c8007b59c95515dd35f461dca7d6ae74bac0d3fcb3f2b1f24b70e2c620878eb8284fb051d651a09_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd30d63092e3f58de9fdfece45a81558193455aa541f59da31aece5806b37fa29c583eb75b420d9a423480258cdbd174859682bfcebb2de64ed830449537ac28_1280.jpg",
+      "credit": "Pixabay / nghi123mt"
+    },
+    {
+      "url": "https://pixabay.com/get/g0f3c88b55c576043cccef01353da4b0bb0c62b5c8f210185906e1f7cc8970286a790046b8cfb57748e55a57122c0e6ec1cfd8c32f126ffb8988ebf17fcc140db_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g664f254fc550fc3725d6a0a9140fb3172e5cb94f2e5dd607a7d32860113dd17c6ab6bdf59835afd2fd2ba53bdf5542f924328abae699360c3d30d6028d99ecd5_1280.jpg",
+      "credit": "Pixabay / igorovsyannykov"
+    },
+    {
+      "url": "https://pixabay.com/get/gb91f596cb5f16fdc902ba34c033181cb5bf6f30ec61eb8cd7bee50d8a8489ee0a692545c504e49f77f66b81470afd7696221fcda11218753e1926e57837b50f8_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g7ccbeac593809453c595aa384ec72da47b7131ab097185b36fbcdbc366998be3646f7b3e3a65d6945fdc0f9ad02e9fadf6d6ababfc0800235f3cc6f4c3fd12cd_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g8641e24047f9e9b0abd9afad1c3fb31fbb222cdd03739497ffec137ecb6506672b8c9ed4e86c39ccd5a544da4f6973f28b4d455e3de42ae0dd9bd1586c934820_1280.jpg",
+      "credit": "Pixabay / ccipeggy"
+    },
+    {
+      "url": "https://pixabay.com/get/gd6fc0b41de58d17f030b40ad41dac551c306ebba1541627197af8143e25e4fa4c71f85b52f287b387e89a97ca28e66f3384b2d04b632faba8f409333d7ba35ef_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20mother%20in%20her%2030s%20in%20a%20supermarket%20aisle%20holding%20up%20a%20big%20inflated%20snack%20bag%20with%20a%20single%20puffed%20snack%20visible%20inside%2C%20looking%20at%20the%20camera%2C%20puzzled%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20mother%20in%20her%2030s%20in%20a%20supermarket%20aisle%20holding%20up%20a%20big%20inflated%20snack%20bag%20with%20a%20single%20puffed%20snack%20visible%20inside%2C%20looking%20at%20the%20camera%2C%20puzzled%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20mother%20in%20her%2030s%20in%20a%20supermarket%20aisle%20holding%20up%20a%20big%20inflated%20snack%20bag%20with%20a%20single%20puffed%20snack%20visible%20inside%2C%20looking%20at%20the%20camera%2C%20puzzled%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ccipeggy",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-20-v1.jpg",
+  "tg_message_ids": [
+    2121,
+    2122
+  ],
+  "active_message_id": 2121,
+  "kb": 5
 }

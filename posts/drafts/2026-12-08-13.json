@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-13",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T23:45:00+02:00",
   "section": "פוליטיקה",
   "story_url": "https://www.jpost.com/israel-election-2026/2026-12-08/live-updates-917460",
@@ -13,5 +13,81 @@
     "meeting room papers"
   ],
   "ai_prompt": "a tired grey-haired Israeli man in his 60s in a dark suit sitting at a cluttered meeting table covered in colorful sticky notes, counting on his fingers, looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc4b712eb55557c42e426093e285073dbc5ef7117be432b3906bb5c06057aab0f59479c063f5b25509233355bca7c584db83eaf653b62c69004f8053102575055_1280.png",
+      "credit": "Pixabay / AlLes"
+    },
+    {
+      "url": "https://pixabay.com/get/g88e5d1ba03ec480da2683c179a1153e731da1663fd88260effd391b435388c03dfd275f623a4e82c6787e329b265c7971a8426da65c648d433eea7e4fb35e124_1280.jpg",
+      "credit": "Pixabay / daha3131053"
+    },
+    {
+      "url": "https://pixabay.com/get/g947fc5412f64e0468b9f375227a379732ed561d1e7ba540274847fd61da439a305bc066e95c4c594da2affa0ae4b2d8dba2b65940c4f8d1fbe6f62672325043f_1280.jpg",
+      "credit": "Pixabay / Mariakray"
+    },
+    {
+      "url": "https://pixabay.com/get/gb53ae32f35550cdc47ea211eec5205d8c2a53af2a87555a68f0787ed1846e55e4c67956e931014c90320769799ee9cf08002ceebb78888623fdf2463e4abf692_1280.jpg",
+      "credit": "Pixabay / MaliAroestiPhotography"
+    },
+    {
+      "url": "https://pixabay.com/get/gc302b41e17a30b2bc869bc5c13cfe1042ded8a7f14ec0628dc3455e9018a9dc6a57d9f3638dbfb81237a3970ff39a67eeae81a054d46e7e3e913633e4bb0de82_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g97d0773f20b517a064f997f809b81430bf4bdad26720e5677427ed27bb306616d3794ee84e08dcd88c7c625e88ab873d7fbf1286ba887ab702b77ab74917d194_1280.jpg",
+      "credit": "Pixabay / WOKANDAPIX"
+    },
+    {
+      "url": "https://pixabay.com/get/gffe4c5ae1a713c184633307da21dbd18b2eca949c9e59f68e8a43344de4fe2d09e6bb745ddebff88cfb2b6f8d328b273_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g7b43e92c27f68147b5cd66e53af2a14847e10fe08e45def66000ed263567b5aca010661d4f79ef71e4c81a5c000ac2e60d84fe7eb8015b21b31f78f0bc38ec87_1280.jpg",
+      "credit": "Pixabay / kirill_makes_pics"
+    },
+    {
+      "url": "https://pixabay.com/get/g92f288c915b6de7b4e62bb756ba5f001ff01aefe83e93707ad84b2857345da6c5672d08cecdcbe6aded83c5468128c74c2f9e555048f1dfc7ee84c14200e223e_1280.jpg",
+      "credit": "Pixabay / AlkeMade"
+    },
+    {
+      "url": "https://pixabay.com/get/g03325c42c9c193eab66483091beaaf51f3a8c90bb2e133cb863cb2fcb517ff36f0df5ea92a541397ad0b216e9500106217123b59c93a4bf09c19898303c1acc3_1280.jpg",
+      "credit": "Pixabay / niekverlaan"
+    },
+    {
+      "url": "https://pixabay.com/get/g8b10d8d2f623c0033e9b845dbdb54676f3cefa400363ee59ca8adad0741e5d6b0158b980f8c99f64e9be828fb702be21e21d020769c70d0eb47ec2548ab3787a_1280.png",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gece840c3f5592c18ebb7de7229a02c82e96f09334075798085007a5fec9c1453acbe9d6fc942f8cfffa92a413bffce4c16d0ec252b31b646c5db933368206b24_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20tired%20grey-haired%20Israeli%20man%20in%20his%2060s%20in%20a%20dark%20suit%20sitting%20at%20a%20cluttered%20meeting%20table%20covered%20in%20colorful%20sticky%20notes%2C%20counting%20on%20his%20fingers%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20tired%20grey-haired%20Israeli%20man%20in%20his%2060s%20in%20a%20dark%20suit%20sitting%20at%20a%20cluttered%20meeting%20table%20covered%20in%20colorful%20sticky%20notes%2C%20counting%20on%20his%20fingers%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20tired%20grey-haired%20Israeli%20man%20in%20his%2060s%20in%20a%20dark%20suit%20sitting%20at%20a%20cluttered%20meeting%20table%20covered%20in%20colorful%20sticky%20notes%2C%20counting%20on%20his%20fingers%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / AlLes",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-13-v1.jpg",
+  "tg_message_ids": [
+    2103,
+    2104
+  ],
+  "active_message_id": 2103,
+  "kb": 5
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-14",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T23:45:00+02:00",
   "section": "עולם",
   "story_url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-08",
@@ -13,5 +13,81 @@
     "boxes of hats"
   ],
   "ai_prompt": "a middle-aged American military officer in uniform standing in a plain office next to stacked cardboard boxes overflowing with red baseball caps, holding one cap awkwardly, looking at the camera, ordinary Israeli people looking straight at the camera, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no logos, no real people",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g87643adbb916d963944a76f1c88c82bbf0523808f8d8686c0f3a0805468e4bb0e61ff128227b5396248a0538112c0930124b1f03d180c6bf5bb144d4807037e4_1280.jpg",
+      "credit": "Pixabay / Couleur"
+    },
+    {
+      "url": "https://pixabay.com/get/g92b4ce419637c2e7c86ce7602a13faacb4e336d24359a4cf98082e813a80db069d08224c2c04d54b7ecc3a8901650cd87464e9d5ebdac2f2c3bc246247d1cdc5_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g4df00a756d202b5b44ccc100c1c77362b88a3932af4ea355d6fb2ebede365b8bf04521ac1aeafb7e31325a866a7837c411616aebdfb4b28323a195e01c9c5b6c_1280.jpg",
+      "credit": "Pixabay / 822640"
+    },
+    {
+      "url": "https://pixabay.com/get/gef81cdcd9ca637c6e2ddc6d28d27fcc35c2742fad7e763270bf790458a49669e8e151be634d10113e0ad8a0c6b67c945dc8cff001e6f08139d0b18c2675b2c68_1280.jpg",
+      "credit": "Pixabay / ulleo"
+    },
+    {
+      "url": "https://pixabay.com/get/g228cde3d8692f5aa4f0e9efc4963b9e7d40d726820372b2eef44acb7bdd67ef2742ed9826aac459058f4cca956cb6349b6b4c5f2002ef5fa87800500f40b0d6f_1280.jpg",
+      "credit": "Pixabay / AlLes"
+    },
+    {
+      "url": "https://pixabay.com/get/g0c934a650d7447aa374258d5b7a21b2fd8b577f601b6209255dd94dab5298bd12e22e9ce13857552b8007ccd50930cb23bc1df89c103a941f1603e4e2d1a7605_1280.jpg",
+      "credit": "Pixabay / SAMusic"
+    },
+    {
+      "url": "https://pixabay.com/get/g219cead2b97082113c33a69ae0d48887016ec40ca99c6a4e74864d6cdeb78eb3c545bf4018c3ddc4d4c827efaceba647e8e596114153cea2447e82e94fe70b68_1280.jpg",
+      "credit": "Pixabay / goranmx"
+    },
+    {
+      "url": "https://pixabay.com/get/g0c71c217c5d84b14d7c8293afbbe42451a4787f4a5c07883e90d4de7860ce814ad9ad562b1a2bddf47fa56c0ce9a319d4df1d6e08e3b63dbd1df50839a5a370f_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g63edfda6d97f702da6b25b7c2504e162693307d6129ba7d0cf22d8eba166f4e4f94213e56852a0af88b5f76dc9ba595317a992f27c20e68e7bf31be6e5857911_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/g8529dcc5728d6d39e765b4b87a6258200aa8fd8923d3809c0d04e1878b54254ccfdca3ad702149c5640793930f6b165485eb103cabf904fd1bdab47d00626cdc_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/ge26fb242618b94840ac6497f07175b479b7768791ba4cdc02e16ba1a9783165e405b3d7eae30f830680da942cc0d4abda7e6b54851222360af1713ab4d0b0bd6_1280.png",
+      "credit": "Pixabay / AlLes"
+    },
+    {
+      "url": "https://pixabay.com/get/g8dc501c9886f65998e89accd1d197506bba60c6bf2c5db0137ed85e3528c18fe2df7b7521b323d9955d6a131b0414a2c_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20American%20military%20officer%20in%20uniform%20standing%20in%20a%20plain%20office%20next%20to%20stacked%20cardboard%20boxes%20overflowing%20with%20red%20baseball%20caps%2C%20holding%20one%20cap%20awkwardly%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20American%20military%20officer%20in%20uniform%20standing%20in%20a%20plain%20office%20next%20to%20stacked%20cardboard%20boxes%20overflowing%20with%20red%20baseball%20caps%2C%20holding%20one%20cap%20awkwardly%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20middle-aged%20American%20military%20officer%20in%20uniform%20standing%20in%20a%20plain%20office%20next%20to%20stacked%20cardboard%20boxes%20overflowing%20with%20red%20baseball%20caps%2C%20holding%20one%20cap%20awkwardly%2C%20looking%20at%20the%20camera%2C%20ordinary%20Israeli%20people%20looking%20straight%20at%20the%20camera%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Couleur",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-14-v1.jpg",
+  "tg_message_ids": [
+    2105,
+    2106
+  ],
+  "active_message_id": 2105,
+  "kb": 5
 }
