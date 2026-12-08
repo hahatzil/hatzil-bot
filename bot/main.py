@@ -513,6 +513,9 @@ def manual_reel(d, callback_id):
     d["status"] = "approved_manual"
 
 
+FOLLOW_SLIDE = "media/formats/follow-slide.jpg"
+
+
 def publish(d, callback_id):
     caption = d.get("caption", "") + config.HASHTAGS
     if not config.ig_enabled():
@@ -520,7 +523,10 @@ def publish(d, callback_id):
         d["status"] = "approved_manual"
         telegram.answer(callback_id, "מוכן לפרסום ידני")
         return
-    slides = d.get("slides") or [d["media"]]
+    slides = list(d.get("slides") or [d["media"]])
+    # every image post (not reels) ends with the "follow us" slide, so a single image becomes a 2-slide carousel
+    if (config.ROOT / FOLLOW_SLIDE).exists() and len(slides) < 10 and not d.get("no_follow_slide"):
+        slides.append(FOLLOW_SLIDE)
     urls = [config.raw_url(s) for s in slides]
     if any(requests.head(u, timeout=20).status_code != 200 for u in urls):
         telegram.answer(callback_id, "התמונה עדיין עולה לגיטהאב. נסה שוב בעוד כמה דקות.")
