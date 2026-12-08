@@ -55,7 +55,7 @@
   "visual_brief": "תיאור התמונה בעברית",
   "image_queries": ["bus stop waiting", "birthday cake candles", "tired woman bench"],
   "needs_ai_image": false,
-  "ai_prompt": "English prompt for an AI image: ordinary people, looking at the camera, cheap digital-camera stock-photo look, no text, no real people"
+  "ai_prompt": "English prompt for an AI image: tight medium close-up of ordinary people, faces and upper bodies filling the frame, looking at the camera, cheap digital-camera stock-photo look, no text, no real people"
 }
 ```
 
@@ -65,6 +65,7 @@
   כל חיפוש הוא זווית אחרת של אותו רגע: אנשים, חפץ מרכזי, מקום. מילים פשוטות שצלמי מאגר משתמשים בהן (confused, waiting, celebrating, office, family). בלי שמות של מקומות בישראל, כי מאגרים לא מכירים אותם.
 - `needs_ai_image`: true רק כשהסצנה בלתי אפשרית לצילום מאגר (עוגה בתחנת אוטובוס).
 - `ai_prompt`: תמיד למלא, באנגלית, 1–2 משפטים. העורך מדביק אותו באפליקציית Gemini כדי לקבל תמונה ריאליסטית, לכן תאר סצנה מצולמת ספציפית: מי, מה הם עושים, הבעת פנים, מקום, תאורה. למשל: "an elderly Israeli mother at her kitchen table squinting at a laptop while her adult son in a hoodie points at the screen, late afternoon light". לעולם לא אדם אמיתי מזוהה. בלי טקסט בתמונה. **יאיר תמיד מעדיף אנשים בתמונה, ועדיף שיסתכלו למצלמה**, בסגנון צילום סטוק זול ממצלמה דיגיטלית פשוטה (פלאש ישיר, צבעים קצת דהויים, לא קולנועי), כמו בעמודים של Reductress ו-The Onion. כתוב את זה בכל `ai_prompt`.
+  **צילום מקרוב (יאיר, 8.12):** האנשים צריכים להיות קרובים מאוד למצלמה. כל `ai_prompt` מתחיל ב-"tight medium close-up" (או "close-up" לאדם אחד): פנים ופלג גוף עליון ממלאים את רוב הפריים, רק קצת מהמקום נראה מאחור. בלי "wide shot", בלי "full body", בלי אנשים קטנים בתוך חדר גדול. אם הסצנה צריכה פרט מהמקום (פוסטרים, דלת, מיטה), שים אותו ממש מאחורי האנשים או בידיים שלהם, לא כתמונה רחבה. למשל: "tight medium close-up of a young Israeli couple around 30 squeezed together on a narrow single bed, old pop posters right behind their heads, her mother leaning into the frame from the side with arms folded, all three looking straight at the camera".
 
 ## שלב 4: דחיפה
 `git add posts/drafts && git commit -m "drafts: YYYY-MM-DD" && git push` לענף main.

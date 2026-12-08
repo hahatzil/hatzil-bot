@@ -213,7 +213,7 @@ def people_prompt(d):
     who = "; ".join(f"person {i + 1}: {c}" for i, c in enumerate(chars))
     return (f"A collage of {len(chars)} separate photorealistic people standing side by side, each one clearly cut out "
             f"from a different photo, with slightly different lighting, color and sharpness, like a cheap tabloid news "
-            f"collage. {who}. Waist-up, looking straight into the camera, each photo looks like it was taken on a "
+            f"collage. {who}. Chest-up, photographed from close so faces are large, looking straight into the camera, each photo looks like it was taken on a "
             "cheap digital camera with flat flash, Israeli setting and clothing. "
             "Plain solid white background behind them, no shadows on the background, no text, no logos, "
             "not famous people. Portrait orientation.")
@@ -258,6 +258,12 @@ def ask_missing_people():
                 WARNINGS.append(f"ask people {d['id']}: {str(e)[:200]}")
 
 
+CLOSE_UP = ("Framing: shot from very close, a tight medium close-up: the people's faces and upper bodies (chest up) "
+            "fill most of the frame, the camera is about one meter from them, faces large and sharp, looking straight "
+            "into the lens; only a little of the setting is visible behind them, just enough to tell where they are. "
+            "Never a wide or full-body shot, never small people in a big room. ")
+
+
 def gemini_prompt(d):
     """Prompt the editor pastes into Gemini. Composition depends on where text will sit, so the image is easy to use."""
     if d.get("layout") == "social":
@@ -265,7 +271,7 @@ def gemini_prompt(d):
                  "two thirds and red headline strips the lower third, so keep the scene simple and readable around "
                  "the edges, no main subject in the center, background a bit plain. Portrait 4:5.")
     elif d.get("layout") == "tv":
-        frame = ("Composition: this is a frame of a TV news broadcast: wide 4:3 shot, the lower quarter will be covered "
+        frame = (CLOSE_UP + "Composition: this is a frame of a TV news broadcast, 4:3, the lower quarter will be covered "
                  "by a news banner and ticker, so keep faces in the upper two thirds. Landscape 4:3.")
     elif d.get("layout") == "clip":
         frame = ("Composition: a newspaper photo that will be printed small in black and white: one clear subject, "
@@ -274,14 +280,15 @@ def gemini_prompt(d):
         frame = ("Composition: an amateur photo for a second-hand classified ad, taken at home by the seller, the item "
                  "in the center, a bit of the seller's room around it. Landscape 16:9.")
     elif d.get("layout") == "fridge":
-        frame = ("Composition: a family snapshot that will be printed as a polaroid: square, people centered, "
+        frame = (CLOSE_UP + "Composition: a family snapshot that will be printed as a polaroid: square, people centered, "
                  "looking at the camera. Square 1:1.")
     elif d.get("layout") == "collage":
         frame = ("Composition: dramatic wide background scene, empty middle area where an object will be pasted, "
                  "darker bottom third for a headline. Portrait 4:5.")
     else:
-        frame = ("Composition: one clear subject in the center, uncluttered background, nothing important near the "
-                 "top or bottom edge (the image is cropped to a wide 4:3 frame above a headline). Landscape 4:3.")
+        frame = (CLOSE_UP + "Composition: the people in the center, uncluttered background, heads fully inside the frame "
+                 "with a little room above them, nothing important in the bottom tenth (the image is cropped to a 4:3 "
+                 "frame above a headline). Landscape 4:3.")
     return (f"Create a photorealistic image: {d['ai_prompt']}. "
             "Style: looks like a cheap staged stock photo shot on an inexpensive point-and-shoot digital camera: flat direct flash or plain overhead indoor light, slightly washed-out colors, mild noise and softness, everything in focus (no cinematic blur, no dramatic lighting), ordinary unglamorous Israeli setting. Real-looking ordinary people as the subject, preferably looking straight into the camera. "
             f"{frame} No text, no logos, no watermark, no real famous people.")

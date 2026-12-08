@@ -27,6 +27,7 @@ def scene_prompt(d, i):
             "Style: looks like a cheap staged stock photo shot on an inexpensive point-and-shoot digital camera: "
             "flat direct flash, slightly washed-out colors, mild noise, everything in focus, no cinematic blur, "
             "ordinary unglamorous Israeli setting. Real-looking ordinary people, looking straight into the camera. "
+            "Shot from very close: a tight medium close-up, faces and upper bodies fill most of the frame, never a wide shot. "
             "Keep the same people, faces and clothes as in the previous images of this chat. "
             "Leave the lower third of the frame calm (a caption goes there). No text, no logos, no famous people.")
 
