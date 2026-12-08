@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T07:45:00+02:00",
   "story_url": "https://mako.co.il/finances-money/Article-aceba9b820152a1026.htm",
   "headline": "מדרגות המס יוקפאו לשנה השלישית ברציפות; באוצר הבהירו שזו לא העלאת מס, אלא העלאת מס שלא מרגישים",
@@ -13,5 +13,81 @@
     "worried woman kitchen"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli woman around 40 sits at a kitchen table holding a payslip close to her face with a magnifying glass, squinting suspiciously, then looking at the camera. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "An Israeli woman around 40 sits at a kitchen table holding a payslip close to her face with a magnifying glass, squinting suspiciously, then looking at the camera. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7fbab31a00fb81456c6a269230156f8a76997586b7487a519c1458f5ff4e17c4ab2d9db336fd10a898b33d91ceb28d4a089dbdd83ed43d85fa74e05ec00b0734_1280.jpg",
+      "credit": "Pixabay / darksouls1"
+    },
+    {
+      "url": "https://pixabay.com/get/g69c768b2a76d5fe53183f22867170ce7ff0207df7439bf45b943b7f159e4191bffb674add297beb41d8141747cdbf4cce1a3737f85fa46f08e358e4597db7481_1280.jpg",
+      "credit": "Pixabay / qimono"
+    },
+    {
+      "url": "https://pixabay.com/get/g658d699047da75f3ee961b19efdc3fa10d9a57e48ae85493c07f490ebd9eba2c159b4c0fdd109e3ca6aff035bf9fa1cb8e0723e691dc1dbcef2bfc6d8d2b84fd_1280.jpg",
+      "credit": "Pixabay / vdnhieu"
+    },
+    {
+      "url": "https://pixabay.com/get/g57b59d94fbddad816060181f31d24f64f9c6b8aebf87ecd62d413a80e777226d78f4193fe099f168c8957e8c3a8439823d5a2b8557a7235eecf8e2595de71be9_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8b0f4dbf84410eeb9efff0695d5bf1b0042be4fc5e95bb488dcc2fb2a2dc7eb4d4b013fdf8cf01337bbe1ef3d41fe35a9c2bc01df3b27f209218d4ecc7346818_1280.jpg",
+      "credit": "Pixabay / ds_30"
+    },
+    {
+      "url": "https://pixabay.com/get/gdf8b193fc7f17b1e31c848fb5b6e1a9408693d43ba8ed8cd7f02468912dec2985bf2f2329596a38a06f60189d58a0f964dbe34f593b49d4a8c14f22092aaf40c_1280.jpg",
+      "credit": "Pixabay / Gromovataya"
+    },
+    {
+      "url": "https://pixabay.com/get/g0d916297de13b89b000e094e24926fd44a3a0c70c083b5e7d90fd91e9c3509b5a4a8e4f66a539214aef53251feb86a6d71b60b92d112f3dee0d2c3e47c7a627f_1280.jpg",
+      "credit": "Pixabay / voltamax"
+    },
+    {
+      "url": "https://pixabay.com/get/g643980e90480a1f986f5b00ccafeb2ac89eeec8e039e4f03622b53258b47fcf33af26c9a89151c028c15fbce700baad7_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g6182dfaa55662703cfa234ea95fa8e611ec8e812f7723486c52fcc0f40787469c96142397d42e487983cbe34ba19d818ebd04c46b985c037720fe621d55ec04a_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/g6d0bb050b7c1a212d7178ae1f25e14f79bfb83dff57e64531bce8361c791eab9f0aaabb3f3319ee9ef5034778c4b3092f9337148e4e0bc814bc47cb2b764e681_1280.jpg",
+      "credit": "Pixabay / silviarita"
+    },
+    {
+      "url": "https://pixabay.com/get/ge1d7b6b81371fbb5f55ce4252d6232186e7751f6e696426b269287dc6980e04db8f3e10b72593b0f581fc7bcf29d118f3fd55a912cfa2d2108349ea00da95dec_1280.jpg",
+      "credit": "Pixabay / qimono"
+    },
+    {
+      "url": "https://pixabay.com/get/g1c0316c26720fdf57c53fc1ae835e85020f54821e0b3344917445f281f0ef866107f6ffedc841bb6b56f7fed6458e6437750ce501ca6218ab5330c83686d4751_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20woman%20around%2040%20sits%20at%20a%20kitchen%20table%20holding%20a%20payslip%20close%20to%20her%20face%20with%20a%20magnifying%20glass%2C%20squinting%20suspiciously%2C%20then%20looking%20at%20the%20camera.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20woman%20around%2040%20sits%20at%20a%20kitchen%20table%20holding%20a%20payslip%20close%20to%20her%20face%20with%20a%20magnifying%20glass%2C%20squinting%20suspiciously%2C%20then%20looking%20at%20the%20camera.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20woman%20around%2040%20sits%20at%20a%20kitchen%20table%20holding%20a%20payslip%20close%20to%20her%20face%20with%20a%20magnifying%20glass%2C%20squinting%20suspiciously%2C%20then%20looking%20at%20the%20camera.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / darksouls1",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-02-v1.jpg",
+  "tg_message_ids": [
+    2075,
+    2076
+  ],
+  "active_message_id": 2075,
+  "kb": 5
 }

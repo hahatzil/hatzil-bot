@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T07:45:00+02:00",
   "story_url": "https://mako.co.il/finances-money/Article-aceba9b820152a1026.htm",
   "headline": "נסיעה בודדת באוטובוס תתייקר מ-8 ל-9 שקלים; במשרד התחבורה הבהירו שהשקל הנוסף הוא על העצירה בתחנה",
@@ -13,5 +13,81 @@
     "man waving bus"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli man in office clothes waving his arm at a city bus stop as a bus drives past without stopping, looking at the camera with an exasperated face, overcast day. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "An Israeli man in office clothes waving his arm at a city bus stop as a bus drives past without stopping, looking at the camera with an exasperated face, overcast day. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g1ff1b345e58ebbbc25a3c5ad1544c384df8fada73b14bd495e940e300b7612bacd461330702379af65c973df70eef9ebd871e46cc91f24845eab4538e4d51adb_1280.jpg",
+      "credit": "Pixabay / AlisaDyson"
+    },
+    {
+      "url": "https://pixabay.com/get/g395e0a8ae8d3cbb4ad4dbd581244175075c28fa212ef47f5a496defc2f635af7e8faaaf834e4a1f143fdbec5ff93d0b9edf30f681c73f29806f10a7a5f0b5cf2_1280.jpg",
+      "credit": "Pixabay / Explore_With_Mohini"
+    },
+    {
+      "url": "https://pixabay.com/get/geaf27d261de4ca7d93b208c5dc5af95572f00d89cb09686e56db893ac547dd4a549ffb4b1db6c7f7d7496603e931b0cf7bf45175c64cf342f31038429f95b429_1280.jpg",
+      "credit": "Pixabay / Domihattenberger"
+    },
+    {
+      "url": "https://pixabay.com/get/g5949434e6dd5b17d46dbe9f91f52fbacad80bcb80650f3ce02ab87ed3ef9d4fbe3a9be508a268b5009078f32e1d76ec99bee2cae6a4de7cfaf288d8d2f8888b3_1280.jpg",
+      "credit": "Pixabay / RebaSpike"
+    },
+    {
+      "url": "https://pixabay.com/get/gaf08839545f663d438371d9dd844ec0ceb7a6bb3c86fb3e31683eaf888042c7e0ac4dc2e53be29a2601874f2f2bde9d395badd325c453a6e1b91ebc59549ce7b_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g573412fd02cc444bc0b323baf1ff2850e2f7184faa48a7b07b698f85161499a0d12a1069e77e4d01c2169b0aed8cbff4d015155c1cee6f8d2005152defee67ab_1280.jpg",
+      "credit": "Pixabay / Nyatto"
+    },
+    {
+      "url": "https://pixabay.com/get/gee671f18a452fec291e8694f2d2ee87b17825921d82a28b156a667d911b995f8f87d2bf17e1f042618171e0e6f1d9548f4bdcfb6ab24129f2f5082579cf1cfcf_1280.jpg",
+      "credit": "Pixabay / fietzfotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gb9efee6f854db319de6583f14a88b377a3271fe9d31abbd9ee0a165c6f534cc901a1c17e47eddcb89671967903994a50bda895ec3878071213eaffe80297eade_1280.jpg",
+      "credit": "Pixabay / misterfarmer"
+    },
+    {
+      "url": "https://pixabay.com/get/g3d50cc5f5654100a41ac970c69da6b6d55d2c584dfd0b24775385b45cc63136896f0b2a39917b1da45fe83720e3080d15df8fdec06c5f3d4d4f62aa3559333d9_1280.jpg",
+      "credit": "Pixabay / AlisaDyson"
+    },
+    {
+      "url": "https://pixabay.com/get/g062d1455c8f2524ece6d5cfdc4c231c7f242cd1af7f421c06f6d228dd54b507458ec1941d61ce2f8c180d8f0c6d4800bf4173a3862c491f8531b8fea26bd9444_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/ga3c7d7397beb68125af289646816711170c6f8c0a5713c34bc8a3448525779a1f1220ba487d846e5e308a89487ae560470a476b3bb11df0eaacc76ae174a54ab_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g4e8a048ac77fa5d61a094df4bca3a99d452da7f159a35e24c56b33475ecd2baacf658a6982dd1b7ffa3def28d30babd53e1a0119e81d796448df8e13b89534a6_1280.jpg",
+      "credit": "Pixabay / RebaSpike"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20office%20clothes%20waving%20his%20arm%20at%20a%20city%20bus%20stop%20as%20a%20bus%20drives%20past%20without%20stopping%2C%20looking%20at%20the%20camera%20with%20an%20exasperated%20face%2C%20overcast%20day.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20office%20clothes%20waving%20his%20arm%20at%20a%20city%20bus%20stop%20as%20a%20bus%20drives%20past%20without%20stopping%2C%20looking%20at%20the%20camera%20with%20an%20exasperated%20face%2C%20overcast%20day.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20office%20clothes%20waving%20his%20arm%20at%20a%20city%20bus%20stop%20as%20a%20bus%20drives%20past%20without%20stopping%2C%20looking%20at%20the%20camera%20with%20an%20exasperated%20face%2C%20overcast%20day.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / AlisaDyson",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-03-v1.jpg",
+  "tg_message_ids": [
+    2077,
+    2078
+  ],
+  "active_message_id": 2077,
+  "kb": 5
 }

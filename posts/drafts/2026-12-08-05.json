@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T07:45:00+02:00",
   "story_url": "",
   "headline": "קופה בשירות עצמי בסופר ברחובות הודיעה על \"פריט לא מזוהה באזור האריזה\"; אחרי 25 דקות הלקוחה הסכימה להישקל",
@@ -13,5 +13,33 @@
     "annoyed woman supermarket"
   ],
   "needs_ai_image": true,
-  "ai_prompt": "A middle-aged Israeli woman with her coat over her arm stands awkwardly on the bagging area of a supermarket self-checkout machine while a young employee in a vest holds a handheld scanner next to her, both looking at the camera, fluorescent supermarket lighting. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A middle-aged Israeli woman with her coat over her arm stands awkwardly on the bagging area of a supermarket self-checkout machine while a young employee in a vest holds a handheld scanner next to her, both looking at the camera, fluorescent supermarket lighting. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20woman%20with%20her%20coat%20over%20her%20arm%20stands%20awkwardly%20on%20the%20bagging%20area%20of%20a%20supermarket%20self-checkout%20machine%20while%20a%20young%20employee%20in%20a%20vest%20holds%20a%20handheld%20scanner%20next%20to%20her%2C%20both%20looking%20at%20the%20camera%2C%20fluorescent%20supermarket%20lighting.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20woman%20with%20her%20coat%20over%20her%20arm%20stands%20awkwardly%20on%20the%20bagging%20area%20of%20a%20supermarket%20self-checkout%20machine%20while%20a%20young%20employee%20in%20a%20vest%20holds%20a%20handheld%20scanner%20next%20to%20her%2C%20both%20looking%20at%20the%20camera%2C%20fluorescent%20supermarket%20lighting.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20woman%20with%20her%20coat%20over%20her%20arm%20stands%20awkwardly%20on%20the%20bagging%20area%20of%20a%20supermarket%20self-checkout%20machine%20while%20a%20young%20employee%20in%20a%20vest%20holds%20a%20handheld%20scanner%20next%20to%20her%2C%20both%20looking%20at%20the%20camera%2C%20fluorescent%20supermarket%20lighting.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "AI",
+  "ai_image": true,
+  "version": 1,
+  "media": "media/2026-12-08-05-v1.jpg",
+  "tg_message_ids": [
+    2081,
+    2082
+  ],
+  "active_message_id": 2081,
+  "kb": 5
 }

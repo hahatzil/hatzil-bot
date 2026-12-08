@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T07:45:00+02:00",
   "story_url": "",
   "headline": "קבוצת הורי כיתה ג' בגבעתיים הגיעה ל-400 הודעות בשאלה מי מביא כוסות חד-פעמיות; המורה עזבה את הקבוצה ואת הארץ",
@@ -13,5 +13,81 @@
     "woman texting couch"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An exhausted Israeli mother in her early 40s sitting on a couch late at night, her face lit by a smartphone full of notifications, holding a stack of disposable plastic cups in her other hand, looking at the camera. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "An exhausted Israeli mother in her early 40s sitting on a couch late at night, her face lit by a smartphone full of notifications, holding a stack of disposable plastic cups in her other hand, looking at the camera. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc7aa59c0f18197a2fde6406df5d47cde45dd9b11042c3ddc3dd79ca4a5b11a7bc72a0e443832c2fc42dc98b8428d506814ac8145ae85310f9190ee6cbdc11623_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/g0bd7a449103d15c56a59b64133bc5f4574004eae6bcf280b1f46aeb02dcab868f75ae8621a1318ac931fdf6135c77afc423f04e4aa9a6ba883f5fc3f8aa935e5_1280.jpg",
+      "credit": "Pixabay / Leino194"
+    },
+    {
+      "url": "https://pixabay.com/get/g8523724f54173a61527bad292f62549451c44da0696fa665eca9ebb2aa741ade3db9461f607841bb23c5a1e9da888e7b9478262c467dead1011a4110930d6ec8_1280.jpg",
+      "credit": "Pixabay / Bru-nO"
+    },
+    {
+      "url": "https://pixabay.com/get/gfda1b87dbe4b866de6997e47def60e8c047ef4ff662eb56f03b283bbc301e75d747c02f3f275bbe576e586b3db3df13c91b78021ce27ab87e3b05ee093f9a199_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/ga2e32de6b75068c9533592c8782582ef7aa503dde8a8fe6dd95be82ad1b8a02e66980d04e1a7f56e1058d61a090282fa98cd20b4f7c58791c18b2e04210ab55b_1280.jpg",
+      "credit": "Pixabay / PatrickLFC93"
+    },
+    {
+      "url": "https://pixabay.com/get/g5b5ff522fb19251e6f165c6f2f16392ad66486714035d3bfa05b0111b16a10f870730e0a550babc0a14e4d9de0dfde590d90709bf18461e6b720250fa4d7ff5e_1280.jpg",
+      "credit": "Pixabay / thisismyurl"
+    },
+    {
+      "url": "https://pixabay.com/get/gd5b0ef2d76fe3e989da35b2046d0f9fd57a8837f5a0d6887fac068fe93ba81fd25b7d2620ef5db8d24681f5f0d5a07d2add4fe9d6e7d8ed37331db2928d6e7db_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g30de8fd6d304a2f63fb3d4e9ac02e575e154b5fa8568f3a9fcd715b676fa5e2449fc19f2309c74753fb4082cf35973f3a4027261ad405a3d944f61f26b24eafb_1280.jpg",
+      "credit": "Pixabay / Horacio30"
+    },
+    {
+      "url": "https://pixabay.com/get/g76913b395ddda43a00fecce8f8a11483228bf579580c2c85b44c5c8188fede955f94edc7a291d85e086e7bc29ac0b3c439d28021e5ad5170f267e536727ebdac_1280.jpg",
+      "credit": "Pixabay / thisismyurl"
+    },
+    {
+      "url": "https://pixabay.com/get/gd1a1cb306525c754b6d044816bc7eb2e6ffd917ea1849abe52f0bfa6377fef33fc86ccfa6528af5e2ab4c0b0e5e918e422793fed65dd9b0bc428552c1eeaa262_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g680d6c1ddc8e62ec891bd7c141ed22f785578d28cb0cbcb78f60790d54018128bbff25f6e0c4f471d463d5be51e857abf0580cbced4edcadb59f9dae2f5f4dda_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g6ff9c2fae95c53f04a9a05504ab0818659df712b4f050aa9e16a64e1a50090aeab80c1263e6bc1919b17dd2d5ab50a0e_1280.jpg",
+      "credit": "Pixabay / holdosi"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20exhausted%20Israeli%20mother%20in%20her%20early%2040s%20sitting%20on%20a%20couch%20late%20at%20night%2C%20her%20face%20lit%20by%20a%20smartphone%20full%20of%20notifications%2C%20holding%20a%20stack%20of%20disposable%20plastic%20cups%20in%20her%20other%20hand%2C%20looking%20at%20the%20camera.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20exhausted%20Israeli%20mother%20in%20her%20early%2040s%20sitting%20on%20a%20couch%20late%20at%20night%2C%20her%20face%20lit%20by%20a%20smartphone%20full%20of%20notifications%2C%20holding%20a%20stack%20of%20disposable%20plastic%20cups%20in%20her%20other%20hand%2C%20looking%20at%20the%20camera.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20exhausted%20Israeli%20mother%20in%20her%20early%2040s%20sitting%20on%20a%20couch%20late%20at%20night%2C%20her%20face%20lit%20by%20a%20smartphone%20full%20of%20notifications%2C%20holding%20a%20stack%20of%20disposable%20plastic%20cups%20in%20her%20other%20hand%2C%20looking%20at%20the%20camera.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Peggy_Marco",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-06-v1.jpg",
+  "tg_message_ids": [
+    2083,
+    2084
+  ],
+  "active_message_id": 2083,
+  "kb": 5
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T07:45:00+02:00",
   "story_url": "https://globes.co.il/news/article.aspx?did=1001565110",
   "headline": "עיריית תל אביב תתחיל בינואר לפרק את גשרי התחנה המרכזית; נוסע שנכנס אליה ב-1993 ביקש שיחכו עד שימצא את היציאה",
@@ -13,5 +13,81 @@
     "old escalator"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A tired Israeli man in his late 50s with a backpack and a plastic bag stands in a dim, dated concrete shopping-mall corridor with old escalators and shuttered shops, looking at the camera, confused. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A tired Israeli man in his late 50s with a backpack and a plastic bag stands in a dim, dated concrete shopping-mall corridor with old escalators and shuttered shops, looking at the camera, confused. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf359d8763c92919719c8fb9fcc7aae24f818960111071f56ef49c577bff53181cbcae26b30c878455ce5a9680d6cc0cb9a350c975ae7589d3ded02f6b3640c70_1280.jpg",
+      "credit": "Pixabay / k_michels"
+    },
+    {
+      "url": "https://pixabay.com/get/g53dcd0db452939423140203f447e2c147d0257480c9bd5a60035bf5e3cda1beb8cf78633a45a14dda781e78ef1ca7e220eda04f93869872ad91d786e3a23c72c_1280.jpg",
+      "credit": "Pixabay / AntiM_photography"
+    },
+    {
+      "url": "https://pixabay.com/get/g340e8bf2d6b5d28c82b52330eef44b52358e73787fca43970aa6b366383b5dc5688d451c5e6e21370ab7b9e1a316f174851b77777f83ac42a738ba7a093a6336_1280.jpg",
+      "credit": "Pixabay / Activedia"
+    },
+    {
+      "url": "https://pixabay.com/get/g19beb6090cc673105053532cbef467783ee2cd8282c50701b63afe3d162ea5580f0f3c40161308ceec9770f2f5ea8f0bdaa555ab7d1004b73f1f53fd20694e7e_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g14f105c7d2b2495906985dae081cb83fd092ff8b3d8fccb3e7c01cedf18149162880f5689669384bc7ea624d367f0d9700ca61de68a4ca9d60294c796109b813_1280.jpg",
+      "credit": "Pixabay / deranho"
+    },
+    {
+      "url": "https://pixabay.com/get/ge72c00030e2bfbf9b425ebff693cffd5ff82dc20b83f0c0c2fa95c032f62609bf1c19b8eec9847d59df2cd38c3d18e9229e73999638e208921078d58277d11af_1280.jpg",
+      "credit": "Pixabay / Tho-Ge"
+    },
+    {
+      "url": "https://pixabay.com/get/gdc3cfc71a088f99ee98178ff4ec45ecd3851d41cd79708ca1dda455bba4245f513a84923c27a1c68f22485b93fcc4170320d631176330d6a9fdeca35e39a3a0a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gaa350aeec7d4ed3430fb8b0993d2bcb3d8db3472116d5bebf9f25828b9696532471e934f033cf25776c9187ab673e8a887f1eaa627b0e713744140c5e17acc13_1280.jpg",
+      "credit": "Pixabay / cocoparisienne"
+    },
+    {
+      "url": "https://pixabay.com/get/g751f9afcb3a04b3faf3b444bf344a0cdc1d7161d46b714cc62a8cb7b6f4f6159f64cec7ad901ac91182225b5a880ac5e291a8b855e8fef8c1f3af34ce0835285_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/g6e9c738db602ae40006ce311c180a1a33f47a838fb273d4e793a0804e8620a9dfd2803e07f416d389d46e625d893af3268df41286b2802a1e46832c7cde6c49f_1280.jpg",
+      "credit": "Pixabay / Stewardesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g08d3f8729e6bf4546776218c357c18d6f7323ada680c6ba64f15ac877374dec42e097b9f1637de45a322438558bf92d3db2f55608e1c8e75791b3bbc7c77733a_1280.jpg",
+      "credit": "Pixabay / HarryJBurgess"
+    },
+    {
+      "url": "https://pixabay.com/get/g71c8e80c7e34ee7d62f6f108be5e9f80a9d5aec89de770a910efb430399c220ba22fa0fc503e62ca3ce06894bbb102ad465d66bc4babd7555bc204b76281d9fa_1280.jpg",
+      "credit": "Pixabay / Wolfgang-1958"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20man%20in%20his%20late%2050s%20with%20a%20backpack%20and%20a%20plastic%20bag%20stands%20in%20a%20dim%2C%20dated%20concrete%20shopping-mall%20corridor%20with%20old%20escalators%20and%20shuttered%20shops%2C%20looking%20at%20the%20camera%2C%20confused.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20man%20in%20his%20late%2050s%20with%20a%20backpack%20and%20a%20plastic%20bag%20stands%20in%20a%20dim%2C%20dated%20concrete%20shopping-mall%20corridor%20with%20old%20escalators%20and%20shuttered%20shops%2C%20looking%20at%20the%20camera%2C%20confused.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20man%20in%20his%20late%2050s%20with%20a%20backpack%20and%20a%20plastic%20bag%20stands%20in%20a%20dim%2C%20dated%20concrete%20shopping-mall%20corridor%20with%20old%20escalators%20and%20shuttered%20shops%2C%20looking%20at%20the%20camera%2C%20confused.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / k_michels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-01-v1.jpg",
+  "tg_message_ids": [
+    2073,
+    2074
+  ],
+  "active_message_id": 2073,
+  "kb": 5
 }

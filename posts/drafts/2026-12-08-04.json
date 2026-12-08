@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-08T07:45:00+02:00",
   "story_url": "https://mako.co.il/finances-money/Article-aceba9b820152a1026.htm",
   "headline": "לפני העלאת מס הקנייה בפברואר: תושב הוד השרון שלא צריך רכב קנה שניים כדי לחסוך",
@@ -13,5 +13,81 @@
     "proud man car"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A proud suburban Israeli man in his mid-40s in slippers holding up two car keys, standing in a narrow driveway crammed with two identical new electric cars with red bows on them, looking at the camera. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people."
+  "ai_prompt": "A proud suburban Israeli man in his mid-40s in slippers holding up two car keys, standing in a narrow driveway crammed with two identical new electric cars with red bows on them, looking at the camera. Cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, people looking at the camera, no text, no real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g822c97dbeb744f45861ed7bd60c4bba4d8ed043187f6391221edda05efd1dad11674a41690e719714e9979e67b6abe9b25e1c7acd3bfef09d2a4dcdf94788101_1280.jpg",
+      "credit": "Pixabay / donking55"
+    },
+    {
+      "url": "https://pixabay.com/get/g9116ef065446cfd2d5b7a65ba1992bf2e6bd5569814e5b35bb5d88ffe915b1eb676b326e641af606a891d6e99f8e4bbdeba229f27db476400309031f81e16a15_1280.jpg",
+      "credit": "Pixabay / thuynhienbananachan"
+    },
+    {
+      "url": "https://pixabay.com/get/g488d5dda8ebf58e5dffc5fc9663b678dccd1fc83a777c9dda7b78b26885a4f44443146b561819c62ffe42ccd9cb52fb58192d88c51f7dcb5e511ead43ecfa552_1280.jpg",
+      "credit": "Pixabay / cordallman"
+    },
+    {
+      "url": "https://pixabay.com/get/gf49af7f9cb6e0d3b4d8038e356e479620ec82e0c3f980460e9190b7fb00c20ca4cdbc51af97896d25b14dc72bea7ecb643179cca58cf51b69264e4a125d7b363_1280.jpg",
+      "credit": "Pixabay / avi_acl"
+    },
+    {
+      "url": "https://pixabay.com/get/gff3fee660cf093cf56c651ca85ecfd86cc7032cb13390a8578b4f0c8ccf671f2df426afc33ee6258da52402fb03a25a841a5f068ba1b870caf501420aaaac534_1280.jpg",
+      "credit": "Pixabay / Roadrocker007"
+    },
+    {
+      "url": "https://pixabay.com/get/gf72401e9c49737764fe0ff3ae898cdc5ee3ada2e34ed21f8abd8250539f15c5d8914d466d2591b6ff4c2b6f94f2621270bdfddf37646e66edbf7ff6434d2b79e_1280.jpg",
+      "credit": "Pixabay / donking55"
+    },
+    {
+      "url": "https://pixabay.com/get/g5227d9070a128081dc37cef2bcee6319a8962af59a2ee45a7e5bc9946901e563650e8d0c43e816c66b0ac0a77f272ec7490649e03152fb9fc5551cb72978389e_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g1e036d4e8b63230b77340949e6a542952293145a508afaa43df1e23698be9334b365b06bea9a8ca5bac76a67d9dfb4fade03aba7538072401375ed2ca22d8bd7_1280.jpg",
+      "credit": "Pixabay / Rudolf-Vati"
+    },
+    {
+      "url": "https://pixabay.com/get/g2a31a9ab494d631024f4f55370e8be3091ed6180964074463a8ae66ad89766349b77d064f74376c9f968e2946f74b9dd98641f98853dc79b35f414206ae624e1_1280.jpg",
+      "credit": "Pixabay / shaniaculter"
+    },
+    {
+      "url": "https://pixabay.com/get/g11d5efc8f1106ac1d4c6628379b18c8239b03eb0d1c1cacda1751b26e0a7d5cb149be332a534a59520fc617dfaf9ab074407096718869314c9c21f29a44ffd4e_1280.jpg",
+      "credit": "Pixabay / MabelAmber"
+    },
+    {
+      "url": "https://pixabay.com/get/g1d33673b739caf458f7d1f6d49fd93f3bc699eee38b23e5fead6094ea7ae0f04473c75002ec14862d1258603ea600d8a434a480dcdc8a83326e1ee4c512b7eb5_1280.jpg",
+      "credit": "Pixabay / u_uf78c121"
+    },
+    {
+      "url": "https://pixabay.com/get/g504e4f0c8bc9f1fea1f983e5d21426b6fc81ad7ca95c7b2c115d130304dd00791b28b08bd49111f9b496a6affaf7ed9ec57fccde3900bbc5b7af997c0396ea82_1280.jpg",
+      "credit": "Pixabay / cordallman"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%20suburban%20Israeli%20man%20in%20his%20mid-40s%20in%20slippers%20holding%20up%20two%20car%20keys%2C%20standing%20in%20a%20narrow%20driveway%20crammed%20with%20two%20identical%20new%20electric%20cars%20with%20red%20bows%20on%20them%2C%20looking%20at%20the%20camera.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%20suburban%20Israeli%20man%20in%20his%20mid-40s%20in%20slippers%20holding%20up%20two%20car%20keys%2C%20standing%20in%20a%20narrow%20driveway%20crammed%20with%20two%20identical%20new%20electric%20cars%20with%20red%20bows%20on%20them%2C%20looking%20at%20the%20camera.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20proud%20suburban%20Israeli%20man%20in%20his%20mid-40s%20in%20slippers%20holding%20up%20two%20car%20keys%2C%20standing%20in%20a%20narrow%20driveway%20crammed%20with%20two%20identical%20new%20electric%20cars%20with%20red%20bows%20on%20them%2C%20looking%20at%20the%20camera.%20Cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20people%20looking%20at%20the%20camera%2C%20no%20text%2C%20no%20real%20people.%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / donking55",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-08-04-v1.jpg",
+  "tg_message_ids": [
+    2079,
+    2080
+  ],
+  "active_message_id": 2079,
+  "kb": 5
 }
