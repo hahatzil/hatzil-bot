@@ -1,0 +1,17 @@
+{
+  "section": "פוליטיקה",
+  "headline": "לקראת ההשבעה: השרים המיועדים מתאמנים על התמונה בבית הנשיא; ארבעה כבר נדחקו לשורה השנייה",
+  "caption": "הכנסת צפויה להצביע על הממשלה עד 14 בדצמבר. לפי גורמים בגוש, החזרות נמשכות שלוש שעות ביום, בעיקר סביב השאלה מי עומד ליד איזנקוט. שר אחד הגיע עם שרפרף.",
+  "visual_brief": "group photo politicians rehearsal",
+  "image_queries": [
+    "group photo politicians rehearsal",
+    "men in suits arranging photo",
+    "official group photo steps"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "a group of Israeli politicians in suits on the steps of an official building awkwardly arranging themselves for a group photo, one man standing on a small stool in the back, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-09-07",
+  "status": "new",
+  "created": "2026-12-09T07:55:00+02:00",
+  "story_url": ""
+}

@@ -1,0 +1,56 @@
+{
+  "layout": "social",
+  "section": "חברה",
+  "headline": "חברים מהתיכון תכננו מפגש 20 שנה למחזור; אחרי 300 הודעות הוחלט לחכות ל-25",
+  "banners": [
+    "חברים מהתיכון תכננו מפגש;",
+    "אחרי 300 הודעות הוחלט",
+    "לדחות אותו למחזור ה-25."
+  ],
+  "social": {
+    "style": "chat",
+    "name": "מחזור 2006 🎓",
+    "subtitle": "87 משתתפים",
+    "messages": [
+      {
+        "name": "שירן",
+        "text": "20 שנה!!! חייבים להיפגש 😍 מי בא?",
+        "time": "20:01",
+        "color": "#e67e22"
+      },
+      {
+        "name": "דורון",
+        "text": "בא! רק לא בחמישי",
+        "time": "20:03",
+        "color": "#2980b9"
+      },
+      {
+        "name": "מיכל",
+        "text": "רק לא בראשון, ולא בשבוע של החגים, ולא בתל אביב",
+        "time": "20:04",
+        "color": "#8e44ad"
+      },
+      {
+        "name": "עידו",
+        "text": "מי זה? 😅",
+        "time": "23:58",
+        "color": "#27ae60"
+      },
+      {
+        "me": true,
+        "text": "אולי נעשה ב-25? יותר עגול",
+        "time": "23:59"
+      }
+    ]
+  },
+  "caption": "לפי סקר שנערך בקבוצה, 94% מהחברים רוצים להיפגש, ו-0% מוכנים לארגן. המפגש נקבע עקרונית ל-2031.",
+  "image_queries": [
+    "old school class photo",
+    "high school hallway lockers"
+  ],
+  "ai_prompt": "an empty Israeli high school hallway with old benches and a faded class photo on the wall, softly out of focus, no people",
+  "id": "2026-12-09-11",
+  "status": "new",
+  "created": "2026-12-09T07:55:00+02:00",
+  "story_url": ""
+}

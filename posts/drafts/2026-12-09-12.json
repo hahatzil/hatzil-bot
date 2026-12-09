@@ -1,0 +1,17 @@
+{
+  "section": "טכנולוגיה",
+  "headline": "עובד ביקש מבינה מלאכותית לנסח מייל התפטרות; המנהל ענה עם בינה מלאכותית, ושני הבוטים סגרו העלאה",
+  "caption": "לפי החברה, השיחה בין שני הבוטים נמשכה 14 הודעות והייתה \"מכבדת ועניינית\". העובד והמנהל עדיין לא יודעים שהוא נשאר. מחלקת משאבי אנוש ביקשה מהבוטים לבוא לשיחת סיכום.",
+  "visual_brief": "two laptops facing each other",
+  "image_queries": [
+    "two laptops facing each other",
+    "office worker surprised laptop",
+    "manager reading email"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "two laptops facing each other on an empty office desk, both screens glowing, a coffee mug between them, slightly blurry, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-09-12",
+  "status": "new",
+  "created": "2026-12-09T07:55:00+02:00",
+  "story_url": ""
+}

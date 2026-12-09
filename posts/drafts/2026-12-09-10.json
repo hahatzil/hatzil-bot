@@ -1,0 +1,39 @@
+{
+  "section": "חברה",
+  "headline": "השלבים של \"רק אציץ בטלפון לפני השינה\":",
+  "caption": "לפי מחקר שלא קראנו כי הלכנו לישון, ישראלי ממוצע ישן 6 שעות בלילה, ו-2 מהן מול סרטון של מישהו שמנקה שטיח.",
+  "carousel": [
+    {
+      "text": "השלבים של \"רק אציץ בטלפון לפני השינה\":",
+      "query": "person in bed phone dark"
+    },
+    {
+      "text": "23:00: רק בודק מה מזג האוויר מחר.",
+      "query": "phone weather app bed"
+    },
+    {
+      "text": "23:50: יודע את כל ההיסטוריה של האימפריה הביזנטית.",
+      "query": "man reading phone bed night"
+    },
+    {
+      "text": "01:15: צופה באדם בקוריאה שמנקה שטיח. כבר שעה.",
+      "query": "carpet cleaning"
+    },
+    {
+      "text": "02:30: הזמין ציוד צלילה. גר בירושלים.",
+      "query": "diving mask snorkel"
+    },
+    {
+      "text": "06:30: השעון מצלצל. הלילה: \"רק אציץ\".",
+      "query": "alarm clock morning tired"
+    }
+  ],
+  "image_queries": [
+    "person in bed phone dark"
+  ],
+  "ai_prompt": "an Israeli man lying in bed in the dark at 2 am, his face lit by his phone, wide-awake eyes, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-09-10",
+  "status": "new",
+  "created": "2026-12-09T07:55:00+02:00",
+  "story_url": ""
+}
