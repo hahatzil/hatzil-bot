@@ -50,7 +50,67 @@
   ],
   "ai_prompt": "an empty Israeli high school hallway with old benches and a faded class photo on the wall, softly out of focus, no people",
   "id": "2026-12-09-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb9f1f12a8157f0c68b5a81bac0151bd38e3d2f92ec4ca2efb8eacfa95f64f50bab4409d1f05076bd7cd22e6d78f3aaabdb5dcde0500e4d4d008dc9171b83c48f_1280.jpg",
+      "credit": "Pixabay / fotoblend"
+    },
+    {
+      "url": "https://pixabay.com/get/g82b3f16baa6ff6515ab8be5f73a02f37abf25fd5882294fee930ec472468f2b7109f872bb0f36cf5744ffb4ea5b5400015979b3648a547d82faa2f7f5d319a23_1280.jpg",
+      "credit": "Pixabay / elizabethaferry"
+    },
+    {
+      "url": "https://pixabay.com/get/g9db6e489415c9579d46874f5f983394a7c11e68c9e3c64764893b44d51c9f4252c3fb7e279c1e856c6ac1c4d4d672ff453502271afcbefa4b6561c6da22d3d1e_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g9cfad6b5dc4d3a8dafffce28b3bf624028b2e72783b8cd2b9c4e4cc20189cedb476b4449ff8675e2fe0ca589f67c775260ec30f7f9affb15bdcbb7d2afd440e7_1280.jpg",
+      "credit": "Pixabay / laterjay"
+    },
+    {
+      "url": "https://pixabay.com/get/g9aa3c3c4dbd73e8f49caf5beb7dd17a31f4d80064efaecb9906ef7ecf4947e7133fde9f6b22fb806843b92ca223c113e0d01f03745768c9d1273ea3c56abd2b0_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/gde767691b76502c94c11abeedf1630c8380438334897e20061e3e61c3436b766a1bd225ea4982608f0d65edcf9d7eb42e4ebd1afb873b59e3edadabaaa0ec996_1280.jpg",
+      "credit": "Pixabay / igorovsyannykov"
+    },
+    {
+      "url": "https://pixabay.com/get/ge158c95da0c1a1abfafd323ecb27a9f52a3ffa96c4c96b21de35e3afc7d533a1fa76709fbfedf8d6bccc679849949a471b3e829c7a1314ef34a6adf236fe1305_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g10c9865de9a59eb32fbf1f286d04f78b1dff3da5e6df6631d87339eb960a0186f77cfab2c1c2d70ef4a0557af3d79dad185df0828bf51add38faf19c651179da_1280.jpg",
+      "credit": "Pixabay / ptksgc"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20Israeli%20high%20school%20hallway%20with%20old%20benches%20and%20a%20faded%20class%20photo%20on%20the%20wall%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20Israeli%20high%20school%20hallway%20with%20old%20benches%20and%20a%20faded%20class%20photo%20on%20the%20wall%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20Israeli%20high%20school%20hallway%20with%20old%20benches%20and%20a%20faded%20class%20photo%20on%20the%20wall%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / fotoblend",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-11-v1.jpg",
+  "tg_message_ids": [
+    2160,
+    2161
+  ],
+  "active_message_id": 2160,
+  "kb": 5
 }

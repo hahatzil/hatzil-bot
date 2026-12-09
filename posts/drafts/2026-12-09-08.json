@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli man asleep on the sofa with a phone on speaker resting on his chest, looking half-awake at the camera, a clock on the wall, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-09-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g86109027d0cb393fe75f67b97a7073ce83ba963299f612fe166c3e00a36f3e095c03b1f498a50c25f8d7d4ab37cf5f0e0c45e5fccfda6e6ba20ad6b774a82883_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/g9314d0ce068530149740cbf0bd0b5e07a0b77a9c6cd066226eda455951357daa4abc20c501c300150ad5d57314ebe47f64e9b3e6b23fdec20cb375865de2c0a1_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e2321c1a26892eb6e8ed617f4609e9fed2a71e6266a01c6e1696ed657563b7ad259d02cd0bbf72ef9a52e2be788c78eca92a41bb194904905173784149e017d_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g30ac199154efeb890076958666e3c4f3512b20bd5d011bf08df4f7e58f9285cb227c21c6aaff015b8a6fb59bb69e383f35c05f07404a2bb71e50040d59f8ed31_1280.jpg",
+      "credit": "Pixabay / thangshooter"
+    },
+    {
+      "url": "https://pixabay.com/get/g519bc67e352b6e57c0e52b52ac66ab7c9ce77b79e4fc43d7f39b353196ba6e7f763b341490b1eef351b6a23f9a911cae10068ce1c19109d4e2f39afbd3a53e8b_1280.jpg",
+      "credit": "Pixabay / thangshooter"
+    },
+    {
+      "url": "https://pixabay.com/get/g91f0f3ffe39a050e9b9657313594c5681552f5eaf647598d425db822bec163865e678f38693e02e148c74b13ca350f8de947cd4ec338d5f5bd26fb449da4dec3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g68599349d7f940c71852adec807c91338433b22a2c622739f82380b74f25865dfede3737f66c51f8cb1d1b6c85eb51932ac0522e8c7e34f65aeccaa75504b6a1_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g0e95f7242cf875a6e7b6f9a55a7d581883d75a1f9efb67b9b0f53cc08456e6930f6b50b122aeef400ced276eb41432ceb731069d325da2593c4a014f5dab64a7_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g83be94f3cd96dd88217942dc4d106711e03d655cae0ed4ed378392601c7c553854cb3b13b6adcbc4e525b662443f05b5812f8b9566bbe0e72cd44c4ec446dbf4_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/ged57982c96d6a1cf7f3132219a20d58c2b6824c00f930e1839abdfd4dc02daa6bcdd7455d50f295fd1417766be34e8a11480d02ec52fb74ec41475af97d2aba0_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gdf9868ba2be75a15702528e6655f15f476876cb98c0faf44ddd0919cf1e8cceae20012d88220367fd9e6d52187800c1b266735ddec1b1ee8505ef7c64c77d3b0_1280.jpg",
+      "credit": "Pixabay / freestocks-photos"
+    },
+    {
+      "url": "https://pixabay.com/get/gfab8548fa474aa18a9e8db161216c8faa79d8c45907ef47693c4d517c0950fa6eaef5be25b340d74cce284550776b4a1acae1937b6345724d42e3a3062fc7e0d_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20asleep%20on%20the%20sofa%20with%20a%20phone%20on%20speaker%20resting%20on%20his%20chest%2C%20looking%20half-awake%20at%20the%20camera%2C%20a%20clock%20on%20the%20wall%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20asleep%20on%20the%20sofa%20with%20a%20phone%20on%20speaker%20resting%20on%20his%20chest%2C%20looking%20half-awake%20at%20the%20camera%2C%20a%20clock%20on%20the%20wall%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20asleep%20on%20the%20sofa%20with%20a%20phone%20on%20speaker%20resting%20on%20his%20chest%2C%20looking%20half-awake%20at%20the%20camera%2C%20a%20clock%20on%20the%20wall%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Peggy_Marco",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-08-v1.jpg",
+  "tg_message_ids": [
+    2149,
+    2150
+  ],
+  "active_message_id": 2149,
+  "kb": 5
 }

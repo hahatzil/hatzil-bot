@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an aging Israeli pop singer on a small stage waving goodbye with tears in his eyes, a half-empty hall, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-09-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g52c9d29aaa92863b46148c77a648c7bdc1aa6126952496d8f367dbe4daa36e1231b399ca86a57e7836de573b686f033053dd7f065cebd14bda3f03860c9a9eb7_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gdae2d2df44d7298d23dca1f81aa514e2718b25ac05b6d4565e617bd9fd2a29d1fc3413d316595398a8d829016c2cc12bc30d44956224a5b5dc9ef6766773e56b_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g85b714093aa7064f44c5e72a0bf0b79ceebf8e657223cc5b24908ba8a18fb2acd4a6c39e97f0a3866308df7459efcd17279304671515cb72d988434458179af2_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g056dceb99d392c94a425ab9f3f3db5885186f078629c46692a151d3d373a5fd08dda8656b4141c7b661de7f54dd191fe93e44348cc34c8bce712110e154145b9_1280.jpg",
+      "credit": "Pixabay / Chandrak"
+    },
+    {
+      "url": "https://pixabay.com/get/gee9d3ff8f9c4c7754be9d97b791e1058b2bfa4844c2b5b4368d823c6f81477235518e7f1311bf7b9f9825322dc641cfff8942e03a075868c730e5b27ec27ec79_1280.jpg",
+      "credit": "Pixabay / thekaleidoscope"
+    },
+    {
+      "url": "https://pixabay.com/get/gbc76ad6525f954813e29eb905de2a95c32c979e391a16d3020281f5d77686359692b957e602ff7b0fcbdf1437170bd5d88cd48c94ff94eeb624a2f0f492e5968_1280.jpg",
+      "credit": "Pixabay / ktphotography"
+    },
+    {
+      "url": "https://pixabay.com/get/gffe93aba3ef29d375b681396151ab2f865a33d3ca2d9e843eb07bf18de669bc7304a3c2bdb5b59961d044b676e7650562724984ffae6b29394ea0b1de36164ab_1280.jpg",
+      "credit": "Pixabay / thekaleidoscope"
+    },
+    {
+      "url": "https://pixabay.com/get/gb8b04af663e5754beb39f494e04ca70ad29694fa4dbf05d95462e8ac579e21189e8332c431386e670d65f4e7da6fb8a6a053a976c6b83efd36cb6fe37a6b58c9_1280.jpg",
+      "credit": "Pixabay / Chandrak"
+    },
+    {
+      "url": "https://pixabay.com/get/g69f3998115264f65f6a6918df5ef66eee844bd5d6ba8bbbadce9d5b06a8e741c1ade69283bf3777ffa6788c6c1594b2d28326efe6ce2da348dc8af65dd1a2586_1280.jpg",
+      "credit": "Pixabay / Papafox"
+    },
+    {
+      "url": "https://pixabay.com/get/g69d0441707a13fc43b8ca7eae6ee267fa662315fe157c3b1c2e5882c3b92ff8c099f68671004218a5675f206e1ad4ba88db530f3408b12cebec9b3570014fc9b_1280.jpg",
+      "credit": "Pixabay / dotigabrielf"
+    },
+    {
+      "url": "https://pixabay.com/get/g26e17124f0a7694d1b902922e94f96edccdb4c2c9631ad175d64c414529dd553376f82415ec2051046428c13d0170d83bcc3c1b0dff2b776527e8d3b8b099978_1280.jpg",
+      "credit": "Pixabay / zs_photography_s"
+    },
+    {
+      "url": "https://pixabay.com/get/g9cd8a468ecf47713ac7836fa5eb66aa8a8bcd5c23c50eefc99ba9add2a03f297ecb88afd25051b908babd7bd7752ef850eeda6f16eea8033c40cf5165d73d8c6_1280.jpg",
+      "credit": "Pixabay / Activedia"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20aging%20Israeli%20pop%20singer%20on%20a%20small%20stage%20waving%20goodbye%20with%20tears%20in%20his%20eyes%2C%20a%20half-empty%20hall%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20aging%20Israeli%20pop%20singer%20on%20a%20small%20stage%20waving%20goodbye%20with%20tears%20in%20his%20eyes%2C%20a%20half-empty%20hall%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20aging%20Israeli%20pop%20singer%20on%20a%20small%20stage%20waving%20goodbye%20with%20tears%20in%20his%20eyes%2C%20a%20half-empty%20hall%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-09-v1.jpg",
+  "tg_message_ids": [
+    2151,
+    2152
+  ],
+  "active_message_id": 2151,
+  "kb": 5
 }

@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "two laptops facing each other on an empty office desk, both screens glowing, a coffee mug between them, slightly blurry, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-09-12",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gdaa0ed4ca3acd2658a43a3bdaf4704d074efbfb1d018d10d9bb5558a9e1e7d8d1a64217d4186a5ed9d8861a63bd6332f1430bb4c9e2ab972744aaa83bab98434_1280.jpg",
+      "credit": "Pixabay / sharkolot"
+    },
+    {
+      "url": "https://pixabay.com/get/g4634ec185a2dfe92909dbbc52bc84b84321e3bcf80761a00a3e756d5394d4d4fcaf3ad5e9d6608456e35eb79ca61ae946b323929e007e934fd66aa5ad7aff1a6_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/ga71b79435ab36861e3a69ac6701fa417a1a2988b9c4e039ca4169c098e48c542ab8cd0de1aca60cf302485c53881d0397cd438837088c24c414385557e72865b_1280.jpg",
+      "credit": "Pixabay / helpsg"
+    },
+    {
+      "url": "https://pixabay.com/get/g288f6c6ea14063b601de688bc99bda1a6b92056b180d39135ab614aaa22fff10d22ae097ff6bf8117f075455bf50c9f285c093276ed8cce6e791c1f6f32aafb9_1280.jpg",
+      "credit": "Pixabay / OlcayErtem"
+    },
+    {
+      "url": "https://pixabay.com/get/g59440b045ed84754376adf9b5bc88012294b2ca356e1e53b2142211e9b6013166fc720347c151174bb949bea698f8bf1b0fe765def57793edc54c6679f4cad15_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g236522f69c97da8100e96fc3f77fe4d721f80e4de9fd0aa3aa521e3ece7ca99f40d1e3cd0151416b787b48bd9af7cf96b72ac36928d1e6fb7699dd285de9836a_1280.jpg",
+      "credit": "Pixabay / Kranich17"
+    },
+    {
+      "url": "https://pixabay.com/get/g1d04c61c6b43a6b42ce90ff028dffda9a48a98cd12d75aac2118718947eb56810eda15bd07c3e5c3ea44a96c40ec46daca60ee6fca94e02d45d6f091ca978210_1280.jpg",
+      "credit": "Pixabay / yugifrias"
+    },
+    {
+      "url": "https://pixabay.com/get/g1e9691c61afdb9a74eca721947a4d8ae3868dea407882f1bf6e6aa17606ec373feae9e286d582881fff4699cdd003dcf14041138cf3192ec961e0fd0afcffe09_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://pixabay.com/get/gdca78f49b26c3dba03781a6e50e674c3a71216bbadc2bcecbe4dd3475ed0eabaf798f82624692f876d3ec392b9be365875055875961474ed2987f8d062275401_1280.jpg",
+      "credit": "Pixabay / felix_w"
+    },
+    {
+      "url": "https://pixabay.com/get/g7c37e9e35885b6ebfdbfb2c5a0fd2648b2a57cf92627d8716f764884cd8c9622e8bc5cb3770eea4ca315eb09a1e5162a3fe6dfc3d06a1fa88273558b6604589f_1280.jpg",
+      "credit": "Pixabay / 14450218"
+    },
+    {
+      "url": "https://pixabay.com/get/g224a29f1b32af245bb0bb0bc7e606320968b371a78c724130ee58e786a6da6ce87c3fd4db8982dcc9b9b1ed38ce479d2d1b545c8450beb13ad4414c886fa7f1c_1280.jpg",
+      "credit": "Pixabay / kirill_makes_pics"
+    },
+    {
+      "url": "https://pixabay.com/get/g4a30f27df5c26b2c484431bb5562baa7503ef4e4585ec844ba7e8b5e2d820fd1c319d540148ba1db0ac36e04fcd4537ffce0a68c718c23eec6795de5fc2e2ca9_1280.jpg",
+      "credit": "Pixabay / phmaxiestevez"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20laptops%20facing%20each%20other%20on%20an%20empty%20office%20desk%2C%20both%20screens%20glowing%2C%20a%20coffee%20mug%20between%20them%2C%20slightly%20blurry%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20laptops%20facing%20each%20other%20on%20an%20empty%20office%20desk%2C%20both%20screens%20glowing%2C%20a%20coffee%20mug%20between%20them%2C%20slightly%20blurry%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20laptops%20facing%20each%20other%20on%20an%20empty%20office%20desk%2C%20both%20screens%20glowing%2C%20a%20coffee%20mug%20between%20them%2C%20slightly%20blurry%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / sharkolot",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-12-v1.jpg",
+  "tg_message_ids": [
+    2162,
+    2163
+  ],
+  "active_message_id": 2162,
+  "kb": 5
 }

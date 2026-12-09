@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a group of Israeli politicians in suits on the steps of an official building awkwardly arranging themselves for a group photo, one man standing on a small stool in the back, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-09-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g67a33ec817a13fd5b7f72fea9dffb5a04e7669c85de9b930d2ec15b755b90e29076fb697e6e71adf4fdb724443f0e1cc_1280.jpg",
+      "credit": "Pixabay / BEP"
+    },
+    {
+      "url": "https://pixabay.com/get/g494d120ec40fcba14d553838bbef16899ac79046843a6fed7ce705fc924f82607d01795d102b7ea9acb7900143ebe4bf3c0ce612cec7711f87663cf7c2d11a57_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/ga541267928fc540f2f5dc94227a96bcf929b5126632f430eecbc86a272841443d296878393799303ec3909f82c7eca7f_1280.jpg",
+      "credit": "Pixabay / BEP"
+    },
+    {
+      "url": "https://pixabay.com/get/gfa4ec2bd505147ce736014dc0161c977b837b9f3127cd900090b6a986af09cb56b010a0bc4f2b229c2d755f0b3cf32f7fa8a200c3f508d5401099a6ac46a4425_1280.jpg",
+      "credit": "Pixabay / romanen"
+    },
+    {
+      "url": "https://pixabay.com/get/ge7e662b3a5d8f6e7355e38e9f39a8e7349c80f667ceb728310f04149cbc11867486635ea4ea865fbf94f29d1077ee0304b4ebe9d9ada09819445e134079f20c4_1280.jpg",
+      "credit": "Pixabay / trhquan"
+    },
+    {
+      "url": "https://pixabay.com/get/gf4d73aa1f10c7fe392eb469d39b6e7c7e231ccb7f6a484e668fc357b44dc99f25387cc519918aa82c4ac0037600f9706_1280.jpg",
+      "credit": "Pixabay / WikiImages"
+    },
+    {
+      "url": "https://pixabay.com/get/gfec91bbc62cedb430518b8f18e9b7f5972b301bf08ec71c238f93840a3ea1ff9d61613114d585ab1f96cb363a3c922529b98e6641498438915b5d9e873e63c50_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/gd773b5164f22eea8d2020aebe1f6ab7054945a013ae3449a58a28637ba32a3e0a8bd8909f803540137c228043a83258b5351a754d33f461e8433942a8c95820c_1280.jpg",
+      "credit": "Pixabay / rakinmorjaria"
+    },
+    {
+      "url": "https://pixabay.com/get/g995312fdd73aaa03fc08f5ac7a2cc82d1b61c71e2874f0b38af0b55d92b940f2e1fa19dc70191b69ab21e00ffea0c1881f0b91bd280684db74e2bf24e8c664fb_1280.jpg",
+      "credit": "Pixabay / fotoblend"
+    },
+    {
+      "url": "https://pixabay.com/get/g3af57de2161c318220c004d6ab9f0d0f61be1079f50536b5e8fe18e3d56a0ec5ebff62d02c797d96da3a38b5c2d7033e725901ba82c9997d90e2e0f422580a69_1280.jpg",
+      "credit": "Pixabay / brendageisse"
+    },
+    {
+      "url": "https://pixabay.com/get/g2b3f1c6afcd4209a297669bf2dd079e16b5f09576438c6cf4e5af57bcf13cd7d326933e6614875230f47a920ea744cdb1a43758028a04fff29b1bff6feff1c64_1280.jpg",
+      "credit": "Pixabay / OlcayErtem"
+    },
+    {
+      "url": "https://pixabay.com/get/g642bd1c7d738c46d1b8039d7c661bb7c1b2db1261bdd4b5163299d5b5a3389c5e70368a6af10f829c6e111d0016fc5b1b0159734e39da0f6fa705a03b9df2571_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20group%20of%20Israeli%20politicians%20in%20suits%20on%20the%20steps%20of%20an%20official%20building%20awkwardly%20arranging%20themselves%20for%20a%20group%20photo%2C%20one%20man%20standing%20on%20a%20small%20stool%20in%20the%20back%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20group%20of%20Israeli%20politicians%20in%20suits%20on%20the%20steps%20of%20an%20official%20building%20awkwardly%20arranging%20themselves%20for%20a%20group%20photo%2C%20one%20man%20standing%20on%20a%20small%20stool%20in%20the%20back%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20group%20of%20Israeli%20politicians%20in%20suits%20on%20the%20steps%20of%20an%20official%20building%20awkwardly%20arranging%20themselves%20for%20a%20group%20photo%2C%20one%20man%20standing%20on%20a%20small%20stool%20in%20the%20back%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / BEP",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-07-v1.jpg",
+  "tg_message_ids": [
+    2147,
+    2148
+  ],
+  "active_message_id": 2147,
+  "kb": 5
 }
