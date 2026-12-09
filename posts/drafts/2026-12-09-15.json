@@ -1,6 +1,6 @@
 {
   "id": "2026-12-09-15",
-  "status": "sent",
+  "status": "published",
   "created": "2026-12-09T19:00:00+02:00",
   "story_url": "https://www.timesofisrael.com/latest/",
   "section": "פוליטיקה",
@@ -99,5 +99,7 @@
     "track": "comedy-awkward-pause.mp3",
     "msg": 2181
   },
-  "music_index": 1
+  "music_index": 1,
+  "ig_post_id": "18130181510476787",
+  "published_as": "reel"
 }
