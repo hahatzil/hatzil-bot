@@ -80,14 +80,15 @@
     }
   ],
   "image_index": 0,
-  "image_credit": "Pixabay / StockSnap",
+  "image_credit": "user",
   "ai_image": false,
-  "version": 1,
-  "media": "media/2026-12-09-15-v1.jpg",
+  "version": 2,
+  "media": "media/2026-12-09-15-v2.jpg",
   "tg_message_ids": [
     2175,
-    2176
+    2176,
+    2179
   ],
-  "active_message_id": 2175,
+  "active_message_id": 2179,
   "kb": 5
 }
