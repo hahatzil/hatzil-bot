@@ -24,9 +24,9 @@ def scene_prompt(d, i):
     s = d["scenes"][i]
     cast = d.get("cast_en", "")
     return (f"Create a vertical 9:16 photo: {s['prompt']}. {cast} "
-            "Style: looks like a cheap staged stock photo shot on an inexpensive point-and-shoot digital camera: "
-            "flat direct flash, slightly washed-out colors, mild noise, everything in focus, no cinematic blur, "
-            "ordinary unglamorous Israeli setting. Real-looking ordinary people, looking straight into the camera. "
+            "Style: candid, gritty documentary news photo: natural or existing indoor light, slight grain, "
+            "no flash, no studio light, no glossy stock look, natural depth of field without heavy blur, "
+            "ordinary unbeautified Israeli setting. Realistic ordinary people caught mid-moment, not posing. "
             "Keep the same people, faces and clothes as in the previous images of this chat. "
             "Leave the lower third of the frame calm (a caption goes there). No text, no logos, no famous people.")
 
