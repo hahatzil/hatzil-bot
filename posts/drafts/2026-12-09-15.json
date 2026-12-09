@@ -1,6 +1,6 @@
 {
   "id": "2026-12-09-15",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T19:00:00+02:00",
   "story_url": "https://www.timesofisrael.com/latest/",
   "section": "פוליטיקה",
@@ -13,5 +13,81 @@
     "office hallway walking"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Medium close-up of a man in his 50s in a slightly wrinkled suit walking down a plain institutional corridor, mid-bite into a burekas, glancing sideways as if he heard his name, existing fluorescent hallway light, candid gritty documentary news photo, slight grain, natural depth of field, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermark, no real or famous people"
+  "ai_prompt": "Medium close-up of a man in his 50s in a slightly wrinkled suit walking down a plain institutional corridor, mid-bite into a burekas, glancing sideways as if he heard his name, existing fluorescent hallway light, candid gritty documentary news photo, slight grain, natural depth of field, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermark, no real or famous people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd0c9e79d075c4a82a412b7d935ac73a92c224a8757418c4d75c387aab9322c3bfb707e19be01c915c4d8aeedebf804ad636222b8233278b68cbd8a9fd3310472_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g9514f716971c3a780228ebe195f1b71ce3b37244dd51d9c362c559d741259eb19389af598c2736a26f3734fa3d2a6034e6bca89aa15af309a6479af2fb519b3d_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/g86c3b8892c749ef4ba452796786c0f929a5323654280a9ab88542b0ba05450e8eef2144c6107925ca74fd0917333b41515172e41ce126284874b1700a8e00e17_1280.jpg",
+      "credit": "Pixabay / Altnet"
+    },
+    {
+      "url": "https://pixabay.com/get/g79329145b9309345beae65847e8faadc704e258296d080caf47524f5342c8a1586122ad1ea668d5e2a42e4167d08b9a7c4e60fe54cc2aa44862608bacea1e655_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/ge9a0c42e3883510bcd8c948e40a29e5b8c1c3be85f61a50bed40a70e84212c6d22a889381dc99ebee686fc7284946b4695ec00bf6597e5face64e49b6c1bc719_1280.jpg",
+      "credit": "Pixabay / ArtTower"
+    },
+    {
+      "url": "https://pixabay.com/get/g719b683dd6017f2d26d44c35d35cfd364cfc60b420f8755a6af6e5cbf57ae170406b79888a4ebe950ab5f2466214c26e62b8f052aa78b429a2a107e6f3da8b3a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g44a1563c1568bb9f8fcb7aa6c8df8cbb5f6c7e57af20c2ccddc3bb85127e083811af3dbde4fdee82802044cce484b24b995abb4ec020cabf1eecfc2e632e2f9c_1280.jpg",
+      "credit": "Pixabay / amurpb"
+    },
+    {
+      "url": "https://pixabay.com/get/ga7731e12af3aa922e325d6e6211b3741a2244a0117401ce0b6fec28fe523c87091fc34d31398f5e8555463af19789c913f5e07b67b80440606243ebf5d9ddb28_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g16fa51e496d12300fef39427cae5992e3e60e22f75b6d711ef3966537ce91354e1324df8088d15418b7fedf004482bb1141bf162abb7b821c3113f3d69ba3114_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gd07f9cbe0e8f3f95779e872e51d863730b4ae95a0a8db48f0cce5a617a628339c7ad878a747f3c81f9c24f478f94ecee7d6320b1cff49faff6452a431ff1b953_1280.jpg",
+      "credit": "Pixabay / FotografieLink"
+    },
+    {
+      "url": "https://pixabay.com/get/g7e8fdfad309295da694d6d600cfd0ebea06e44537c0f70a77fe5ccb5c05a10b4d72d0b9297355bfe3749da1a4fa6697d71fecd6fcf8938b841c9a72f8a91bfe0_1280.jpg",
+      "credit": "Pixabay / Lichtpuenktchen"
+    },
+    {
+      "url": "https://pixabay.com/get/g78a2fceb42ef846b82b2747b14bfba8fd34ce6d13211ef65c3c35b5b003a336f4b7ca35581b9d3d3854bfda97778f9ea8aa89148b640de47761fb3d779c8c8e0_1280.jpg",
+      "credit": "Pixabay / aleksandravitorovic"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Medium%20close-up%20of%20a%20man%20in%20his%2050s%20in%20a%20slightly%20wrinkled%20suit%20walking%20down%20a%20plain%20institutional%20corridor%2C%20mid-bite%20into%20a%20burekas%2C%20glancing%20sideways%20as%20if%20he%20heard%20his%20name%2C%20existing%20fluorescent%20hallway%20light%2C%20candid%20gritty%20documentary%20news%20photo%2C%20slight%20grain%2C%20natural%20depth%20of%20field%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermark%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Medium%20close-up%20of%20a%20man%20in%20his%2050s%20in%20a%20slightly%20wrinkled%20suit%20walking%20down%20a%20plain%20institutional%20corridor%2C%20mid-bite%20into%20a%20burekas%2C%20glancing%20sideways%20as%20if%20he%20heard%20his%20name%2C%20existing%20fluorescent%20hallway%20light%2C%20candid%20gritty%20documentary%20news%20photo%2C%20slight%20grain%2C%20natural%20depth%20of%20field%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermark%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Medium%20close-up%20of%20a%20man%20in%20his%2050s%20in%20a%20slightly%20wrinkled%20suit%20walking%20down%20a%20plain%20institutional%20corridor%2C%20mid-bite%20into%20a%20burekas%2C%20glancing%20sideways%20as%20if%20he%20heard%20his%20name%2C%20existing%20fluorescent%20hallway%20light%2C%20candid%20gritty%20documentary%20news%20photo%2C%20slight%20grain%2C%20natural%20depth%20of%20field%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermark%2C%20no%20real%20or%20famous%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StockSnap",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-15-v1.jpg",
+  "tg_message_ids": [
+    2175,
+    2176
+  ],
+  "active_message_id": 2175,
+  "kb": 5
 }
