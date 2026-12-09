@@ -1,6 +1,6 @@
 {
   "id": "2026-12-09-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T07:40:00+02:00",
   "story_url": "https://www.jpost.com/onlybody/article/917262",
   "section": "מחקר",
@@ -13,5 +13,81 @@
     "living room couch"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A heavyset Israeli man in his late 50s sitting on a worn living room couch, mid-rant, hands raised in exasperation, looking straight at the camera, while a young researcher with a clipboard sits beside him looking exhausted, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people"
+  "ai_prompt": "A heavyset Israeli man in his late 50s sitting on a worn living room couch, mid-rant, hands raised in exasperation, looking straight at the camera, while a young researcher with a clipboard sits beside him looking exhausted, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gba81a161c6eccb1cf1a99d51ed55660bf71b726782ff08debfc3a67511438b6bcd3ae4e16114eb6b99002a82e549b89cedb818a46faa5295add38232abc6eb42_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/g6a41ba0ba6b98c7abb11490517cd977c77548f8af4b52d326b39c49b9e8c49e6a69a00867877c67d488277829f7f98db_1280.jpg",
+      "credit": "Pixabay / ecoyou"
+    },
+    {
+      "url": "https://pixabay.com/get/g52e2545e9175602a5c504ce3f91589c11e557b2b8c58cacfd7868a64fd3ec57a0464143bac430f119acc632ef49cc8159814800bce9518d11ec115dd9dcfe841_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g0186603b994f98e9627f5940db56cb9fa8b25aeac6b24e3ac41cf27e4d224192081bf435b2b2459225ffbf610df06e17a403ff076a951e1bed8e6906a44749b2_1280.jpg",
+      "credit": "Pixabay / moshehar"
+    },
+    {
+      "url": "https://pixabay.com/get/gaea7355de8f7a114ef6e20d499a366aa8febb0865d1718935ec79a035105ccfcd52483742b33c85feb81611c0d4852e1_1280.jpg",
+      "credit": "Pixabay / JamesDeMers"
+    },
+    {
+      "url": "https://pixabay.com/get/g9f33490d3efcf6a869444b777d33af6660856560b9adeb0dddea52cec312e118fe2e027f045585cb2eb48a1d3132f5d0a936653054803528200eb9e1e4b6e0fb_1280.jpg",
+      "credit": "Pixabay / leemelina08"
+    },
+    {
+      "url": "https://pixabay.com/get/gde460eccdd938aaf27836c0c0db24ef7940450a9595c0bbd0bdafe642ea8d57151a205a213142b91a3ce250e96c0400a7befe07677d44ccc93a3e0de742fcded_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://pixabay.com/get/ga1ac050c266791d10573a67bb59e3735f96edf8cffa3d190b53982f97650f6cd0b7b3bb9c5fc5a587f5f27b29ad7cfe44dca7548cdecb87eba8e68e127ef0e94_1280.jpg",
+      "credit": "Pixabay / kaboompics"
+    },
+    {
+      "url": "https://pixabay.com/get/g08cd38ee5b5638590c8aabeede350a89c96a25f01b01c61c203d9394c4d791a38138d0ae79268a0e15a2e2dbeaf3f0a71681d5e03b2d9d88d5cdc1edbe11e765_1280.jpg",
+      "credit": "Pixabay / nathan-osman"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a41081fa1ad062302ce78d6aab17a10920e964e8d26e5ab8739dd6e9df0833a21e864246316ef2ba1ad25d44bd9e61d7055b567f9f44bf875f5555a88df29c1_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g1803f3f8bfd8bcfc31a8cd95da961960d3828174a89d7e7283d6cd83fbd25beaee661252ddea57a076fb88df2196d76ed05229ebefa263f55957dfe20b84e698_1280.jpg",
+      "credit": "Pixabay / This_is_Engineering"
+    },
+    {
+      "url": "https://pixabay.com/get/g82337a8b2193af3b276fafc89f86a9cf51cee2165b1e3602e6c703797ec5cc30814b170a96cd90e817b90b4a3e66a5e6b3dc074f794027ee9e384a35c9a7b11c_1280.jpg",
+      "credit": "Pixabay / rahucare"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20heavyset%20Israeli%20man%20in%20his%20late%2050s%20sitting%20on%20a%20worn%20living%20room%20couch%2C%20mid-rant%2C%20hands%20raised%20in%20exasperation%2C%20looking%20straight%20at%20the%20camera%2C%20while%20a%20young%20researcher%20with%20a%20clipboard%20sits%20beside%20him%20looking%20exhausted%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20heavyset%20Israeli%20man%20in%20his%20late%2050s%20sitting%20on%20a%20worn%20living%20room%20couch%2C%20mid-rant%2C%20hands%20raised%20in%20exasperation%2C%20looking%20straight%20at%20the%20camera%2C%20while%20a%20young%20researcher%20with%20a%20clipboard%20sits%20beside%20him%20looking%20exhausted%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20heavyset%20Israeli%20man%20in%20his%20late%2050s%20sitting%20on%20a%20worn%20living%20room%20couch%2C%20mid-rant%2C%20hands%20raised%20in%20exasperation%2C%20looking%20straight%20at%20the%20camera%2C%20while%20a%20young%20researcher%20with%20a%20clipboard%20sits%20beside%20him%20looking%20exhausted%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / RyanMcGuire",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-02-v1.jpg",
+  "tg_message_ids": [
+    2136,
+    2137
+  ],
+  "active_message_id": 2136,
+  "kb": 5
 }

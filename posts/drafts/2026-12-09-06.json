@@ -1,6 +1,6 @@
 {
   "id": "2026-12-09-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T07:40:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -13,5 +13,81 @@
     "customer service desk"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A man in his 40s leaning casually over a customer service counter holding up one finger in a 'just one second' gesture, grinning at the camera, while a long line of annoyed people stands behind him in a fluorescent-lit office, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people"
+  "ai_prompt": "A man in his 40s leaning casually over a customer service counter holding up one finger in a 'just one second' gesture, grinning at the camera, while a long line of annoyed people stands behind him in a fluorescent-lit office, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8e8f61ca3338a8ba1d7d205493338b58cdae2eb7f85e9c3a2c1156fed5b718d58fecbc3ac562cf257713530fbcdf7727e5ff11bcf9ab00232b877af76bed9049_1280.jpg",
+      "credit": "Pixabay / protowink"
+    },
+    {
+      "url": "https://pixabay.com/get/gbf9e5e751d72fb889088ba00a03dccef23e5a62870ca05a1463792e02e497656d400fd44adcf0de8369ddb84dae284f06e97ece5a263f58f914be0af13d89718_1280.jpg",
+      "credit": "Pixabay / aykapog"
+    },
+    {
+      "url": "https://pixabay.com/get/g8bc945a7fa99b6d7a3e21ef4165d74f79583352e64ccf70268445a22b8afabc49d67fee042613ec208cb1ca58b532bfb7e4eccf5fd2c9b794cf5a67652851851_1280.jpg",
+      "credit": "Pixabay / Rodrigo_SalomonHC"
+    },
+    {
+      "url": "https://pixabay.com/get/g9e140ffff7cbecd09e918713667472241f4f5f81859792bc85726669257f372db4ae5c30226e11a5976bc734998e65b1d33a065fba114f4e59b9b135d04528dc_1280.jpg",
+      "credit": "Pixabay / frank2016wang"
+    },
+    {
+      "url": "https://pixabay.com/get/gaf5e769d7fcea00f1a2356280a374ac21f23d08afe16acd81834fbd873fa9c37da78dde2e8e6905879ae94406c2f69924e3575b7196199578f36de830d7624e4_1280.jpg",
+      "credit": "Pixabay / Vilkasss"
+    },
+    {
+      "url": "https://pixabay.com/get/gf48a7f4149a35568ad5ad0e456c64ed3add81d3e53a1557412b6945d9e5e6c5638aac1b29d5e9d6358fbdfc9cd6d2fcf2d9f79c4fee86afa24262afe38c578ad_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g8067d6e1c925da2f953a7d17135195367ea272b15ea0ece2cc782eada87500d70a377102e34e99115914ea2eaad6c78be1892ab8dfe11b62b2eba815e550d896_1280.jpg",
+      "credit": "Pixabay / Vladvictoria"
+    },
+    {
+      "url": "https://pixabay.com/get/g74ab038a0f88c9fb33d7cbe4257d58e86b65b9d627d4968857c85020bf851dbed4a72b40a78d0a6fe7f01e67b41297a45e61f7bbc0c164cae42815cdb0b2d0ab_1280.jpg",
+      "credit": "Pixabay / freestocks-photos"
+    },
+    {
+      "url": "https://pixabay.com/get/g9889a6c1db7bbde88debce8f176c039303b5c29e906fbba0abcf73f87e5dc1a3f5e8ea14f28471217fe0943c406c4cdbdd32d6d751ed0fb4dbd251577bcceba8_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g052348c27167ffb04c43dc0226cb192bb566c368cffdc5fe8d7c6e06628d3a2e86dde4df5bc6310f706505fabb14a1445bcdabe4b94893aa4ddf5db26297815d_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/gdbd1dec33da8bad42660787d8406d276f26897186b560c63924adfa35e24789b4f097e82a28b8e905935b00a77f91a3d23a13da775476eed14c97821c901d735_1280.jpg",
+      "credit": "Pixabay / freestocks-photos"
+    },
+    {
+      "url": "https://pixabay.com/get/gf47a972929ecb2983e941a8b53f0682e782ef25196bac166155ec27357add2d7ba95afc8894c905af4c77a4e7469c9ca03c9e4be035ad2ded95a85b30ed5c236_1280.jpg",
+      "credit": "Pixabay / Rodrigo_SalomonHC"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20man%20in%20his%2040s%20leaning%20casually%20over%20a%20customer%20service%20counter%20holding%20up%20one%20finger%20in%20a%20%27just%20one%20second%27%20gesture%2C%20grinning%20at%20the%20camera%2C%20while%20a%20long%20line%20of%20annoyed%20people%20stands%20behind%20him%20in%20a%20fluorescent-lit%20office%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20man%20in%20his%2040s%20leaning%20casually%20over%20a%20customer%20service%20counter%20holding%20up%20one%20finger%20in%20a%20%27just%20one%20second%27%20gesture%2C%20grinning%20at%20the%20camera%2C%20while%20a%20long%20line%20of%20annoyed%20people%20stands%20behind%20him%20in%20a%20fluorescent-lit%20office%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20man%20in%20his%2040s%20leaning%20casually%20over%20a%20customer%20service%20counter%20holding%20up%20one%20finger%20in%20a%20%27just%20one%20second%27%20gesture%2C%20grinning%20at%20the%20camera%2C%20while%20a%20long%20line%20of%20annoyed%20people%20stands%20behind%20him%20in%20a%20fluorescent-lit%20office%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / protowink",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-06-v1.jpg",
+  "tg_message_ids": [
+    2144,
+    2145
+  ],
+  "active_message_id": 2144,
+  "kb": 5
 }

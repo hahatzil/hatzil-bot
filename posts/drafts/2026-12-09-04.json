@@ -1,6 +1,6 @@
 {
   "id": "2026-12-09-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T07:40:00+02:00",
   "story_url": "https://www.timesofisrael.com/israel-urges-faster-shift-to-advanced-encryption-after-ai-finds-weaknesses/",
   "section": "סייבר",
@@ -13,5 +13,81 @@
     "government office desk"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A balding government clerk in his 50s in a drab office pointing proudly at an old beige computer monitor with a laminated yellow sticky note taped to it, looking at the camera, piles of folders on the desk, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people"
+  "ai_prompt": "A balding government clerk in his 50s in a drab office pointing proudly at an old beige computer monitor with a laminated yellow sticky note taped to it, looking at the camera, piles of folders on the desk, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gfec072926665dd52983419454df5de697b024684c6c7c2a2071dba94cb5f3ff3fc92e275c93e5de473b8e8378c63e784ec95204fb42cea1c25e45e350d0d9282_1280.jpg",
+      "credit": "Pixabay / Mariakray"
+    },
+    {
+      "url": "https://pixabay.com/get/g6d0128fc6be142018b091f40738630caee8ed9cf60a5c1406f314558e93f287013a0e2ed7b3ba43ea1dcf134c950a4d2186d87baa8259bc2c22247a2435df49e_1280.jpg",
+      "credit": "Pixabay / andreas160578"
+    },
+    {
+      "url": "https://pixabay.com/get/ga2214bde99c066395d421ab95bd3b5a879c0f5ab7ff4c16c0a388c78ebfcfeb22d718fb6ee1d1715eccd514d15fb66d4c4425079f090e41cd043f1ebaaa552d0_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://pixabay.com/get/gabea844073ba4c981c767a48ed49f431b30d6eab3b03ea0d46b63ebb91c49218b8b5774bb0802fd9004095a5e4ca805b83ffbd5aa88cdc05f01158408427cafa_1280.jpg",
+      "credit": "Pixabay / RoyBuri"
+    },
+    {
+      "url": "https://pixabay.com/get/g14e859cb5ee35da8ab947c238235882f1eb04f1588e1b02380ebc5e7954b8877b2d7f90bf190aa64361dc02a5fce98e3f9a5380d27b9b8430f6cc840ef45c2e4_1280.jpg",
+      "credit": "Pixabay / ludi"
+    },
+    {
+      "url": "https://pixabay.com/get/gaf40d5dccdcab9ea1b72bae8ddf0162147e372c245698c7837a529475eaaf4b10a70c7e110c5b5466879ef13ff9435a6_1280.jpg",
+      "credit": "Pixabay / WikiImages"
+    },
+    {
+      "url": "https://pixabay.com/get/g608c88d2585849e58f5e110acd82f25fe67edb47bcf1086c901d6436850af6ae6a44f5576dde19c2d9572e4c49317edd03894ba2af6feb63a9708e4ec0be2234_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g9e66cfb5d3eef4df08543af72ef2543c01ab7856204d604e3b534b2cf95593e7f7f2092114996ccaa3b5b540de49a808_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g3a80ab54d57ae81ac2d3d69a2ebb9c9e625633c4d321c2869b4ade46d04f8a00aeb4d6b586affe19ee987baa238f7bd77dd3af44e3d7f1398b7d139525587e50_1280.jpg",
+      "credit": "Pixabay / rickbella"
+    },
+    {
+      "url": "https://pixabay.com/get/ge0c227989cd6c032956080e324f6f2a86e5b2754a2d5d8ad61381cfcb1e78b0944bfe6d36337ba139339eb836dca9cc1ace4886347628f0a5c6fa77593f4ffca_1280.jpg",
+      "credit": "Pixabay / fahimxyz"
+    },
+    {
+      "url": "https://pixabay.com/get/g2ea1710e11a7fb6a60bb344c847921f90b1671f637e8475b01059b9b9379d5fe411dd4383389e3863c4e5484641ba488dd858d1f6b4d96e4176f4ea5b5edee5d_1280.jpg",
+      "credit": "Pixabay / SSidde"
+    },
+    {
+      "url": "https://pixabay.com/get/gb586cf76949e56a9e2bb6009b18d0cf40f368461541bff73d57e853e50aa89d1ac83a5aca188b41f16852c0b43a70e41f19a61bf8e02ffa243b935bd071a2664_1280.jpg",
+      "credit": "Pixabay / vjkombajn"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20balding%20government%20clerk%20in%20his%2050s%20in%20a%20drab%20office%20pointing%20proudly%20at%20an%20old%20beige%20computer%20monitor%20with%20a%20laminated%20yellow%20sticky%20note%20taped%20to%20it%2C%20looking%20at%20the%20camera%2C%20piles%20of%20folders%20on%20the%20desk%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20balding%20government%20clerk%20in%20his%2050s%20in%20a%20drab%20office%20pointing%20proudly%20at%20an%20old%20beige%20computer%20monitor%20with%20a%20laminated%20yellow%20sticky%20note%20taped%20to%20it%2C%20looking%20at%20the%20camera%2C%20piles%20of%20folders%20on%20the%20desk%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20balding%20government%20clerk%20in%20his%2050s%20in%20a%20drab%20office%20pointing%20proudly%20at%20an%20old%20beige%20computer%20monitor%20with%20a%20laminated%20yellow%20sticky%20note%20taped%20to%20it%2C%20looking%20at%20the%20camera%2C%20piles%20of%20folders%20on%20the%20desk%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Mariakray",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-04-v1.jpg",
+  "tg_message_ids": [
+    2140,
+    2141
+  ],
+  "active_message_id": 2140,
+  "kb": 5
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-09-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T07:40:00+02:00",
   "story_url": "https://www.thestar.com.my/news/world/2026/12/03/chinese-automaker-chery-leads-israel039s-car-sales-in-jan-nov",
   "section": "תחבורה",
@@ -13,5 +13,81 @@
     "man car dealership"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli man in his late 30s standing proudly next to a shiny new compact SUV in a cluttered auto repair garage, looking at the camera, while an older mechanic in overalls inspects the car with a magnifying glass like an antique, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people"
+  "ai_prompt": "An Israeli man in his late 30s standing proudly next to a shiny new compact SUV in a cluttered auto repair garage, looking at the camera, while an older mechanic in overalls inspects the car with a magnifying glass like an antique, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gdb296c51fdc4c176bcadfa09b09ad0d926c730fe9b191fd3d6258e4ef85826169d9c7d4468e77fd21de88eb8c7dc0e00e9cc4607eec82a66d5f90f15d2eb7f63_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/g6652e55d5c11a296be49a25ac052efec1652f5c7e42a48af8a3c204faea336869be9184447ca4fa1ae1b290c0b79591a27eddc11291316ea8ad36caee4d10614_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g0a2ee03bcdb9a4b66713d3938849aac812e7a43b6ee4a6a40cc47c93187366fbee90c0125abaadb396f9bd1ca77d712f62f85e1d0a19a379805c9b22b314965d_1280.jpg",
+      "credit": "Pixabay / gabriellepapalia"
+    },
+    {
+      "url": "https://pixabay.com/get/gf2b4e2a5def3c82e645bd2c902e9ba403ae58001a9213edaa72042ad3d1dffc6f3e7c71066a6ee1f2feb3fce6570a8d4e425ee0930e19bc3713ab16aa9c8bac1_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e7a177af1694a03b13ac4f894e3c7cbe5ddd5c2fd55a5ab15dc6931383d4fdf4d468142f3f29b0c464ef152b65363e7e2373b0644e8801bbeb4432bd1059a5f_1280.jpg",
+      "credit": "Pixabay / MabelAmber"
+    },
+    {
+      "url": "https://pixabay.com/get/gaf94e42463776439b9308bd6df2cb2610fccedf3a564274b066722cbe8f5178db723fa1761e1e45e29d5ac6f5bae3c3c6a1d2f3e12bb65bd724d40cdb5f00ee7_1280.jpg",
+      "credit": "Pixabay / gabriellepapalia"
+    },
+    {
+      "url": "https://pixabay.com/get/g8de202b726c0d9c3fa243a80464a485fb8326d5fe014835b8267eef48780e788c38b51173994adcd2bc3054b6a320e29116aa7930f80969acfdb7792ec6d6b7c_1280.jpg",
+      "credit": "Pixabay / mibro"
+    },
+    {
+      "url": "https://pixabay.com/get/g33f278c2d5faaa3ffca6e7b82e60ce227db8c7be083ecad43a7dcd11fd4f787cc97f28602dd5de3e950a65f1fab2c9e4bc1e9fada598e3bbd783630c03c29251_1280.jpg",
+      "credit": "Pixabay / Ralf1403"
+    },
+    {
+      "url": "https://pixabay.com/get/g40c9aa2f2c85e6bc420f4530d77764e9ec60b26dbebc1ad7158df7a815a907eb535222ce77888b6514bd2453011b9398d8824279d953ae8eebd0bf18cc47a98e_1280.jpg",
+      "credit": "Pixabay / Icsilviu"
+    },
+    {
+      "url": "https://pixabay.com/get/g27c6d0ab150f7b65221ddeaad834cff5069c19674c1c94b4761226131c3d246c36a6df1d3f5b93810b66544e86d8e88f29d0f350581d4f8b8e76d1e61b82e703_1280.jpg",
+      "credit": "Pixabay / SplitShire"
+    },
+    {
+      "url": "https://pixabay.com/get/ge6c116f4364f56fb1bbeb8ed532edbde5bf9c59f9fb9fb17ae1e6d7644a299c60a5d69213b6a70ebe092317ff1457e30ef7419b232e5aedc1e187d6289641614_1280.jpg",
+      "credit": "Pixabay / Simon"
+    },
+    {
+      "url": "https://pixabay.com/get/g1c31914973c785a8896c0424a138cbb66848adfc86c98cc0efda45fda59ea1cc8f4fcbbe4092097811c64f6e913f95c4ee5c1814314fab185625ac996da76b56_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%20late%2030s%20standing%20proudly%20next%20to%20a%20shiny%20new%20compact%20SUV%20in%20a%20cluttered%20auto%20repair%20garage%2C%20looking%20at%20the%20camera%2C%20while%20an%20older%20mechanic%20in%20overalls%20inspects%20the%20car%20with%20a%20magnifying%20glass%20like%20an%20antique%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%20late%2030s%20standing%20proudly%20next%20to%20a%20shiny%20new%20compact%20SUV%20in%20a%20cluttered%20auto%20repair%20garage%2C%20looking%20at%20the%20camera%2C%20while%20an%20older%20mechanic%20in%20overalls%20inspects%20the%20car%20with%20a%20magnifying%20glass%20like%20an%20antique%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%20late%2030s%20standing%20proudly%20next%20to%20a%20shiny%20new%20compact%20SUV%20in%20a%20cluttered%20auto%20repair%20garage%2C%20looking%20at%20the%20camera%2C%20while%20an%20older%20mechanic%20in%20overalls%20inspects%20the%20car%20with%20a%20magnifying%20glass%20like%20an%20antique%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / RyanMcGuire",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-03-v1.jpg",
+  "tg_message_ids": [
+    2138,
+    2139
+  ],
+  "active_message_id": 2138,
+  "kb": 5
 }

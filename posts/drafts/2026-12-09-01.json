@@ -1,6 +1,6 @@
 {
   "id": "2026-12-09-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T07:40:00+02:00",
   "story_url": "https://www.ice.co.il/finance/news/article/1140326",
   "section": "כלכלה",
@@ -13,5 +13,81 @@
     "woman grocery shopping"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A middle-aged Israeli woman standing at an open supermarket dairy fridge, holding a small tub of cottage cheese in one hand and a phone showing a rising chart in the other, smiling smugly at the camera, harsh fluorescent light, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people"
+  "ai_prompt": "A middle-aged Israeli woman standing at an open supermarket dairy fridge, holding a small tub of cottage cheese in one hand and a phone showing a rising chart in the other, smiling smugly at the camera, harsh fluorescent light, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g665738014847cb8702ee29e9254ae95181df98e307bb565a03a459575bf3b078b2b22111e48313cf6c542aa7c4873df2e3196b571c92b0bc8058918c1e7b82c6_1280.jpg",
+      "credit": "Pixabay / Squirrel_photos"
+    },
+    {
+      "url": "https://pixabay.com/get/g23bcbbd0b16c924e0ffa1de4695a63119ef5f293b0d7e1abc71a52c24fccbb5f922cbd9843789679d62222adf66e460a9dc49defd14cdaadbd1a2651c51fbc6f_1280.jpg",
+      "credit": "Pixabay / IqbalStock"
+    },
+    {
+      "url": "https://pixabay.com/get/g9bacb5791b183a25e0e06ea4e79baefdc73ee3de5b193b3a9dc3c8daa8e21aaab08fb66ccfe789c439d779390daf30f6945017bc55d62c157a1284ef0d29bb64_1280.jpg",
+      "credit": "Pixabay / Antonio_Cansino"
+    },
+    {
+      "url": "https://pixabay.com/get/gbe7cabd73706239ec2c9230624943186d69793ba4dc0139ce8a9f3885ffbca4eb3d8a28a77e6e5504dfac157e9386883fb84fdc90fc5430d85da2f1538d68dfd_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g3ebcf58f815c4c341d76a8e505bf276d90e0c0dd93d2a6723bcebdc45b824d21514753bb144e6717c9a20506c58124a48ea49784b38e90f3d92d8693bf53851a_1280.jpg",
+      "credit": "Pixabay / sergeitokmakov"
+    },
+    {
+      "url": "https://pixabay.com/get/gd85c52f1e1d802030826930d14df044e20c0149fc8073bfb566adc7dc8d95115b32042a6eddee7a3b7e6c9d9c663d495051b178cbc260b6926f206bba0df4414_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd8be0931f46708b765785fc883d0baa64ad084762bc504c723f2d73377e2b0da3c4f1829fcab51ab5ab6dcd4974a4ad4aaf586f50d96acc3d13ef8032c5f16b_1280.jpg",
+      "credit": "Pixabay / AlbanyColley"
+    },
+    {
+      "url": "https://pixabay.com/get/g3000d7d9a83062b23e281755e5832b2cf603e12481294a337fe234235f3767721b89d42863f71132c3ef4e46da0e78c738b50c47cf3687795dd71e96387592d6_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g4c7139b570d7e1456866893ea2aec2aebb0f764d131ae83b8fb81ff7723dbe2ad7f01c99799cf15210881457c67238b09ccc386e4074708e804659c6ebeb2eaf_1280.jpg",
+      "credit": "Pixabay / Feygrace"
+    },
+    {
+      "url": "https://pixabay.com/get/gace9d7d20ef246fb86d6f9dec98c6edb4824827f5469bb171f1b6deb8eaf48d59f933d34d6798f4aa1d9cf5c9fac21e9fdd4d2248286f868045c6677a0101146_1280.jpg",
+      "credit": "Pixabay / ElasticComputeFarm"
+    },
+    {
+      "url": "https://pixabay.com/get/gd786d85f64fd4e5a8d9d4863668086a3c824b9d85992017f232b9e2db14edcc4abfa71093bd5156bcae920828268c805c7f5be37837c1c12deff35a3bcd724de_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/g525fa04ce187d04cf608467f0d7a6361fc4fcea1dff74f12929986aad7a79270b104f663bf2b100a27a069531b15645dfee86a7995f8ce6bf655e0d4d73f0ef9_1280.jpg",
+      "credit": "Pixabay / kc0uvb"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20woman%20standing%20at%20an%20open%20supermarket%20dairy%20fridge%2C%20holding%20a%20small%20tub%20of%20cottage%20cheese%20in%20one%20hand%20and%20a%20phone%20showing%20a%20rising%20chart%20in%20the%20other%2C%20smiling%20smugly%20at%20the%20camera%2C%20harsh%20fluorescent%20light%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20woman%20standing%20at%20an%20open%20supermarket%20dairy%20fridge%2C%20holding%20a%20small%20tub%20of%20cottage%20cheese%20in%20one%20hand%20and%20a%20phone%20showing%20a%20rising%20chart%20in%20the%20other%2C%20smiling%20smugly%20at%20the%20camera%2C%20harsh%20fluorescent%20light%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20woman%20standing%20at%20an%20open%20supermarket%20dairy%20fridge%2C%20holding%20a%20small%20tub%20of%20cottage%20cheese%20in%20one%20hand%20and%20a%20phone%20showing%20a%20rising%20chart%20in%20the%20other%2C%20smiling%20smugly%20at%20the%20camera%2C%20harsh%20fluorescent%20light%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Squirrel_photos",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-01-v1.jpg",
+  "tg_message_ids": [
+    2134,
+    2135
+  ],
+  "active_message_id": 2134,
+  "kb": 5
 }

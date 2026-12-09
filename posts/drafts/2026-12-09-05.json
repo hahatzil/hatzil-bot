@@ -1,6 +1,6 @@
 {
   "id": "2026-12-09-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T07:40:00+02:00",
   "story_url": "",
   "section": "תעופה",
@@ -13,5 +13,81 @@
     "boarding pass hand"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A long crowded queue of Israeli travelers with rolling carry-on suitcases standing in front of a closed airport boarding gate, a woman in her 40s near the front of the line looking at the camera with determined pride, rows of empty seats behind them, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people"
+  "ai_prompt": "A long crowded queue of Israeli travelers with rolling carry-on suitcases standing in front of a closed airport boarding gate, a woman in her 40s near the front of the line looking at the camera with determined pride, rows of empty seats behind them, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g979d537ef8a076d6ef4f585b1643625a8925b0fa2d3ec98a232bc5a91a838f608188ecadfc1023cbf0c170f013d5bfd2526495be8d9830b5de22a2dabb62318c_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g25c640ce3bcc20d000ffd780c6caaa3c3620b3a3d3a3ec269e93affb7a9a1e13928b2d8fb44ff3747b96eb069b01ed8dc83157df5c5ddecc60ce9815b1aeaa79_1280.jpg",
+      "credit": "Pixabay / Mindseyes"
+    },
+    {
+      "url": "https://pixabay.com/get/g4121d32fddfbcb76389d5dc06abdb9b9ea55de14e4af24f3bad30245239d1c89378dc084e2c737134e379aaef2fac8e8bad6a761593834bd9106ca48f3822fc4_1280.jpg",
+      "credit": "Pixabay / JoshuaWoroniecki"
+    },
+    {
+      "url": "https://pixabay.com/get/g0a12a107abee2cb4486632df74d4d09577bdd8dfc674ded8788f3ef24806985197e31e39c9578466ce8912a269d2756ca76bb06264c08addc4062747567f14e2_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g95066e1bf2b6a84e8aaf497a59e22a8a60f2df11e6b373a7e93c22c68a0aae7b9e6d86252188efd51ff761f93d3656f40b39566870f2e76e8b8c791117bd75d1_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/gc9356460f4db3f63468d4075482fe2caf22d73f90e016d2d035105c5c0985ec0ec1de335085026758f0fd5c25f5b708616ad652ba4699854fa2b3f93d613bf26_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/gb9624cc587ae5dff7c4531e1b42bab7f8928ace44ec0c9b5f3a9409c3acfb25f0a10d2ad5ce319059fef15d94fe2eb6926f58e4b647a65b07894508ecdefc7bf_1280.jpg",
+      "credit": "Pixabay / ArminEP"
+    },
+    {
+      "url": "https://pixabay.com/get/g9ad4d4d1394a0e08d369167a7934a3cef5788a31a9ae777e07d77ec7692e89c489cd5c4a2c2f7d076afe0161f3ab90e406c21bba7ae37717486fe3e2546b92cc_1280.jpg",
+      "credit": "Pixabay / bluext2"
+    },
+    {
+      "url": "https://pixabay.com/get/ga8629f28ea4fdf4f566a82f5fac20a75d7a53ddf4ed908060a2093d4fc833e7908a5ff4b690b230595f01a75feb1aa9afb14d98522acd43aa95201568b9c0e43_1280.jpg",
+      "credit": "Pixabay / AhmadArdity"
+    },
+    {
+      "url": "https://pixabay.com/get/g7ca7aef3cabef7024e2e7547110e88663e2334f4e8984d638dbb856fdc34b25f21a13312e9c8eede192cfae4f38f815f9f3da0cf8c942624087734070bf021d0_1280.jpg",
+      "credit": "Pixabay / viarami"
+    },
+    {
+      "url": "https://pixabay.com/get/gcee036e7677e10f151258adc217fa01ecc2b6fe7ed3dea5c46c438893e1858d0d6422cd79a7beb39893cc49771c96aaebc80ae8eb92657c3e865fea93e6f4294_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g8fbcf156296fa1d5f65e7a43f3a00aad01acee48872c8d979bfd7f2469e1a54080941d03c51ff2d16c99983ba59e94c119f09e49a15bb3f8085375ce840d70d4_1280.jpg",
+      "credit": "Pixabay / Monikas_Wunderwelt"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20long%20crowded%20queue%20of%20Israeli%20travelers%20with%20rolling%20carry-on%20suitcases%20standing%20in%20front%20of%20a%20closed%20airport%20boarding%20gate%2C%20a%20woman%20in%20her%2040s%20near%20the%20front%20of%20the%20line%20looking%20at%20the%20camera%20with%20determined%20pride%2C%20rows%20of%20empty%20seats%20behind%20them%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20long%20crowded%20queue%20of%20Israeli%20travelers%20with%20rolling%20carry-on%20suitcases%20standing%20in%20front%20of%20a%20closed%20airport%20boarding%20gate%2C%20a%20woman%20in%20her%2040s%20near%20the%20front%20of%20the%20line%20looking%20at%20the%20camera%20with%20determined%20pride%2C%20rows%20of%20empty%20seats%20behind%20them%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20long%20crowded%20queue%20of%20Israeli%20travelers%20with%20rolling%20carry-on%20suitcases%20standing%20in%20front%20of%20a%20closed%20airport%20boarding%20gate%2C%20a%20woman%20in%20her%2040s%20near%20the%20front%20of%20the%20line%20looking%20at%20the%20camera%20with%20determined%20pride%2C%20rows%20of%20empty%20seats%20behind%20them%2C%20cheap%20digital-camera%20stock-photo%20look%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20not%20cinematic%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 652234",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-05-v1.jpg",
+  "tg_message_ids": [
+    2142,
+    2143
+  ],
+  "active_message_id": 2142,
+  "kb": 5
 }
