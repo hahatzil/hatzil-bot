@@ -80,14 +80,15 @@
     }
   ],
   "image_index": 0,
-  "image_credit": "Pixabay / Mariakray",
+  "image_credit": "user",
   "ai_image": false,
-  "version": 1,
-  "media": "media/2026-12-09-04-v1.jpg",
+  "version": 2,
+  "media": "media/2026-12-09-04-v2.jpg",
   "tg_message_ids": [
     2140,
-    2141
+    2141,
+    2167
   ],
-  "active_message_id": 2140,
+  "active_message_id": 2167,
   "kb": 5
 }

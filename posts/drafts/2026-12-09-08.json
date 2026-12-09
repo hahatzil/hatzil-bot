@@ -80,14 +80,15 @@
     }
   ],
   "image_index": 0,
-  "image_credit": "Pixabay / Peggy_Marco",
+  "image_credit": "user",
   "ai_image": false,
-  "version": 1,
-  "media": "media/2026-12-09-08-v1.jpg",
+  "version": 2,
+  "media": "media/2026-12-09-08-v2.jpg",
   "tg_message_ids": [
     2149,
-    2150
+    2150,
+    2168
   ],
-  "active_message_id": 2149,
+  "active_message_id": 2168,
   "kb": 5
 }
