@@ -87,8 +87,15 @@
   "tg_message_ids": [
     2175,
     2176,
-    2179
+    2179,
+    2180
   ],
   "active_message_id": 2179,
-  "kb": 5
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-09-15-r1.mp4",
+    "track": "upbeat-weekend.mp3",
+    "msg": 2180
+  }
 }
