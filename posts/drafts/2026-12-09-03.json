@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-03",
+  "status": "new",
+  "created": "2026-12-09T07:40:00+02:00",
+  "story_url": "https://www.thestar.com.my/news/world/2026/12/03/chinese-automaker-chery-leads-israel039s-car-sales-in-jan-nov",
+  "section": "תחבורה",
+  "headline": "מכוניות סיניות כבשו שליש משוק הרכב בישראל; תושב מודיעין שקנה רכב סיני לפני 11 חודשים גילה שהדגם כבר נחשב קלאסי",
+  "caption": "על רקע הזינוק במכירות הרכבים הסיניים בישראל, תושב מודיעין שהגיע למוסך לטיפול שגרתי התבשר כי הדגם שלו יצא משימוש, וכי חלקי חילוף זמינים כעת \"בעיקר דרך אספנים\". \"קניתי אותו בינואר, עם ריח של חדש,\" סיפר עידו כהן, 39. \"בנובמבר המכונאי הסתכל עליו ושאל אם אני רוצה למכור אותו למוזיאון.\"\nלדברי גורם בענף הרכב, היצרנים הסיניים משיקים בממוצע דגם חדש כל 23 יום, \"ולפעמים הדגם החדש מגיע לנמל לפני שהקודם יצא ממנו\". בסוכנות שבה קנה כהן את הרכב הציעו לו טרייד-אין משתלם, אך הבהירו כי עד שהניירת תושלם גם הרכב החדש ייחשב יד שנייה. כהן הודיע כי החליט להשאיר את המכונית, ובימים אלה הוא בודק מול משרד התחבורה אם מגיעה לו לוחית רישוי של רכב אספנות.",
+  "visual_brief": "גבר בן 39 עומד ליד רכב חדש ונוצץ במוסך, מכונאי מסתכל עליו כמו על עתיקה",
+  "image_queries": [
+    "mechanic garage car",
+    "new car keys",
+    "man car dealership"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "An Israeli man in his late 30s standing proudly next to a shiny new compact SUV in a cluttered auto repair garage, looking at the camera, while an older mechanic in overalls inspects the car with a magnifying glass like an antique, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people"
+}

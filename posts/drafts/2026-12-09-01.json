@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-01",
+  "status": "new",
+  "created": "2026-12-09T07:40:00+02:00",
+  "story_url": "https://www.ice.co.il/finance/news/article/1140326",
+  "section": "כלכלה",
+  "headline": "תנובה תצא להנפקה בשווי 12 מיליארד שקל; לראשונה, ישראלים יוכלו להרוויח מהתייקרות הקוטג'",
+  "caption": "לקראת ההנפקה המתוכננת של תנובה בבורסה בתל אביב, מעריכים בשוק ההון כי מדובר ב\"מהפכה של ממש\" עבור הצרכן הישראלי, שעד היום רק שילם על כל התייקרות. \"במשך 15 שנה הציבור עמד מול המקרר וקילל,\" אמר האנליסט ירון שטרן, 47, מבית השקעות בתל אביב. \"עכשיו הוא יעמוד מול המקרר ויחכה שהמחיר יעלה. זה שינוי תודעתי.\"\nלפי מצגת שהופצה למשקיעים, כל עלייה של שקל במחיר גביע קוטג' צפויה להוסיף כ-3% לשווי המניה. גורם בכיר בחברה ציין כי ההנהלה \"מחויבת לבעלי המניות\", ולכן נבחנת אפשרות להוציא את הגביע בגרסה של 200 גרם במחיר של 250. משקיעים קטנים כבר החלו להיערך: לדברי שטרן, לקוחות שלו ביקשו להמיר את קרן הפנסיה \"לחצי מניה ומקרר שני\".",
+  "visual_brief": "אישה מול מקרר פתוח בסופר, מחזיקה גביע קוטג' ומסתכלת על הטלפון עם גרף מניות, חיוך מרוצה",
+  "image_queries": [
+    "supermarket dairy fridge",
+    "stock chart phone",
+    "woman grocery shopping"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A middle-aged Israeli woman standing at an open supermarket dairy fridge, holding a small tub of cottage cheese in one hand and a phone showing a rising chart in the other, smiling smugly at the camera, harsh fluorescent light, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-05",
+  "status": "new",
+  "created": "2026-12-09T07:40:00+02:00",
+  "story_url": "",
+  "section": "תעופה",
+  "headline": "נוסעים בנתב\"ג נעמדו בתור לשער 50 דקות לפני תחילת העלייה למטוס; המושבים שלהם עדיין ממוספרים",
+  "caption": "כ-180 נוסעים בטיסה לאתונה התייצבו אתמול (שלישי) בתור צפוף מול שער היציאה כמעט שעה לפני תחילת העלייה, למרות שלכל אחד מהם הוקצה מראש מושב ממוספר. \"אני יודעת שיש לי 23C,\" הסבירה אורית לוי, 44, מראשון לציון, שעמדה שלישית בתור. \"אבל מה אם מישהו אחר יידע שיש לי 23C לפניי?\"\nלדברי עובדת קרקע בשער, לאחר כ-30 דקות החלו נוסעים לפתח מערכת יחסים מורכבת עם העומדים לפניהם בתור, ושלושה מהם כבר החליפו מספרי טלפון. כשנפתח סוף סוף השער, נוסעים שישבו כל הזמן בצד עלו למטוס ראשונים, מאחר שהקריאה הראשונה הייתה לשורות האחוריות. לוי, שנשארה אחרונה בתור, הודיעה כי בטיסה חזור תגיע לשער כבר ביום ההמראה הקודם.",
+  "visual_brief": "תור ארוך וצפוף של נוסעים עם מזוודות טרולי מול דלפק שער סגור, אישה בראש התור מחייכת למצלמה",
+  "image_queries": [
+    "airport gate queue",
+    "rolling suitcase line",
+    "boarding pass hand"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A long crowded queue of Israeli travelers with rolling carry-on suitcases standing in front of a closed airport boarding gate, a woman in her 40s near the front of the line looking at the camera with determined pride, rows of empty seats behind them, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people"
+}

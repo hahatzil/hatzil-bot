@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-04",
+  "status": "new",
+  "created": "2026-12-09T07:40:00+02:00",
+  "story_url": "https://www.timesofisrael.com/israel-urges-faster-shift-to-advanced-encryption-after-ai-finds-weaknesses/",
+  "section": "סייבר",
+  "headline": "מערך הסייבר קרא לארגונים לעבור להצפנה מתקדמת מפני בינה מלאכותית; במשרד ממשלתי החליפו את הסיסמה 123456 ל-1234567",
+  "caption": "מערך הסייבר הלאומי הודיע השבוע כי על ארגונים בישראל להאיץ את המעבר לשיטות הצפנה מתקדמות, לאחר שמודלים של בינה מלאכותית חשפו חולשות בשיטות הקיימות. במשרד ממשלתי בירושלים מיהרו ליישם את ההנחיה עוד באותו יום. \"עברנו ישיבה של ארבע שעות,\" אמר גורם בכיר במשרד. \"היו כאלה שרצו להוסיף סימן קריאה, אבל זה לא עבר בוועדת המכרזים.\"\nלפי הגורם, הסיסמה החדשה הודפסה, נחתמה על ידי שלושה מנהלי אגפים והודבקה על המסך הראשי בפתק צהוב, \"הפעם עם למינציה\". המשרד הקצה 2.4 מיליון שקל לשלב הבא בפרויקט, שבמסגרתו ייבחן מעבר ל-12345678 עד שנת 2029. \"אנחנו לא נאיביים,\" הוסיף הגורם. \"ברור לנו שהבינה המלאכותית תפצח את זה. בשביל זה שמנו את הפתק בצד השני של המסך.\"",
+  "visual_brief": "פקיד ממשלתי מציג בגאווה מסך מחשב ישן עם פתק צהוב מולבן מודבק עליו",
+  "image_queries": [
+    "sticky note monitor",
+    "old office computer",
+    "government office desk"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A balding government clerk in his 50s in a drab office pointing proudly at an old beige computer monitor with a laminated yellow sticky note taped to it, looking at the camera, piles of folders on the desk, cheap digital-camera stock-photo look, direct flash, slightly faded colors, not cinematic, no text, no real people"
+}
