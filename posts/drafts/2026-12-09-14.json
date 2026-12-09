@@ -10,8 +10,84 @@
     "woman hugging dog living room"
   ],
   "ai_prompt": "close-up of a 44-year-old Israeli mother on a living-room couch hugging a large shaggy dog that looks slightly too human-shaped, she smiles awkwardly straight at the camera, faces fill the frame, cheap staged stock photo, shot on a cheap digital camera, direct flash, slightly faded colors, no text, no real people",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T18:00:00+02:00",
   "story_url": "",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc56be3e231be8dced9440d41d67190445bde4524c7ac0f835a5046e2576bac69523975d13be19e5d311860d752dfa24e343ee758240e49127847542dd73b65c0_1280.jpg",
+      "credit": "Pixabay / 5688709"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd651988e0ccc5e35b01150a3787a11960d382eb7f5a78da7b2c40df12b4ef2a1bc66948986769fc30f6d96f3c5690f13c5a21bb915cbf39fb1009007580db37_1280.jpg",
+      "credit": "Pixabay / miezekieze"
+    },
+    {
+      "url": "https://pixabay.com/get/gc7ad6e5e911033d5504d6a1cfc86d213a73d551e7866e350dae84df68b544d4ba9c968b01e9b7dc0661be2e48f954be24dfae727a77e46d01b3a3c9ab19ef116_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g05ad278d4b1259c8e515e62a9ec6530052a35dae3d2ec1740f6039174f5071afa48284cbba385494e76daf04c664caf4d13ace029f9bbe2552f98de8252cf192_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g725e497ea9d1b71535b24a1e39b64979db8edc342d22e98df8f354c8b30354e55781ad540ea315dbd7b0790a5f6875145638313c929803cfeb13c8bdc44a18db_1280.jpg",
+      "credit": "Pixabay / Spiritze"
+    },
+    {
+      "url": "https://pixabay.com/get/g754a4279a07b6d0b984d4abd7c6aa1430b0d0dc69f092900dd60ecf2a34c98d996682eda9270790d22def38000e23aceb2170b8eca8c2df4f30902fdfd838436_1280.jpg",
+      "credit": "Pixabay / tookapic"
+    },
+    {
+      "url": "https://pixabay.com/get/g90be72cc460ddf286a5196174f9d135ecd0843a3718a9c3e8e24541fde68765e8e4767591c889c90a3227eb5268ec4af9b2bdfc0f05c6b30b9a79ac8f987c97e_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g7526633db5b9252dc9c8e8d078122e7985ebd80cd4a4843ff8cf365b4caf88058721c32dd07eb34e974099f1e19bd3692abe1d285245a26265e48f1eee6953cf_1280.jpg",
+      "credit": "Pixabay / huoadg5888"
+    },
+    {
+      "url": "https://pixabay.com/get/gedc937ea295f5b9976bd1ca01581597e590d0b7ce284923bcb832fc3ad3fcbc2936b18c0a93ed8dd0bf2944690c8c126ebe56f1a3d4319a09e36e26ad9cacec0_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5d3a6f8d5233cb5022ac886817ee9b85eab85c0f9626834090a5eec75d79df4c2c636770cede92e1cabb944c5c4d59cf7d8e6b29d8190a7cb92cfdb9bf8b5526_1280.jpg",
+      "credit": "Pixabay / PicsbyFran"
+    },
+    {
+      "url": "https://pixabay.com/get/g6fe7183ac6f0b389cebaa2963a06667ee0f5545c837016acaf16ec3d059ed41937bcdf70cb8c471172d8a9fec46de073afed44e7b65e681210140a9eecbd2562_1280.jpg",
+      "credit": "Pixabay / dandarnell"
+    },
+    {
+      "url": "https://pixabay.com/get/g5a588f2b8b7e074df8fd6f338d6410569c8d6e6268ab5b3abf2052d4042c0ef8574a3fd41d04de92f2fca301e80b3c47dbaf925d5f98cf0fd770ed00a55e2187_1280.jpg",
+      "credit": "Pixabay / OurWhiskyFoundation"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20of%20a%2044-year-old%20Israeli%20mother%20on%20a%20living-room%20couch%20hugging%20a%20large%20shaggy%20dog%20that%20looks%20slightly%20too%20human-shaped%2C%20she%20smiles%20awkwardly%20straight%20at%20the%20camera%2C%20faces%20fill%20the%20frame%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20of%20a%2044-year-old%20Israeli%20mother%20on%20a%20living-room%20couch%20hugging%20a%20large%20shaggy%20dog%20that%20looks%20slightly%20too%20human-shaped%2C%20she%20smiles%20awkwardly%20straight%20at%20the%20camera%2C%20faces%20fill%20the%20frame%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20of%20a%2044-year-old%20Israeli%20mother%20on%20a%20living-room%20couch%20hugging%20a%20large%20shaggy%20dog%20that%20looks%20slightly%20too%20human-shaped%2C%20she%20smiles%20awkwardly%20straight%20at%20the%20camera%2C%20faces%20fill%20the%20frame%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 5688709",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-14-v1.jpg",
+  "tg_message_ids": [
+    2171,
+    2172
+  ],
+  "active_message_id": 2171,
+  "kb": 5
 }

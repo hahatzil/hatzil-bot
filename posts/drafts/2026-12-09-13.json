@@ -10,8 +10,84 @@
     "school classroom chairs"
   ],
   "ai_prompt": "close-up medium shot of a 47-year-old Israeli male teacher with glasses standing at a whiteboard, smiling proudly straight at the camera, empty desks blurred behind him, face and upper body fill the frame, cheap staged stock photo, shot on a cheap digital camera, direct flash, slightly faded colors, no text, no real people",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-09T18:00:00+02:00",
   "story_url": "",
-  "needs_ai_image": false
+  "needs_ai_image": false,
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g0a7396aea3a34b37b7a20cfd5055883e2dc0a7e8c45c609b489270189ecb31200f93c688d44e082f378f3cfa051e35911de2ab89647082456877fc7ca288506b_1280.jpg",
+      "credit": "Pixabay / JhonDL"
+    },
+    {
+      "url": "https://pixabay.com/get/gd4b3533e243be7eb7c0e038954d447e49ff7e4e49fe02db059ac60457294d0a8a62586b6459eba84fc7a73088eb6d404397cba9ec911ae3b63c0fbfe690f9365_1280.jpg",
+      "credit": "Pixabay / steveriot1"
+    },
+    {
+      "url": "https://pixabay.com/get/g44bb09c3b21c8781130b20a0b99a85fdb1ca5e32a3a542f10c9ea8c6b2a658e85c311a83b0eff24cbf1577fb2210075ebfe8b123e5fe783abbf60ffee22efad6_1280.jpg",
+      "credit": "Pixabay / WOKANDAPIX"
+    },
+    {
+      "url": "https://pixabay.com/get/g0be295fc96617f7cb6827a05491e9278def837ec9b8195c7f7986c67600cb57cb454a4f80b6218f01f9f2428fb4cecbd938465f8c3fc7214445d827b016a3b28_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8b96770542dbb0eb76f0cb39af1974e1bfd824f1b541fee1d34f8d30983456ebb72460fa294d47e590b775d132e255cb812ee8a1a9f62765f659f313fa4b0eb1_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/ga553e514dee994d37fcd45634c045e56d834259c4214eff26f1f9a360326225266bce0198a1fec84535d2303212265ab14a834a88c750251690f51e92419c37b_1280.jpg",
+      "credit": "Pixabay / WOKANDAPIX"
+    },
+    {
+      "url": "https://pixabay.com/get/g99610a565e207adc59277152cd0a08eb367b21e9d585839c008eec359cd073f655ad9aa81c8589d08d6365260ca6ee91690ae29815863be4a4bf03a5673d7a85_1280.jpg",
+      "credit": "Pixabay / DeltaWorks"
+    },
+    {
+      "url": "https://pixabay.com/get/g20f1032b5f57dd6449917daedec45e6b0459076ffe639bfb3a0ac9c56b0eb6a6f4353d30247ff8430947360cd78f6139d63454083a89e24d16ca03b4458b5c22_1280.jpg",
+      "credit": "Pixabay / Sohidullah007"
+    },
+    {
+      "url": "https://pixabay.com/get/g803111abf2264acf53e70db5d1cd0e0af62072ff7f2427648216699b074c4ebc251cc30184d11640beabfbe1eb2a2ccd9253587686a2fce9f1b5aeecef49731a_1280.jpg",
+      "credit": "Pixabay / coyot"
+    },
+    {
+      "url": "https://pixabay.com/get/g40c8089ce93699ffe93b40cd238d94417599bae1eb09af2f9c380c2de4e107e419d48a8d4f67e7f5858cda930a930f51f9f13bb4c947bae12c180e9de9153f28_1280.jpg",
+      "credit": "Pixabay / WOKANDAPIX"
+    },
+    {
+      "url": "https://pixabay.com/get/gdf1b152dd8220d94cc94c6adb69d3d053689ac28eabcfb52e5ee73598b3e566b61516f5f2bd82fe58b329294415634cda6f9d6b821c2f807b62bf11624e1f175_1280.jpg",
+      "credit": "Pixabay / 14995841"
+    },
+    {
+      "url": "https://pixabay.com/get/g93ce091bc904997c2a63dfc1e6ea0081786f0fd9971debdb389f33cc927ce56b7a83f253de0d61896df0db6b9ee34509e44d087850245914af53e944b955dd78_1280.jpg",
+      "credit": "Pixabay / Sanjiang"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20medium%20shot%20of%20a%2047-year-old%20Israeli%20male%20teacher%20with%20glasses%20standing%20at%20a%20whiteboard%2C%20smiling%20proudly%20straight%20at%20the%20camera%2C%20empty%20desks%20blurred%20behind%20him%2C%20face%20and%20upper%20body%20fill%20the%20frame%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20medium%20shot%20of%20a%2047-year-old%20Israeli%20male%20teacher%20with%20glasses%20standing%20at%20a%20whiteboard%2C%20smiling%20proudly%20straight%20at%20the%20camera%2C%20empty%20desks%20blurred%20behind%20him%2C%20face%20and%20upper%20body%20fill%20the%20frame%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/close-up%20medium%20shot%20of%20a%2047-year-old%20Israeli%20male%20teacher%20with%20glasses%20standing%20at%20a%20whiteboard%2C%20smiling%20proudly%20straight%20at%20the%20camera%2C%20empty%20desks%20blurred%20behind%20him%2C%20face%20and%20upper%20body%20fill%20the%20frame%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20direct%20flash%2C%20slightly%20faded%20colors%2C%20no%20text%2C%20no%20real%20people%2C%20cheap%20staged%20stock%20photo%2C%20shot%20on%20a%20cheap%20digital%20camera%2C%20flat%20flash%2C%20people%20looking%20at%20the%20camera%2C%20Israel?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / JhonDL",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-09-13-v1.jpg",
+  "tg_message_ids": [
+    2169,
+    2170
+  ],
+  "active_message_id": 2169,
+  "kb": 5
 }
