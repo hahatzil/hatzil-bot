@@ -213,8 +213,8 @@ def people_prompt(d):
     who = "; ".join(f"person {i + 1}: {c}" for i, c in enumerate(chars))
     return (f"A collage of {len(chars)} separate photorealistic people standing side by side, each one clearly cut out "
             f"from a different photo, with slightly different lighting, color and sharpness, like a cheap tabloid news "
-            f"collage. {who}. Waist-up, looking straight into the camera, each photo looks like it was taken on a "
-            "cheap digital camera with flat flash, Israeli setting and clothing. "
+            f"collage. {who}. Waist-up, caught mid-moment (talking, thinking, moving), not posing, each photo looks like a "
+            "candid gritty documentary news photo: natural light, slight grain, no flash, Israeli setting and clothing. "
             "Plain solid white background behind them, no shadows on the background, no text, no logos, "
             "not famous people. Portrait orientation.")
 
@@ -275,15 +275,15 @@ def gemini_prompt(d):
                  "in the center, a bit of the seller's room around it. Landscape 16:9.")
     elif d.get("layout") == "fridge":
         frame = ("Composition: a family snapshot that will be printed as a polaroid: square, people centered, "
-                 "looking at the camera. Square 1:1.")
+                 "caught mid-moment. Square 1:1.")
     elif d.get("layout") == "collage":
         frame = ("Composition: dramatic wide background scene, empty middle area where an object will be pasted, "
                  "darker bottom third for a headline. Portrait 4:5.")
     else:
-        frame = ("Composition: one clear subject in the center, uncluttered background, nothing important near the "
-                 "top or bottom edge (the image is cropped to a wide 4:3 frame above a headline). Landscape 4:3.")
+        frame = ("Composition: medium close-up, the person's face and upper body fill the frame, with clean breathing room "
+                 "at the top and bottom so it sits well above a headline. Landscape 4:3.")
     return (f"Create a photorealistic image: {d['ai_prompt']}. "
-            "Style: looks like a cheap staged stock photo shot on an inexpensive point-and-shoot digital camera: flat direct flash or plain overhead indoor light, slightly washed-out colors, mild noise and softness, everything in focus (no cinematic blur, no dramatic lighting), ordinary unglamorous Israeli setting. Real-looking ordinary people as the subject, preferably looking straight into the camera. "
+            "Style: candid, gritty documentary photo, like a real news feed photo: a realistic ordinary person who looks like someone from the scene, caught mid-moment (moving, thinking or talking naturally), not a frozen pose and not smiling at the camera. Natural light or existing indoor light (plain fluorescent is fine), unpolished textures, slight grain or natural sensor noise, no studio lighting, no glossy stock look, no flat direct flash. Everyday unbeautified Israeli setting with natural depth of field (background slightly soft, no heavy cinematic blur or drama). Medium close-up: face and upper body fill the frame. "
             f"{frame} No text, no logos, no watermark, no real famous people.")
 
 
