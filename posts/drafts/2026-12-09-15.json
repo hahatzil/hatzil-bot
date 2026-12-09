@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-15",
+  "status": "new",
+  "created": "2026-12-09T19:00:00+02:00",
+  "story_url": "https://www.timesofisrael.com/latest/",
+  "section": "פוליטיקה",
+  "headline": "\"הוא רק הלך לשירותים\": ח\"כ שיצא מהמליאה לפני ההצבעה על הממשלה עדיין לא חזר",
+  "caption": "לפי עדים, הוא נראה לאחרונה ליד המזנון עם בורקס. שני הגושים כבר מכריזים שהוא שלהם, ושלחו צוותי חיפוש. \"הוא אמר שתי דקות\", סיפר עוזר פרלמנטרי, \"אבל הוא אמר את זה גם על הקדנציה\".",
+  "visual_brief": "גבר בחליפה במסדרון עם בורקס ביד",
+  "image_queries": [
+    "man suit corridor",
+    "businessman eating snack",
+    "office hallway walking"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Medium close-up of a man in his 50s in a slightly wrinkled suit walking down a plain institutional corridor, mid-bite into a burekas, glancing sideways as if he heard his name, existing fluorescent hallway light, candid gritty documentary news photo, slight grain, natural depth of field, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermark, no real or famous people"
+}
