@@ -3,7 +3,7 @@ name: hatzil-bot
 on:
   push:
     branches: [main]          # only main talks to Telegram; pushes to other branches must not resend drafts
-    paths: ["posts/drafts/**"]
+    paths: ["posts/drafts/**", "posts/engage/**"]
   schedule:
     - cron: "*/10 * * * *"   # check Telegram for your approvals
   workflow_dispatch:

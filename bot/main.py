@@ -4,7 +4,7 @@
 2. Telegram updates -> publish / next image / reject / edit headline / edit caption / own photo.
 """
 import requests
-from . import config, store, images, render, telegram, instagram, reel, scene_reel
+from . import config, store, images, render, telegram, instagram, reel, scene_reel, engage
 
 WARNINGS = []
 
@@ -744,9 +744,11 @@ def poll():
             continue  # ignore strangers
         try:
             if cb:
-                on_callback(cb)
+                if not engage.on_callback(cb):
+                    on_callback(cb)
             elif msg:
-                on_message(msg)
+                if not engage.on_message(msg):
+                    on_message(msg)
         except Exception as e:
             print("update failed", e)
     store.set_offset(offset)
@@ -801,6 +803,10 @@ if __name__ == "__main__":
             refresh_keyboards()
             process_rerenders()
             ask_missing_people()
+            try:
+                engage.run()
+            except Exception as e:
+                WARNINGS.append(f"engage: {e}")
             if config.ig_enabled():
                 ig_health(status)
         write_status(**status, result="ok", offset=store.get_offset(), warnings=WARNINGS)
