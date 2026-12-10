@@ -1,0 +1,35 @@
+{
+  "section": "תיירות",
+  "headline": "מה ישראלים אומרים בטיסה, ולמה הם מתכוונים:",
+  "caption": "לפי רשות שדות התעופה, ישראלים יטוסו בדצמבר יותר מאי פעם. לפי הדיילים, מרגישים.",
+  "carousel": [
+    {
+      "text": "מה ישראלים אומרים בטיסה, ולמה הם מתכוונים:",
+      "query": "airplane cabin passengers"
+    },
+    {
+      "text": "\"אני רק מעביר את התיק\": הוא כבר יושב במקום שלך.",
+      "query": "man sitting airplane seat smiling"
+    },
+    {
+      "text": "\"זה בסדר שאני מוריד את המשענת?\": המשענת כבר על הברכיים שלך.",
+      "query": "airplane seat reclined"
+    },
+    {
+      "text": "\"אפשר עוד אחד?\": שואל על המגבון הלח, בפעם הרביעית.",
+      "query": "flight attendant cart"
+    },
+    {
+      "text": "מחיאות כפיים בנחיתה: הטייס עדיין לא יודע למה. הוא נחת בלרנקה.",
+      "query": "airplane landing window"
+    }
+  ],
+  "image_queries": [
+    "airplane cabin passengers"
+  ],
+  "ai_prompt": "a crowded economy-class airplane cabin, an Israeli man standing in the aisle stuffing a huge bag into the overhead bin, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-10-10",
+  "status": "new",
+  "created": "2026-12-10T07:55:00+02:00",
+  "story_url": ""
+}

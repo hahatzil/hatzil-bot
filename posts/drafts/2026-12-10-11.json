@@ -1,0 +1,62 @@
+{
+  "layout": "social",
+  "section": "תחבורה",
+  "headline": "אפליקציית הניווט עדכנה: תגיע לעבודה ב-07:45; אולי מחר",
+  "banners": [
+    "אפליקציית הניווט עדכנה:",
+    "תגיע לעבודה ב-07:45,",
+    "אולי מחר בבוקר."
+  ],
+  "social": {
+    "style": "notify",
+    "date": "יום חמישי, 10 בדצמבר",
+    "clock": "09:52",
+    "notifications": [
+      {
+        "app": "ניווט",
+        "time": "07:10",
+        "title": "יצאת לדרך 🚗",
+        "text": "זמן הגעה משוער: 07:45",
+        "color": "#33a1fd"
+      },
+      {
+        "app": "ניווט",
+        "time": "07:50",
+        "title": "עדכון",
+        "text": "עומס כבד באיילון. זמן הגעה: 08:40",
+        "color": "#33a1fd"
+      },
+      {
+        "app": "ניווט",
+        "time": "08:55",
+        "title": "עדכון",
+        "text": "זמן הגעה: 09:50. מצאנו מסלול מהיר יותר! (לא באמת)",
+        "color": "#33a1fd"
+      },
+      {
+        "app": "וואטסאפ",
+        "time": "09:51",
+        "title": "הבוס",
+        "text": "אתה בא היום?",
+        "color": "#25a244"
+      },
+      {
+        "app": "ניווט",
+        "time": "09:52",
+        "title": "עדכון",
+        "text": "שקלת לעבוד מהבית?",
+        "color": "#33a1fd"
+      }
+    ]
+  },
+  "caption": "לפי נתוני משרד התחבורה, הנסיעה הממוצעת במרכז הארץ התארכה השנה ב-11 דקות. אפליקציות הניווט הודיעו כי מעכשיו יציגו זמן הגעה בטווח של \"השבוע\".",
+  "image_queries": [
+    "traffic jam car interior morning",
+    "highway traffic jam windshield"
+  ],
+  "ai_prompt": "a morning traffic jam seen from inside a car, a phone on the dashboard mount, endless cars ahead, softly out of focus, no people",
+  "id": "2026-12-10-11",
+  "status": "new",
+  "created": "2026-12-10T07:55:00+02:00",
+  "story_url": ""
+}
