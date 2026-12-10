@@ -1,6 +1,6 @@
 {
   "id": "2026-12-10-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-10T07:42:00+02:00",
   "story_url": "https://en.globes.co.il/en/news/default.aspx?fid=1725",
   "headline": "עיריית תל אביב תבטל חניות כדי להרחיב את הטיילת; תושבים יוכלו לחנות במקום הפנוי הקרוב, בפתח תקווה",
@@ -13,5 +13,81 @@
     "frustrated driver window"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A frustrated middle-aged man leaning out of his car window on a narrow city street lined bumper to bumper with parked cars, scanning for a free spot, sea visible far in the background, flat afternoon daylight. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people."
+  "ai_prompt": "A frustrated middle-aged man leaning out of his car window on a narrow city street lined bumper to bumper with parked cars, scanning for a free spot, sea visible far in the background, flat afternoon daylight. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g08a56017d6404e436d851f3a179379d6f5d69e03ffa6ba70a0e6dd81fe95e23971a13d59fb73d7dbca183f9a2142c4ed44e10b165c86ad93f7ee942011cf29b9_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g3b6be3f690587021978d217b5990cbbda8f3bbbcb4c0b107914f2c82a9a7ef2a791b4ee38051f8cab8e6dd6a0be58756258e7aba5b17947e705259cde56f2e79_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gf731aecea6415aebeee03158c711697f95a803f2e69eed129f49036ea8c3b1ec0d315a9ce36a96e93f1cee3686d7f298b5470c58db9bda8c7b7de7d2449a8687_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g9fe6b0d7bb27e2492db43c396218fe02cafa6b066a7b4108321464c823204b1749eab7b2a22d5d06fac5ba785192029f4ba56396b3ce1e915d5cb7f398f7a97d_1280.jpg",
+      "credit": "Pixabay / DanielaElenaTentis"
+    },
+    {
+      "url": "https://pixabay.com/get/gd949c81a29786e1d0f799b2133b1ec0ab42490d314fb9577461caabc75d1469af447d3ada23d822edbf28a3e7a1668394a931bc612134a91ccfd1c57b67a5abc_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/gb963dcc1d6335cfa9e202f9871520e290bddbf0d38cfe3e733c3b2c6c06d29cf1f62e27c4cf5708fd689d1055b8cfeda76e7f3325aedbbdffc006e51564dbd49_1280.jpg",
+      "credit": "Pixabay / Jupilu"
+    },
+    {
+      "url": "https://pixabay.com/get/g9a524b517bd251eeb72f1b7d6cc0884535e62fda279ff64a7450971bbbd4daa782b4bc00cd0cbeb3a66fd41279fe180a011cb5276e2cacb1f610c8ddc13a7bf9_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ge1613a1e12e93984611dc7ccfa85adbb9f63e6c9d11b68404ba441c1d91f588bb4e559c7815ae606d922ed6d5ee44fa9f045e0edee680be5293acdffff13e2f8_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g7c65b2fdec50e5a0aeba416451bf2b7def9b14b0aa2bc34cfa70a50e640a94c2ba0e9b4f22175826acc919102089f495b1c22cf25c18907fc9e4b4fc24aa35b5_1280.jpg",
+      "credit": "Pixabay / Whitechappel79"
+    },
+    {
+      "url": "https://pixabay.com/get/g82da5629126497278671e93e343cf136fc7fb15a4a4817d3bf20fd4ff02788578feedc8a536ee1a49c9483021476a4fedfc5ea55d66549f469d12ecd26ef661d_1280.jpg",
+      "credit": "Pixabay / lusepho"
+    },
+    {
+      "url": "https://pixabay.com/get/g5912215169ef7fe19aa9750be4541499bcbcf7a8204ccf214714c1e2d4f61fd570c7543b4db8d65df8f244169fc72eda1992c14537f3cb2552ec108ba625f825_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g5a236619b86d09e27809f192132625f8d91f1f1631d5a1e9f859fbbe5d5b6cbdf0d8885defd0a73db928053caddb2ea98e0e3bd12dec0c2e8b48d3e2c3b21147_1280.jpg",
+      "credit": "Pixabay / roro93380"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20frustrated%20middle-aged%20man%20leaning%20out%20of%20his%20car%20window%20on%20a%20narrow%20city%20street%20lined%20bumper%20to%20bumper%20with%20parked%20cars%2C%20scanning%20for%20a%20free%20spot%2C%20sea%20visible%20far%20in%20the%20background%2C%20flat%20afternoon%20daylight.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20frustrated%20middle-aged%20man%20leaning%20out%20of%20his%20car%20window%20on%20a%20narrow%20city%20street%20lined%20bumper%20to%20bumper%20with%20parked%20cars%2C%20scanning%20for%20a%20free%20spot%2C%20sea%20visible%20far%20in%20the%20background%2C%20flat%20afternoon%20daylight.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20frustrated%20middle-aged%20man%20leaning%20out%20of%20his%20car%20window%20on%20a%20narrow%20city%20street%20lined%20bumper%20to%20bumper%20with%20parked%20cars%2C%20scanning%20for%20a%20free%20spot%2C%20sea%20visible%20far%20in%20the%20background%2C%20flat%20afternoon%20daylight.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / wal_172619",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-10-02-v1.jpg",
+  "tg_message_ids": [
+    2194,
+    2195
+  ],
+  "active_message_id": 2194,
+  "kb": 5
 }

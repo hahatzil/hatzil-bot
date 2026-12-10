@@ -29,7 +29,26 @@
   ],
   "ai_prompt": "a crowded economy-class airplane cabin, an Israeli man standing in the aisle stuffing a huge bag into the overhead bin, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-10-10",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-10T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "slides": [
+    "media/formats/2026-12-10-10-1.jpg",
+    "media/formats/2026-12-10-10-2.jpg",
+    "media/formats/2026-12-10-10-3.jpg",
+    "media/formats/2026-12-10-10-4.jpg",
+    "media/formats/2026-12-10-10-5.jpg"
+  ],
+  "media": "media/formats/2026-12-10-10-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    2202,
+    2203,
+    2204,
+    2205,
+    2206,
+    2207
+  ],
+  "active_message_id": 2207,
+  "kb": 5
 }

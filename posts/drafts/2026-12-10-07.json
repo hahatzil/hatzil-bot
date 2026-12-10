@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a proud Israeli computer technician in his 60s in a cluttered repair shop full of old PCs, holding a framed diploma, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-10-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-10T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g6e50a3bc65f65065e1c1aa3df46d676f1a989e3dc83a5c134416ff7404cfd65c8d881bcce6ff75eae706b62bdf9650085cabb2dd7d0e7964752097301600bd9f_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/ga630513092aff819501b41f47d6be8952406260a597afaf2f2bbd216dc44c319bfa9df48cc76094161dad93dfa2e26c8093582d4810806c6d7a6bc332fec117e_1280.jpg",
+      "credit": "Pixabay / DarkoStojanovic"
+    },
+    {
+      "url": "https://pixabay.com/get/g1830c502deec42c1ac38f0f730058f2126912bbde7ca2f110b6e4499c6268f65f9d31f91b118290a33352bcc57403779247969112b8ed187a88ff5b5286b13c5_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ge7e013fa9d8a854c88db7775b7fc7ca7a9e6a2544a296de9f41661840f617bccc6e4d7471bf9094d66ce4cd021163e0eee43b74a472b7e5b2da4422bc9080dab_1280.jpg",
+      "credit": "Pixabay / DarkoStojanovic"
+    },
+    {
+      "url": "https://pixabay.com/get/gfea28ed9469dc0774cf83423153a16a4fe06382ecf24d459ec20f14d366c8813f5260ef81cd8e9e715e144a38362f83d601b470ab849ee7f40c156e0b5ffb25c_1280.jpg",
+      "credit": "Pixabay / This_is_Engineering"
+    },
+    {
+      "url": "https://pixabay.com/get/g8f9d1da98ca3d0c1b7b08d5a44c15d334f11b6fbe2554e5c0f96cc25f8108be88d04755a108814e84a785af0191f39f157ea941553efbe81314c4e3edb955a9b_1280.jpg",
+      "credit": "Pixabay / rohitdarbari"
+    },
+    {
+      "url": "https://pixabay.com/get/gda75bbe06fc4eecc67cdfd9411d87ed18261d05eb14abe8c9a532d029473ad2ee3bd20393424e4d7e1777e7b6d2cbab072138f47f0fa094717cf0cfcb9a2be77_1280.jpg",
+      "credit": "Pixabay / This_is_Engineering"
+    },
+    {
+      "url": "https://pixabay.com/get/g0aa6dc2653bfa01abcb82d696b99bcefb080f2c9ffa9f70da03a61c392b8b8631dda5652ccc664c6b3dc39b4158fd56850b650df7d98daa5fb66c7fda1e9b340_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/gca2b4a2928db9263459113aa93544af8c954d96b55b8ccd3ff90ae9632b953df391472d70edd85d29d740597a9733815409954c1eca950e1d170fce14375fdef_1280.jpg",
+      "credit": "Pixabay / Chloe_Dupre"
+    },
+    {
+      "url": "https://pixabay.com/get/gcd7f36654a9e6c77a3dcaa8527ce4c01db7f3211aab924f75181b5481869ce0882c5fd8915367b48bb255bdbfcf6a2c56b398de216d5e046e4dda5e33d73b9fa_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/gb4ce4c59210223070eb69c4c0035a531bd3e68c8ac44c0e76bda7bb3e62a6da6e567a9a2fdf796955ce6524ad1549a50d0478d5f97189a9adcee453badb9a5f6_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g680f4fbff061aadc504ed24c5826befff7c8f9eaff18c2729117b9bc9ca925aad04f773d0211d2a9c41d1ab888f1e30eeb4ba8ade9f991d152138b2f5b5c31b5_1280.jpg",
+      "credit": "Pixabay / GPoulsen"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20proud%20Israeli%20computer%20technician%20in%20his%2060s%20in%20a%20cluttered%20repair%20shop%20full%20of%20old%20PCs%2C%20holding%20a%20framed%20diploma%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20proud%20Israeli%20computer%20technician%20in%20his%2060s%20in%20a%20cluttered%20repair%20shop%20full%20of%20old%20PCs%2C%20holding%20a%20framed%20diploma%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20proud%20Israeli%20computer%20technician%20in%20his%2060s%20in%20a%20cluttered%20repair%20shop%20full%20of%20old%20PCs%2C%20holding%20a%20framed%20diploma%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StartupStockPhotos",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-10-07-v1.jpg",
+  "tg_message_ids": [
+    2196,
+    2197
+  ],
+  "active_message_id": 2196,
+  "kb": 5
 }

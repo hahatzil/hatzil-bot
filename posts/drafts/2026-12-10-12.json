@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli woman sitting alone on a shoe store bench wearing one shoe, surrounded by boxes, looking at the camera with endless patience, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-10-12",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-10T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g5e2e4ca89283f200556631838aa2be502112eb02b4abfd255581557d1e7e7951321a753ea0dd91a9596104f628a4c846ba2f4be156332686f49f85bfdc067b2d_1280.jpg",
+      "credit": "Pixabay / devinedsel"
+    },
+    {
+      "url": "https://pixabay.com/get/g5f0887f7af2496906c4dc841537573ee78a6285df5fe966df37be87f45df9cdfb8f29c2e8bed8bc40a8d4bcd5e3110b0f314ffbb4ab3cb5a2163f31b9db5d722_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a00ddd0007c7ab3edbfa9adbbee8d86985920f269c04dc7174546a88b3afb715590ddccbac903da2e67d2cad5b20104f84af166c0d8bcbdeadd241ff08b94bf_1280.jpg",
+      "credit": "Pixabay / perianjs"
+    },
+    {
+      "url": "https://pixabay.com/get/g1b8622158ee6c29bc9d7183d5d3624e6bca5012ffc4eefb9107561e51432ef268ac96ce9f37447e2f920579289c5bce3e542b3e8c294deeb17546f78949b7e45_1280.jpg",
+      "credit": "Pixabay / Daniel_Nebreda"
+    },
+    {
+      "url": "https://pixabay.com/get/g843c450659c5f147c125eb1df6df7fc087729aa387846750af12da34dc24a691432fe6c2663957ea0ad32f2c63cedb0429f72502eea0698416c4b9a75093b447_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc62cc3ceb969232f307f21f6c8bf71fce604aa914b2028c814a09119ddf708c69b614f68c575e94c370f55e0d3d2dedd3e6da83d38fa46ec2920215e807e4fff_1280.jpg",
+      "credit": "Pixabay / oh0725"
+    },
+    {
+      "url": "https://pixabay.com/get/g87af0aef6d3967c3f494cf9bc2579088633740ee32821ec0836221b6b293f7d6f24fa35ba8f7418e9c70b43e527ae059c8d2fe2703b245623ac3ede5d70cac81_1280.jpg",
+      "credit": "Pixabay / IqbalStock"
+    },
+    {
+      "url": "https://pixabay.com/get/g22d12b0122ab01ca8d297c1564abb18a9717694ff42b2ff50f9ef3937941a7ae5fec8e2bd5e1dac2e2b1347af04a99bf3e2666e649b63ef891aafa953c037da2_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g8fe9eb9471b10754b04bed48c99d467687e24f8bd578b190e167333669357caab8c405b1ca81d10c14c5bba52c2b35da829ffbfacb9052fe7a7908a70d412f1b_1280.jpg",
+      "credit": "Pixabay / 2466146"
+    },
+    {
+      "url": "https://pixabay.com/get/g72773f24cbac9d16f55ac12f599e026715e9597c2c53a302742e246d4ac343bf0d1f4cc11e526ab71e458af3f269210cdc4745825a9a392443cd11af6ac80149_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gdceba66e5374e42036dca82d907fe42f125a7c5a5064334487bd76daca1b72c9989ccfe838d36780e64ce8133f653e8b887af036fc38c01a399ffc3b20ba9c26_1280.jpg",
+      "credit": "Pixabay / Counselling"
+    },
+    {
+      "url": "https://pixabay.com/get/g98a8de3aa0520787ef8b02c53afd3436bc65e3fd269e46e13112212e86a8f2cd1365eb7c4e7ec97734d9533e1f4256af30e084946d62e8c5e6108204d7be4238_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20woman%20sitting%20alone%20on%20a%20shoe%20store%20bench%20wearing%20one%20shoe%2C%20surrounded%20by%20boxes%2C%20looking%20at%20the%20camera%20with%20endless%20patience%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20woman%20sitting%20alone%20on%20a%20shoe%20store%20bench%20wearing%20one%20shoe%2C%20surrounded%20by%20boxes%2C%20looking%20at%20the%20camera%20with%20endless%20patience%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20woman%20sitting%20alone%20on%20a%20shoe%20store%20bench%20wearing%20one%20shoe%2C%20surrounded%20by%20boxes%2C%20looking%20at%20the%20camera%20with%20endless%20patience%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / devinedsel",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-10-12-v1.jpg",
+  "tg_message_ids": [
+    2210,
+    2211
+  ],
+  "active_message_id": 2210,
+  "kb": 5
 }

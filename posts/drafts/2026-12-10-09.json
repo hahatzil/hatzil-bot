@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an exhausted Israeli man lying on a gym floor while a personal trainer stands over him holding up five fingers with a big smile, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-10-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-10T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g78200730c0f355c0e4e86423a275bfe6200823eade9d58fce1ee2a40155333fbb211e12d13385c4cb52033edae6a390211a8ff1de77cfb686e9e243a53314b62_1280.jpg",
+      "credit": "Pixabay / 5132824"
+    },
+    {
+      "url": "https://pixabay.com/get/gf5340b706692b37739a802bc22c6dcd986a99ab49bdcaa3ef5674be0878f6f1ddcd4d420c66aab05edf05d52435ae849167e22e3d32897be7eb91bc6b8eb889a_1280.jpg",
+      "credit": "Pixabay / VillegasProducciones"
+    },
+    {
+      "url": "https://pixabay.com/get/g5168a0d2209bf504b7fdf672887d810f275dd9cbcba115b680ba108e2961a6388b3ea8aee77f408066b41477e514b2216b6cde349feadbe4ed10c7b8558a1e59_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2ee42903293d9b007c3f745d685586aa4e775bdca2aea724e85eea95e49f08dbad3080e995f6b874c6aa4749faf3752c027d180d6abd4692de1a757a73119dca_1280.jpg",
+      "credit": "Pixabay / LandysChemist"
+    },
+    {
+      "url": "https://pixabay.com/get/g3cda21f74177c8ff0f9765727b4831a28eeea5216a5df0d2434809b9f02eeea414c7a6b70bd327ca41d74990a7a2943cc9dd8f13e06187b3af7a9eed42be3494_1280.jpg",
+      "credit": "Pixabay / 5132824"
+    },
+    {
+      "url": "https://pixabay.com/get/g294b190af3d9436ab87542b952224f6bb35f27b4f309c9a485e7005e4831d9166112c0731d7647b311283495471d0a9064308a16adf5699ce43cdf4cde4268b8_1280.jpg",
+      "credit": "Pixabay / karabulakastan"
+    },
+    {
+      "url": "https://pixabay.com/get/gaa26df5d49aaa8fd0a99ae2cdf33d250263a474f4a9735b0152a04679bae3c5bb962756fee820fd4f93bd24d4e3526eed7f7984103e2fee836c24a088e9d4e8c_1280.jpg",
+      "credit": "Pixabay / tanjashaw"
+    },
+    {
+      "url": "https://pixabay.com/get/g939485e1b061b1a1e1707a31a3e18812c7fcca066188748cf3bf183da671f9b4a557a493ca484734c9088efca61f532f2d0ff2d27740b5e46452cc9067c4ec86_1280.jpg",
+      "credit": "Pixabay / pisauikan"
+    },
+    {
+      "url": "https://pixabay.com/get/g44c411fa88ec5990127818e8d258b973f63ca35f0dc5eaba9ee53ef4db950ad4f71ae3ad02e16fd4b4d5bba96dfdd00255e9510f4ab10176a7fd393acf3d240c_1280.jpg",
+      "credit": "Pixabay / trilemedia"
+    },
+    {
+      "url": "https://pixabay.com/get/gb67a900b1390237f04b499f705e6b1e8759c94b37f987eaa182c3defade131fe45b17913bf58ff8ed667d01f46a1c8ef30221584a88d121ba3bcb98a37c8ac19_1280.jpg",
+      "credit": "Pixabay / 5132824"
+    },
+    {
+      "url": "https://pixabay.com/get/gd016941b275022d23df3055edf8dc382e2a6eeceb50566f5071a60669f13d76e50ab7758e554d205ed55fc8d2da99bc1d8f33ed800c5bbc11b2ebc8c2eeab57e_1280.jpg",
+      "credit": "Pixabay / 5132824"
+    },
+    {
+      "url": "https://pixabay.com/get/g7839541c0728d2409e28449fc781565ab83a452eba0e36c9f475527f07bed9e3628b40e7163884bf846168d589cc3aba3ae3a7f96badde4bccd5112e015ba7ef_1280.jpg",
+      "credit": "Pixabay / 5132824"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20Israeli%20man%20lying%20on%20a%20gym%20floor%20while%20a%20personal%20trainer%20stands%20over%20him%20holding%20up%20five%20fingers%20with%20a%20big%20smile%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20Israeli%20man%20lying%20on%20a%20gym%20floor%20while%20a%20personal%20trainer%20stands%20over%20him%20holding%20up%20five%20fingers%20with%20a%20big%20smile%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20Israeli%20man%20lying%20on%20a%20gym%20floor%20while%20a%20personal%20trainer%20stands%20over%20him%20holding%20up%20five%20fingers%20with%20a%20big%20smile%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 5132824",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-10-09-v1.jpg",
+  "tg_message_ids": [
+    2200,
+    2201
+  ],
+  "active_message_id": 2200,
+  "kb": 5
 }

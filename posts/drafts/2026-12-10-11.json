@@ -56,7 +56,67 @@
   ],
   "ai_prompt": "a morning traffic jam seen from inside a car, a phone on the dashboard mount, endless cars ahead, softly out of focus, no people",
   "id": "2026-12-10-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-10T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g6acf8e91a69448c2ce24887ddc8013c01eadb8ce4b0b8e6a2b0d7f8bb1ef1c6a8dba70aa8caa20173ffcf432f1ca6898d17855c68ed0450c913fa7dfc1a3b957_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g8d0d1a9167ddda238b63fc5c53ca99fdff32e03d5ea2815bf22a1cd46bb1c335b27eac2e5f74d7e9e13dd093ced97d254572559487c3102dfd66b36be97fe91a_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/g70b388dd00a594b0d1e99f83f45804e8414fe676f47e143e153c18ad3a8d7646561e96f589ca65e887e676a8d7ce1660b6a85d650c6830748ce3d38fbaf07ca4_1280.jpg",
+      "credit": "Pixabay / Hasselqvist"
+    },
+    {
+      "url": "https://pixabay.com/get/gc68025519d00c720517f88de50016a1642b218cddb9718501dbac8bb414311bc8d819789005e7bfb1ac5c7e8cde49b1fb2924b5dbabbcc27e2e772e1616cce81_1280.jpg",
+      "credit": "Pixabay / fancycrave1"
+    },
+    {
+      "url": "https://pixabay.com/get/ga4d95759de4d3178d2d895d69166205c560fb1b2b5c8af6572731e57cd0042201fe97fa220e742e32ed8abe71604cd32bb5e87466bfd786e341a4122273e89b4_1280.jpg",
+      "credit": "Pixabay / Whitechappel79"
+    },
+    {
+      "url": "https://pixabay.com/get/g76c4b53ca4d632a2e6f419e81d04f0bc8d2d93798aa50e60cfe186a102177e94f52bf2a80f3aaab9bcf89b49f6ee0225393cbf358e4ed999fc0bca56b6d604a1_1280.jpg",
+      "credit": "Pixabay / AveCalvar"
+    },
+    {
+      "url": "https://pixabay.com/get/gd41b192f9b80b835eb382871e38e3c92a7092bb0e7019c7513db64e53150af67e23f360127a34bff5a431b5489a061bc94f7a91f052f9b582414f487e95ce151_1280.jpg",
+      "credit": "Pixabay / erwinbosman"
+    },
+    {
+      "url": "https://pixabay.com/get/gca4593c8a69f5ad13b87c87bc16ad75faa54b895a4da8d78fb1d74ea2cbb94b9e87e48608a8969aac2cffe3f9fc71bb6b08d8c1f61aabb5d4bf77d225502c130_1280.jpg",
+      "credit": "Pixabay / sofi5t"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20morning%20traffic%20jam%20seen%20from%20inside%20a%20car%2C%20a%20phone%20on%20the%20dashboard%20mount%2C%20endless%20cars%20ahead%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20morning%20traffic%20jam%20seen%20from%20inside%20a%20car%2C%20a%20phone%20on%20the%20dashboard%20mount%2C%20endless%20cars%20ahead%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20morning%20traffic%20jam%20seen%20from%20inside%20a%20car%2C%20a%20phone%20on%20the%20dashboard%20mount%2C%20endless%20cars%20ahead%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / wal_172619",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-10-11-v1.jpg",
+  "tg_message_ids": [
+    2208,
+    2209
+  ],
+  "active_message_id": 2208,
+  "kb": 5
 }

@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli grandmother sitting comfortably in the center of a family sofa holding the TV remote, a big suitcase unpacked beside her, looking at the camera, the couple standing behind looking defeated, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-10-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-10T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g19b8fc0085b4386fe73a0077d93c136b87fa3a727710aba193bf038e31bf46cd95259633c5329154719944e165e423d31a166906953b0b4d5d7cc65d1c28a9b9_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gbf4df2f1f86eb0937b0c9d84945659e35d79c211855ce440244d562037d7521881b62f5533e2a9a224929bb99592366ca69c34c52090b968517dd2456c5af7d5_1280.jpg",
+      "credit": "Pixabay / s05prodpresidente"
+    },
+    {
+      "url": "https://pixabay.com/get/g74600a4911f429e1bfd15c7c094f55f3812d04bbcead341e9409035144796a056e31300be962e9577c80a37dc7399167675b692c02ed626e59e9ffea5e88d695_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g2ceadeca68f6d5096647b2ee673af5ee67b84ee2ccffcd64b471b76e90a3de742db80e5d4f898eb99a4b20ee546f701890998d186d15decad4abe2653dcf6f5c_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g393cf80b2156193c37f976144c8ca6d7cd0d1ca95bc10e4cd46367ecb4598065d5a50cefb77b83dfd44a95f5b5b81fda06c131ff66519875032727a748d1c5ad_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gafef9857f7293d67da237656df9f4d19b8908b28d64f4456c3d74c397bf71c18348dfedf7428b3c637e8310f15530197667748388a6b0d1a989406edd096a02a_1280.jpg",
+      "credit": "Pixabay / 822640"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb61b253730fd1c365fababfe1f4a9aa984c9d681883b4571dee10cd0abd224c961713f88c4924a5d62a774fe6e7549277cf9df4ec0b71f3942fc6e1ba763776_1280.jpg",
+      "credit": "Pixabay / picjumbo_com"
+    },
+    {
+      "url": "https://pixabay.com/get/g92359e93f71bfd2abbaf16d73575cf8497137a93201f62772f5d3d1c6f937f291a99a6c077055dfdc8130fa4575acc431b2f34fd9fd28c8bc77ef81f3998b5cc_1280.jpg",
+      "credit": "Pixabay / Chikilino"
+    },
+    {
+      "url": "https://pixabay.com/get/gb928920843f85a6c74e3435b67f1983a8f2bca1280faf996a70dc46a9e4f99fb5d9f35b8e2c8aff8adbf5d0fb5b750a26edf09134942d2c15789122f9311dfc6_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5609fdb58ab6056f4be1185854d380d2d50a9602978ee2e5261271097494e0bc42f87d4f72c6a64d9f3c13deecebaff987a85fa6c99361e4740f70fcda60ae47_1280.jpg",
+      "credit": "Pixabay / thisismyurl"
+    },
+    {
+      "url": "https://pixabay.com/get/gafdd4c77228e14962c661e6d21c4af033365d26ddbfbd6317c05d9323a200fe501c6d63f16acd807d2531da4e4c3800353af3829098f0362971eef7a555e3d2a_1280.jpg",
+      "credit": "Pixabay / Veronicatxoxo"
+    },
+    {
+      "url": "https://pixabay.com/get/gb3fac887099ae7a34ed2df15dda2ccd6928168e364450334590983593910faf297de1e8965fb729854370c8c09a83f4d00be0bbf2ca1af020d83e0525f4b89f1_1280.jpg",
+      "credit": "Pixabay / josealbafotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20grandmother%20sitting%20comfortably%20in%20the%20center%20of%20a%20family%20sofa%20holding%20the%20TV%20remote%2C%20a%20big%20suitcase%20unpacked%20beside%20her%2C%20looking%20at%20the%20camera%2C%20the%20couple%20standing%20behind%20looking%20defeated%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20grandmother%20sitting%20comfortably%20in%20the%20center%20of%20a%20family%20sofa%20holding%20the%20TV%20remote%2C%20a%20big%20suitcase%20unpacked%20beside%20her%2C%20looking%20at%20the%20camera%2C%20the%20couple%20standing%20behind%20looking%20defeated%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20grandmother%20sitting%20comfortably%20in%20the%20center%20of%20a%20family%20sofa%20holding%20the%20TV%20remote%2C%20a%20big%20suitcase%20unpacked%20beside%20her%2C%20looking%20at%20the%20camera%2C%20the%20couple%20standing%20behind%20looking%20defeated%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StartupStockPhotos",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-10-08-v1.jpg",
+  "tg_message_ids": [
+    2198,
+    2199
+  ],
+  "active_message_id": 2198,
+  "kb": 5
 }
