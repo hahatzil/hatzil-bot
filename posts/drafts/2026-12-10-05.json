@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-10-05",
+  "status": "new",
+  "created": "2026-12-10T07:45:00+02:00",
+  "story_url": "",
+  "headline": "מחקר: אורך החיים הממוצע של מטרייה בישראל הוא 1.4 ימי גשם; 38% מהן נשכחות לפני שנפתחו",
+  "caption": "כך עולה מסקר שפרסם היום (חמישי) המכון הישראלי לחקר הרגלי צריכה, על רקע תחילת העונה הגשומה ביותר במישור החוף מזה 35 שנה. החוקרים עקבו אחר 2,300 מטריות שנרכשו בחודש האחרון ומצאו כי 38% מהן נשכחו באוטובוס, בבית קפה או \"ליד הקופה בסופר\" עוד לפני שנפתחו בפעם הראשונה, 27% התהפכו ברוח הראשונה, והשאר נמצאות כיום בבגאז' של רכב שאיש במשפחה אינו זוכר. \"קניתי מטרייה ב-49.90 בתחנה המרכזית, יצאתי מהחנות, ופשוט לא הייתה לי יותר,\" סיפר דניאל גבאי, 29, מחיפה. \"אני לא יודע איפה היא. אני רק יודע שהגשם נשאר.\"\nמחברת המחקר, ד\"ר מירב סלומון, 47, הסבירה כי הישראלים פשוט לא מתורגלים. \"יש לנו חמישה ימי גשם בשנה,\" אמרה. \"עד שאתה לומד איך סוגרים מטרייה, כבר אוגוסט.\" לדבריה, המכון רכש בתחילת המחקר 40 מטריות לצוות. נכון להבוקר נותרה אחת, והיא שבורה.",
+  "section": "מחקר",
+  "visual_brief": "אדם רטוב בגשם עם מטרייה הפוכה ומעוקמת ברוח",
+  "image_queries": [
+    "broken umbrella rain",
+    "umbrella wind street",
+    "soaked man rain"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A soaked young man on a rainy city sidewalk struggling with an umbrella that has just flipped inside out in the wind, mouth half open in resignation, wet hair stuck to his forehead, grey stormy daylight. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people."
+}

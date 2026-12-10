@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-10-02",
+  "status": "new",
+  "created": "2026-12-10T07:42:00+02:00",
+  "story_url": "https://en.globes.co.il/en/news/default.aspx?fid=1725",
+  "headline": "עיריית תל אביב תבטל חניות כדי להרחיב את הטיילת; תושבים יוכלו לחנות במקום הפנוי הקרוב, בפתח תקווה",
+  "caption": "עיריית תל אביב תבטל חניות כדי להרחיב את הטיילת; תושבים יוכלו לחנות במקום הפנוי הקרוב, בפתח תקווה",
+  "section": "עירוני",
+  "visual_brief": "נהג מתוסכל מסתכל מחלון הרכב על רחוב מלא מכוניות חונות, בלי מקום פנוי",
+  "image_queries": [
+    "looking for parking",
+    "full parking street",
+    "frustrated driver window"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A frustrated middle-aged man leaning out of his car window on a narrow city street lined bumper to bumper with parked cars, scanning for a free spot, sea visible far in the background, flat afternoon daylight. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people."
+}

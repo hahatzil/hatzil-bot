@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-10-04",
+  "status": "new",
+  "created": "2026-12-10T07:44:00+02:00",
+  "story_url": "https://en.globes.co.il/en/news/default.aspx?fid=1725",
+  "headline": "הרפורמה שנועדה להוזיל את החיסכון תעלה לציבור 300 מיליון שקל בשנה בדמי ניהול; בבתי ההשקעות כבר מבקשים להרחיב אותה",
+  "caption": "כך עולה ממסמך פנימי של אחד הרגולטורים בשוק ההון שנחשף השבוע: רפורמת \"חשבון ההשקעות המאוחד\", שנועדה לפשט את החיסכון ולהוזיל אותו, צפויה להוסיף לציבור יותר מ-300 מיליון שקל בשנה בדמי ניהול. בבתי ההשקעות קיבלו את הממצאים בהתלהבות, וגורם בכיר באחד מהם הגדיר אותה \"הרפורמה הצרכנית המוצלחת ביותר שראינו, מנקודת המבט של הצרכן הנכון\".\nחוסך מנתניה, רון אברהמי, 51, סיפר כי קיבל הודעה על המעבר לחשבון החדש, בצירוף סרטון הסבר של ארבע דקות. \"בסוף הסרטון כתוב שהצפייה בו כרוכה בדמי ניהול של 0.3%,\" אמר. \"אני כבר לא בטוח מי פה חוסך ומי נחסך.\"",
+  "section": "כלכלה",
+  "visual_brief": "חוסך מבוגר בוהה בטלפון בהבעה מבולבלת מול הודעה מבית ההשקעות",
+  "image_queries": [
+    "confused man phone",
+    "savings piggy bank",
+    "older man reading"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A balding Israeli man in his early fifties on a living room couch holding his phone at arm's length and squinting at the screen with growing suspicion, reading glasses pushed up on his forehead, dim afternoon window light. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people."
+}

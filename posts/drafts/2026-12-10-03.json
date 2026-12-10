@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-10-03",
+  "status": "new",
+  "created": "2026-12-10T07:43:00+02:00",
+  "story_url": "https://en.globes.co.il/en/news/default.aspx?fid=1725",
+  "headline": "האוצר הציג רפורמת מס שתוריד את מס ההכנסה לכל הישראלים; שכיר מקריית גת גילה שהוא לא נכלל ב\"כל\"",
+  "caption": "משרד האוצר ורשות המסים הציגו השבוע את רפורמת המס הגדולה מאז 2012, שבמסגרתה יבוטלו פטורים בהיקף של כ-30 מיליארד שקל בתמורה להפחתת שיעורי מס ההכנסה. לדברי גורם בכיר באוצר, \"כל אזרח ירגיש את ההקלה\". שכיר מקריית גת, אבי מלכה, 44, ישב אמש עם מחשבון ותלוש השכר שלו וגילה כי הפטור היחיד שנהנה ממנו נכלל ברשימת הביטולים, ואילו ההפחתה מתחילה ממדרגה שהוא מגיע אליה רק בחודש שיש בו גם משמרות לילה וגם בונוס. \"אמרו 'כל הישראלים',\" אמר. \"התברר שזה כמו 'כל המשפחה' בתמונה של הבר מצווה. אתה שם, אבל מאחורי עמוד.\"\nגורם במשרד האוצר הבהיר כי מלכה אינו נפגע מהרפורמה, אלא \"שותף בה\". לדבריו, מלכה ישלם 412 שקל נוספים בשנה, והסכום יופנה ישירות להפחתת המס של סמנכ\"ל הכספים בחברה שבה הוא עובד. \"הוא לא מפסיד,\" הוסיף הגורם. \"פשוט מישהו אחר מרוויח בשבילו.\"",
+  "section": "כלכלה",
+  "visual_brief": "שכיר בשולחן המטבח בלילה עם מחשבון ותלוש שכר, מבולבל",
+  "image_queries": [
+    "man calculator bills",
+    "payslip kitchen table",
+    "worried man paperwork"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "An Israeli man in his mid-forties in a work fleece sitting at a cluttered kitchen table late at night, frowning at a payslip in one hand while punching numbers into a cheap calculator with the other, lit by a single overhead kitchen lamp. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people."
+}
