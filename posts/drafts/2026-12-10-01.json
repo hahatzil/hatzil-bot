@@ -1,6 +1,6 @@
 {
   "id": "2026-12-10-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-10T07:41:00+02:00",
   "story_url": "https://www.jpost.com/israel-election-2026/2026-12-09/live-updates-917567",
   "headline": "פעילים קראו לחסום כבישים ביום השבעת הממשלה; בנתיבי איילון הודיעו שהכביש חסום כבר מ-06:40",
@@ -13,5 +13,81 @@
     "tired driver car"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A tired Israeli woman in her late thirties behind the wheel in heavy morning highway traffic, chin resting on her hand, staring blankly through a rain-streaked windshield at endless red brake lights, grey overcast morning light. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people."
+  "ai_prompt": "A tired Israeli woman in her late thirties behind the wheel in heavy morning highway traffic, chin resting on her hand, staring blankly through a rain-streaked windshield at endless red brake lights, grey overcast morning light. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g18d9e1393605644785af121a3369e062facc2b8bf9e42e7049834e406b83e5c60a7e358db5d2114115fe814d925dfead9e4ba885d3d4ccd9ba75f4a624124739_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g48172dd79a985a97a4475118f8cc9a0ebdd53d8e5bfa551d3c33683cff7ba7c22fe361ae29f9b3ab946e6755108edd0c991190587261d4dd67b0df4aaada7409_1280.jpg",
+      "credit": "Pixabay / SD-Pictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g158f36bad78cb0794cd0209e6c538af8bd90f9c6cc94e0352ff4f2bea6c88f207cb9121ab048c042bcbe22c35a93f96cbb220364581cd060341369a8a4656776_1280.jpg",
+      "credit": "Pixabay / amandes"
+    },
+    {
+      "url": "https://pixabay.com/get/gc0dca5f815e53672507bf221e4ec800c33dc8fdd6ffb3934760d1f2b671a58f50ae735066bc526fe48577d30f745bd3245ef41e83e2c14ec10868c06210f0937_1280.jpg",
+      "credit": "Pixabay / adrianhnt"
+    },
+    {
+      "url": "https://pixabay.com/get/g0261c51511a3b35604db6887261c37636eddc1c94ca80fa9474d6b256efd74018759ff37d4126fe6a263a58441c428bab3048db03e9ad562599ab75e06a8e7f9_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/ge289cdec42ea0c936a91db26e57ac205cc45de75f273a702c6bc26b74f219978a965141379ea343e6077aeaa550cb1db474e6303b364a27707805e1fb5691f79_1280.jpg",
+      "credit": "Pixabay / DariuszSankowski"
+    },
+    {
+      "url": "https://pixabay.com/get/gc39547885bb8e6f73d512d44d6b39f769c4714f863ad8f3e06f44000881939f330a6480add91bcfb302d77217e43245c2dc449b54c721b2440bc87cc197f0296_1280.jpg",
+      "credit": "Pixabay / Ralf1403"
+    },
+    {
+      "url": "https://pixabay.com/get/g0882d0516ef9fbe0d7fe3bc4a26ff146a367f54a10e7dc64b8ad92b15dcce0f281825bfef62d0c02314e14145ad0499dea5f4ab4fd37885fe25fb0407b9424e9_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/g1ddfba429a57203f6921c43f2e88da21cd66548813dde307284afd748ef76ae18f532bb7cca2aea6cea23a252d07f2fc8808977315bf207f9015e92dab0bb7ce_1280.jpg",
+      "credit": "Pixabay / DariuszSankowski"
+    },
+    {
+      "url": "https://pixabay.com/get/g874c179ffc7ae35e7ab1aee5909b8e134aff9e9cac1bbdc4dd9aef79e65edc082f7edbcec85f3c26a77ae693e27834881013c30a45fcc03fd2e5d6ddcc0facde_1280.jpg",
+      "credit": "Pixabay / yamabon"
+    },
+    {
+      "url": "https://pixabay.com/get/g0a5e6ec2339d6f6aeddf180cd7a4a0b72f9134f44e29fcfae19c55ae76e9fdcfa765be2eb621a7d3c2254ffba6bc2f04_1280.jpg",
+      "credit": "Pixabay / LoggaWiggler"
+    },
+    {
+      "url": "https://pixabay.com/get/g7ad0cd4bd99681cb7c990de2abfc9cd10b981797933dc0486af5de5c32dcf9323e666f17415dc15997976cf5dd26dd05e00e972b01a715fd06c56ff0af083b32_1280.jpg",
+      "credit": "Pixabay / dimitrisvetsikas1969"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20woman%20in%20her%20late%20thirties%20behind%20the%20wheel%20in%20heavy%20morning%20highway%20traffic%2C%20chin%20resting%20on%20her%20hand%2C%20staring%20blankly%20through%20a%20rain-streaked%20windshield%20at%20endless%20red%20brake%20lights%2C%20grey%20overcast%20morning%20light.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20woman%20in%20her%20late%20thirties%20behind%20the%20wheel%20in%20heavy%20morning%20highway%20traffic%2C%20chin%20resting%20on%20her%20hand%2C%20staring%20blankly%20through%20a%20rain-streaked%20windshield%20at%20endless%20red%20brake%20lights%2C%20grey%20overcast%20morning%20light.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20woman%20in%20her%20late%20thirties%20behind%20the%20wheel%20in%20heavy%20morning%20highway%20traffic%2C%20chin%20resting%20on%20her%20hand%2C%20staring%20blankly%20through%20a%20rain-streaked%20windshield%20at%20endless%20red%20brake%20lights%2C%20grey%20overcast%20morning%20light.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / wal_172619",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-10-01-v1.jpg",
+  "tg_message_ids": [
+    2183,
+    2184
+  ],
+  "active_message_id": 2183,
+  "kb": 5
 }

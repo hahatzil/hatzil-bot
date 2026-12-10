@@ -1,6 +1,6 @@
 {
   "id": "2026-12-10-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-10T07:44:00+02:00",
   "story_url": "https://en.globes.co.il/en/news/default.aspx?fid=1725",
   "headline": "הרפורמה שנועדה להוזיל את החיסכון תעלה לציבור 300 מיליון שקל בשנה בדמי ניהול; בבתי ההשקעות כבר מבקשים להרחיב אותה",
@@ -13,5 +13,81 @@
     "older man reading"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A balding Israeli man in his early fifties on a living room couch holding his phone at arm's length and squinting at the screen with growing suspicion, reading glasses pushed up on his forehead, dim afternoon window light. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people."
+  "ai_prompt": "A balding Israeli man in his early fifties on a living room couch holding his phone at arm's length and squinting at the screen with growing suspicion, reading glasses pushed up on his forehead, dim afternoon window light. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd64a0a3627dd1d2bea6392538ba8692d4017b425fc6014779e12082c2114da2409df9644e2a1290d6f712b0be61acf720cb6d79625a63c7a8149f844dd236894_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g01c93fe3e009457b4f6d6b01fedc880d86bdeccce4b34bcc86017bffccd459b14ba82d38bc5220e5cc046d201b0b89ed15e49e807de32fa1f89a3e6f5ef492c9_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/ge8fe92e8d865c33722644ce998700c3d6cbbcac2fc838ba430f90539b636394a38701138761839be241140b65c875bd89dc439624a03bc584885b1ae6f60fe9d_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/gca8d005bb3511d8d9daa5a13c7f06f4429e455a9c608476e9f6350454b4181ef69797e902a436b22b866541cfbb3dd3cbfadfc573c384144475f55bb621237f6_1280.jpg",
+      "credit": "Pixabay / FunkyFocus"
+    },
+    {
+      "url": "https://pixabay.com/get/g995f248ed8dd594962c94ed5dd2781acd6b55e8b7004ffa5ebe6972e44632c244d48b0c913fd5d16933e4a7c0fe82423394353997b666e2161dc10cff7067896_1280.jpg",
+      "credit": "Pixabay / andibreit"
+    },
+    {
+      "url": "https://pixabay.com/get/g66e32fa7608d554a3b5e6863d52c53a45382f117eeec182d6aca52bf7c1cc770cfffbf1afa9576d36fa2a826a6bf8ee26b8e03b75e3bcd3ef433e3918c948008_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/ga7d6b1fb03dc533776cf938144f7bb93a05a1882eb104ef6c26af6e50c2a86ca51333288cea6a8a330e2147ed1bc9393ac17675990d87b3785b83f574c573d5e_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g7e1f4d2619febaf464cfedc06151029102abd2b4b11ca84238827660edb76b4d078f74ddb11ee2816a3802d5a30bacba8ed13ddfe3148345a4b7f9ad3e828d20_1280.jpg",
+      "credit": "Pixabay / luxstorm"
+    },
+    {
+      "url": "https://pixabay.com/get/g80a019e5d2b294cd0ce2e9599fdf5a30bc849cbde496b780731ced01541889fe00d06fcba09e8989e106472aab5657565bc1e460effb9776797be10d6e1b3a86_1280.jpg",
+      "credit": "Pixabay / Icsilviu"
+    },
+    {
+      "url": "https://pixabay.com/get/g3bf9c9755e0049b4f1f1bee1165a65057baf3423885c2ffdcd424ec1b7562537f4db978b97a34251733d22bdca3a35ff09f69d6ac7bc4807e1ad286be104c11c_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb2fa07433cf3c97919776cf325c3ab5e9070fe7beffb78ebcfab97be1f23ecd693b35aeeec7c35b27cc916827fd8a5fbe6c05b7392854809bc881639d6570eb_1280.jpg",
+      "credit": "Pixabay / QuinceCreative"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb51d8a974019bdf3642d79b5dd23686c9f95a10fc7760d8ef4ccc6cec5822866989487a241fc6af9b44717fb7c7d06cbe3fdd59b2e56edca933be724c1829e2_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20balding%20Israeli%20man%20in%20his%20early%20fifties%20on%20a%20living%20room%20couch%20holding%20his%20phone%20at%20arm%27s%20length%20and%20squinting%20at%20the%20screen%20with%20growing%20suspicion%2C%20reading%20glasses%20pushed%20up%20on%20his%20forehead%2C%20dim%20afternoon%20window%20light.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20balding%20Israeli%20man%20in%20his%20early%20fifties%20on%20a%20living%20room%20couch%20holding%20his%20phone%20at%20arm%27s%20length%20and%20squinting%20at%20the%20screen%20with%20growing%20suspicion%2C%20reading%20glasses%20pushed%20up%20on%20his%20forehead%2C%20dim%20afternoon%20window%20light.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20balding%20Israeli%20man%20in%20his%20early%20fifties%20on%20a%20living%20room%20couch%20holding%20his%20phone%20at%20arm%27s%20length%20and%20squinting%20at%20the%20screen%20with%20growing%20suspicion%2C%20reading%20glasses%20pushed%20up%20on%20his%20forehead%2C%20dim%20afternoon%20window%20light.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / geralt",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-10-04-v1.jpg",
+  "tg_message_ids": [
+    2187,
+    2188
+  ],
+  "active_message_id": 2187,
+  "kb": 5
 }

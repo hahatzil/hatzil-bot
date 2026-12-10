@@ -1,6 +1,6 @@
 {
   "id": "2026-12-10-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-10T07:43:00+02:00",
   "story_url": "https://en.globes.co.il/en/news/default.aspx?fid=1725",
   "headline": "האוצר הציג רפורמת מס שתוריד את מס ההכנסה לכל הישראלים; שכיר מקריית גת גילה שהוא לא נכלל ב\"כל\"",
@@ -13,5 +13,81 @@
     "worried man paperwork"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An Israeli man in his mid-forties in a work fleece sitting at a cluttered kitchen table late at night, frowning at a payslip in one hand while punching numbers into a cheap calculator with the other, lit by a single overhead kitchen lamp. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people."
+  "ai_prompt": "An Israeli man in his mid-forties in a work fleece sitting at a cluttered kitchen table late at night, frowning at a payslip in one hand while punching numbers into a cheap calculator with the other, lit by a single overhead kitchen lamp. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g90ef6efe5e3e7600436700909331d4edd7ffe3bcad9a5f63a3c4e21c51d24c50fb7dd080e4284a6b2335be764e2026ac28b9369c1f66cc00bd2332d84012db4c_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e1fecd1c475ddb8b6bc38f0737527cb72f0044b439e081376619cd47db05c6b8bbd70e0c78c9de3b7b078157bdc3eb7236df4c642db00ecf1ae529dd456d243_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g18a0f6030a6c4a47214dc7f004383468b91d42c269e9b9a149c5537864b93cc3ccbdcbab9fac1db39d5aef2527297451dcf22066405225406752a932daab69ea_1280.jpg",
+      "credit": "Pixabay / F1Digitals"
+    },
+    {
+      "url": "https://pixabay.com/get/gf9fa4c257fec15fa5f3e5604d5d8abc47cbd1de94375a6b8d8aaea849e7644326b92ca1956c3055a132195ceba725ec74020503ea02f6add133bbda3c1fa6a54_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g6fe530003629ad358a783326280326027a8f89571edee3c9531320f786c81305a34aa3a7d92af29fd3611921959f483032ce5583bd94e0736bb33f6cdb0359da_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g3726a5e3a5ef0a9b456ba98530e0081a5da343e593079733b2b0eac014a0e1d849beb0ecc35e8daf622d25d7a317ec8b3b05b3292cfd758f6e66aba02f9794c6_1280.jpg",
+      "credit": "Pixabay / AymaneJed"
+    },
+    {
+      "url": "https://pixabay.com/get/gb713ed76d9c2b6e3312f14f7e89d43af5be5bd664405791b7fe974ccb8f6e05ef7a38b65702ed50e97f83d6e4f5b1d50d9c4542e455d613c1b8e5d08e42c8d14_1280.jpg",
+      "credit": "Pixabay / Mohamed_hassan"
+    },
+    {
+      "url": "https://pixabay.com/get/gd7d5bfaea628575269ab8111f6db0956146f8ada366cf2a0742829eb9c05e888171a5ff07c6969234168766258b385edd0e180e448fc92af1e576c12ea9c40b4_1280.jpg",
+      "credit": "Pixabay / midascode"
+    },
+    {
+      "url": "https://pixabay.com/get/gdfbf23c2a929de087fa68a6c0a09b686bcef4b062bfbdd79f4b1d5271de31d96f03f7fa95e1b6e1528d0353f542f194693f7ee3c8f29f9153c9aa2b80b2488e3_1280.jpg",
+      "credit": "Pixabay / PixelWanderer"
+    },
+    {
+      "url": "https://pixabay.com/get/gad16ed5bd4bd3e54855514c50a393af1eda085eb73d74dcb44555768a9f54180744adfb6d40f77fe7c540ecebe536f6812cba1ffa06521cf01ca90e557944027_1280.jpg",
+      "credit": "Pixabay / Cobanams"
+    },
+    {
+      "url": "https://pixabay.com/get/g45d2dc769788f71fa681248cc54424ba7d9a372f58f45d20b5987299277638198849c347cb28c98c23d09fa6941c8798fad196a6d16187d12a5c358dbf27d6e7_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g124a1f99e8bee8fdedf76e3293c569abf62044ce91431890e1999a642780feba20ffdc0bb6c102f231fb8c1907da63398d050254dea9fb2c48f5c35fde4c902a_1280.jpg",
+      "credit": "Pixabay / vdnhieu"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%20mid-forties%20in%20a%20work%20fleece%20sitting%20at%20a%20cluttered%20kitchen%20table%20late%20at%20night%2C%20frowning%20at%20a%20payslip%20in%20one%20hand%20while%20punching%20numbers%20into%20a%20cheap%20calculator%20with%20the%20other%2C%20lit%20by%20a%20single%20overhead%20kitchen%20lamp.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%20mid-forties%20in%20a%20work%20fleece%20sitting%20at%20a%20cluttered%20kitchen%20table%20late%20at%20night%2C%20frowning%20at%20a%20payslip%20in%20one%20hand%20while%20punching%20numbers%20into%20a%20cheap%20calculator%20with%20the%20other%2C%20lit%20by%20a%20single%20overhead%20kitchen%20lamp.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20Israeli%20man%20in%20his%20mid-forties%20in%20a%20work%20fleece%20sitting%20at%20a%20cluttered%20kitchen%20table%20late%20at%20night%2C%20frowning%20at%20a%20payslip%20in%20one%20hand%20while%20punching%20numbers%20into%20a%20cheap%20calculator%20with%20the%20other%2C%20lit%20by%20a%20single%20overhead%20kitchen%20lamp.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / stevepb",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-10-03-v1.jpg",
+  "tg_message_ids": [
+    2185,
+    2186
+  ],
+  "active_message_id": 2185,
+  "kb": 5
 }

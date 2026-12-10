@@ -1,6 +1,6 @@
 {
   "id": "2026-12-10-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-10T07:46:00+02:00",
   "story_url": "",
   "headline": "שיפוץ בבניין בבת ים שתוכנן ל\"שבועיים מקסימום\" חגג השנה יום הולדת שלוש; השכנים הביאו עוגה לפטישון",
@@ -13,5 +13,33 @@
     "power drill concrete"
   ],
   "needs_ai_image": true,
-  "ai_prompt": "A tired elderly neighbor in a housecoat holding a small birthday cake with three lit candles in a dusty apartment stairwell, next to a jackhammer, cement bags and plastic sheeting, under harsh fluorescent stairwell light. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people."
+  "ai_prompt": "A tired elderly neighbor in a housecoat holding a small birthday cake with three lit candles in a dusty apartment stairwell, next to a jackhammer, cement bags and plastic sheeting, under harsh fluorescent stairwell light. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people.",
+  "candidates": [
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20elderly%20neighbor%20in%20a%20housecoat%20holding%20a%20small%20birthday%20cake%20with%20three%20lit%20candles%20in%20a%20dusty%20apartment%20stairwell%2C%20next%20to%20a%20jackhammer%2C%20cement%20bags%20and%20plastic%20sheeting%2C%20under%20harsh%20fluorescent%20stairwell%20light.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20elderly%20neighbor%20in%20a%20housecoat%20holding%20a%20small%20birthday%20cake%20with%20three%20lit%20candles%20in%20a%20dusty%20apartment%20stairwell%2C%20next%20to%20a%20jackhammer%2C%20cement%20bags%20and%20plastic%20sheeting%2C%20under%20harsh%20fluorescent%20stairwell%20light.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20elderly%20neighbor%20in%20a%20housecoat%20holding%20a%20small%20birthday%20cake%20with%20three%20lit%20candles%20in%20a%20dusty%20apartment%20stairwell%2C%20next%20to%20a%20jackhammer%2C%20cement%20bags%20and%20plastic%20sheeting%2C%20under%20harsh%20fluorescent%20stairwell%20light.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "AI",
+  "ai_image": true,
+  "version": 1,
+  "media": "media/2026-12-10-06-v1.jpg",
+  "tg_message_ids": [
+    2191,
+    2192
+  ],
+  "active_message_id": 2191,
+  "kb": 5
 }

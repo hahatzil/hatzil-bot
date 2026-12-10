@@ -1,6 +1,6 @@
 {
   "id": "2026-12-10-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-10T07:45:00+02:00",
   "story_url": "",
   "headline": "מחקר: אורך החיים הממוצע של מטרייה בישראל הוא 1.4 ימי גשם; 38% מהן נשכחות לפני שנפתחו",
@@ -13,5 +13,81 @@
     "soaked man rain"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A soaked young man on a rainy city sidewalk struggling with an umbrella that has just flipped inside out in the wind, mouth half open in resignation, wet hair stuck to his forehead, grey stormy daylight. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people."
+  "ai_prompt": "A soaked young man on a rainy city sidewalk struggling with an umbrella that has just flipped inside out in the wind, mouth half open in resignation, wet hair stuck to his forehead, grey stormy daylight. Candid gritty documentary news-photo look, realistic ordinary person caught mid-moment (not posing, no forced smile), natural or existing fluorescent light, unpolished textures, slight film grain, natural depth of field with softly blurred background, medium close-up with face and upper body filling the frame, 4:3 landscape with clean margin at top and bottom, no text, no logos, no watermarks, no real or recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd9e000da4f301c835a4663995691468f0b7c18311029eb03feddad11f7036ecad35af7e0be79b444e1a3304228ebfe9acc3e55d964251e3bb1dd2bc7b94b541f_1280.jpg",
+      "credit": "Pixabay / maria-anne"
+    },
+    {
+      "url": "https://pixabay.com/get/g4731e5c7deac912fa8622da7c17411de546be9ebb83afa57b546b74d12e1b1710d9a911d0d14518848cf46e5f9d36a5b68452b3535dff7ea6ef0f90f0da83c97_1280.jpg",
+      "credit": "Pixabay / 79RON"
+    },
+    {
+      "url": "https://pixabay.com/get/gb3432c413ccf701e1228d85973a0a72785f8fc601c1cf87d8cf9475c6ba1d55c7f115b6694e59e084c0c0a4c8bc3df903f9030898324757c1be25d3373e2ca5c_1280.jpg",
+      "credit": "Pixabay / Henryphoto"
+    },
+    {
+      "url": "https://pixabay.com/get/g77866d4af736c41beae7757984232b370e378f03255225eee70bc0f2746f4a716b208d63f0277886cfb82f5708059a27197dd6755525b618390868dae82907ac_1280.jpg",
+      "credit": "Pixabay / 79RON"
+    },
+    {
+      "url": "https://pixabay.com/get/g2493b302e9b696f3fc384c54ec74ca49e22f5b410237f69524a223778b67e89dcbd614c7869750cf06e7fb55e60d0b2f9cb216c0bb33b226956283fe242133ba_1280.jpg",
+      "credit": "Pixabay / thepoorphotographer"
+    },
+    {
+      "url": "https://pixabay.com/get/ga83db38711c87325cfe71fc26af1c0dc36972cfb4b4ae9a3dbdc23924715ed85de05af14b162b3c8eda44e03dd9481db61cf236f0c24594130bac8f9dd99bf8e_1280.jpg",
+      "credit": "Pixabay / LifeOfDapo"
+    },
+    {
+      "url": "https://pixabay.com/get/g8f4efaaff104aaaead36cce0ac00a3bf13ae0873f25f957ff20d375bb900f44e6891842ad9de060b42d1047534317b8c6e5076f64c66a9e56c93cbaa0fccd67c_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f42f82906c60e6ad5098dbb014bdd060bd3b3e526c26e44f793196236f6b2348c97189e1f7fb70914893d4db8829b5ec43213c1de761e66d22015012fc6cc28_1280.jpg",
+      "credit": "Pixabay / mxwegele"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f02cf0d3c4041c59fd1a103b680a13ef5768604131526cec1e1dc7712d1ea48349c9d8a84e939dcee2b5f3ab5317e562b0eb2066c8ecfd4b4851799acd13291_1280.jpg",
+      "credit": "Pixabay / DavidClode"
+    },
+    {
+      "url": "https://pixabay.com/get/gba8cc53192584fec5daf9607655ec448f32c70703d225ab523a8d829ce522869167b17177981e8026b2d906a7ed35aced085b0a334762fa1e3ad7462119dbb14_1280.jpg",
+      "credit": "Pixabay / MasashiWakui"
+    },
+    {
+      "url": "https://pixabay.com/get/g704435790cd9fda12a7c668939302dce0e308a72aa2f2aa69509175d82f9c1aa309b369cc9b31e6a5841a6b03fd8c4b5be85156ed2fd3cf9a84ea24a073a122f_1280.jpg",
+      "credit": "Pixabay / MasashiWakui"
+    },
+    {
+      "url": "https://pixabay.com/get/gc37aea7971243f2505d4fe9af031173029c96bbd81ffc91dc9701e4aaa6701b4ec3a4354050e8e2d8e397f53ca5ca6092be8c0861420c1c11021e5ed7de413ae_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20soaked%20young%20man%20on%20a%20rainy%20city%20sidewalk%20struggling%20with%20an%20umbrella%20that%20has%20just%20flipped%20inside%20out%20in%20the%20wind%2C%20mouth%20half%20open%20in%20resignation%2C%20wet%20hair%20stuck%20to%20his%20forehead%2C%20grey%20stormy%20daylight.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20soaked%20young%20man%20on%20a%20rainy%20city%20sidewalk%20struggling%20with%20an%20umbrella%20that%20has%20just%20flipped%20inside%20out%20in%20the%20wind%2C%20mouth%20half%20open%20in%20resignation%2C%20wet%20hair%20stuck%20to%20his%20forehead%2C%20grey%20stormy%20daylight.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20soaked%20young%20man%20on%20a%20rainy%20city%20sidewalk%20struggling%20with%20an%20umbrella%20that%20has%20just%20flipped%20inside%20out%20in%20the%20wind%2C%20mouth%20half%20open%20in%20resignation%2C%20wet%20hair%20stuck%20to%20his%20forehead%2C%20grey%20stormy%20daylight.%20Candid%20gritty%20documentary%20news-photo%20look%2C%20realistic%20ordinary%20person%20caught%20mid-moment%20%28not%20posing%2C%20no%20forced%20smile%29%2C%20natural%20or%20existing%20fluorescent%20light%2C%20unpolished%20textures%2C%20slight%20film%20grain%2C%20natural%20depth%20of%20field%20with%20softly%20blurred%20background%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%204%3A3%20landscape%20with%20clean%20margin%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20real%20or%20recognizable%20people.%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / maria-anne",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-10-05-v1.jpg",
+  "tg_message_ids": [
+    2189,
+    2190
+  ],
+  "active_message_id": 2189,
+  "kb": 5
 }
