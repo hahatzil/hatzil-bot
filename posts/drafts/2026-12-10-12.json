@@ -11,7 +11,7 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli woman sitting alone on a shoe store bench wearing one shoe, surrounded by boxes, looking at the camera with endless patience, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-10-12",
-  "status": "sent",
+  "status": "published",
   "created": "2026-12-10T07:55:00+02:00",
   "story_url": "",
   "candidates": [
@@ -97,5 +97,7 @@
     "media": "media/reels/2026-12-10-12-r1.mp4",
     "track": "drama-tension.mp3",
     "msg": 2215
-  }
+  },
+  "ig_post_id": "18079870259477003",
+  "published_as": "reel"
 }
