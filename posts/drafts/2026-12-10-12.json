@@ -87,8 +87,15 @@
   "tg_message_ids": [
     2210,
     2211,
-    2214
+    2214,
+    2215
   ],
   "active_message_id": 2214,
-  "kb": 5
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-10-12-r1.mp4",
+    "track": "drama-tension.mp3",
+    "msg": 2215
+  }
 }
