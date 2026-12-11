@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a stubborn Israeli father in his 60s sitting at the kitchen table with a homemade bandage on his finger, waving his hand dismissively, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-11-12",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-11T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb45968234c693be26cb5be950ae4535d460374983896768ab3560e6b45e1f6d715efdbf01bc189c44c950b7fd52c0e3e6dda936d016b8e67fac2a0633e0126c0_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/g2de6f45bd9cfe411b7db82841de2105033e422b932a9722ed22762ce88911c3af4e87d09cd9088fbe720ae649e2d0c6be1ac53814fd2709841711b8189a73c67_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g664b0b994e9a08fee6566bdebb42d2cc1d9f963f16d24b17ed95e7625f517e6dba532a99587f70da7f3def8968f51d69fbb202c47b1c992bf5aa827ca3357c44_1280.jpg",
+      "credit": "Pixabay / sarahbernier3140"
+    },
+    {
+      "url": "https://pixabay.com/get/ge950db23ebf5b89a5a6bad2a6be8eec3824c8de238e5bdaddd991c940e39c6145ee1ab9a753a4efb7aac251c162cca2fba58cbf425cecdf9ef6f3e154bf3eda5_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/g4687e3df2136cf46a2ac2a653c9a56045b23ab4bea195a97fd7db388fbd12b23119482f827d6357bab25c307884e81990217906a0df114d9d8a1e5444336e860_1280.jpg",
+      "credit": "Pixabay / petahmayer"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb1caf8aec5911f9f268da8bb789463d384b6359b8375b4a4fc410875d94ff3b65f91571d386d430a929c10f387bbac174f526c82710e0a234d808f03d6c7cc4_1280.jpg",
+      "credit": "Pixabay / ljcor"
+    },
+    {
+      "url": "https://pixabay.com/get/g9a4511c2e9cf0c83b0026b784ef0ba85a3f068b24223a5e97ab2b0746c53ca3e1945904249b5589377a6b6c5d72c1c90c3af54661e476dc52a841a4b157aea1d_1280.jpg",
+      "credit": "Pixabay / KairosProducciones"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a050d48d0432c16c17d80d4ad6710d84618d23212acd75d1edfaf9526fe889c5ac170238dbfe243788114457202a1db2c2ee821f9bf93045f962884550325a0_1280.jpg",
+      "credit": "Pixabay / shawrypa"
+    },
+    {
+      "url": "https://pixabay.com/get/ga3252a5447035994ced13256c49e3cc1d8e2c035cca72a22a8004eaef02c497f334e28ea1359d16bcfd7057c9bc25978fac3373edb525d0b987d026149e279ab_1280.jpg",
+      "credit": "Pixabay / 1899441"
+    },
+    {
+      "url": "https://pixabay.com/get/gd27eefe4c4c386115dfc771bb4a348a98badb68f31aa6d462cf53e9023c174b9fc3b79242fc53c64da12f27b53d6e34e06b1770455a01605226297d3dffe1a82_1280.jpg",
+      "credit": "Pixabay / erwinbosman"
+    },
+    {
+      "url": "https://pixabay.com/get/g3a52f173a9ff3c76785fdcc2141b45db3fa9ff2b948a9e8f69edc3f1a13cf5014f2516a1893179da6fcca89aa6c7c52e29ba3b141a87c9a75be36b67fa87a7e5_1280.jpg",
+      "credit": "Pixabay / fotografierende"
+    },
+    {
+      "url": "https://pixabay.com/get/gd07e38d0854a92f6f2f95bbbe8e74677f214c7018a59fd3b9d6d840c0b16445a0e8e4ebeea51aacca17fd71523f967d651701d5eadaacb10558cfb0195156163_1280.jpg",
+      "credit": "Pixabay / Olichel"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20stubborn%20Israeli%20father%20in%20his%2060s%20sitting%20at%20the%20kitchen%20table%20with%20a%20homemade%20bandage%20on%20his%20finger%2C%20waving%20his%20hand%20dismissively%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20stubborn%20Israeli%20father%20in%20his%2060s%20sitting%20at%20the%20kitchen%20table%20with%20a%20homemade%20bandage%20on%20his%20finger%2C%20waving%20his%20hand%20dismissively%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20stubborn%20Israeli%20father%20in%20his%2060s%20sitting%20at%20the%20kitchen%20table%20with%20a%20homemade%20bandage%20on%20his%20finger%2C%20waving%20his%20hand%20dismissively%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Leroy_Skalstad",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-11-12-v1.jpg",
+  "tg_message_ids": [
+    2244,
+    2245
+  ],
+  "active_message_id": 2244,
+  "kb": 5
 }

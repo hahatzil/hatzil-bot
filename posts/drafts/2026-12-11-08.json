@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli father in a fleece jacket shouting from the sideline of a kids' football pitch, a teenage referee in the background, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-11-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-11T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd9cbabe7f73de56a8b30b48bde7a109bcf57b8c45522752abfce454c63fe8d7eb7f10dcff736cb5b43a321a3e1b2893188800dbf1be5ca3b49e7fcc5dfab103a_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://pixabay.com/get/g2fa25575db989d77ded672459a79edb327b9a34f2a744561fecfbcd21e2c43c291a16ae24e496260d9643c972883afa2898167cd8a2ce6d3c83b93a658e1cc37_1280.jpg",
+      "credit": "Pixabay / KeithJJ"
+    },
+    {
+      "url": "https://pixabay.com/get/g27c3f606e437fa738e27672dbe80ecb9a6e44c9be8bcff3d33097043b5d9d738f1f20cf89dce28caf5cce486a2508f65fa71afdfa339a3a5fe5cd2963de12017_1280.jpg",
+      "credit": "Pixabay / cherylholt"
+    },
+    {
+      "url": "https://pixabay.com/get/g9191f840ba4780f6c99446db0f061f695de39a38f46dca1716ed84260bfd5496d5bf4daa21cd7f3d61c55b93a165fd6fff6e87950607cfdcf8f290d59e8d4e52_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/gaef8b17361a7ce84b0ea431b80ebac42faaa4bc96078cb0f100ffc0fb3735800d9934f100f1ddd8ae580ac556a5fae83a4a13e59d6b5c3558ee2f68aab2c459b_1280.jpg",
+      "credit": "Pixabay / 7721622"
+    },
+    {
+      "url": "https://pixabay.com/get/g4a66f57de161246dd8f23971c05f04968ed4382b684137379544a78aa65183605f344d31ea7f70500531f652f1d98363820cb642efac7c257af911d6c2d533a9_1280.jpg",
+      "credit": "Pixabay / jatocreate"
+    },
+    {
+      "url": "https://pixabay.com/get/g2a0ab6ab41f1cf8d21993ba0c09b86923dad25ded37e1f4a4338519fffe42362884842e3b3179192e55be3dba5668cd2b7e12fc65a5018d873c874cb939ad4cc_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g8cbcca88a360bfdb779a8edea3f8909a6d01eaade41bc194cca161ad27d5acabca64a05f17187f4182845dba6e4edf5869740f3acf7f26e7a4e09d8122d86093_1280.jpg",
+      "credit": "Pixabay / KeithJJ"
+    },
+    {
+      "url": "https://pixabay.com/get/g9854f614ae50796efe280199a8dea3314ec4c397d4fa6c0625e866c56d08f4746b39d9f44f2d808ec7b49c2dbac2ed224e05db9970fee7b2edef453855d1ebab_1280.jpg",
+      "credit": "Pixabay / PhotoGrafix"
+    },
+    {
+      "url": "https://pixabay.com/get/g1483dc07eb3e234b2797d434f43f15254960dd3398b6edd4abfdef2d013cec1381134b1bf2f542dce3901b4c6895fcb8ac1edf28b918b154a36f83576d9656c1_1280.jpg",
+      "credit": "Pixabay / SeppH"
+    },
+    {
+      "url": "https://pixabay.com/get/g90bc6f611a06fbc0f5aa6fb78125699724054980afd47acd4cdb3b39ca6922bf9b04c7fbedde4373c4cbf385ccbb56ae0f1d6a5e3666c4931d1ad14a20ee9213_1280.jpg",
+      "credit": "Pixabay / taniadimas"
+    },
+    {
+      "url": "https://pixabay.com/get/gc50d1957ac663cce4a23b6b658ca924fefff9e94f4a1b3cb365de9aa4841214391db9c8f7ca188d32ed04a929489cda823680430d36c36eb5c66d60f900b8df6_1280.jpg",
+      "credit": "Pixabay / derJani"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20father%20in%20a%20fleece%20jacket%20shouting%20from%20the%20sideline%20of%20a%20kids%27%20football%20pitch%2C%20a%20teenage%20referee%20in%20the%20background%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20father%20in%20a%20fleece%20jacket%20shouting%20from%20the%20sideline%20of%20a%20kids%27%20football%20pitch%2C%20a%20teenage%20referee%20in%20the%20background%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20father%20in%20a%20fleece%20jacket%20shouting%20from%20the%20sideline%20of%20a%20kids%27%20football%20pitch%2C%20a%20teenage%20referee%20in%20the%20background%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / stux",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-11-08-v1.jpg",
+  "tg_message_ids": [
+    2232,
+    2233
+  ],
+  "active_message_id": 2232,
+  "kb": 5
 }

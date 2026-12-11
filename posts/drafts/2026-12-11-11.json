@@ -35,7 +35,67 @@
   ],
   "ai_prompt": "a torn-open delivery box with a puffy winter coat on a sunny Israeli balcony, bright sunlight, softly out of focus, no people",
   "id": "2026-12-11-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-11T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb2d75988cd3d6534b6251b956e7903d12c9d02183d5fd3d70954014c2ff61fb54d422a69dd168b058862e5815297040c2f48ea0591c1788d985ef9821e5c2b83_1280.jpg",
+      "credit": "Pixabay / MonsterDealz"
+    },
+    {
+      "url": "https://pixabay.com/get/g9093b792f66ccdd8b6201879ef7869cb3fde81295801ca4a0d8a820fbaaacf3860ea8d60d8ff449d6e5cf5ee7adc588236d97ad35994d62a55c642be90330da6_1280.jpg",
+      "credit": "Pixabay / wenwenf_foto"
+    },
+    {
+      "url": "https://pixabay.com/get/g22fcf102ff6a6aed4832ade43f861f38e11ed23bfec79a38d7fc579e083feb3634f318c9142814abfe1a17ba30cd704ec77c019f1fd025c45ebadef0abf3790c_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://pixabay.com/get/g6e4a820facd005252664c61fd50e2258bf06163b4c1897503dc1289a5233bfb926ccc5fd490ec99d8c459c5fe49d2578118975a020e8f4cc996fc2cfe72aa19c_1280.jpg",
+      "credit": "Pixabay / Kranich17"
+    },
+    {
+      "url": "https://pixabay.com/get/ge70e618a8bf326f862ed5431eebd96b255e46e86ecd57299a63f1cbb6064e9aa164e3a5d206d2c96aafc4f5d37b1f0a016fad6849549618f85e245e149e3e2e0_1280.jpg",
+      "credit": "Pixabay / u_c48rf6ybx8"
+    },
+    {
+      "url": "https://pixabay.com/get/g565deb5f79c729820b09d3136f420402f08b7c72dcac4d2613a1ea8e6ede78fc73dc8f5aa8ec2b2ed2fa0b0fd50609ba70783a38a973a9f10ff372a4988b3cab_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g9026e9a30d1a77a6c3cc7bcdcd435132ab12e11f17048d8f2ce8758c7e7576d69e12b2193f9e429ac1423e932b5d7541d31fa7f19f948bf492d22702c64a02c4_1280.jpg",
+      "credit": "Pixabay / ChriskyKey"
+    },
+    {
+      "url": "https://pixabay.com/get/ga53a8505a4de0bdbddd88263830f05ed9541ff623b01be90181bb8af504fd02648d105490825bd346e9b0a9f82a7637aa260be62fc5b720a2d7c7b6db4d55739_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20torn-open%20delivery%20box%20with%20a%20puffy%20winter%20coat%20on%20a%20sunny%20Israeli%20balcony%2C%20bright%20sunlight%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20torn-open%20delivery%20box%20with%20a%20puffy%20winter%20coat%20on%20a%20sunny%20Israeli%20balcony%2C%20bright%20sunlight%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20torn-open%20delivery%20box%20with%20a%20puffy%20winter%20coat%20on%20a%20sunny%20Israeli%20balcony%2C%20bright%20sunlight%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / MonsterDealz",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-11-11-v1.jpg",
+  "tg_message_ids": [
+    2242,
+    2243
+  ],
+  "active_message_id": 2242,
+  "kb": 5
 }

@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli family's windowsill crammed with fourteen messy handmade kindergarten menorahs made of egg cartons and bottle caps, a tired father looking at the camera holding a fire extinguisher, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-11-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-11T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g50096231a4805bdb920ea4da1b0f3f406d42ada05ca36a3347d178790c1ab07c3f3037702f2406b63aa758a2882c5bbb6ccb093f4423bd736c4738c072ddc5fd_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/g33c35d55b40c730eb7767f3dac2c6bf77e8883b00c26399367082c4884de2bd9ae85ba2aafb81ad9e496d3c589158bc07a04de48499197fea1be7407498c0a68_1280.jpg",
+      "credit": "Pixabay / LiskaRed"
+    },
+    {
+      "url": "https://pixabay.com/get/gafdf96f11c58724c227d7d105c5aa3c36a6ca9344c0f1348162e8647296be9f10740ba51aa9da87917ad6e83ac19b203959d6fa7b46b1d683544fa8540cbd9f0_1280.jpg",
+      "credit": "Pixabay / Couleur"
+    },
+    {
+      "url": "https://pixabay.com/get/g4e34a4fe1261e5aae9b75d62edfb99070f355f5af6787cb59a9f6e13b102e7c80e81090a8423114242ef5518a5b8e7a94759409da3ba1387674a3d73c155d35e_1280.jpg",
+      "credit": "Pixabay / Shlomaster"
+    },
+    {
+      "url": "https://pixabay.com/get/g084bc17c8a66e5c488aaba7cde601d0e1612cc189ae2867a05c5dfd0d086c6a492085523b6d44a88674b5aa6672400d6a7f27d2ce34858e67a67d322c901fe45_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/ga556b99398f74ba1543c966af3fa2beec6d1596d12713db17aeef883bb65e8f578d773506dc3d4b8540c33e97a16e984e78d18ff46f67356fe9a909abaeb8b11_1280.jpg",
+      "credit": "Pixabay / elHelfer"
+    },
+    {
+      "url": "https://pixabay.com/get/g3e497949a5d61fd5300b5ade4f2d2e829baed619329fb9cf889261a556fc7ca4d189a3f748638d84984e68879f0cee14a5fc991ca0ee7e8caf78adc45ec8d8fa_1280.jpg",
+      "credit": "Pixabay / ignartonosbg"
+    },
+    {
+      "url": "https://pixabay.com/get/g4fc4fd72edbe7233aba9d9848e18e56a313079fe253a9e50501bba42c6462e8857ec77d6ef62a014f3e500e0e7b57f4a24332df7c71085726b311cbd2f095ed3_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/ga08d3b662218450735f8b60f4993f6803ef17da8cd8c8ff3e826651ec0057f382dec22ae5c34171534ac63f9f5326cdde5a623d5900ffff66344441eabf1e343_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gf2a5c70a7c518cee5afb7b1641f30a35ae14e7c54343c59f276ef0f86f36e7397fc7bdcde8b529c0b85186d38704518e858538306e5fa98228ca2317758ed7d5_1280.jpg",
+      "credit": "Pixabay / Georg_Wietschorke"
+    },
+    {
+      "url": "https://pixabay.com/get/gdbe09d561d8001b97e97efa773cd17cc8ec76deab2f212c6af596489264610a7b679d9c30a2d72fbb34a4dd6e09c6d98aa007259e90c989a1b91b807ea81cc97_1280.jpg",
+      "credit": "Pixabay / Oldiefan"
+    },
+    {
+      "url": "https://pixabay.com/get/g70a887067e0ac2de6157cf243749571032f32b0aa62397e80d46d0e459c33a3f6ceba54729ba4ccaefeae97eb34ff94076bd467518871466ee9efa2bcbcc068d_1280.jpg",
+      "credit": "Pixabay / Myriams-Fotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20family%27s%20windowsill%20crammed%20with%20fourteen%20messy%20handmade%20kindergarten%20menorahs%20made%20of%20egg%20cartons%20and%20bottle%20caps%2C%20a%20tired%20father%20looking%20at%20the%20camera%20holding%20a%20fire%20extinguisher%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20family%27s%20windowsill%20crammed%20with%20fourteen%20messy%20handmade%20kindergarten%20menorahs%20made%20of%20egg%20cartons%20and%20bottle%20caps%2C%20a%20tired%20father%20looking%20at%20the%20camera%20holding%20a%20fire%20extinguisher%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20family%27s%20windowsill%20crammed%20with%20fourteen%20messy%20handmade%20kindergarten%20menorahs%20made%20of%20egg%20cartons%20and%20bottle%20caps%2C%20a%20tired%20father%20looking%20at%20the%20camera%20holding%20a%20fire%20extinguisher%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Ri_Ya",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-11-07-v1.jpg",
+  "tg_message_ids": [
+    2230,
+    2231
+  ],
+  "active_message_id": 2230,
+  "kb": 5
 }

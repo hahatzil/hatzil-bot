@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli couple in their 50s on a sofa at night under a blanket, glued to the TV, a bowl of popcorn, both glance at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-11-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-11T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf094eb061f66ec0977bb91bb671b91c03b877a7ab2595fbbfb728e7fcbbc950f7e17ab18c7f312625dc2ff0f3323f539882887faa67e9b1cf55bf2ca57bfe6fb_1280.jpg",
+      "credit": "Pixabay / 5688709"
+    },
+    {
+      "url": "https://pixabay.com/get/g001127d276e6f6c9932268f13b87516f72bef9f9a0a89c5eba7da9f2c60bb8dc12380b241eaacab1c9a14158173acd785d486ae202aa972e7ca16c22fc821a32_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/gcbaa575e2a489573000185b4c01e44dffb1cbde9dc18b0432251eb9f622c32c4ce914f745f138f5ca5703b673dc1b2c0422f093f8976cb37c07ceaef1d128398_1280.jpg",
+      "credit": "Pixabay / Daniil_Kondrashin"
+    },
+    {
+      "url": "https://pixabay.com/get/g15b3548c2674510ea2da14b929f7e6c18c153515e1e2d8f83fa1f23cf88bfb70f2396d87ea0bf25ea51d2c8905d47fccde5a80c841cc87cd5545c110a0085294_1280.jpg",
+      "credit": "Pixabay / yousafbhutta"
+    },
+    {
+      "url": "https://pixabay.com/get/gd0b24e75dc5a1bb318105f951fefe3940d5d514d1624bcb21aee5f0823df1d60bb44fa1a79c3bbb2fb1596795421eda89c19dcefa3ac77e8041f1d7f41650f7f_1280.jpg",
+      "credit": "Pixabay / 8moments"
+    },
+    {
+      "url": "https://pixabay.com/get/g968ffff3a608a404fc9cd44e44e4ab5a2ace9891b8046cd455b044a32605b8da0090ba9f8eea9745eeb49e61b46fcc6e77bcb281b25c881d38b76ab1f21eac6a_1280.jpg",
+      "credit": "Pixabay / inoehren"
+    },
+    {
+      "url": "https://pixabay.com/get/gc8e4716791991b9ecf90fb0b0c5c522d1f218f8f9d8f037921b2220998205c7a7ccf00639b03c0636c3bdcf9e63f9382891dcae4ac9dda9d927bc7bf9bbae1a2_1280.jpg",
+      "credit": "Pixabay / SAAD_KURT"
+    },
+    {
+      "url": "https://pixabay.com/get/gf65edaedc1ce7474c53f4e8266fd711fd0443dfae8f20c7d54a1e8ea40d658dcb69e02d604db93b34cc95411e5f5cba6471e3ef65209f05dbc096a6fa696313f_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g7861f38bd4caf6b04bdc4e6bb4a024e98482db8ce0c3d132d76c0eabb448f045a9c7aa8b5a8d7413ed2e31b0aba918d6f17eaed6c52f3c143ff8bf171e724308_1280.jpg",
+      "credit": "Pixabay / aiilolo"
+    },
+    {
+      "url": "https://pixabay.com/get/gdc6e7f61a466970ae1f8b94dfa61c317be2f1f8be3c8b8bb82626c1fc018a067095160a9c951c98b8f3ab4d9f7a6fe7d377983c5663a3e2eba7dac6be4a37a88_1280.jpg",
+      "credit": "Pixabay / yousafbhutta"
+    },
+    {
+      "url": "https://pixabay.com/get/g5a5b86ca9abd874aea698492cfea387f6c0fabfd407d244570435439ad34fe03e6d0a5fe21871569a18eca97d34555cc57fceda6c5283cd3fba8d02bfb466b0c_1280.jpg",
+      "credit": "Pixabay / afra32"
+    },
+    {
+      "url": "https://pixabay.com/get/g33d83c36ba011277845cd2c905c3362238d94b1d3ea6c1e7f29e49421e83fdc0e050703e877c4edac7429db95b60d8fd91a09a7a37089993bff1bddfb011e0f9_1280.jpg",
+      "credit": "Pixabay / yousafbhutta"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20couple%20in%20their%2050s%20on%20a%20sofa%20at%20night%20under%20a%20blanket%2C%20glued%20to%20the%20TV%2C%20a%20bowl%20of%20popcorn%2C%20both%20glance%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20couple%20in%20their%2050s%20on%20a%20sofa%20at%20night%20under%20a%20blanket%2C%20glued%20to%20the%20TV%2C%20a%20bowl%20of%20popcorn%2C%20both%20glance%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20couple%20in%20their%2050s%20on%20a%20sofa%20at%20night%20under%20a%20blanket%2C%20glued%20to%20the%20TV%2C%20a%20bowl%20of%20popcorn%2C%20both%20glance%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 5688709",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-11-09-v1.jpg",
+  "tg_message_ids": [
+    2234,
+    2235
+  ],
+  "active_message_id": 2234,
+  "kb": 5
 }
