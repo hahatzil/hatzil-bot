@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-11-02",
+  "status": "new",
+  "created": "2026-12-11T07:45:00+02:00",
+  "story_url": "https://www.maariv.co.il/economy/israel/article-1397323",
+  "headline": "העובדים יקבלו יום חופש נוסף בשנה; שכיר מחולון כבר שיבץ אותו במשמרת בעבודה השנייה שלו",
+  "caption": "תיקון החוק שסוכם בהסכמים הקואליציוניים יוסיף לעובדים בשנים הראשונות יום חופשה אחד בכל שנה, עד שהמינימום יעלה מ-12 ל-15 ימים ב-2029. אלא שכבר היום (שישי) מתברר כי לא כולם מתכוונים לנוח בו. \"זה יום שלם בלי בוס,\" אמר אבי סויסה, 31, מחסנאי מחולון. \"ישבתי וחשבתי מה הכי ישמח אותי, והבנתי שזה עוד 340 שקל על משמרת בקייטרינג.\"\nלדברי סויסה, המעסיק שלו כבר הודיע כי יקזז 25 שקל מהשכר החודשי \"כדי לממן את ההטבה\", כך שהמשמרת הנוספת מכסה את ההפרש כמעט בדיוק. \"בסוף השנה אני יוצא ברווח של 40 שקל ועם יום אחד פחות של שינה,\" אמר. \"בשנה הבאה, כשיוסיפו עוד יום, אני מקווה להגיע לשתי עבודות נוספות.\"",
+  "section": "עבודה",
+  "visual_brief": "עובד עייף במדי מלצר מקפל מפיות במטבח של אולם אירועים, עם תג שם",
+  "image_queries": [
+    "tired waiter kitchen",
+    "catering staff work",
+    "folded napkins tables"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A tired man in his early thirties wearing a black catering waiter uniform, folding napkins at a stainless steel counter in the back kitchen of an event hall, half-yawning mid-motion, harsh fluorescent light, crates and trays in the blurred background, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+}

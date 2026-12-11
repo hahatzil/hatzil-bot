@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-11-03",
+  "status": "new",
+  "created": "2026-12-11T07:45:00+02:00",
+  "story_url": "https://www.ice.co.il/research/news/article/1140204",
+  "headline": "השמש יצאה לראשונה אחרי שבועיים של גשם; המוקדים העירוניים קיבלו 1,200 פניות על \"עצם בוהק בשמיים\"",
+  "caption": "אחרי כשבועיים של גשמים עזים, הופיעה אתמול (חמישי) השמש מעל מרכז הארץ, ובמוקדים העירוניים דיווחו על עומס חריג של פניות מתושבים מודאגים. \"אנשים מתקשרים ושואלים אם זה בטוח לצאת,\" סיפר גורם באחד המוקדים. \"מישהו ביקש שנשלח פקח לבדוק את זה. מישהי אחרת שאלה אם צריך לפנות את החניון.\"\nתושב רמת גן, עמית ברק, 38, ניצל את ההפוגה כדי לתלות כביסה לראשונה מאז נובמבר. \"זה היה מרגש, הילדים יצאו למרפסת לראות,\" אמר. \"הספקתי לתלות שלושה גרביים, ואז הודיעו על מערכת חדשה ביום שלישי.\"",
+  "section": "מזג אוויר",
+  "visual_brief": "גבר במרפסת דירה עירונית מחזיק גרב רטובה מול חבל כביסה, ומסתכל לשמיים בחשדנות",
+  "image_queries": [
+    "laundry balcony sun",
+    "man looking sky",
+    "clothesline socks"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A man in his late thirties in a hoodie on a small apartment balcony, holding a wet sock over a clothesline and squinting suspiciously up at the bright sky, puddles still on the balcony floor, ordinary city buildings softly blurred behind, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+}

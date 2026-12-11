@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-11-01",
+  "status": "new",
+  "created": "2026-12-11T07:45:00+02:00",
+  "story_url": "https://www.israelhayom.co.il/news/politics/article/22038486",
+  "headline": "השרים היוצאים ביטלו את טקסי החילופים; במשרד אחד השר הנכנס קיבל רק את סיסמת הוויי-פיי, והיא לא עובדת",
+  "caption": "על רקע הסירוב של חלק מהשרים היוצאים להכיר בממשלה החדשה, בוטלו אמש (חמישי) בכמה משרדי ממשלה טקסי החילופים המסורתיים, ובמקומם נערכה \"חפיפה מסודרת\". לפי גורם באחד המשרדים, החפיפה כללה פתק צהוב שהודבק על המסך בלשכה ועליו סיסמת הרשת האלחוטית. \"השר הנכנס ניסה שש פעמים,\" סיפר הגורם. \"בפעם השביעית הוא הבין שהאות השלישית היא לא אפס אלא O. זה עדיין לא עבד.\"\nבמשרד אחר נמסר כי השר היוצא השאיר למחליפו קלסר בן 400 עמודים שכותרתו \"תוכנית עבודה 2027\". כל העמודים בו ריקים, מלבד האחרון, שעליו נכתב \"בהצלחה\". לדברי גורם בכיר בלשכה, הצוות כבר החל ללמוד את המסמך לעומק. \"זה עדיין יותר ממה שקיבלנו בחפיפה הקודמת,\" אמר.",
+  "section": "פוליטיקה",
+  "visual_brief": "פתק צהוב עם סיסמה מודבק על מסך מחשב בלשכה ממשלתית ריקה, ואדם בחליפה מתכופף ומקליד בתסכול",
+  "image_queries": [
+    "sticky note monitor",
+    "frustrated man laptop",
+    "empty office desk"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A middle-aged man in a slightly rumpled suit leaning over an old office desktop computer, squinting at a yellow sticky note stuck to the monitor while typing with one finger, frustrated mid-sigh, drab government office with fluorescent lighting and stacked binders, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+}
