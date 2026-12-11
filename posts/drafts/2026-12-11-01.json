@@ -1,6 +1,6 @@
 {
   "id": "2026-12-11-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-11T07:45:00+02:00",
   "story_url": "https://www.israelhayom.co.il/news/politics/article/22038486",
   "headline": "השרים היוצאים ביטלו את טקסי החילופים; במשרד אחד השר הנכנס קיבל רק את סיסמת הוויי-פיי, והיא לא עובדת",
@@ -13,5 +13,81 @@
     "empty office desk"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A middle-aged man in a slightly rumpled suit leaning over an old office desktop computer, squinting at a yellow sticky note stuck to the monitor while typing with one finger, frustrated mid-sigh, drab government office with fluorescent lighting and stacked binders, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+  "ai_prompt": "A middle-aged man in a slightly rumpled suit leaning over an old office desktop computer, squinting at a yellow sticky note stuck to the monitor while typing with one finger, frustrated mid-sigh, drab government office with fluorescent lighting and stacked binders, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7a67563918070dabd0d1ec770c275c57d5e7c621ff155b0cec3f8209d9a093781da61d174ce09fa3d602052790d1b8c11b727dc512e7f905f7e3f2477ff64f45_1280.jpg",
+      "credit": "Pixabay / Mariakray"
+    },
+    {
+      "url": "https://pixabay.com/get/g9b07dbfb9465e053d8bc6c6842ccd77fdc51da5554ca3bc1078b7756ae08db84c4a0134c5feb7173932ae1ba02130e66dcbf1cd2b6f4938dc5b77dde548b9a4a_1280.jpg",
+      "credit": "Pixabay / punttim"
+    },
+    {
+      "url": "https://pixabay.com/get/g803b59883887acc31ddf0ad7ad4a830da594603775f2d3f13efbd2b976e515556b88ee5b8b2817c0ef982f5a17d3548d5c093b4c0c863ff16e7373d5ef68f1a7_1280.jpg",
+      "credit": "Pixabay / MagicDesk"
+    },
+    {
+      "url": "https://pixabay.com/get/g1f79a3dd9a0723813a1a3241c0b5645ba60aae8408f8105bfaebc678565d389697e38b98f464f3c291af9dae5cc44c90973d0badf18e045f3878b5872e93bffe_1280.jpg",
+      "credit": "Pixabay / RoyBuri"
+    },
+    {
+      "url": "https://pixabay.com/get/g9e95ed00da38ac8d4a8589a9e1693f54baeeb2e010c08b40bdc099ca593abb989c30358b1d598797d4ef1b12bfc07beee267f698aa93fe53be8101a10414aa66_1280.jpg",
+      "credit": "Pixabay / ACWells"
+    },
+    {
+      "url": "https://pixabay.com/get/gb201255a225529b882c6c60400f00f25fc0f1545fbfba86c4378d28f8050cecfa563bccf7759bdb0f8433e274833df079440502c2eebee3ff71d81d8fd2dc647_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g26c1272e9aebbea7702b2572158a8aea2cd34622b851dfd475a63e177899767f8f7db9aa1de478c302911109987d179c8ab8ee1813053362c94a7c3c32ee9850_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc7b562ce1ad52f7b084512ae2f9d1f5c4fbf246be719d4b4819945a95916ff7054c640a7fbdb601db08159bdb36f1b409c886a2d0d4dae27ceddf8ab2e3ed8cf_1280.jpg",
+      "credit": "Pixabay / Piozard"
+    },
+    {
+      "url": "https://pixabay.com/get/gc5c8167e30e36a1f36a45cbd97140325402b1355b7e0dd3c64a4d73d840090da8752db95d03fd520920842075bc48f245e447e07019f61178b052ccba7be0925_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g1dced989dfaebdfd0f0ea57b404ada5d5d0fd15e8ef7fe75aca1856160c446a91261d34160b700a9ba1a2ac85a7b09c73f84c8018c953faf2dc6312c7814f8c3_1280.jpg",
+      "credit": "Pixabay / fahimxyz"
+    },
+    {
+      "url": "https://pixabay.com/get/g1fced53db8799d85e7e7bd59d91bbddeeb7760c958a3fd109ab63e60ae9e8302397acd0dd89972d7203e266ed78ecb1a_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g04915ca07dee49cf1c603b04ef88102f8b30da1579da2081ad839f1cf4ed7ffcaa010443f99f61cbe8f90ff88aadaf32f3b4d1b3cf5d7fa54f25187d5906ffd3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20man%20in%20a%20slightly%20rumpled%20suit%20leaning%20over%20an%20old%20office%20desktop%20computer%2C%20squinting%20at%20a%20yellow%20sticky%20note%20stuck%20to%20the%20monitor%20while%20typing%20with%20one%20finger%2C%20frustrated%20mid-sigh%2C%20drab%20government%20office%20with%20fluorescent%20lighting%20and%20stacked%20binders%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20man%20in%20a%20slightly%20rumpled%20suit%20leaning%20over%20an%20old%20office%20desktop%20computer%2C%20squinting%20at%20a%20yellow%20sticky%20note%20stuck%20to%20the%20monitor%20while%20typing%20with%20one%20finger%2C%20frustrated%20mid-sigh%2C%20drab%20government%20office%20with%20fluorescent%20lighting%20and%20stacked%20binders%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20man%20in%20a%20slightly%20rumpled%20suit%20leaning%20over%20an%20old%20office%20desktop%20computer%2C%20squinting%20at%20a%20yellow%20sticky%20note%20stuck%20to%20the%20monitor%20while%20typing%20with%20one%20finger%2C%20frustrated%20mid-sigh%2C%20drab%20government%20office%20with%20fluorescent%20lighting%20and%20stacked%20binders%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Mariakray",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-11-01-v1.jpg",
+  "tg_message_ids": [
+    2217,
+    2218
+  ],
+  "active_message_id": 2217,
+  "kb": 5
 }

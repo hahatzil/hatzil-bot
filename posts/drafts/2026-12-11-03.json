@@ -1,6 +1,6 @@
 {
   "id": "2026-12-11-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-11T07:45:00+02:00",
   "story_url": "https://www.ice.co.il/research/news/article/1140204",
   "headline": "השמש יצאה לראשונה אחרי שבועיים של גשם; המוקדים העירוניים קיבלו 1,200 פניות על \"עצם בוהק בשמיים\"",
@@ -13,5 +13,81 @@
     "clothesline socks"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A man in his late thirties in a hoodie on a small apartment balcony, holding a wet sock over a clothesline and squinting suspiciously up at the bright sky, puddles still on the balcony floor, ordinary city buildings softly blurred behind, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+  "ai_prompt": "A man in his late thirties in a hoodie on a small apartment balcony, holding a wet sock over a clothesline and squinting suspiciously up at the bright sky, puddles still on the balcony floor, ordinary city buildings softly blurred behind, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g21f0c3a6bfd28facb13e7aed5a214879ae90ae75a3626f1ae4659c8106ca7a4f4f478255308c43d2fc356722e393f8de97a960155804aeb8342bc9deb8847dc3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gaff43084db0f8788d0b38a6398988a0510b6dc871faeb601ad11a845d15a138063cad4f4a37d45d7e90eadfe56175982d6ea7452fbd15da5870aafc58f7c4b47_1280.jpg",
+      "credit": "Pixabay / Skullman"
+    },
+    {
+      "url": "https://pixabay.com/get/g6bf0bfffb26444f3befba65b6e89fdbbc07ef96395c323b9fdaef2c5905ba95a004e9fc0531e599146100a1277a0ffac692d3e7cf52f2a346cd6d36de9e8e005_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/gb3651d0513e8a57d0b99e829e1be7191353d0d1f0df1095bce2c5410ec0bde561fc92781b89762e975967c5b2bfcf6c154076cb7780eef48b45437e9f4accdf4_1280.jpg",
+      "credit": "Pixabay / sahinsezerdincer"
+    },
+    {
+      "url": "https://pixabay.com/get/g478943bd552e0812c22c763e2e15a6313a58fc13fe3a7c5d0f9f5c95fdb82676c61bf0bf2e62dfcd0788ee98c4600f5ee3fa07dda6906b2333d24f6a33f96223_1280.jpg",
+      "credit": "Pixabay / massaoud"
+    },
+    {
+      "url": "https://pixabay.com/get/gdae5b2bb5577f1cc44874eef5a6355d6f885a42767a03e2d79e3d5aedc5f858645d5849875fd3f3d22bb33ba3eb1a3034e36b19a9a4339f90a07b4c4ade39b6e_1280.jpg",
+      "credit": "Pixabay / Ollebolle123"
+    },
+    {
+      "url": "https://pixabay.com/get/g8ff7645db2dca7e86c1463c95967834de4dbb2403e30e7a6599fc54b3820db05108871c9b01600538180e9f7cd3aa7e80e129f6c1c57c3fa15d4965fed8deadd_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/gc55412e0069435bde950ea9d3e3d3f7fbafa134b9161678b1b2ee4ec4663a485a532bb1e7bf3396f9bea6a8e6cb7b1a6280d5904418ea0ef6f1dcddbbb400400_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2c7bb19f1a151b37622de510b2fed252f303df4a8974353b35b0d209d98905a09e89cadde0853112f5c3187dff6bb68e_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g51617c11d703302e92fb5fe8475e56c6584f6a519c1e8eeb11657d792b43794c959f79a39dc655920b06f7494e5a2e13dd4f03f6b2315f45f7ed89f17a99dd52_1280.jpg",
+      "credit": "Pixabay / flutie8211"
+    },
+    {
+      "url": "https://pixabay.com/get/g098fe02b49c388a6714f541feff4bbfb4429a150842504890651d3ee11486109bd2a6c5fdd7b3df1a2e7b6dc26bb4d0b8bf3e36bc2723f82bba8984290d070eb_1280.jpg",
+      "credit": "Pixabay / Nick_the_Photographer"
+    },
+    {
+      "url": "https://pixabay.com/get/g21b035bed21492e0ebdb2a45c2c132a8621b0e019a3fc6ac74d4ba67eed10883d9a37e486c1e7caf60903a51c071439fbc81791531b7b18d65f70a54bb726a25_1280.jpg",
+      "credit": "Pixabay / chulmin1700"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20man%20in%20his%20late%20thirties%20in%20a%20hoodie%20on%20a%20small%20apartment%20balcony%2C%20holding%20a%20wet%20sock%20over%20a%20clothesline%20and%20squinting%20suspiciously%20up%20at%20the%20bright%20sky%2C%20puddles%20still%20on%20the%20balcony%20floor%2C%20ordinary%20city%20buildings%20softly%20blurred%20behind%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20man%20in%20his%20late%20thirties%20in%20a%20hoodie%20on%20a%20small%20apartment%20balcony%2C%20holding%20a%20wet%20sock%20over%20a%20clothesline%20and%20squinting%20suspiciously%20up%20at%20the%20bright%20sky%2C%20puddles%20still%20on%20the%20balcony%20floor%2C%20ordinary%20city%20buildings%20softly%20blurred%20behind%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20man%20in%20his%20late%20thirties%20in%20a%20hoodie%20on%20a%20small%20apartment%20balcony%2C%20holding%20a%20wet%20sock%20over%20a%20clothesline%20and%20squinting%20suspiciously%20up%20at%20the%20bright%20sky%2C%20puddles%20still%20on%20the%20balcony%20floor%2C%20ordinary%20city%20buildings%20softly%20blurred%20behind%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-11-03-v1.jpg",
+  "tg_message_ids": [
+    2221,
+    2222
+  ],
+  "active_message_id": 2221,
+  "kb": 5
 }

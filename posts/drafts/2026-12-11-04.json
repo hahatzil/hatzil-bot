@@ -1,6 +1,6 @@
 {
   "id": "2026-12-11-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-11T07:45:00+02:00",
   "story_url": "",
   "headline": "חברת תקשורת השיקה מבצע ללקוחות חדשים בלבד; לקוח ותיק מרמת השרון התנתק, שינה את שמו וחזר כלקוח חדש",
@@ -13,5 +13,81 @@
     "customer service frustration"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A man in his mid-fifties sitting on a worn living room couch with a phone pressed to his ear, forcing a tight polite smile while holding a stack of official forms, a blinking internet router on the coffee table, afternoon window light, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+  "ai_prompt": "A man in his mid-fifties sitting on a worn living room couch with a phone pressed to his ear, forcing a tight polite smile while holding a stack of official forms, a blinking internet router on the coffee table, afternoon window light, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g9f183eeecbc4205795430267a1c76afaac537143804f93232c020379bf275d0d4db53183c096564beb8c06a22d9423a2f8d4bfc42af4c6619884fcae56bb298c_1280.jpg",
+      "credit": "Pixabay / Mimzy"
+    },
+    {
+      "url": "https://pixabay.com/get/gff1c6b3add45142640502968e315740bc159da1d568cac19ae2c895b72d65c3f4186bed81f258b966be79ed451a4b856b8790001d3178f3bb6bc9b3c269e55f5_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g32878ab6358c724ee2dcdd2c809f29eb7659804f73980f90b96e75f096f551b17d4a86babbc812d813adee572d6913458d5114ae2ecb170e6c6b400b8d5e99e6_1280.jpg",
+      "credit": "Pixabay / Rodrigo_SalomonHC"
+    },
+    {
+      "url": "https://pixabay.com/get/gc1c851c3c8276bb080dc90cae765e73f3b7d915c74b99861ff8e85d5a144c5c5e7cc16200e3ee62334fb3d597c658c8d1d46ab499ca511c6dfd2da7c305adff1_1280.jpg",
+      "credit": "Pixabay / 16544962"
+    },
+    {
+      "url": "https://pixabay.com/get/gc55921541da027bf696d03fc6b33e48bcb28373e2612d5a3ea92384347acaf04c3081fd39ce761ea648dfe83fcdb605d58855e4156d1340b2ab5bf12a6137a4d_1280.jpg",
+      "credit": "Pixabay / QuinceCreative"
+    },
+    {
+      "url": "https://pixabay.com/get/g1e3a21af97bc2abcd416f9d445a95f00a691d156dca399f1ebb9319d14eb3be9f715d884e64994d79080163ac1691d9c349f6f27e9ebff868423f7c7117b048c_1280.jpg",
+      "credit": "Pixabay / mostafa_meraji"
+    },
+    {
+      "url": "https://pixabay.com/get/gff736cd095710bb7bc37d2f25f9ad56d97fef6c8ac9ef06e40f8dc54d9bb6fc0d462c964faff70be3bbc70ee2e91e1996653c8ca5a5bad48a4be5003bb270d1d_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gf97341a88088a37fc0a50a2e377a11dd4f2ad357659b9a90989800baf5fc4cd6d4db5c6a6628e12d68442111f68114b1f0e26806d5bbadc94d3e3f2fad3006a6_1280.jpg",
+      "credit": "Pixabay / dlohner"
+    },
+    {
+      "url": "https://pixabay.com/get/g5b4f358e207f9a2622e47ad04b23448956ee9def369476aa3cd6c2f0c66819968a1ca60819440f9365be60286fcd94042a91ceb4a0b89f04805088df9214b35d_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gc3ca3dfe63d82800924962c0d5cf140b884ce5614a0a9ab0d1dd68405a59e225e9da4e6b290e94e515f7601160f6746b8d67a40e0c86e526802be84a971b819f_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gfdfea3e23bbba8d6dddf41262646b80995d39a334d6598851a37a5ae77177b7b1c17f0c997c10a95917fb866fbbe77c74f50040eefcc55493ef525a9c9e10dfe_1280.jpg",
+      "credit": "Pixabay / Martinelle"
+    },
+    {
+      "url": "https://pixabay.com/get/ge69f8a182c5c8c00dc4ac60dcd0376174c2b6ed0b293fea4411ab4b334541ca8052b98891b0c6627aacc3f2a3a9b267ee3297bcf8873ab48e3764915b692b5cc_1280.jpg",
+      "credit": "Pixabay / mostafa_meraji"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20man%20in%20his%20mid-fifties%20sitting%20on%20a%20worn%20living%20room%20couch%20with%20a%20phone%20pressed%20to%20his%20ear%2C%20forcing%20a%20tight%20polite%20smile%20while%20holding%20a%20stack%20of%20official%20forms%2C%20a%20blinking%20internet%20router%20on%20the%20coffee%20table%2C%20afternoon%20window%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20man%20in%20his%20mid-fifties%20sitting%20on%20a%20worn%20living%20room%20couch%20with%20a%20phone%20pressed%20to%20his%20ear%2C%20forcing%20a%20tight%20polite%20smile%20while%20holding%20a%20stack%20of%20official%20forms%2C%20a%20blinking%20internet%20router%20on%20the%20coffee%20table%2C%20afternoon%20window%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20man%20in%20his%20mid-fifties%20sitting%20on%20a%20worn%20living%20room%20couch%20with%20a%20phone%20pressed%20to%20his%20ear%2C%20forcing%20a%20tight%20polite%20smile%20while%20holding%20a%20stack%20of%20official%20forms%2C%20a%20blinking%20internet%20router%20on%20the%20coffee%20table%2C%20afternoon%20window%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Mimzy",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-11-04-v1.jpg",
+  "tg_message_ids": [
+    2223,
+    2224
+  ],
+  "active_message_id": 2223,
+  "kb": 5
 }

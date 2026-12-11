@@ -1,6 +1,6 @@
 {
   "id": "2026-12-11-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-11T07:45:00+02:00",
   "story_url": "https://www.maariv.co.il/economy/israel/article-1397323",
   "headline": "העובדים יקבלו יום חופש נוסף בשנה; שכיר מחולון כבר שיבץ אותו במשמרת בעבודה השנייה שלו",
@@ -13,5 +13,81 @@
     "folded napkins tables"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A tired man in his early thirties wearing a black catering waiter uniform, folding napkins at a stainless steel counter in the back kitchen of an event hall, half-yawning mid-motion, harsh fluorescent light, crates and trays in the blurred background, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+  "ai_prompt": "A tired man in his early thirties wearing a black catering waiter uniform, folding napkins at a stainless steel counter in the back kitchen of an event hall, half-yawning mid-motion, harsh fluorescent light, crates and trays in the blurred background, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gce04ca1f956460281bc229f205709c487f0a1119b21fd413e087fe7ff2f5bb3a91a4d2880186008f59e9d8efbcac92e5f281169797be1f7fbf009a37d2838d6d_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc43fd5bda30c86f04b452874fbc36be56d98fe2206f90284ed759ee617eaf97fab473adcd65fe329eb354f9e6b805afe49e2e6f85d06cbb0a27b2c6c374ce515_1280.jpg",
+      "credit": "Pixabay / 22612"
+    },
+    {
+      "url": "https://pixabay.com/get/gf8b07d6acb5dcd14c32bfaefb3003a333d724e9a71fb3e5bbd3957742f115e7281988c29f18008cf852ee62dab5806a1a97557e60149c8717375edff1087cdc7_1280.jpg",
+      "credit": "Pixabay / Henning_W"
+    },
+    {
+      "url": "https://pixabay.com/get/g1608d2ea5758cd7cd0878896aff014d25b2d6253bdcae8765a0d7abb0e977320e6661d9fe56f5457d348ca0b75639b986bd40a0f23e597594111597e5184f8ba_1280.jpg",
+      "credit": "Pixabay / Life-Of-Pix"
+    },
+    {
+      "url": "https://pixabay.com/get/gb194146bacdd57f5880cca69d267942a8858357d92f6c0b02fd26ad337fa9ba0978d28b52be8ae49476d1aecd87fb4de59c510a3a4d6811c2e4a7571c4582049_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gba657d8b33a54aa3a54a1d517e63035bcadf2e20349312d1c14f824b9655d6fff3ba27a0d6613dd021f501c346c408166efee4e1a949b577c1ece5116cff423f_1280.jpg",
+      "credit": "Pixabay / beamapelor"
+    },
+    {
+      "url": "https://pixabay.com/get/g81a25012408f3754e0c99d25595ce31c0845d70435a4156012a19df37ee6dc3d201fa30ef10802367becbe825bb982e374a41ed6b97844e8905922633f0cda61_1280.jpg",
+      "credit": "Pixabay / Claudio_Scott"
+    },
+    {
+      "url": "https://pixabay.com/get/g36505d218bcd6e2ea641e242aed85ee7a4d2f0a26bf084cc1a9233e1e8c9bb999b71c0299d439545ea8b7b7fd8f0d5978d364d12c7db67c36bf56db3c37c2ae9_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g1b145535b14f8974247d4df1f1b18f7d61ec71afaf06840c49766fd898a40c8d965c08711ecf03445339dec09419ef92f226ac98e052ac75babf05c3e0d6881b_1280.jpg",
+      "credit": "Pixabay / Hans"
+    },
+    {
+      "url": "https://pixabay.com/get/g5defa872ca510005c9a0a886cb6cca2fa709813485169986f0ff155637134557455ffb8ecfca6736638132f53f3687d442e7e5a975ca802b128fae7902c9ddee_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g4356347f7176770689d41a7c6ce2498b0ec49882a41274b9f6064c7688d6a2b9661247a52200bd7aacbf9615f987859a7921feb8b6d2265650e4ebf29024569b_1280.jpg",
+      "credit": "Pixabay / BANITAtour"
+    },
+    {
+      "url": "https://pixabay.com/get/gf81866f3d612117fc0bbb7c0414be6d56bc6ac89815bb8e8c0e9719d0daf35de438f01824be28ee506e41f085e62aae200269c184c8df1ad49f6968a02e686d0_1280.png",
+      "credit": "Pixabay / AlLes"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20man%20in%20his%20early%20thirties%20wearing%20a%20black%20catering%20waiter%20uniform%2C%20folding%20napkins%20at%20a%20stainless%20steel%20counter%20in%20the%20back%20kitchen%20of%20an%20event%20hall%2C%20half-yawning%20mid-motion%2C%20harsh%20fluorescent%20light%2C%20crates%20and%20trays%20in%20the%20blurred%20background%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20man%20in%20his%20early%20thirties%20wearing%20a%20black%20catering%20waiter%20uniform%2C%20folding%20napkins%20at%20a%20stainless%20steel%20counter%20in%20the%20back%20kitchen%20of%20an%20event%20hall%2C%20half-yawning%20mid-motion%2C%20harsh%20fluorescent%20light%2C%20crates%20and%20trays%20in%20the%20blurred%20background%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20man%20in%20his%20early%20thirties%20wearing%20a%20black%20catering%20waiter%20uniform%2C%20folding%20napkins%20at%20a%20stainless%20steel%20counter%20in%20the%20back%20kitchen%20of%20an%20event%20hall%2C%20half-yawning%20mid-motion%2C%20harsh%20fluorescent%20light%2C%20crates%20and%20trays%20in%20the%20blurred%20background%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-11-02-v1.jpg",
+  "tg_message_ids": [
+    2219,
+    2220
+  ],
+  "active_message_id": 2219,
+  "kb": 5
 }

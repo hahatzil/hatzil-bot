@@ -1,6 +1,6 @@
 {
   "id": "2026-12-11-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-11T07:45:00+02:00",
   "story_url": "",
   "headline": "סבתא מבאר שבע הודיעה שבארוחת שישי \"לא מכינה כלום מיוחד\"; המשפחה נמצאת כרגע בסלט ה-14",
@@ -13,5 +13,81 @@
     "grandmother serving food"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An elderly grandmother in an apron placing yet another bowl of salad onto an overcrowded Friday night dinner table already covered with dozens of small salad bowls, adult grandchildren leaning back looking full and overwhelmed, warm home kitchen light, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+  "ai_prompt": "An elderly grandmother in an apron placing yet another bowl of salad onto an overcrowded Friday night dinner table already covered with dozens of small salad bowls, adult grandchildren leaning back looking full and overwhelmed, warm home kitchen light, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/geff5197b921cd859b5cf9dfb3a62b1070571c812a325a4474f004875d62a7d8a98a3c7cacca48a6bf481e9612c396dde3fd7dbf05eca29e543e4425e580b19a4_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/ga3dacf8a697b8a6d75991525621a002b1e2da846b6422170872b2276807f96fdb57c3a87e2aab3040f66f66d7cc51bdc473f3e35809e433b04b80f7e7dd60e86_1280.jpg",
+      "credit": "Pixabay / silviarita"
+    },
+    {
+      "url": "https://pixabay.com/get/g1e2f4a217b9c4da9ec93cc0ecc7f0624b815d180310a782137a01140ad57ef327c6356d7168d169a398d0e9274f5b84cebec73dd09ba28d55d94c5c8e2d44406_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc52516706b8efb45bb7f7cde5d1618510957e3335eb853a49ae2ddd9db057541969b912526a30d27aac21fe94481c8087c013d980d183bc8ad4ed8a67b7012e4_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/g1af1e34481066d945f996f9e5eac3ccf5a27b6f6e9d8eef83e3adcf956debf1de179ee68d95c02152f2324140aef93977ed266d487f2aee7a1f171ae422bd884_1280.jpg",
+      "credit": "Pixabay / silviarita"
+    },
+    {
+      "url": "https://pixabay.com/get/g5db4aebd34d41ceceb23492be952d293ea044505d2f98eb16226d5cd63ffcac9bb5197af6386e8985069fb1dbb7a65ddec2a81bda6d5504fe635d076d8c70fba_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g3ae333bacdf9f76b211cfe2405fb7eeddc2bce195c96c4cf1b54709c0b48960f21b21b12b5e8a5121724cb032426cf792403772836b99dba04cb193f2a94972c_1280.jpg",
+      "credit": "Pixabay / HeartlandMom"
+    },
+    {
+      "url": "https://pixabay.com/get/g0ed695bca792a67dfa3af0689b6fbfa4a3b64fcc7a5e7754016a686bc4703d02677c68652d47a4c8003e4792f640b0a0950ea45df26dcb27ebe9f482d2ed2fc8_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g1814b500a2fb204d74c50e4876626e178b5ecb9dc289b00a69c3454e128b99eaa0b22ff740afee379cdcaf7e52e22a904834d13efe29b0bf653a9d154b21d71f_1280.jpg",
+      "credit": "Pixabay / Daria-Yakovleva"
+    },
+    {
+      "url": "https://pixabay.com/get/g0bb0f02e25da43e065fb39725159f12eb10cccaec7a791de380621f000200b0725e3ef20e6954a9ed8433119e422aa1001bbbf497e43295b521b8eac30c8437a_1280.jpg",
+      "credit": "Pixabay / inoehren"
+    },
+    {
+      "url": "https://pixabay.com/get/ge8e2f75834600b9ca1c349b86ebbaf6d90058bfb864514a1352a8bf29fe30e424a87db57ede2cb264228a594eafca7a414b745e49d92f4216c74ba48c48fc72f_1280.jpg",
+      "credit": "Pixabay / Kost9n4"
+    },
+    {
+      "url": "https://pixabay.com/get/g125c5fdc2a3b15d941ebdb179ef8b998b4a649303b5c08e4136b4d8cb571a4b83dbe7157e3e31707b29c40b8cab1e837558983194f911f04bff7b3dbc851487f_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20elderly%20grandmother%20in%20an%20apron%20placing%20yet%20another%20bowl%20of%20salad%20onto%20an%20overcrowded%20Friday%20night%20dinner%20table%20already%20covered%20with%20dozens%20of%20small%20salad%20bowls%2C%20adult%20grandchildren%20leaning%20back%20looking%20full%20and%20overwhelmed%2C%20warm%20home%20kitchen%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20elderly%20grandmother%20in%20an%20apron%20placing%20yet%20another%20bowl%20of%20salad%20onto%20an%20overcrowded%20Friday%20night%20dinner%20table%20already%20covered%20with%20dozens%20of%20small%20salad%20bowls%2C%20adult%20grandchildren%20leaning%20back%20looking%20full%20and%20overwhelmed%2C%20warm%20home%20kitchen%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20elderly%20grandmother%20in%20an%20apron%20placing%20yet%20another%20bowl%20of%20salad%20onto%20an%20overcrowded%20Friday%20night%20dinner%20table%20already%20covered%20with%20dozens%20of%20small%20salad%20bowls%2C%20adult%20grandchildren%20leaning%20back%20looking%20full%20and%20overwhelmed%2C%20warm%20home%20kitchen%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StarFlames",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-11-05-v1.jpg",
+  "tg_message_ids": [
+    2225,
+    2226
+  ],
+  "active_message_id": 2225,
+  "kb": 5
 }

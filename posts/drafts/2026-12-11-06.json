@@ -1,6 +1,6 @@
 {
   "id": "2026-12-11-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-11T07:45:00+02:00",
   "story_url": "https://www.timesofisrael.com/liveblog-december-11-2026/",
   "headline": "האו\"ם עלול להישאר בלי מזכ\"ל לראשונה מזה 65 שנה; במטה בניו יורק חוששים שמישהו ישים לב",
@@ -13,5 +13,81 @@
     "official meeting hall"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An empty leather executive chair behind a large polished desk in a formal international conference hall, a lone cleaner in the background glancing at it while pushing a cart, rows of empty seats, dim natural window light, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+  "ai_prompt": "An empty leather executive chair behind a large polished desk in a formal international conference hall, a lone cleaner in the background glancing at it while pushing a cart, rows of empty seats, dim natural window light, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g73f38e3a8785bbc12303f3a3778f610e4dc7376c05911bb22b7e0c05fdbf8af8b2092c3cccc6f64e32ddbde86e8dacd74af092350202c0d595c1c389ba96f5d5_1280.jpg",
+      "credit": "Pixabay / Mariakray"
+    },
+    {
+      "url": "https://pixabay.com/get/g2d54dd2a398d50a1971f192e3ef410b10ab78d2329af3c1aa04fcd84f91b161d83e3843779f5ac229fd7513edba89011ab257ff86654b59ebb5b382df95384d5_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g6291823cb655def25f4fe26213b2bab109922b3d529c932dc75c106b607d845ae3a3e6c81c995c7f4958f33464b5952f95c7231ff7696755522ce6140aae763c_1280.jpg",
+      "credit": "Pixabay / MarreKrisu"
+    },
+    {
+      "url": "https://pixabay.com/get/g5bca3af7ff5f29258eeab5683832a7e034862ddc2fd2ede976cad976d7a248575ce406e1cb9220820efcc0dbf5e7bf39e579f970d06dd8974d2f0c7f16528226_1280.jpg",
+      "credit": "Pixabay / Mariakray"
+    },
+    {
+      "url": "https://pixabay.com/get/g4968002fe6d9b40acabb8a89f0da120c3eab9858a3b26a6e28a71621834cf86bb0064d841d322881a8eacfdeb60e689a525e70feaa461765af3655c9217e9501_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g55e41a2ad6b3b4c0f9a7432e9c81256c96b3cef9bd7c1898605ec69ce8e85c5b56df4ffc8ecfe7683863c1907fc7b444_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/g197cc88dd199522ef2bb3992f09c2ed3117e0dbcac7b4bb6a90694d812b94046bb4e87e4878c7d8efe3798e43a2a425ea1f3b39adaf7e70b4f46011923dc758e_1280.jpg",
+      "credit": "Pixabay / Mariakray"
+    },
+    {
+      "url": "https://pixabay.com/get/g7b2ebc8eb7cb584fc430f02bfbaea545293e18fb18a4bbf9f79019cf7d201e35d506596b7fc9fd78fe9d8914c01d6dd05cc70c760160bf7365adf9b5ca727ade_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gb30e8ab4344a134cd6dfb978799e7d712937c2bfe666a9e270544a7c481f701f39a6e5751966b7f15709505c2ca6b6f1cf45237dc311c4e122174e2358f7bdee_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g85ec7c19ba9df16b9686d0768b6137140388db01224b0ed3cce29e5194d5282472ae8362a1b322592d7d47e04802d7c0bc10cafa49a3818d1b866074e9569467_1280.jpg",
+      "credit": "Pixabay / terimakasih0"
+    },
+    {
+      "url": "https://pixabay.com/get/g4149d03f63c847979d10e3aca50da8c3010ebb70ecd22ef41a148594616cd5b203d26b9a9668eff55234a442e0f29674bd1a432e14c21351d9da1a34f7e75758_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g3b1728b89ec725f272382d1f0e02b6856475530fda753580895e2f4b4b752c1f9847405781b994bb95f1a2813fe630a9fb7f9952c77d7e3729924063c1163bc9_1280.jpg",
+      "credit": "Pixabay / fudowakira0"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20empty%20leather%20executive%20chair%20behind%20a%20large%20polished%20desk%20in%20a%20formal%20international%20conference%20hall%2C%20a%20lone%20cleaner%20in%20the%20background%20glancing%20at%20it%20while%20pushing%20a%20cart%2C%20rows%20of%20empty%20seats%2C%20dim%20natural%20window%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20empty%20leather%20executive%20chair%20behind%20a%20large%20polished%20desk%20in%20a%20formal%20international%20conference%20hall%2C%20a%20lone%20cleaner%20in%20the%20background%20glancing%20at%20it%20while%20pushing%20a%20cart%2C%20rows%20of%20empty%20seats%2C%20dim%20natural%20window%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20empty%20leather%20executive%20chair%20behind%20a%20large%20polished%20desk%20in%20a%20formal%20international%20conference%20hall%2C%20a%20lone%20cleaner%20in%20the%20background%20glancing%20at%20it%20while%20pushing%20a%20cart%2C%20rows%20of%20empty%20seats%2C%20dim%20natural%20window%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Mariakray",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-11-06-v1.jpg",
+  "tg_message_ids": [
+    2227,
+    2228
+  ],
+  "active_message_id": 2227,
+  "kb": 5
 }
