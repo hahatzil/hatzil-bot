@@ -1,0 +1,35 @@
+{
+  "section": "חברה",
+  "headline": "מילון החציל: מה ישראלים אומרים, ומה הם מתכוונים",
+  "caption": "האקדמיה ללשון העברית בוחנת להכניס את המילון לתוכנית הלימודים. בינתיים, \"אין בעיה\".",
+  "carousel": [
+    {
+      "text": "מילון החציל: מה ישראלים אומרים, ומה הם מתכוונים",
+      "query": "israeli people talking street"
+    },
+    {
+      "text": "\"אין בעיה\": יש בעיה.",
+      "query": "man shrugging smiling"
+    },
+    {
+      "text": "\"בוא נדבר\": אני מדבר, אתה מקשיב.",
+      "query": "man talking pointing"
+    },
+    {
+      "text": "\"מה זה מפריע לך?\": אני ממשיך בדיוק את מה שעשיתי.",
+      "query": "man loud phone public"
+    },
+    {
+      "text": "\"אחי\": אני לא יודע איך קוראים לך כבר 12 שנה.",
+      "query": "two men hugging greeting"
+    }
+  ],
+  "image_queries": [
+    "israeli people talking street"
+  ],
+  "ai_prompt": "two Israeli men in their 40s hugging warmly on a Tel Aviv sidewalk, one of them looking at the camera with an awkward expression as if he forgot the other's name, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-11-10",
+  "status": "new",
+  "created": "2026-12-11T07:55:00+02:00",
+  "story_url": ""
+}

@@ -1,0 +1,41 @@
+{
+  "layout": "social",
+  "section": "צרכנות",
+  "headline": "המעיל לחורף שהזמינה מחו\"ל הגיע סוף סוף; בחוץ 24 מעלות",
+  "banners": [
+    "המעיל לחורף שהזמינה",
+    "מחו\"ל הגיע סוף סוף;",
+    "בחוץ 24 מעלות."
+  ],
+  "social": {
+    "style": "post",
+    "name": "דנה ל.",
+    "handle": "@dana_l",
+    "text": "הזמנתי ב-15 בנובמבר מעיל פוך לחורף. הגיע היום. בחוץ 24 מעלות ושמש ☀️ אני לובשת אותו בכל זאת, שילמתי מכס",
+    "time": "11:20 · 11 בדצמבר",
+    "views": "9.8K",
+    "stats": [
+      "203",
+      "41",
+      "1.4K",
+      "22"
+    ],
+    "color": "#16a085",
+    "reply": {
+      "name": "רוני",
+      "handle": "@roni_b",
+      "text": "אני הזמנתי מגפי גשם באוקטובר. צפי הגעה: יולי",
+      "color": "#d35400"
+    }
+  },
+  "caption": "לפי השירות המטאורולוגי, החורף בישראל יימשך השנה כ-11 ימים. לפי חברות המשלוחים, ממוצע ההגעה הוא 26.",
+  "image_queries": [
+    "package delivery doorstep sunny",
+    "cardboard box sunny balcony"
+  ],
+  "ai_prompt": "a torn-open delivery box with a puffy winter coat on a sunny Israeli balcony, bright sunlight, softly out of focus, no people",
+  "id": "2026-12-11-11",
+  "status": "new",
+  "created": "2026-12-11T07:55:00+02:00",
+  "story_url": ""
+}
