@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-05",
+  "status": "new",
+  "created": "2026-12-12T04:20:00+02:00",
+  "section": "חדשות",
+  "story_url": "",
+  "headline": "תושב בת ים חולץ אחרי 9 שעות ממעלית עם דלת פתוחה",
+  "caption": "כוחות כיבוי והצלה חילצו אמש (שישי) תושב בת ים בן 58 שהיה במעלית בבניין מגוריו ברחוב בלפור במשך 9 שעות, למרות שדלת המעלית הייתה פתוחה לאורך כל האירוע. לפי השכנים, הגבר עמד במעלית בקומה 4, הקומה שלו, ולחץ שוב ושוב על הכפתור 4. \"הוא אמר שהוא מחכה שהיא תגיע,\" סיפרה שכנה, אורית שמעוני, 63. \"כל פעם שעברנו, הוא ביקש שנחכה את המעלית הבאה.\"\nלוחם האש שחילץ אותו מסר כי הפעולה כללה צעד אחד קדימה. התושב מסר שהוא בסדר, ושהוא יעלה במדרגות מעכשיו.",
+  "visual_brief": "גבר עומד במעלית פתוחה ולוחץ על כפתור, לוחם אש בפתח",
+  "image_queries": [
+    "man in elevator",
+    "elevator buttons pressing",
+    "firefighter hallway"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A slightly confused Israeli man in his late 50s with a grocery bag stands inside a small old apartment building elevator with its doors wide open, pressing a button, while a firefighter in gear leans in from the stairwell landing gently gesturing for him to step out, harsh fluorescent hallway light; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people"
+}

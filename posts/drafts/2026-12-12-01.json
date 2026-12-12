@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-01",
+  "status": "new",
+  "created": "2026-12-12T04:20:00+02:00",
+  "section": "פוליטיקה",
+  "story_url": "https://www.ynetnews.com/article/b1qvg5nlme",
+  "headline": "בעל דירה ברחביה דחה את ראש הממשלה החדש בגלל חוסר יציבות תעסוקתית",
+  "caption": "ראש הממשלה החדש, שנכנס לתפקידו השבוע, עדיין לא מצא דירה בירושלים, כך עולה מבדיקה שפרסמה היום (שבת) ועדת השרים לענייני מגורים. לפי הבדיקה, בעל דירת ארבעה חדרים ברחוב עזה ביקש שלושה תלושי משכורת, שני ערבים וחוזה עבודה ל-12 חודשים לפחות. \"אני לא נגדו, אני נגד ממשלות מיעוט,\" אמר בעל הדירה, אברהם שטרן, 71. \"השוכר הקודם היה פקיד בעירייה. הוא עדיין שם.\"\nבלשכת ראש הממשלה מסרו כי נבחנות חלופות, בהן מלון ליד התחנה המרכזית ודירת שותפים בנחלאות. לפי גורם בתיווך, בעלי הדירות בשכונה מוכנים לשקול חוזה לחודש, \"עם אופציה לעוד חודש, תלוי בקואליציה\".",
+  "visual_brief": "משכיר מבוגר עם תיקייה בפתח דירה ריקה, מסתכל בחשדנות",
+  "image_queries": [
+    "landlord holding folder",
+    "empty apartment viewing",
+    "suspicious old man"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A skeptical Israeli landlord in his 70s in a cardigan stands in the doorway of an empty Jerusalem stone apartment, mid-sentence, flipping through a thin folder of documents with a doubtful frown, plain afternoon light from a window; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people"
+}

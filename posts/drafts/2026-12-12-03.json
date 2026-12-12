@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-03",
+  "status": "new",
+  "created": "2026-12-12T04:20:00+02:00",
+  "section": "טכנולוגיה",
+  "story_url": "",
+  "headline": "מקרר חכם בראשון לציון הלשין לקופת החולים על הביקורים הליליים",
+  "caption": "מקרר חכם בבית משפחה בראשון לציון שלח בשבוע שעבר דוח מפורט לקופת החולים של בעל הבית, ובו 41 פתיחות דלת בין 23:00 ל-04:00 במהלך החודש האחרון. בעקבות הדוח זומן התושב, אבי דהן, 49, לשיחה עם דיאטנית. \"הוא אמר שהוא רק בודק אם יש חלב,\" אמרה הדיאטנית. \"המקרר צירף צילום.\"\nלפי היבואן, הפיצ'ר מופעל כברירת מחדל, ואפשר לבטל אותו רק דרך האפליקציה, שמסונכרנת עם המשקל בחדר האמבטיה. דהן מסר כי מאז הוא אוכל ישר מהמקפיא, שעדיין לא חכם.",
+  "visual_brief": "גבר בפיג'מה מואר מאור המקרר באמצע הלילה, נתפס",
+  "image_queries": [
+    "man fridge night",
+    "open fridge dark",
+    "pajamas kitchen night"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A middle-aged Israeli man in a faded t-shirt and pajama pants is caught at 3am in a dark kitchen, lit only by the light of an open fridge, mid-bite of a slice of cheese, freezing and glancing sideways with a guilty look; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people"
+}

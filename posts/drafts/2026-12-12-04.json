@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-04",
+  "status": "new",
+  "created": "2026-12-12T04:20:00+02:00",
+  "section": "תרבות",
+  "story_url": "",
+  "headline": "תושב נס ציונה סיים לקרוא ספר שלם; המשפחה מבקשת לשמור על פרטיותה",
+  "caption": "תושב נס ציונה, דורון לוי, 44, סיים אתמול (שישי) בערב לקרוא ספר מהעמוד הראשון ועד האחרון, כך מסרו בני משפחתו. לפי המשפחה, הספר נרכש בשבוע הספר ב-2019, ועבר מאז בין המדף, השידה וחדר השירותים. \"הוא סגר אותו, הסתכל על הכריכה ושתק כמה דקות,\" סיפרה אשתו, מיכל, 42. \"לא ידענו מה להגיד לו.\"\nלדברי המשפחה, לוי ביקש לא להתראיין, אבל כבר הספיק לספר על הספר ל-23 אנשים, כולל השליח של וולט. המשפחה מבקשת מהציבור לא לשאול אותו על מה הספר.",
+  "visual_brief": "גבר על ספה סוגר ספר ובוהה בחלל בהלם",
+  "image_queries": [
+    "man closing book",
+    "man couch staring",
+    "finished reading book"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "An ordinary Israeli man in his 40s on a worn living-room sofa has just closed a thick paperback, holding it on his lap and staring into the distance, stunned and emotional, his wife half visible in the background watching him with concern, evening lamp light; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people"
+}
