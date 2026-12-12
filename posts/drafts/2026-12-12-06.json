@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T07:40:00+02:00",
   "story_url": "https://www.newsru.co.il/finance/10dec2026/",
   "headline": "ביט תגבה עמלה גבוהה יותר ממי שמקבל מעל 25 אלף שקל בשנה; גזברית ועד ההורים בגן בחולון הוגדרה כרשת קמעונאית",
@@ -13,5 +13,81 @@
     "coins jar counting"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A tired Israeli woman in her late thirties sitting on a low bench outside a kindergarten, phone in one hand and a calculator in the other, frowning mid-calculation, colorful gift bags and a shoebox of coins beside her, children's drawings on the fence behind, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+  "ai_prompt": "A tired Israeli woman in her late thirties sitting on a low bench outside a kindergarten, phone in one hand and a calculator in the other, frowning mid-calculation, colorful gift bags and a shoebox of coins beside her, children's drawings on the fence behind, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8ab3fb570ba580ee8c065dfddfa07fb6554167e41096c18c6c93343a76972a05d458d138d7cb0b28fb457f49b80c3b47bff2b179536829f8094163a10e82a57c_1280.jpg",
+      "credit": "Pixabay / Mohamed_hassan"
+    },
+    {
+      "url": "https://pixabay.com/get/g7cee8a223fe1ff92d0714d686fcaa8d8c9adb1fa847198211813c18a322b7589b602b55a4cd218a0b128bb584c98c1f6ebea6ea914836b0ee321b84e3441d3a9_1280.jpg",
+      "credit": "Pixabay / anncapictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g1773a2a136992cd7859a7aad88cb0053ebe07297cd1214afb49c81bf46dbe7db948e7332318cb2011c854a7cb29eb9b58bc0654b64deb62d2f3cbda151f20dac_1280.jpg",
+      "credit": "Pixabay / fotoblend"
+    },
+    {
+      "url": "https://pixabay.com/get/g1bf011a97ec326646cc87511421c03d744cb585da1063ee05489d4aa0cb568f0c882349b8af85aa51e2cd9ac82ea8ccb9311134334dd8cfe59bbd37f30bc2c8b_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/ge5ac8ede37a8faf3a78906e25d687f718c7d7aded691b38c13312af20b0137c44312a82baf01c101b61f7ca76cee225a_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/ga3745bcff5644c322b79f4b298aa9588f65e4371fbe0b9dfe28da92ff3f4e3e8f65496d2ae3ff7985b130115cd9bada78ab855abf09f0247475dfbd60fe50397_1280.jpg",
+      "credit": "Pixabay / Frantisek_Krejci"
+    },
+    {
+      "url": "https://pixabay.com/get/gff03a7c24b1db1554b3c2451e372da0f026479a3e5e41b0bef573b1eb9b93a5384c0bcaff91e781bcaf626c9308595d0e1b72d9e7b68ec05900806662a5cd5dd_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g7cc0f462451d70d9ce77880635bb828a85153202b0a02e768cbc35a3fcd05c8e4daf14ff899221804815223e54efdaf237f8c2ff989ded6087f6ceeb2971439b_1280.jpg",
+      "credit": "Pixabay / Van3ssa_"
+    },
+    {
+      "url": "https://pixabay.com/get/g92b432c3977a09b7cf7ae4036a0e97115052d72b497f2ad001441c48860a26bce2ea3a3f95f4d1cf040a27e7549f7ec9243ac649ab10d83070dd88d7198457e7_1280.jpg",
+      "credit": "Pixabay / nattanan23"
+    },
+    {
+      "url": "https://pixabay.com/get/gebeb27a52101d70a8b26f07069b8b44d522389d76159c8f7663c4aaab71189a4694f31ce7b85996d2b9de0614c2f5af214c3357f2e998d1cfc169f8bcf82dd99_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://pixabay.com/get/g1cccad66a0f2569a3b23b5b4837571b899b0f64d7f165023b67b06285a4d751f5fb6e17c8d5d54f675b15f9563392c8e09e0e63fc221e5520d1f15a6178be8bc_1280.jpg",
+      "credit": "Pixabay / haruudu"
+    },
+    {
+      "url": "https://pixabay.com/get/gccf9760007da4628aa8e3d7a3b1d4a23e406542ff89c2d6fb09d823429e006dff3d8439cf6b4fa6531b236f986e18c98832ba5fd9896948debb3516c53755327_1280.jpg",
+      "credit": "Pixabay / nattanan23"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20woman%20in%20her%20late%20thirties%20sitting%20on%20a%20low%20bench%20outside%20a%20kindergarten%2C%20phone%20in%20one%20hand%20and%20a%20calculator%20in%20the%20other%2C%20frowning%20mid-calculation%2C%20colorful%20gift%20bags%20and%20a%20shoebox%20of%20coins%20beside%20her%2C%20children%27s%20drawings%20on%20the%20fence%20behind%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20woman%20in%20her%20late%20thirties%20sitting%20on%20a%20low%20bench%20outside%20a%20kindergarten%2C%20phone%20in%20one%20hand%20and%20a%20calculator%20in%20the%20other%2C%20frowning%20mid-calculation%2C%20colorful%20gift%20bags%20and%20a%20shoebox%20of%20coins%20beside%20her%2C%20children%27s%20drawings%20on%20the%20fence%20behind%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20tired%20Israeli%20woman%20in%20her%20late%20thirties%20sitting%20on%20a%20low%20bench%20outside%20a%20kindergarten%2C%20phone%20in%20one%20hand%20and%20a%20calculator%20in%20the%20other%2C%20frowning%20mid-calculation%2C%20colorful%20gift%20bags%20and%20a%20shoebox%20of%20coins%20beside%20her%2C%20children%27s%20drawings%20on%20the%20fence%20behind%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Mohamed_hassan",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-06-v1.jpg",
+  "tg_message_ids": [
+    2258,
+    2259
+  ],
+  "active_message_id": 2258,
+  "kb": 5
 }

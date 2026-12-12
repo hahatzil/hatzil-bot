@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T07:42:00+02:00",
   "story_url": "https://www.newsru.co.il/finance/10dec2026/",
   "headline": "המשטרה תאכוף מהירות ממוצעת ב-125 קטעי כביש; נהג שנסע באיילון בשעות הבוקר קיבל מכתב הוקרה על ממוצע של 6 קמ\"ש",
@@ -13,5 +13,81 @@
     "cars standing still"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A weary Israeli man in his late forties sitting behind the wheel of a small car in a dead-stopped morning highway traffic jam, holding up an official letter with a stamp and giving a tired half-smile of disbelief, endless rows of brake lights outside the window, overcast morning light, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+  "ai_prompt": "A weary Israeli man in his late forties sitting behind the wheel of a small car in a dead-stopped morning highway traffic jam, holding up an official letter with a stamp and giving a tired half-smile of disbelief, endless rows of brake lights outside the window, overcast morning light, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g327d661017f97920717f84c3c545dca0797c5811d592265bb537f91b4a868042be29ac5e892363539a5237cad26be4511dccdc4894698456300e4f17a08aad2d_1280.jpg",
+      "credit": "Pixabay / pixaoppa"
+    },
+    {
+      "url": "https://pixabay.com/get/g8d750c286e0a5392a44260e5737e41489c991dcd336d5c1b7087396b25ea4d4b7080cb5e54fd5bb0866e8a84936170a16fd3a7e3fa493fe168d21df57ba97066_1280.jpg",
+      "credit": "Pixabay / kaboompics"
+    },
+    {
+      "url": "https://pixabay.com/get/g34670238a55e98b2ec141bd30f9648441449034bf0e3752af8dafb8ac15a0c16d3b154dc5c723509fca719986b5c834c599dccb8cd990ef21db6d6be0aab4de3_1280.jpg",
+      "credit": "Pixabay / cordallman"
+    },
+    {
+      "url": "https://pixabay.com/get/g183f6a0951c75590a136dd8b73e3b0edaba91cd9646cf4ea1e074bc5e35ff833c6530bf86409848d49290a987447eabc51f3724f35ecc05241135abba5472551_1280.jpg",
+      "credit": "Pixabay / hpgruesen"
+    },
+    {
+      "url": "https://pixabay.com/get/gddc2b6fe59ef79d70b9cc3afaa20facb0487f7087f9d1cd2d3486b1f8f5e57df39e0fb462e78331a8ed2e691aef7a2c1b8169a6f2b3a53a8962ef0ea4f6dd39f_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/g09462b4a866cc6548dc170411ab727b516dcccb465803be56c7c97c171ee932e1bb193d286adb3906fbd4683a8544500fe3c653b9c60c82e9dfe6e38b1143fff_1280.jpg",
+      "credit": "Pixabay / SarahNic"
+    },
+    {
+      "url": "https://pixabay.com/get/g6327105e83351826f4c68476724a060d94384577740c3d74bc1ad53568f8e5d5325ee0a7e6df45aab63a346d6591d4abd9ea2a36804d71a9b901788585bfcf60_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/g339040a9a54e71054064002766e7792cff125747e94e59ec75db427c90e836e743bf080913e5e5247bc2a32f3b6ead38f8612a78d1b858d6387c4cf2d8a82ae7_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g7892669e238c9a1700a9828eac59d69b059620bb1f9802b48816be0052f2526e86a65cf0dc706f94d9294fa4e4f17ed526269774d36298750b1691afb5727ded_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/gfdc5afee907b5452ff61f19d9d56cfea85997c92ecf63f9849e3450cfc00767dfc8992b2793991c035e5a36dceb797ced33226cb34d1bfdcb79265b5030cb716_1280.jpg",
+      "credit": "Pixabay / SD-Pictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g2f378d52c701f63349f3faa113c292e10236966c687bc97c7a0647bee1528dea29dc6d112deba0416184a2888ebedd4ed351fa3cc7bc01d7c92c30644a87ae06_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ge5f19e0fb2c63992bcb6898fccd5260cd8488537a3160ed446d891f7cdd636375639010323b6dd6c0c572910b4f5761802e509c8167e5e337b789a0e81d4d43c_1280.jpg",
+      "credit": "Pixabay / emamulandalib"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20weary%20Israeli%20man%20in%20his%20late%20forties%20sitting%20behind%20the%20wheel%20of%20a%20small%20car%20in%20a%20dead-stopped%20morning%20highway%20traffic%20jam%2C%20holding%20up%20an%20official%20letter%20with%20a%20stamp%20and%20giving%20a%20tired%20half-smile%20of%20disbelief%2C%20endless%20rows%20of%20brake%20lights%20outside%20the%20window%2C%20overcast%20morning%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20weary%20Israeli%20man%20in%20his%20late%20forties%20sitting%20behind%20the%20wheel%20of%20a%20small%20car%20in%20a%20dead-stopped%20morning%20highway%20traffic%20jam%2C%20holding%20up%20an%20official%20letter%20with%20a%20stamp%20and%20giving%20a%20tired%20half-smile%20of%20disbelief%2C%20endless%20rows%20of%20brake%20lights%20outside%20the%20window%2C%20overcast%20morning%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20weary%20Israeli%20man%20in%20his%20late%20forties%20sitting%20behind%20the%20wheel%20of%20a%20small%20car%20in%20a%20dead-stopped%20morning%20highway%20traffic%20jam%2C%20holding%20up%20an%20official%20letter%20with%20a%20stamp%20and%20giving%20a%20tired%20half-smile%20of%20disbelief%2C%20endless%20rows%20of%20brake%20lights%20outside%20the%20window%2C%20overcast%20morning%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / pixaoppa",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-08-v1.jpg",
+  "tg_message_ids": [
+    2262,
+    2263
+  ],
+  "active_message_id": 2262,
+  "kb": 5
 }

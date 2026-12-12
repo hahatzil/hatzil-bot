@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T07:45:00+02:00",
   "story_url": "",
   "headline": "סבא מחולון למד לשלוח הודעות קוליות בוואטסאפ; קבוצת המשפחה מקבלת ממנו פודקאסט יומי של 14 דקות",
@@ -13,5 +13,81 @@
     "morning tea balcony"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A cheerful Israeli grandfather in his late seventies in a knitted vest sitting on a small apartment balcony at early dawn, holding a smartphone right up to his mouth and talking animatedly mid-sentence with one hand gesturing, a glass of tea on the plastic table, soft early morning light, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+  "ai_prompt": "A cheerful Israeli grandfather in his late seventies in a knitted vest sitting on a small apartment balcony at early dawn, holding a smartphone right up to his mouth and talking animatedly mid-sentence with one hand gesturing, a glass of tea on the plastic table, soft early morning light, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gbd655e8aba47dab0c344512452ca853072a3d73010f104367e1391d8e3b61d42e4deada74eb8163df14ed242654ef0f3edf02655938d10f38d7286d914774357_1280.jpg",
+      "credit": "Pixabay / Joko_Narimo"
+    },
+    {
+      "url": "https://pixabay.com/get/g57e388526964aa5fefc54a284084fe48841b41eba00f3f08021911dba55fa980b0aeea6b68f06eb1d5c122b82a4aa993f7d193eee6dbde821362be274e608c80_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd49cee8acc58a27eeaca8dc4f532c87f8b6da96b7333c2662be08cb3b4fa5af45c1e3b63c12f384a4fa6d5aba9274011a3766737ebedb7d9a3751fe819c854c_1280.jpg",
+      "credit": "Pixabay / Engin_Akyurt"
+    },
+    {
+      "url": "https://pixabay.com/get/g84a2f7b353302cdc2d84165f1c33124f60a209fa9bba009190c8d456348e54f371cd7781b328db1d0c08cf5b337448bae2e770f5cddec18c55e1e52e9ead1f71_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g24e225cce1890049de1f2a0a01915916461274762eb25893372132d4b9c91b52fce0f78cf50bf7a86a5ecafd27242d9f9e052b41d885de54e160871b277be957_1280.jpg",
+      "credit": "Pixabay / iggii"
+    },
+    {
+      "url": "https://pixabay.com/get/gac0c26fae4cfb119aa4c9250fde9cb72fa63a37d08c55731965ae05657c77ff2a117e5f87edb1c37c9b5a7dc527f1f2c6e8d974040c4a826117ea8da2b67a9c4_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g97d81e66f50384ab2e8275fe57c1a644ee75fba13abd1d417720f54e522a670b4bab91f2fd60c0ac9cd4ca87ee56818fd2d249f6758e756d89d12c6a70e9d314_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://pixabay.com/get/g2bbe20c5f2e21afbc08740904b5aa0d7bb32f3594535c170aebede452005f1af72c541a92c6353ff6a419f65057fd86be9d8de62a17cf5b3c2e1566499ad7719_1280.jpg",
+      "credit": "Pixabay / DonThao"
+    },
+    {
+      "url": "https://pixabay.com/get/g5f59aac979718f1c49c0160695ce0d3fb6145f03a6ed046ab76778ba3e5461e68175b570c4c6ece353a3b587d5488e3f32feec148468fc0e5730e5425f4e8f02_1280.jpg",
+      "credit": "Pixabay / pasja1000"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f06561dcc4a3acc008cf6586f42c203286143233d5f60912045f2378f1e38ad621831b00490445f3dc24057c2d710aaa992cd35a6a0f8f679643f0c23c3e953_1280.jpg",
+      "credit": "Pixabay / sabinevanerp"
+    },
+    {
+      "url": "https://pixabay.com/get/gd0c97b45caa68bc8e6a9914f14409d4a36fb5e6fa30c719e44a90cfca50d384be6c4fbd531c4847d7700282afc93f5182354282822fe7285f8d58eb5e49871e6_1280.jpg",
+      "credit": "Pixabay / Icsilviu"
+    },
+    {
+      "url": "https://pixabay.com/get/gea7f4757d371c7eac9cdf9e3885ffaae82b0a0d6476cdf9be819fdc7595a583eca0fe8c3c114ffb55f24f25e59f5be7237fdf107d6e756bc7597b55166afe3e0_1280.jpg",
+      "credit": "Pixabay / Fly_Fox"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20cheerful%20Israeli%20grandfather%20in%20his%20late%20seventies%20in%20a%20knitted%20vest%20sitting%20on%20a%20small%20apartment%20balcony%20at%20early%20dawn%2C%20holding%20a%20smartphone%20right%20up%20to%20his%20mouth%20and%20talking%20animatedly%20mid-sentence%20with%20one%20hand%20gesturing%2C%20a%20glass%20of%20tea%20on%20the%20plastic%20table%2C%20soft%20early%20morning%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20cheerful%20Israeli%20grandfather%20in%20his%20late%20seventies%20in%20a%20knitted%20vest%20sitting%20on%20a%20small%20apartment%20balcony%20at%20early%20dawn%2C%20holding%20a%20smartphone%20right%20up%20to%20his%20mouth%20and%20talking%20animatedly%20mid-sentence%20with%20one%20hand%20gesturing%2C%20a%20glass%20of%20tea%20on%20the%20plastic%20table%2C%20soft%20early%20morning%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20cheerful%20Israeli%20grandfather%20in%20his%20late%20seventies%20in%20a%20knitted%20vest%20sitting%20on%20a%20small%20apartment%20balcony%20at%20early%20dawn%2C%20holding%20a%20smartphone%20right%20up%20to%20his%20mouth%20and%20talking%20animatedly%20mid-sentence%20with%20one%20hand%20gesturing%2C%20a%20glass%20of%20tea%20on%20the%20plastic%20table%2C%20soft%20early%20morning%20light%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Joko_Narimo",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-11-v1.jpg",
+  "tg_message_ids": [
+    2268,
+    2269
+  ],
+  "active_message_id": 2268,
+  "kb": 5
 }

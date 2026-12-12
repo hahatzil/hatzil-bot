@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T07:43:00+02:00",
   "story_url": "https://www.newsru.co.il/finance/10dec2026/",
   "headline": "רשות המים ביקשה לייקר את המים ב-7.6% אחרי שבועיים של גשם; ברשות הסבירו שאי אפשר להמשיך לתת להם לרדת בחינם",
@@ -13,5 +13,81 @@
     "rain puddle street"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A middle-aged man standing on a wet city sidewalk in heavy rain under a battered umbrella, staring in disbelief at a soggy utility bill in his hand, water pouring off the umbrella edge, gray daylight, puddles reflecting buildings, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+  "ai_prompt": "A middle-aged man standing on a wet city sidewalk in heavy rain under a battered umbrella, staring in disbelief at a soggy utility bill in his hand, water pouring off the umbrella edge, gray daylight, puddles reflecting buildings, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8cbd6eddf6272c2099fe2ff18a1e8fb448b329d6c24830f11b4b2dd78126da7a90cd5553d6d5c774e864cb6e5afb55b1904e411a3820458f6c365687eeb23967_1280.jpg",
+      "credit": "Pixabay / guvo59"
+    },
+    {
+      "url": "https://pixabay.com/get/g96583fe854560c5f99cb8040e6a844b648a6e9e2319b5ce59ce8bf0d48346a71c11a23d056404d12d454e6e17700ed46d239d56de53fcb31ae49918d9c75bc89_1280.jpg",
+      "credit": "Pixabay / jim5511"
+    },
+    {
+      "url": "https://pixabay.com/get/g8a78ba33e58e014d96a3b8bb6935fa3f5d75648ed9ef23668e77f569576547667936e2f415bf0f304b4fba8ea8cb6f09327f0899d5a5e92e144480e95f156d80_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g5c007e1a9f528ae4ac503c191679a230ae288d76b7c177d6dc57b40c625c07204954b889f41fe847d655d0a61fd57cbe80c77df20776fae1347e1808c548be5d_1280.jpg",
+      "credit": "Pixabay / Familieportræt"
+    },
+    {
+      "url": "https://pixabay.com/get/g21909f406a2e5a29393386cea567dbc548327d028c8fe28a0a2029d84050b1d8b05bf58d676ee74feed8f024f6167e5910e195f02da124e28ffd786a3b57fd4b_1280.jpg",
+      "credit": "Pixabay / AnNeef"
+    },
+    {
+      "url": "https://pixabay.com/get/ga79f6fa4f23e213f1f4e626c016440cd8287c4ee487e6d8c723362c84863f6595d97d794f8550eb509230f89a7cad040bf4cf4ae41265c87ff8e1b3b368f45a9_1280.jpg",
+      "credit": "Pixabay / RahulPandit"
+    },
+    {
+      "url": "https://pixabay.com/get/g3f7fa17c04bd0155efbd884495de59b066a2c05e0865b989c40b79d7e25acd7f5ed6d8019986f85f5bc9bc0dd62223f2698ba8fd82cc0480357c113a7595dee0_1280.jpg",
+      "credit": "Pixabay / MoosGruen"
+    },
+    {
+      "url": "https://pixabay.com/get/g61f8d3415e3a1ed89693fe4aa33f64e15132e6f0a5c43376c7b9afa29d92424c27b1bdb15cd91d4fbbf471ea164f0fef0d7c47a001ef3431d6461ef9eada1e20_1280.jpg",
+      "credit": "Pixabay / pen_ash"
+    },
+    {
+      "url": "https://pixabay.com/get/g5a01ec9ba83e9e52581b13486dc828209739caf7782c8b34d41c558b690f0119932576c77bc1f98a757480d5f5c77a3193596ec7e0184032ae4a3b20f354a265_1280.jpg",
+      "credit": "Pixabay / mxwegele"
+    },
+    {
+      "url": "https://pixabay.com/get/gef36c6440e5497edfc21871da871add3d7c10d00034e8a71b3a40453bae30dbf9d1e0f4878c38668845d0ec7b37639406c136c7712be053626274756c7e20736_1280.jpg",
+      "credit": "Pixabay / yossiconic"
+    },
+    {
+      "url": "https://pixabay.com/get/gdb73a1aa29df3b36e187eb10f1dd2c5d3855266ce5cdec9cff79055bb7fe701a148c326990ca0526b74933b1cabe13eb37fb0a8157361af4ef00f10bef7a818f_1280.jpg",
+      "credit": "Pixabay / TheOtherKev"
+    },
+    {
+      "url": "https://pixabay.com/get/g5910371ebe2edbae605d3aca2657f66f503338ca6c1ca7f8f8f9710a04dddad4c0a51994ca069f7418fc1f62d5bbe90f7e7e7dc257095831c3404d77d3593062_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20man%20standing%20on%20a%20wet%20city%20sidewalk%20in%20heavy%20rain%20under%20a%20battered%20umbrella%2C%20staring%20in%20disbelief%20at%20a%20soggy%20utility%20bill%20in%20his%20hand%2C%20water%20pouring%20off%20the%20umbrella%20edge%2C%20gray%20daylight%2C%20puddles%20reflecting%20buildings%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20man%20standing%20on%20a%20wet%20city%20sidewalk%20in%20heavy%20rain%20under%20a%20battered%20umbrella%2C%20staring%20in%20disbelief%20at%20a%20soggy%20utility%20bill%20in%20his%20hand%2C%20water%20pouring%20off%20the%20umbrella%20edge%2C%20gray%20daylight%2C%20puddles%20reflecting%20buildings%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20man%20standing%20on%20a%20wet%20city%20sidewalk%20in%20heavy%20rain%20under%20a%20battered%20umbrella%2C%20staring%20in%20disbelief%20at%20a%20soggy%20utility%20bill%20in%20his%20hand%2C%20water%20pouring%20off%20the%20umbrella%20edge%2C%20gray%20daylight%2C%20puddles%20reflecting%20buildings%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / guvo59",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-09-v1.jpg",
+  "tg_message_ids": [
+    2264,
+    2265
+  ],
+  "active_message_id": 2264,
+  "kb": 5
 }

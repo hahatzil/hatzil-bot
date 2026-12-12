@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-10",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T07:44:00+02:00",
   "story_url": "",
   "headline": "בנק גדול השיק שירות דיגיטלי שחוסך ללקוחות את ההגעה לסניף; כדי להצטרף אליו צריך להגיע לסניף",
@@ -13,5 +13,81 @@
     "ticket number machine"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A woman in her early sixties standing in a long line inside a plain bank branch, holding up her phone toward a clerk behind glass and explaining something with exasperated hand gestures, a folder of documents under her arm, other customers waiting behind her, flat fluorescent lighting, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+  "ai_prompt": "A woman in her early sixties standing in a long line inside a plain bank branch, holding up her phone toward a clerk behind glass and explaining something with exasperated hand gestures, a folder of documents under her arm, other customers waiting behind her, flat fluorescent lighting, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g5422b53d950e4e3d8e8c64cbbc61d978ef3b1194e46fd42033fa0cb283984fe76927775b22bb5bead0d57b87ce79a67812570b7cfe25c086bbac19e443f72456_1280.jpg",
+      "credit": "Pixabay / Engin_Akyurt"
+    },
+    {
+      "url": "https://pixabay.com/get/g909b3053aa5361acf9b90e2ca1ac93ce7e7bbc546f684bc253e53a008e1f78f929d1b17664add4599cd8e865f020c062255f679e8a3916978268462123af0f7c_1280.jpg",
+      "credit": "Pixabay / 2466146"
+    },
+    {
+      "url": "https://pixabay.com/get/g7a43a1e54a8ae4ac1e87e360a187f7e6ce4d389ac52f1e18c9cff7ef2df94ffa5404d3ffdc1d60c4a5fdd5c5e8625f195b96532168171dcf13a21daa68b60fc0_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/ge3d3f046d0298c4a491fd981c174016e67ebe6008e340bc0e655ed5e0e95b88e6801b76da41943c26adce89a44f8df5258d7f3580b99059c2510694fc2a7a088_1280.jpg",
+      "credit": "Pixabay / alibon05"
+    },
+    {
+      "url": "https://pixabay.com/get/g2610b423b46a6be14a89613d31c1fa662163c0b22d35cc0118e51e307aa79651b00f7524f55a452101837d4ca0ad4087ef726a9a9872172c7bb7c34817a5905c_1280.jpg",
+      "credit": "Pixabay / antonynjoro"
+    },
+    {
+      "url": "https://pixabay.com/get/g67c407d37c5ee6ac007b9279e7eff60da9f44d5e42599d190d48a59dcca9c3a3b54a98d30d500b6d0ac403f385a281016735b25846fa8f0d1701e73fc5bc00d7_1280.jpg",
+      "credit": "Pixabay / igorovsyannykov"
+    },
+    {
+      "url": "https://pixabay.com/get/g1f98ba802850df1ed2c115f0e1cfc160408109996bc2d68b42f35231a28ea0405866f64f4500c18e4df545921816ea280904d7ba51f84bbbd346d728bb34ed90_1280.jpg",
+      "credit": "Pixabay / kirill_makes_pics"
+    },
+    {
+      "url": "https://pixabay.com/get/ga614f94d65cac57e03e48356a942c75990f1af352b2a689434d9970dc63f35ec7eb4816f00fb7d44f8033789e41bd246e574a131e18e3a3a8e8331b9b430b893_1280.jpg",
+      "credit": "Pixabay / antonynjoro"
+    },
+    {
+      "url": "https://pixabay.com/get/g409959b5f90137dfc20c1aca5181b5ee63ce161add5ffea7e26cc36e674997159bc4642e778b19e7fbd921f26d4aaa426f1335f21f40111c18a13f6f792a1942_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g744b3e89fcf818d0203d91880528042895f5030cda112eb786ea7f18675bce354ff57afa5b51b3c7a82f0612c3b5a9292ab67be3c8abdbdeb936a8af92b777f4_1280.jpg",
+      "credit": "Pixabay / aykapog"
+    },
+    {
+      "url": "https://pixabay.com/get/gd3818aca5abea695bccf243a2a3acddcad5be90ca889ff4dfd03c07020b0065dd91930be312a1ca7968911d34af230b10a7d6ff719a55007d5bb28e015cc702e_1280.jpg",
+      "credit": "Pixabay / kinkate"
+    },
+    {
+      "url": "https://pixabay.com/get/ga5838cd7ee75c0e49a744e600eca1d94047a8312bead4a87218bb5d57df04815bac1cdb0d814c08a480b56347517bbebeddeb64a00f74b32b4d2fec29b261119_1280.jpg",
+      "credit": "Pixabay / planet_fox"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20woman%20in%20her%20early%20sixties%20standing%20in%20a%20long%20line%20inside%20a%20plain%20bank%20branch%2C%20holding%20up%20her%20phone%20toward%20a%20clerk%20behind%20glass%20and%20explaining%20something%20with%20exasperated%20hand%20gestures%2C%20a%20folder%20of%20documents%20under%20her%20arm%2C%20other%20customers%20waiting%20behind%20her%2C%20flat%20fluorescent%20lighting%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20woman%20in%20her%20early%20sixties%20standing%20in%20a%20long%20line%20inside%20a%20plain%20bank%20branch%2C%20holding%20up%20her%20phone%20toward%20a%20clerk%20behind%20glass%20and%20explaining%20something%20with%20exasperated%20hand%20gestures%2C%20a%20folder%20of%20documents%20under%20her%20arm%2C%20other%20customers%20waiting%20behind%20her%2C%20flat%20fluorescent%20lighting%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20woman%20in%20her%20early%20sixties%20standing%20in%20a%20long%20line%20inside%20a%20plain%20bank%20branch%2C%20holding%20up%20her%20phone%20toward%20a%20clerk%20behind%20glass%20and%20explaining%20something%20with%20exasperated%20hand%20gestures%2C%20a%20folder%20of%20documents%20under%20her%20arm%2C%20other%20customers%20waiting%20behind%20her%2C%20flat%20fluorescent%20lighting%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Engin_Akyurt",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-10-v1.jpg",
+  "tg_message_ids": [
+    2266,
+    2267
+  ],
+  "active_message_id": 2266,
+  "kb": 5
 }

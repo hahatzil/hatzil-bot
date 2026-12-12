@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T07:41:00+02:00",
   "story_url": "https://www.newsru.co.il/finance/10dec2026/",
   "headline": "כדי למנוע מחסור בחשמל אושרה הפעלה מחדש של יחידות פחם ישנות בחדרה; בתחנה מחפשים מישהו שזוכר איך מדליקים אותן",
@@ -13,5 +13,81 @@
     "big lever switch"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A retired engineer in his seventies with reading glasses and a cardigan standing in a dusty old power plant control room, holding a small cup of black coffee and staring skeptically at a huge panel of analog dials and a giant lever, a younger worker in a hard hat waiting nervously behind him, fluorescent lighting, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+  "ai_prompt": "A retired engineer in his seventies with reading glasses and a cardigan standing in a dusty old power plant control room, holding a small cup of black coffee and staring skeptically at a huge panel of analog dials and a giant lever, a younger worker in a hard hat waiting nervously behind him, fluorescent lighting, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8c1d73a3b530b1cf998c46796a26e43bcd76e330f32d5cb11d9d8e52b76cab45cfab9e4dcd4ad639914ed453dd71549bf421484cfeb020ba28aa606810a058ab_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g12a3d669e188617d9788e0f768fe487b2dc188be6733afdaff6950fa5019bc787e3a31290607675253cc983836dc2552b41b861820d0b2fcfafb79acd08915e1_1280.jpg",
+      "credit": "Pixabay / ParentRap"
+    },
+    {
+      "url": "https://pixabay.com/get/g66bb66c4daf77d45bb65d3e30a3c0fef5d2a7710ad0b894cd7482d8fb7ea87dca42d1d3859efad00e10b97d3bb11c2469146e9ed2fd52b48e1b932e4bcb66321_1280.jpg",
+      "credit": "Pixabay / emkanicepic"
+    },
+    {
+      "url": "https://pixabay.com/get/gb21ebc8dec4cf866162d275bed4eee0e8856a16e9d7f9f29a8e908befa306041a679f66dc9f88d3ef06a9a839909d7292764ee4f4e7c12cdde1ce1a8f94754cd_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc63ffd3e4aa35eb46835e628327570c248e78a1d4318c10e2f69bfc3bdeba38e894939cd93127034f67f49745dbc999ebd99b8ab30c097c2e237bbea1d3c176a_1280.jpg",
+      "credit": "Pixabay / sabinevanerp"
+    },
+    {
+      "url": "https://pixabay.com/get/g36b496cee5802967d14d4b4905605eefd48228a92b33e1f0e20a9f97fb4e175293497e23b01455042d7a174a98a1259ecef41474a49f37329da43cbe78d5d2ca_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/gf73b5f696c68f05749594748526162d536a9eb079da162a584bf6ff06e92bc08ec0cf78f370fe384c10077d23009db789118f49975e53cbbd780f284034fc90e_1280.jpg",
+      "credit": "Pixabay / Bergadder"
+    },
+    {
+      "url": "https://pixabay.com/get/g0d0d682d4366811dacd80b61f2c16010fbd4f8a87b66fe85dbbb45b48eaa356771f12a6fd057aefae5c49a69fd5978571113cbb7d36a4aece90db321e8ba618e_1280.jpg",
+      "credit": "Pixabay / Alanjvm"
+    },
+    {
+      "url": "https://pixabay.com/get/g532aef18214210a15d8deeb190b59bc179e74dec00f0c919ff7bdba5bb113e513528dca933ee0efe4d81c22292c31da3985d86aaacee9d93cf45d026a25b3023_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/g77be408fc5499803ba09fd913085a96c9411b4bc7d78dfc804d1df0cc68cea3f304e083d0928d7e2656e03b2d239540e64b17806ecfbe85b59a918154f5663d3_1280.jpg",
+      "credit": "Pixabay / GregoryButler"
+    },
+    {
+      "url": "https://pixabay.com/get/g933c4972e372aa710b641de6630cedbb3bd9914d2ee695202d87b83c7a9c48cb6906f24b307ad6797ba45b89ba35b5f4372fa2728f039f2e5287d580b545dd3a_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g3c8df562c0c94b11f7a087457418ce6e6f3261992b893c25b98aae0504dc199f0834ab87b4ffbcea60cc0f76a8b4450ed7a8a62ab3b6753b769e14d75a9644cb_1280.jpg",
+      "credit": "Pixabay / PIRO4D"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20retired%20engineer%20in%20his%20seventies%20with%20reading%20glasses%20and%20a%20cardigan%20standing%20in%20a%20dusty%20old%20power%20plant%20control%20room%2C%20holding%20a%20small%20cup%20of%20black%20coffee%20and%20staring%20skeptically%20at%20a%20huge%20panel%20of%20analog%20dials%20and%20a%20giant%20lever%2C%20a%20younger%20worker%20in%20a%20hard%20hat%20waiting%20nervously%20behind%20him%2C%20fluorescent%20lighting%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20retired%20engineer%20in%20his%20seventies%20with%20reading%20glasses%20and%20a%20cardigan%20standing%20in%20a%20dusty%20old%20power%20plant%20control%20room%2C%20holding%20a%20small%20cup%20of%20black%20coffee%20and%20staring%20skeptically%20at%20a%20huge%20panel%20of%20analog%20dials%20and%20a%20giant%20lever%2C%20a%20younger%20worker%20in%20a%20hard%20hat%20waiting%20nervously%20behind%20him%2C%20fluorescent%20lighting%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20retired%20engineer%20in%20his%20seventies%20with%20reading%20glasses%20and%20a%20cardigan%20standing%20in%20a%20dusty%20old%20power%20plant%20control%20room%2C%20holding%20a%20small%20cup%20of%20black%20coffee%20and%20staring%20skeptically%20at%20a%20huge%20panel%20of%20analog%20dials%20and%20a%20giant%20lever%2C%20a%20younger%20worker%20in%20a%20hard%20hat%20waiting%20nervously%20behind%20him%2C%20fluorescent%20lighting%2C%20candid%20gritty%20documentary%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20medium%20close-up%2C%204%3A3%20landscape%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 652234",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-07-v1.jpg",
+  "tg_message_ids": [
+    2260,
+    2261
+  ],
+  "active_message_id": 2260,
+  "kb": 5
 }
