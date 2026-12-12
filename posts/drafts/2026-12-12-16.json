@@ -47,7 +47,67 @@
   ],
   "ai_prompt": "an open fridge glowing in a dark kitchen at night, a spoon and an ice cream tub on the counter, softly out of focus, no people",
   "id": "2026-12-12-16",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g43a35d2111b9b516ef5a278939bafa7e9b71afd9d5d8a866c2f0c0ed3f8c5f4d435ad07ba70a240362f327de8e64926f87cec90d89870db3263680e8d2f75bd5_1280.jpg",
+      "credit": "Pixabay / midascode"
+    },
+    {
+      "url": "https://pixabay.com/get/g99559251a08c233bb194e999a97bc417092e3cc18ffb41b2a1fe9d0a3207879849d30db5ef7797eb5911ce4714db67bbd262c65f4ca6e073350abd93254f4a3a_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g227488a3f7cd66238c7f9c8b1a3490da61aab9b8dbd35a9fec7e2ef0a9a56ce5648927e2b38fa03691b3833209949515e62ecdddb95c92d425d812b6eac5eb7f_1280.jpg",
+      "credit": "Pixabay / jessebridgewater"
+    },
+    {
+      "url": "https://pixabay.com/get/g2e4fc845746479db56c5847885b28013b97ba901febd25587ed86c39508450d7d19db2f64a94ad69ea76828e2032e7a6f48ad27c07ca9979129057aaddb104e5_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g6faed67e766e6d6bf28033d7ca2f4a97a04f28f59f8cfdb535699754eb30c92c9cc46cfc7e004d1e7e8d497a4ef65621a30ad2cc71ee5aee83c7367d30bbb2a3_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/ge0e42e6fec74fa9aae7425a3e5e7740b35ef8703b24967131dc26306b22195be2ca014d9faab1fe04c3cc689c297db6f7597748b0e9383117839ea37896aaa9e_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gb61a3b5e871b074ca0b9f3eb4dcb7175081b85c45957b792f7e84b7998d5805c4db076974062e9661f26441d12ff733061ac34be1e3cfd8c2e11ee13bb099873_1280.jpg",
+      "credit": "Pixabay / justinedgecreative"
+    },
+    {
+      "url": "https://pixabay.com/get/ge9a6b1812e97a92e325f2b4ac4716108365c8b3cafe41419e5e593c5339d4cbb15a3e23936d586c7ada631b46f3de8e039cef2f6a3054fbb3e162ddc085e8b9f_1280.jpg",
+      "credit": "Pixabay / ErikaWittlieb"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20open%20fridge%20glowing%20in%20a%20dark%20kitchen%20at%20night%2C%20a%20spoon%20and%20an%20ice%20cream%20tub%20on%20the%20counter%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20open%20fridge%20glowing%20in%20a%20dark%20kitchen%20at%20night%2C%20a%20spoon%20and%20an%20ice%20cream%20tub%20on%20the%20counter%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20open%20fridge%20glowing%20in%20a%20dark%20kitchen%20at%20night%2C%20a%20spoon%20and%20an%20ice%20cream%20tub%20on%20the%20counter%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / midascode",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-16-v1.jpg",
+  "tg_message_ids": [
+    2283,
+    2284
+  ],
+  "active_message_id": 2283,
+  "kb": 5
 }

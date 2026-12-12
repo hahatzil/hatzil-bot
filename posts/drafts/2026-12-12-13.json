@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli woman in her 30s holding her phone and shaking her head, surrounded by tired friends, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-12-13",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge111cefe0504eedf747c966333a6662e70ee9f9eae769448ae4cff911b949e8e4b147b2dea9bc12d32fb34096614cf6e32b67c5ffbb88a1e1494e95bc0dcc103_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g98acf3c269ecbb353c5f25d4d8c707179b5362ac9d71f9fe88ba851934c5e7e4cbc3ff2e65d997d8ae3f3d6ae34601306c343d9ba3ff267fa73e75429f324c24_1280.jpg",
+      "credit": "Pixabay / wilkernet"
+    },
+    {
+      "url": "https://pixabay.com/get/ge2c3f39a271a8e21ae9b9a47520c457897233bdd14280afd413b3075516d10e7a784031cbdf69d451f5c03dd8eacdaa6c671b912e8616d7314916608a7d55a02_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g221b67597562072ab48b9440bb73ad95eb802509c8f81809f3960c090850a5d20a1c96766fa5707ba5bddc59358f01227dbddab57281642387230049832d288b_1280.jpg",
+      "credit": "Pixabay / LuckyLife11"
+    },
+    {
+      "url": "https://pixabay.com/get/gf3215c4c5e70339af9007156bb1dd48ee2a1b6c085eae08accf891dc7d7cce257b4af45fd061d9784ea6e679a540833a6053989fcce251782f8a66119f86af7d_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd500ac12cbde99cbdd1b8a5deedb24c6c33b0730c0e9c56e49bcc391bd24e9c7bea1ecdec4d2572b21eecbbe266aa286f9a5ecf7d21ff7f4d1fff2efda395832_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/gb6646a3c85f17b68af57401fe64b2c73da7599c9f8f3fc72b155942f640c68af92cd32c194447ded6036aa81ea2f8ddddd3824815d69c52e0bbccae5b93543ca_1280.jpg",
+      "credit": "Pixabay / Concord90"
+    },
+    {
+      "url": "https://pixabay.com/get/g11b804b0858f087d3dc06957b72ea93942d43166b07ee652b2a04c017257d986089568c2a8fbbac8845356a1cc08dca02b4053447b6bab4689698897412abfef_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g634e1ed50fa8f951f528eb9dd4f3453dd15c5af339283e5732a2084991ae987db696cefd041c850ddd13b674ede1f3ae9736fd76dd3b0d7efb4ff872e004ea5c_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g796bdd0422cd9e971a973c341aa4b75cf4d05559a67221e00de4b2691722a114430928dcfef2c7eec546f1416ef2a202c88da0450628e21c7ef50385a4024f01_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g2d04ea655d9739ce084cbdd112c168174d296148799c42405303b9265d914ab402ff9dd49bd91593b22cc277660e75d9272ed35cc8c1f945e00cb3a144260344_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/ge3212381b6d0863ac784cb26cc744dbc176a3316532dcac9c0a0274226cd05fd89575bf2f77a82a58f0a97abdfb745b2c38081b5f065fb5e22b6242949cd3fdf_1280.jpg",
+      "credit": "Pixabay / janeb13"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20woman%20in%20her%2030s%20holding%20her%20phone%20and%20shaking%20her%20head%2C%20surrounded%20by%20tired%20friends%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20woman%20in%20her%2030s%20holding%20her%20phone%20and%20shaking%20her%20head%2C%20surrounded%20by%20tired%20friends%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20woman%20in%20her%2030s%20holding%20her%20phone%20and%20shaking%20her%20head%2C%20surrounded%20by%20tired%20friends%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-13-v1.jpg",
+  "tg_message_ids": [
+    2273,
+    2274
+  ],
+  "active_message_id": 2273,
+  "kb": 5
 }

@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a smug Israeli man in a living room holding a thick book upside down, looking at the camera with total confidence, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-12-17",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g4d4fc228d62cc763db902757a60682468999d64a35342c6b6263af5c5e4d2ad153ecaffd78ef32dc5fc5bb52922003212d39116033f644db201d338e560b5413_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/gdeaa20c5f6c2b7e0f5998692b3fcbabd7794da48bb50712ca1cc6954de83adff7e519f25247bb782a19281c804e53e2d598a8e1301a5a29e1f92a301a612b05e_1280.jpg",
+      "credit": "Pixabay / josealbafotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gf665609398536be26646ddabeb0069a9d6275de8088485efc1a438bbe4edf54fe4db6f3cd3eb1dedb833a2d4345371a2b7a027f688d956c4c916eee174200fe0_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g61ad5d7925ad927eb1e3c024add88cf27d60b49cc5cc626e576be26df80ab36fc1b9e2ebff0b8302eaacafe00fdec2d92ac337a041bd769df7ef117a64c2ee01_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/gf10b4257a3fcb43e3c0598df8129316b2afe27a6e39f88d09dd4fe033f9be219dcefa698d31c33e2beeeb679c34fa34c05876ca83b99a492b1d18afe04cc38c9_1280.jpg",
+      "credit": "Pixabay / Sophkins"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb637eb2ea59eb3156322ea514895eacf56ad26a7c1dcdf641861d50f43ad68f00e115834dde7e8b5063f4d5999a0eeeb7f5f1c9d37b12b1ec5d42eb1d6146d2_1280.jpg",
+      "credit": "Pixabay / whitetopaz"
+    },
+    {
+      "url": "https://pixabay.com/get/g989c47fc22fd0cebcc5a6ac0a7146cd99cd11c2cd60808cf558d43be5516dfeb5239c793461c80bd3fbb51abe67e823cc2f0ff230e2807ad8c0db5f4bcefbf39_1280.jpg",
+      "credit": "Pixabay / dangkhoa1848"
+    },
+    {
+      "url": "https://pixabay.com/get/gcc67d30013dc7cefb4a08fdcc0ef4cb4fb5b18eeb58e14d417464ec87de86b2692d5504f2947d4d042757f72b4a175fcb960a26c52230435f4f1945da22770bc_1280.jpg",
+      "credit": "Pixabay / MarieXMartin"
+    },
+    {
+      "url": "https://pixabay.com/get/g64546a6b134a7b41d20225d3ec842fc6bc6e727ad98377577903b637ed595d5106360180746b50bd9fdfb6ac37971b7c1bf1112b7e2898360210b2775a6df977_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g2b40bd69e727e6fc10900992a944f2f148056b4e6e2662250c223f30d14e73d3b5e1615bc1852149ace1fe3bcdca196110210382e05480d4d98a079b9bce7463_1280.jpg",
+      "credit": "Pixabay / theharpreetbatish"
+    },
+    {
+      "url": "https://pixabay.com/get/g09e2251faa253cfc792263b84a276f82cb563296a644e71e6341be97953657662ca453a07e4e739584ead92a46d0c52420a1b763acac78308fb2b320ff919fd0_1280.jpg",
+      "credit": "Pixabay / hoahoa111"
+    },
+    {
+      "url": "https://pixabay.com/get/gbc52492186958155414b1593bcee0e1ac7adbb67c50eaa685e569b66eb2b7a712ea7a4fb6410ad84fc8d2cc33f209f54635e63f8f1ac743ac1c392a1ad24eee1_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smug%20Israeli%20man%20in%20a%20living%20room%20holding%20a%20thick%20book%20upside%20down%2C%20looking%20at%20the%20camera%20with%20total%20confidence%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smug%20Israeli%20man%20in%20a%20living%20room%20holding%20a%20thick%20book%20upside%20down%2C%20looking%20at%20the%20camera%20with%20total%20confidence%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smug%20Israeli%20man%20in%20a%20living%20room%20holding%20a%20thick%20book%20upside%20down%2C%20looking%20at%20the%20camera%20with%20total%20confidence%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / congerdesign",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-17-v1.jpg",
+  "tg_message_ids": [
+    2285,
+    2286
+  ],
+  "active_message_id": 2285,
+  "kb": 5
 }

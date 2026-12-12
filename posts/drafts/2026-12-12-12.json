@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an exhausted Israeli man in a furniture store parking lot next to a trolley overloaded with flat-pack boxes, holding one tiny candle, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-12-12",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g858265ee2a986dbb4f456535709f53b3ba5facac5646b6ccaa1c7398b87fea1d28b3236ec76c69735ed1812f3ce8a8a3e6f1d73e398a9fec05d4557e2148b610_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/gd3a166ff678a2816d894f41b2d5559fd55f8029b93a99ad3d231021397c1f52980d53544cfc92d65983dca9cab77a100553ce19e705950f816e6bcdba33751a6_1280.png",
+      "credit": "Pixabay / dhatchina"
+    },
+    {
+      "url": "https://pixabay.com/get/g5153c5db1be0bcc29a7d66f2496519b7ff5b81a23d4de81eda5bbf7d9efa51d9182f527708a5e87bed0b9f0784d014775e8af5b40e3b506be5e76e78e5ee51ca_1280.jpg",
+      "credit": "Pixabay / 46173"
+    },
+    {
+      "url": "https://pixabay.com/get/g37073e6569c2950451780471cc38b26972c722789d472957bd38892416d0ee21b203998edbaac3030bf30ae98b461c5401dede8674c08cde78c27b45f6a2a39a_1280.jpg",
+      "credit": "Pixabay / athree23"
+    },
+    {
+      "url": "https://pixabay.com/get/gb2d125db13ba91e77ad759e39b12a32c969e1593cb6109f4e9cda63fb4361da4ad4a238220e08a72ab976c8f03f59e3ffe761f701abbef43ad831b68b78beec5_1280.jpg",
+      "credit": "Pixabay / SyauqiFillah"
+    },
+    {
+      "url": "https://pixabay.com/get/g591a2cfd1ad9e79d14a27740de52f337a8fba27f47c2cc757d11e1746de87815ca77880274fe5ba109518fd75c19a5f565ab4f42c2490e70a27b70e6e782f5a6_1280.jpg",
+      "credit": "Pixabay / lukasbieri"
+    },
+    {
+      "url": "https://pixabay.com/get/g97da0b9e9210865ad1e7fd14a84d4920b761e474609b40fae718a0fc300120fbf0b5809dc3dafdbaa71809c77936f0776ae0d94988cabadc66a28ddda01c8886_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g30ae03aaa2c7894bf310e7911004b7c9b767b541466861fd5f624f99c853547b008729c309401e0534966677ed6226c8feb07a61cb14086a13b2c818663d2296_1280.jpg",
+      "credit": "Pixabay / Kapa65"
+    },
+    {
+      "url": "https://pixabay.com/get/g30801f812cf98266f44390eed33cb0f2e02f4ce8895bc9007760f008beee8ed92e1e8e07067f113249ef01230d0d274e67045b928277f5e4629dfa0ce272177c_1280.jpg",
+      "credit": "Pixabay / webandi"
+    },
+    {
+      "url": "https://pixabay.com/get/g1d73d12ea8ba792aec590d373b683466604fa3b996a02275e6477932e45a63872de97222c9a6b0ee8514f29ad66eb6a08e58b63f3e6c8df361fad556bed2d642_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gda3ea8c0950f7b646df228f21d839e01ddff20b83bf180834a98bc55e3008570cd44d0e329fd53f201107c3bb2bfcac94f1ee91e06adef2923f1f04984943d6e_1280.jpg",
+      "credit": "Pixabay / padrinan"
+    },
+    {
+      "url": "https://pixabay.com/get/gdacc151bcadf5b7cb1568a46726bfdd75ad9121ba67de093c1aff354f45675e86cb63b398b032089718902d0ab4ad5a1fbb1a0e80d9fa0cf732fccb12745dab4_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20Israeli%20man%20in%20a%20furniture%20store%20parking%20lot%20next%20to%20a%20trolley%20overloaded%20with%20flat-pack%20boxes%2C%20holding%20one%20tiny%20candle%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20Israeli%20man%20in%20a%20furniture%20store%20parking%20lot%20next%20to%20a%20trolley%20overloaded%20with%20flat-pack%20boxes%2C%20holding%20one%20tiny%20candle%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20exhausted%20Israeli%20man%20in%20a%20furniture%20store%20parking%20lot%20next%20to%20a%20trolley%20overloaded%20with%20flat-pack%20boxes%2C%20holding%20one%20tiny%20candle%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 652234",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-12-v1.jpg",
+  "tg_message_ids": [
+    2271,
+    2272
+  ],
+  "active_message_id": 2271,
+  "kb": 5
 }

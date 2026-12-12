@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a hopeful Israeli football fan in his 60s alone in a half-empty stadium stand, wearing a faded scarf, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-12-14",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc769d828f6609d277b0518a5c1f77d37889e0dd1e7a93f1e2e5e39e33661f65126f7307ba41983e3960bf7adba5cac84d4a3365a6b8f33c33f19f9378ef35ed6_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gf3446861a733ea1b9e735d41feba4c00ffac9f5e0aa3b9b1f70bd45e0e7606fd8120d01b376426248e8d834bdcf403ec82f78e836ff853f0b8e3b25c5bfa82f6_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g6d43e529993c7f948f5a71261bee025464f331c16f3c3cfb55bfbf53d32d4528946a5224edf71d13f849d0bfcc29c3b64d212621839746f8f8927c0b0a7bd3cf_1280.jpg",
+      "credit": "Pixabay / Chuotanhls"
+    },
+    {
+      "url": "https://pixabay.com/get/gb90c951e4ac0b4bbdef71738b777c6f5187cede546066a9ab4a999e14f094fbd1d76ed34f52609002ffbfb645f31f2f6b7843a0f00d5d24d3aa9a919052fcc5d_1280.jpg",
+      "credit": "Pixabay / tookapic"
+    },
+    {
+      "url": "https://pixabay.com/get/g714ea4050d4e7eca804618482a8e7b1021c2665f03c1aa0b1aa9d0e0c9be0a5f9d148d6453c18f68e9d39612742679a436d649b3f9828cf9c30ac559e922dd81_1280.jpg",
+      "credit": "Pixabay / tookapic"
+    },
+    {
+      "url": "https://pixabay.com/get/ge5891ba8d6b8d2da8cbd3630b32a80d7b9fd9c3f494584638f35171b2676c77a2968c43b6c57b59f6bfa7ddc02c7a4f6cb28c3be6ea1bd1881d3527e14d3048b_1280.jpg",
+      "credit": "Pixabay / HuyNgan"
+    },
+    {
+      "url": "https://pixabay.com/get/g201d60418068e25f32fc18ee7e1657afd7e9cd0998d979c449f09f44360a3d611449e582709d7e95d38de804fb5731b71923ffea5b312ec89d16c3d0d409a1b2_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd9a5bce5dbb50ac82e1de44214de415e6058fc9e84a92fbb20a29c9fa023e3f8601adac6e12498a510007c499ea04785ee8e9019b7c43f09b704ef625a88f7f0_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga3fa07cb384065a54d95851fe48af629ffed51a4f1710e970e2e55ae3e9ae3a8f5bafb83fc600caacb976baae3998e51a5bff1ff95b5489423af5bf73de807da_1280.jpg",
+      "credit": "Pixabay / Mnspictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g65ab7d0a5df6f789cb6ea6cb5af486c7820e0b3695cc0e573e92755696660bc8933393dbc17ea7670f6f416230a1657fe326efbfe16ac7f956ae96587d0d29b5_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gb31bf0fab7df49fda8dfa06f920ccd3815fce5a230e8efd6e46c7fbc0282b8193c0315f37824f47b9712fd1ebb736bb8a726d043e3b4ff1426d4ea235b71eef0_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g1857dd6bde522fc4dd7ef3d7e5650dc68ba6dd5c0cecee998d73b994578691ab73f933231317884f8398e0e86af386f4f2fa1e7596e0b2048c68714f9e6650de_1280.jpg",
+      "credit": "Pixabay / LoiTran97"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20hopeful%20Israeli%20football%20fan%20in%20his%2060s%20alone%20in%20a%20half-empty%20stadium%20stand%2C%20wearing%20a%20faded%20scarf%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20hopeful%20Israeli%20football%20fan%20in%20his%2060s%20alone%20in%20a%20half-empty%20stadium%20stand%2C%20wearing%20a%20faded%20scarf%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20hopeful%20Israeli%20football%20fan%20in%20his%2060s%20alone%20in%20a%20half-empty%20stadium%20stand%2C%20wearing%20a%20faded%20scarf%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-14-v1.jpg",
+  "tg_message_ids": [
+    2275,
+    2276
+  ],
+  "active_message_id": 2275,
+  "kb": 5
 }
