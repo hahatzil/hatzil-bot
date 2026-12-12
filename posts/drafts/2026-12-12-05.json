@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T04:20:00+02:00",
   "section": "חדשות",
   "story_url": "",
@@ -13,5 +13,81 @@
     "firefighter hallway"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A slightly confused Israeli man in his late 50s with a grocery bag stands inside a small old apartment building elevator with its doors wide open, pressing a button, while a firefighter in gear leans in from the stairwell landing gently gesturing for him to step out, harsh fluorescent hallway light; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people"
+  "ai_prompt": "A slightly confused Israeli man in his late 50s with a grocery bag stands inside a small old apartment building elevator with its doors wide open, pressing a button, while a firefighter in gear leans in from the stairwell landing gently gesturing for him to step out, harsh fluorescent hallway light; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g21a97e79532c05fd5a268a126f650ba066b7545163701696513ead67437c4c3aa122646585501cac0b8c9304e03805567e07d6081a7040fd5f193454a400b9bc_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g3803fdc0f2d7495b0cfc598bed04218b34ec0e872eb79c38507405858db68d48c924dc43293daf17abb9b219c8cbb9080a31608d83736a177d39426fa82ba441_1280.jpg",
+      "credit": "Pixabay / jolimaison"
+    },
+    {
+      "url": "https://pixabay.com/get/gf01ab2daf9ed19ba722fac5aeac82bda9d1d5b93412944a3d1d753a69b41886330e2bc7f645b7a8dc55280a16152ba358d151dcbd1dfd98880b6871b21a470ea_1280.jpg",
+      "credit": "Pixabay / fish96"
+    },
+    {
+      "url": "https://pixabay.com/get/g3a6c01c0c28683eff399f45d6ba7aae4f0f83aff69cc97994ec8bc059cbe3b1c7cb7340acea5763944939a0de8d2b2387448840cc7cd07b9dd4fd6183e5c7864_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gd36e58096db0705e935bdafdb27d49b9765d07c132467a3644b546a9d259d9840f0750459961f02c84c235153065e363982179174738ca3aba6621dc50ae15a4_1280.jpg",
+      "credit": "Pixabay / nakataza02"
+    },
+    {
+      "url": "https://pixabay.com/get/g9bf0876903e7efdcfa12228e2e6d19fbb0cad5cc5af1f7838b22acdad0f9f38cc695033aae19854ca09b98b7e22d65f0eeadc1a6ddc59f05a6acaa0e60a83e53_1280.jpg",
+      "credit": "Pixabay / Randgruppe"
+    },
+    {
+      "url": "https://pixabay.com/get/g6e431258b25437d3d0407eaf3a91582315455c0c346f58fb5386c4d577a03df1318a33fe8bf2205cbfb62bcd755351ca9eecc7e29db890837a83786df3bca332_1280.jpg",
+      "credit": "Pixabay / pasja1000"
+    },
+    {
+      "url": "https://pixabay.com/get/gdc6c7cd7f77f7178f09fdc8a668e7b659bc912adca09e1dfd00abbd023c4a0f1460f695e838525c10445e3cf2993b72f61ed6dd1389c7616fda583602d63b89d_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g8b31bc19afaa3dec62e1c1fc44133a28998a45c9342fa7945ad3c498bd41be0a9bd4cd1ee355885193d90ea4cf10b0e931f9bc997bece869e2a348f4638ceff0_1280.jpg",
+      "credit": "Pixabay / Matthias_Groeneveld"
+    },
+    {
+      "url": "https://pixabay.com/get/g9ab7198258b14477ccecbd5e28ea800404c388de0b5cbf5bb4324fd5cb3915c5c96ecb4c9d0f7ecf261cb85c2813e9307c6f8b7327326e2d8f7e2fbbf7957131_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g09f4915c0ac73fcb67b9007a7553ad91cfea1696ec825e57b6f20a6a42a28f571d3879687aece8541af390edcbc9d613964f153424ae18af3c65187048bf5207_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/ga7d4d2b7f651373a7cff623f9bfa141832d5b4f2117cc64fdd85babf3f85746dee160f7f5da535f4f755b8d269f9d20482ee80af32faf82b37ef7a7f8a177bfa_1280.jpg",
+      "credit": "Pixabay / k_michels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20slightly%20confused%20Israeli%20man%20in%20his%20late%2050s%20with%20a%20grocery%20bag%20stands%20inside%20a%20small%20old%20apartment%20building%20elevator%20with%20its%20doors%20wide%20open%2C%20pressing%20a%20button%2C%20while%20a%20firefighter%20in%20gear%20leans%20in%20from%20the%20stairwell%20landing%20gently%20gesturing%20for%20him%20to%20step%20out%2C%20harsh%20fluorescent%20hallway%20light%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20slightly%20confused%20Israeli%20man%20in%20his%20late%2050s%20with%20a%20grocery%20bag%20stands%20inside%20a%20small%20old%20apartment%20building%20elevator%20with%20its%20doors%20wide%20open%2C%20pressing%20a%20button%2C%20while%20a%20firefighter%20in%20gear%20leans%20in%20from%20the%20stairwell%20landing%20gently%20gesturing%20for%20him%20to%20step%20out%2C%20harsh%20fluorescent%20hallway%20light%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20slightly%20confused%20Israeli%20man%20in%20his%20late%2050s%20with%20a%20grocery%20bag%20stands%20inside%20a%20small%20old%20apartment%20building%20elevator%20with%20its%20doors%20wide%20open%2C%20pressing%20a%20button%2C%20while%20a%20firefighter%20in%20gear%20leans%20in%20from%20the%20stairwell%20landing%20gently%20gesturing%20for%20him%20to%20step%20out%2C%20harsh%20fluorescent%20hallway%20light%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StockSnap",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-05-v1.jpg",
+  "tg_message_ids": [
+    2255,
+    2256
+  ],
+  "active_message_id": 2255,
+  "kb": 5
 }

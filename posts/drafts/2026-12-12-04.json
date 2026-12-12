@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T04:20:00+02:00",
   "section": "תרבות",
   "story_url": "",
@@ -13,5 +13,81 @@
     "finished reading book"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "An ordinary Israeli man in his 40s on a worn living-room sofa has just closed a thick paperback, holding it on his lap and staring into the distance, stunned and emotional, his wife half visible in the background watching him with concern, evening lamp light; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people"
+  "ai_prompt": "An ordinary Israeli man in his 40s on a worn living-room sofa has just closed a thick paperback, holding it on his lap and staring into the distance, stunned and emotional, his wife half visible in the background watching him with concern, evening lamp light; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g12a82a2ea4e7daaa401ef7cfb19f4c322b381d50098be5568253896adb05846191fc7e88a8295fd0fa7d78e4cf3db475a0f53b5859f01dd3e5ddeec0bf3f6cf5_1280.jpg",
+      "credit": "Pixabay / Tho-Ge"
+    },
+    {
+      "url": "https://pixabay.com/get/g456285e01963d6c31a5be379679e6894f5cef2487fa5c9b1a68559b1533229412835d5dbc7338ec926636863c06635980a3d72afd9b31b129905fc25ebf03bac_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc8cdc37e9b043e812f4caded0e78a194fc55c57ae1a208b35848b9bd48ec5731ffb8647bad86ce519834fe50072b2f23218923f3f83cff05c5ff802a51a9f791_1280.jpg",
+      "credit": "Pixabay / Kranich17"
+    },
+    {
+      "url": "https://pixabay.com/get/g33a9749eed225272e8e4d5225cc882d0a3a107b05d2c5d18e9aaf55c1354e280227f79dae60722821e2600df23348f6259bf361b0af7f69b88c449b14add6de7_1280.jpg",
+      "credit": "Pixabay / trinculo42"
+    },
+    {
+      "url": "https://pixabay.com/get/g5bc0098c653ebdab21e557d19d704107ad090ed1ebba276e7320e99433a54eefd557b39e67754368bd29ea659822160f483fb839de8fec81eee5e118572d3256_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g2692ec9425533058c832a23eeb98532c8f76fcc6587add6a9ed2a11718e698bfee97c4e5b73861f48e541c4b446817639f7c52cbf1c1644464e48ab73ca140cc_1280.jpg",
+      "credit": "Pixabay / garten-gg"
+    },
+    {
+      "url": "https://pixabay.com/get/g7ea4b1a8d3a9be7ce95d3f59b1314beac64a804d3dc16c67f7f2922dd85668eaabb55941d30a92fc3804360ed29f6c3f2ffebe3606825731269cc2569624d663_1280.jpg",
+      "credit": "Pixabay / burovaofficialphoto"
+    },
+    {
+      "url": "https://pixabay.com/get/g08aae22ec3ab8822b67c945527ef32a20dee40051cf644781bbda644ae497f18893501b6c981c902cd018c49b88e08fe51ad21ba89ab9464e108fa70d18f36d4_1280.jpg",
+      "credit": "Pixabay / HarryJBurgess"
+    },
+    {
+      "url": "https://pixabay.com/get/gad7f49ae31d9bb38dd0d08adfd59af85c33332dd8686b3aae2d84cf5b32869657976c4203b935e3a5027944c14d696fe5ca3e795348968c8e5add4098305c260_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/ge0e37961ac16813102e43af27e889ecc8badb64e0b97b321e599704422f47554a16600eed112da8395a20e8452c4958ea20dfba4763d68c14a102b57aa693617_1280.jpg",
+      "credit": "Pixabay / alexramos10"
+    },
+    {
+      "url": "https://pixabay.com/get/g8cec0dd9b1e806261600438f25fe1a2fa137b8f59ea47a288c7807938f47ad652a64884063f7fbb2d27547ce167794e7794d83996a3ec06729a90c90e875980c_1280.jpg",
+      "credit": "Pixabay / Mihail_hukuna"
+    },
+    {
+      "url": "https://pixabay.com/get/g204bdce3881f07c1a4df56f34f18907647e96bafcde98a6153a82a2d4cc255e4487368c3baadce6bedb4c9fcac73f444a4412dcd690ce0e27ad0561ac57a6ba3_1280.jpg",
+      "credit": "Pixabay / Ralf1403"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20ordinary%20Israeli%20man%20in%20his%2040s%20on%20a%20worn%20living-room%20sofa%20has%20just%20closed%20a%20thick%20paperback%2C%20holding%20it%20on%20his%20lap%20and%20staring%20into%20the%20distance%2C%20stunned%20and%20emotional%2C%20his%20wife%20half%20visible%20in%20the%20background%20watching%20him%20with%20concern%2C%20evening%20lamp%20light%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20ordinary%20Israeli%20man%20in%20his%2040s%20on%20a%20worn%20living-room%20sofa%20has%20just%20closed%20a%20thick%20paperback%2C%20holding%20it%20on%20his%20lap%20and%20staring%20into%20the%20distance%2C%20stunned%20and%20emotional%2C%20his%20wife%20half%20visible%20in%20the%20background%20watching%20him%20with%20concern%2C%20evening%20lamp%20light%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/An%20ordinary%20Israeli%20man%20in%20his%2040s%20on%20a%20worn%20living-room%20sofa%20has%20just%20closed%20a%20thick%20paperback%2C%20holding%20it%20on%20his%20lap%20and%20staring%20into%20the%20distance%2C%20stunned%20and%20emotional%2C%20his%20wife%20half%20visible%20in%20the%20background%20watching%20him%20with%20concern%2C%20evening%20lamp%20light%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Tho-Ge",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-04-v1.jpg",
+  "tg_message_ids": [
+    2253,
+    2254
+  ],
+  "active_message_id": 2253,
+  "kb": 5
 }

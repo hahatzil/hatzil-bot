@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T04:20:00+02:00",
   "section": "פוליטיקה",
   "story_url": "https://www.ynetnews.com/article/b1qvg5nlme",
@@ -13,5 +13,81 @@
     "suspicious old man"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A skeptical Israeli landlord in his 70s in a cardigan stands in the doorway of an empty Jerusalem stone apartment, mid-sentence, flipping through a thin folder of documents with a doubtful frown, plain afternoon light from a window; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people"
+  "ai_prompt": "A skeptical Israeli landlord in his 70s in a cardigan stands in the doorway of an empty Jerusalem stone apartment, mid-sentence, flipping through a thin folder of documents with a doubtful frown, plain afternoon light from a window; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g9e65920c6d00072fe4b2ce14897e19db83210d0686560d051f3f51a0f8aaaf45c8aedd13e75510bed3a59d1f1609f69d3463bec55b55291999bec5446f39c824_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g40eacbeb33c2b1ce92901137de70689f32a1c9ea8f336069316f3996034b9faa130cf6884732b4211bc3ebedd126732387b257d75e4746717cf120856e61085a_1280.jpg",
+      "credit": "Pixabay / PIRO4D"
+    },
+    {
+      "url": "https://pixabay.com/get/g5802c3af09f96d09662fc49407ff59c69fa020ed9cbadf33c90835d36041c10bbc3823a54f6932009f3e2bd12477abd811068d5dbabf8134a1f70975e108dbaf_1280.jpg",
+      "credit": "Pixabay / FrankyFromGermany"
+    },
+    {
+      "url": "https://pixabay.com/get/g242ab19b61fe3c76caff742fd1e54988e6d5a36e06db9e16318bb19db359265c2f1d1a7f52fe5d77e2dd0adaf74ade0340fd464e12e669131b50dddd528ee55e_1280.jpg",
+      "credit": "Pixabay / myrfa"
+    },
+    {
+      "url": "https://pixabay.com/get/ge2a0b866c0895fb96fc701b25bde625601d357d5e4e843bce5b7775313d700c9a913b8a79b1d57f6b4f50729894b8ddbe899eaaec0b471eac4f032da4c7709ab_1280.jpg",
+      "credit": "Pixabay / Muntzir"
+    },
+    {
+      "url": "https://pixabay.com/get/ge330c39e7ceb0d874b8977b3b2c5782bb457d7f6ad521af7130773dff3c07953de2fe0f70cd725c19466d57f68e8b037fceec72914733bf19cbfc17eeb2367dd_1280.jpg",
+      "credit": "Pixabay / 16692474"
+    },
+    {
+      "url": "https://pixabay.com/get/ge6799493c68b67fef6a030b8a2161afaff0a7150356f916f102c6eaee2af9a4aeaf391e7e22d435e567859bf69ba566eb068c9c214355f33fccfb07e0df22ff0_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/g9ee25d13b09e331c5744a2342adbdebe66b991f90b68a3821641beabf9afeef11d80c163161c3d2b870fc4a56f412afb8a6fda80599c649034c351714bf5ae4b_1280.jpg",
+      "credit": "Pixabay / neonmoon"
+    },
+    {
+      "url": "https://pixabay.com/get/gab04213f316689dc37f676c21ba9635dd195922af92b33f92aa4ec30b901b786159f5cdb1b753601f2c8a41e685826fcf58f7617b8fc3771990b8605a2d8f30b_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/gc2805b5ef905070a02af5e8fbfe4a5dff81f4f64b8f4de82b0b96732fbd85f5cdc0703a9610367a6ba5c0c5c96ab1cde1c3562f9eb9952cd7b075e841d3f19d9_1280.jpg",
+      "credit": "Pixabay / SCY"
+    },
+    {
+      "url": "https://pixabay.com/get/gdbf438321b3576b927de334759e4e63b2bed79de79594f6a8ce3d1c16ffc838c936ce12e9ca1da3bf668b1c8ea290e793cb720f7d06b831890af6aa169d8ac53_1280.jpg",
+      "credit": "Pixabay / neonmoon"
+    },
+    {
+      "url": "https://pixabay.com/get/g0e60178df2f9666d0ea87eb0bd1072361f63794368a58b53084a08f59fe7eca96d314a2698fccd88e67b93abcfe8aa748f76ff771b1af626a9e9beb383f696d2_1280.jpg",
+      "credit": "Pixabay / Derekpics"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20skeptical%20Israeli%20landlord%20in%20his%2070s%20in%20a%20cardigan%20stands%20in%20the%20doorway%20of%20an%20empty%20Jerusalem%20stone%20apartment%2C%20mid-sentence%2C%20flipping%20through%20a%20thin%20folder%20of%20documents%20with%20a%20doubtful%20frown%2C%20plain%20afternoon%20light%20from%20a%20window%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20skeptical%20Israeli%20landlord%20in%20his%2070s%20in%20a%20cardigan%20stands%20in%20the%20doorway%20of%20an%20empty%20Jerusalem%20stone%20apartment%2C%20mid-sentence%2C%20flipping%20through%20a%20thin%20folder%20of%20documents%20with%20a%20doubtful%20frown%2C%20plain%20afternoon%20light%20from%20a%20window%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20skeptical%20Israeli%20landlord%20in%20his%2070s%20in%20a%20cardigan%20stands%20in%20the%20doorway%20of%20an%20empty%20Jerusalem%20stone%20apartment%2C%20mid-sentence%2C%20flipping%20through%20a%20thin%20folder%20of%20documents%20with%20a%20doubtful%20frown%2C%20plain%20afternoon%20light%20from%20a%20window%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-01-v1.jpg",
+  "tg_message_ids": [
+    2247,
+    2248
+  ],
+  "active_message_id": 2247,
+  "kb": 5
 }

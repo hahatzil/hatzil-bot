@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T04:20:00+02:00",
   "section": "טכנולוגיה",
   "story_url": "",
@@ -13,5 +13,81 @@
     "pajamas kitchen night"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "A middle-aged Israeli man in a faded t-shirt and pajama pants is caught at 3am in a dark kitchen, lit only by the light of an open fridge, mid-bite of a slice of cheese, freezing and glancing sideways with a guilty look; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people"
+  "ai_prompt": "A middle-aged Israeli man in a faded t-shirt and pajama pants is caught at 3am in a dark kitchen, lit only by the light of an open fridge, mid-bite of a slice of cheese, freezing and glancing sideways with a guilty look; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge3a22158e0582c778d871efbafcf1fb959308bb19f479dc8901704fa700e553e8207140222f786fbfde04a31f3b5617981dc9481899f3a4244faef6bde6b0983_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/g8a0ca81b4ca09bda68d91636f94642c6ea86cb7922bb7e48d9d8ace5fd19ffe709583e75d2a8b4802e70a1143b2b8793f162bbc27ef917a31ca32c65aa10f666_1280.jpg",
+      "credit": "Pixabay / Bertsz"
+    },
+    {
+      "url": "https://pixabay.com/get/g2a75e65fb7e6ce3714e0764ae1a1577bfc7f7f49ad7b10915eacda009c1ff97570c3b79caae6a8e9f1115d9c166542e9ea6ad361860239d597540fc94e7bfa74_1280.jpg",
+      "credit": "Pixabay / ymyphoto"
+    },
+    {
+      "url": "https://pixabay.com/get/g8de93d1a35dce0c0a9d5e0755504560ce9c120a2e559697e895597911fefb729fd4189260adc331d3c6354c0ff4e9c049a9cf4bd926280a90b29ac0a23128f3e_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gfe48831391c9ec3088132196f87f5bf2ac201b98db1b1d78a6c926a3f10a0d62b595871f5e9b77ffc67d2b6f31e1e55f056dad7cc4be05ba60a6dfe58139c636_1280.jpg",
+      "credit": "Pixabay / 51581"
+    },
+    {
+      "url": "https://pixabay.com/get/gc9ae32cc6d47789e037ca0c13dd28c158d32183ace98dd906a885cd89bb8528c82cf6a2fcc05a8139a14dab0b42e8609693c3e00ad5f24535b4860f1d92b82c1_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/gc8263399a40d5831b1042f449c29f45e5bb8bbdbff5b7c7271b7022e606bd88a75dab65faeb4a92a65b8f3b6f2b865f536a8297622fcfdd45d845c81c88b6a0e_1280.jpg",
+      "credit": "Pixabay / isakarakus"
+    },
+    {
+      "url": "https://pixabay.com/get/g4bb7a623a8b229c05fa8e758197bc40926c5929c340209fbd114ada00f068707d57059ae265bf42994fdf68063a3a73cb18a85ec93f907af9852408b4e63ef70_1280.jpg",
+      "credit": "Pixabay / giselavankreij"
+    },
+    {
+      "url": "https://pixabay.com/get/g743616315314d07ae66681960326ee8b6001e4633aa0f5b8991ccfcc73f7cc8b86116ba23d1d7b81437d4b3f5367d3d15621055b628b10bd009e365df3e4bc96_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g1488a4a9ec625e81953996cfb21d4a0895976f05565b6fbdb1f2e135ff70722d72bb22fb1c13e13390a7a249617fb1fc1162833b841f018b0ed7ca9a4355aa30_1280.jpg",
+      "credit": "Pixabay / EvgeniT"
+    },
+    {
+      "url": "https://pixabay.com/get/gb0dcb1c5bef0fca9120ae83da208b9552ea2cb1e2b6831bdf018665fc710b810957e7b0e610bd7ab0ee97561c1bbbbbb_1280.jpg",
+      "credit": "Pixabay / LoggaWiggler"
+    },
+    {
+      "url": "https://pixabay.com/get/g321572c2eea04d890066ba80eda59c701ef2a28fc293e6a56ecee9926551fe6e99fe70e8b3d6b529cf9cd328af835b08fe4322d379d3a49f482dfde25631459e_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20man%20in%20a%20faded%20t-shirt%20and%20pajama%20pants%20is%20caught%20at%203am%20in%20a%20dark%20kitchen%2C%20lit%20only%20by%20the%20light%20of%20an%20open%20fridge%2C%20mid-bite%20of%20a%20slice%20of%20cheese%2C%20freezing%20and%20glancing%20sideways%20with%20a%20guilty%20look%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20man%20in%20a%20faded%20t-shirt%20and%20pajama%20pants%20is%20caught%20at%203am%20in%20a%20dark%20kitchen%2C%20lit%20only%20by%20the%20light%20of%20an%20open%20fridge%2C%20mid-bite%20of%20a%20slice%20of%20cheese%2C%20freezing%20and%20glancing%20sideways%20with%20a%20guilty%20look%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/A%20middle-aged%20Israeli%20man%20in%20a%20faded%20t-shirt%20and%20pajama%20pants%20is%20caught%20at%203am%20in%20a%20dark%20kitchen%2C%20lit%20only%20by%20the%20light%20of%20an%20open%20fridge%2C%20mid-bite%20of%20a%20slice%20of%20cheese%2C%20freezing%20and%20glancing%20sideways%20with%20a%20guilty%20look%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / pixel2013",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-03-v1.jpg",
+  "tg_message_ids": [
+    2251,
+    2252
+  ],
+  "active_message_id": 2251,
+  "kb": 5
 }

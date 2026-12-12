@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-12T04:20:00+02:00",
   "section": "עבודה",
   "story_url": "",
@@ -13,5 +13,81 @@
     "coffee machine office"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Two tired Israeli office workers in their 40s at an open-plan insurance office pause mid-conversation, glancing at an empty desk chair with a small 'congratulations' balloon tied to it, flat fluorescent office light; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people"
+  "ai_prompt": "Two tired Israeli office workers in their 40s at an open-plan insurance office pause mid-conversation, glancing at an empty desk chair with a small 'congratulations' balloon tied to it, flat fluorescent office light; candid gritty documentary news photo, natural available light, slight grain, unpolished everyday setting, natural depth of field, person caught mid-moment and not posing, medium close-up with face and upper body filling the frame, landscape 4:3 with clean space at top and bottom, no text, no logos, no watermarks, no recognizable real people",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g05c084d4a6dcb05ad6dcb59bb01e3e5dfe85aa8c59d60e720323f95b7f31e84471bd452dd04bcbe140761716ff8bda949a8659472a24597ce2abd224891ead6c_1280.jpg",
+      "credit": "Pixabay / MagicDesk"
+    },
+    {
+      "url": "https://pixabay.com/get/g677abef820dffe27732441efdb717aff2f587058ad9893da52b82dd155ca663b2e0c562c0d98c35f353ef8f914d9e93a832c99af7eb2bb7cb9b38eecb2636fbc_1280.jpg",
+      "credit": "Pixabay / RonaldCandonga"
+    },
+    {
+      "url": "https://pixabay.com/get/g89c11675e1523a75e9a5b5208c6eada306ce9eeb2cba65c9a463429282cc92521e498d1a06c90ae5fb378557d5659d04aaff9fc88c07294d2f08677be92caf1c_1280.jpg",
+      "credit": "Pixabay / Simonrtr120"
+    },
+    {
+      "url": "https://pixabay.com/get/g6f78ad776b16ab587b5296ad966fd5d7e8e99b2467912bf3568b41d85252f9babcfbba5788194e4765c4439c81f7c45b44f029de5ca4ecccf6b0a7c7967d9ecc_1280.jpg",
+      "credit": "Pixabay / jhenning"
+    },
+    {
+      "url": "https://pixabay.com/get/g8c8cea1b6cea72c806eb16c1b455c71d928dcc4bc3b16a63dcead7d4e16ef69298b161af39c1d3c2904b212ee5c4b7305f18c0412ec15cfbf6f0c0d0a1678ad5_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://pixabay.com/get/gdb4c46ddb814fd30c97fcda3b42c9f4c702d84eadda596da93d0117cc7e0e705613dc00a7c6045b89ed095360eed2e4b839d2c6a52a4288cdd2c8db74b3f2d1b_1280.jpg",
+      "credit": "Pixabay / matthewkylewilson"
+    },
+    {
+      "url": "https://pixabay.com/get/g3c5109fc7253e4ae9ab3cc53ae688c2354e686c03b6db6a3b35d6bf880621d0e6d04fb1c46386539f38290a87152d5b2322b362f9dd3c356ee0075cc7335f763_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g27d37164c8ab32a52bf2fb7af403f00633381a2a0a020c3e2936430b944c69de2fc15f41d067deadf52c3696393dcce13f7f4dfc2257cd40e010a9fe21f5535d_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g0a450a50687dc6b3b3d950c5e11d8a5646268fc1a183942147357d01b53574d87f9097f33d76211c759225a208d49649f6fb12f209dc1fc3ecf78e54893f6163_1280.jpg",
+      "credit": "Pixabay / konkapo"
+    },
+    {
+      "url": "https://pixabay.com/get/g1884a89a6832210c09072eadde6cc66d471667b069dd83d61e1ef6e9136507bb055c01e5e453f1f4e73d7d6758bdd8281b0a75d14c52fb7e10687a4d0922bec0_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g3b7624c1ce4eedbba3eb61cdc7ec712a111afbe81fc97bd28ba709a433be40f7269ad19ef7d44c37e99f803b3cb03d2f8102764e03dc2183a858a3ec0b9feef6_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g189a1c09f1b716c41b8b7b2c5978c3118205422991d5812101b231e58dece87e6b0aa060dea7509b9db28963bdc82355c349bfe7563c83a4fac616539e9ab095_1280.jpg",
+      "credit": "Pixabay / fmengi20"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Two%20tired%20Israeli%20office%20workers%20in%20their%2040s%20at%20an%20open-plan%20insurance%20office%20pause%20mid-conversation%2C%20glancing%20at%20an%20empty%20desk%20chair%20with%20a%20small%20%27congratulations%27%20balloon%20tied%20to%20it%2C%20flat%20fluorescent%20office%20light%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Two%20tired%20Israeli%20office%20workers%20in%20their%2040s%20at%20an%20open-plan%20insurance%20office%20pause%20mid-conversation%2C%20glancing%20at%20an%20empty%20desk%20chair%20with%20a%20small%20%27congratulations%27%20balloon%20tied%20to%20it%2C%20flat%20fluorescent%20office%20light%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Two%20tired%20Israeli%20office%20workers%20in%20their%2040s%20at%20an%20open-plan%20insurance%20office%20pause%20mid-conversation%2C%20glancing%20at%20an%20empty%20desk%20chair%20with%20a%20small%20%27congratulations%27%20balloon%20tied%20to%20it%2C%20flat%20fluorescent%20office%20light%3B%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20available%20light%2C%20slight%20grain%2C%20unpolished%20everyday%20setting%2C%20natural%20depth%20of%20field%2C%20person%20caught%20mid-moment%20and%20not%20posing%2C%20medium%20close-up%20with%20face%20and%20upper%20body%20filling%20the%20frame%2C%20landscape%204%3A3%20with%20clean%20space%20at%20top%20and%20bottom%2C%20no%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20real%20people%2C%20candid%20gritty%20documentary%20news%20photo%2C%20natural%20light%2C%20slight%20grain%2C%20person%20caught%20mid-moment%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / MagicDesk",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-12-02-v1.jpg",
+  "tg_message_ids": [
+    2249,
+    2250
+  ],
+  "active_message_id": 2249,
+  "kb": 5
 }
