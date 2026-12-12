@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-06",
+  "status": "new",
+  "created": "2026-12-12T07:40:00+02:00",
+  "story_url": "https://www.newsru.co.il/finance/10dec2026/",
+  "headline": "ביט תגבה עמלה גבוהה יותר ממי שמקבל מעל 25 אלף שקל בשנה; גזברית ועד ההורים בגן בחולון הוגדרה כרשת קמעונאית",
+  "caption": "אפליקציית התשלומים ביט הודיעה השבוע כי החל מינואר תעלה את העמלה למשתמשים שמקבלים דרכה יותר מ-25 אלף שקל בשנה, מ-0.8% ל-1.1%. לפי ההערכות, בין הראשונים שייפגעו: גזבריות ועדי הורים, אחראי מתנות במשרד וכל מי שאי פעם אמר \"אני אשלם ותעבירו לי\". \"בספטמבר אספתי למתנה לראש השנה, באוקטובר לסוכות, בנובמבר לגננת שעוזבת ובדצמבר לגננת שבאה במקומה,\" סיפרה גזברית ועד ההורים בגן בחולון, מורן שושן, 38. \"עברנו את ה-25 אלף עוד לפני חנוכה. אני לא רואה מזה שקל, אבל לפי האפליקציה אני סופרמרקט.\"\nשושן הוסיפה כי רואה החשבון שלה כבר המליץ לה לפתוח תיק במע\"מ, להנפיק קבלות להורים ולשקול להעסיק עובדת. \"הבעיה היחידה היא שאת המשכורת של העובדת אני אצטרך לאסוף מההורים,\" אמרה. \"בביט.\"",
+  "section": "צרכנות",
+  "visual_brief": "אישה בשנות ה-30 יושבת על ספסל ליד גן ילדים, טלפון ביד אחת ומחשבון ביד השנייה, מסביבה שקיות מתנה וקופסת קרטון עם כסף קטן",
+  "image_queries": [
+    "woman phone calculator",
+    "gift bags pile",
+    "coins jar counting"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A tired Israeli woman in her late thirties sitting on a low bench outside a kindergarten, phone in one hand and a calculator in the other, frowning mid-calculation, colorful gift bags and a shoebox of coins beside her, children's drawings on the fence behind, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+}

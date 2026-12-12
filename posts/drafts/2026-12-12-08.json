@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-08",
+  "status": "new",
+  "created": "2026-12-12T07:42:00+02:00",
+  "story_url": "https://www.newsru.co.il/finance/10dec2026/",
+  "headline": "המשטרה תאכוף מהירות ממוצעת ב-125 קטעי כביש; נהג שנסע באיילון בשעות הבוקר קיבל מכתב הוקרה על ממוצע של 6 קמ\"ש",
+  "caption": "המשטרה והרשות הלאומית לבטיחות בדרכים הודיעו השבוע כי ב-2027 תופעל אכיפת מהירות ממוצעת ב-125 קטעי כביש ברחבי הארץ. המערכת מצלמת את הרכב בתחילת הקטע ובסופו ומחשבת את המהירות הממוצעת. בהרצה שנערכה באיילון צפון בשעות הבוקר רשמה המערכת ממוצע של 6 קמ\"ש, והנהגים הראשונים קיבלו הביתה מכתב הוקרה על נהיגה זהירה במיוחד. \"נסעתי מחולון לרמת החייל, 11 קילומטר, בשעה ו-50 דקות,\" סיפר אחד מהם, אבי דהן, 47. \"פעם ראשונה בחיים שמישהו אומר לי תודה על זה.\"\nגורם בכיר ברשות אישר כי בעקבות הנתונים נבחנה גם אכיפה של מהירות מינימלית, אך הרעיון נגנז אחרי שהתברר שהקנסות מהשבוע הראשון יכסו את תקציב משרד התחבורה עד 2031.",
+  "section": "תחבורה",
+  "visual_brief": "נהג בפקק תנועה עומד מחייך בעייפות ומחזיק מכתב רשמי עם חותמת, שורות מכוניות עומדות מסביב",
+  "image_queries": [
+    "traffic jam highway",
+    "driver holding letter",
+    "cars standing still"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A weary Israeli man in his late forties sitting behind the wheel of a small car in a dead-stopped morning highway traffic jam, holding up an official letter with a stamp and giving a tired half-smile of disbelief, endless rows of brake lights outside the window, overcast morning light, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+}

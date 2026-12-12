@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-09",
+  "status": "new",
+  "created": "2026-12-12T07:43:00+02:00",
+  "story_url": "https://www.newsru.co.il/finance/10dec2026/",
+  "headline": "רשות המים ביקשה לייקר את המים ב-7.6% אחרי שבועיים של גשם; ברשות הסבירו שאי אפשר להמשיך לתת להם לרדת בחינם",
+  "caption": "רשות המים ביקשה לייקר את המים ב-7.6% אחרי שבועיים של גשם; ברשות הסבירו שאי אפשר להמשיך לתת להם לרדת בחינם",
+  "section": "כלכלה",
+  "visual_brief": "אדם עומד בגשם מתחת למטרייה ומסתכל בחשדנות על חשבון מים רטוב",
+  "image_queries": [
+    "man rain umbrella",
+    "water bill paper",
+    "rain puddle street"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A middle-aged man standing on a wet city sidewalk in heavy rain under a battered umbrella, staring in disbelief at a soggy utility bill in his hand, water pouring off the umbrella edge, gray daylight, puddles reflecting buildings, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+}

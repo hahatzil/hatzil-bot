@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-10",
+  "status": "new",
+  "created": "2026-12-12T07:44:00+02:00",
+  "story_url": "",
+  "headline": "בנק גדול השיק שירות דיגיטלי שחוסך ללקוחות את ההגעה לסניף; כדי להצטרף אליו צריך להגיע לסניף",
+  "caption": "בנק גדול הודיע השבוע על השקת \"הסניף בכיס\", שירות דיגיטלי מלא שיאפשר ללקוחות לבצע כל פעולה מהטלפון בלי לצאת מהבית. לפי הבנק, ההצטרפות לשירות פשוטה ונמשכת דקות ספורות, ומתבצעת בסניף, בימים שני ורביעי בין 8:30 ל-12:30, בתיאום תור מראש. \"ניסיתי לקבוע תור באפליקציה, אבל היא אמרה שכדי לקבוע תור צריך את השירות הדיגיטלי,\" סיפרה תושבת רחובות, אורית מזרחי, 61. \"אז הלכתי לסניף בלי תור. הפקיד אמר שבלי תור הוא לא יכול לתת לי תור.\"\nגורם בבנק מסר כי השירות זוכה להצלחה רבה, ומאז ההשקה נרשמה עלייה של 300% במספר הלקוחות שמגיעים לסניפים. לדבריו, בעקבות העומס שוקל הבנק לסגור שבעה סניפים נוספים, \"כדי לעודד את הלקוחות לעבור לדיגיטל\".",
+  "section": "בנקים",
+  "visual_brief": "אישה בשנות ה-60 עומדת בתור ארוך בסניף בנק, מחזיקה טלפון עם מסך שגיאה ותיק מסמכים",
+  "image_queries": [
+    "bank queue waiting",
+    "woman phone frustrated",
+    "ticket number machine"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A woman in her early sixties standing in a long line inside a plain bank branch, holding up her phone toward a clerk behind glass and explaining something with exasperated hand gestures, a folder of documents under her arm, other customers waiting behind her, flat fluorescent lighting, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+}

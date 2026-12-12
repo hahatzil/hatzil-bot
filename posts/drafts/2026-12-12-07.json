@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-07",
+  "status": "new",
+  "created": "2026-12-12T07:41:00+02:00",
+  "story_url": "https://www.newsru.co.il/finance/10dec2026/",
+  "headline": "כדי למנוע מחסור בחשמל אושרה הפעלה מחדש של יחידות פחם ישנות בחדרה; בתחנה מחפשים מישהו שזוכר איך מדליקים אותן",
+  "caption": "משרד האנרגיה אישר השבוע להפעיל מחדש שתי יחידות פחם ותיקות בתחנת הכוח אורות רבין בחדרה, כדי למנוע מחסור בחשמל בחורף. גורם בתחנה אישר כי ההכנות כבר החלו, אך הודה שהן נתקלו במכשול לא צפוי: ספר ההוראות של היחידות הודפס במכונת כתיבה, והעמוד הראשון אבד ב-1994. \"יש לנו מסכי מגע, יש לנו מערכת בקרה ממוחשבת, ויש לנו ידית ענקית שאף אחד לא נגע בה 15 שנה,\" אמר הגורם. \"אנחנו די בטוחים שזו הידית.\"\nלדברי הגורם, בינתיים אותר פנסיונר מפרדס חנה שעבד ביחידות בשנות ה-90, והוא הסכים להגיע בתנאי שיאספו אותו מהבית ויחכה לו קפה שחור. \"הוא נכנס, הסתכל על הלוח, אמר 'מה עשיתם פה' ויצא לעשן,\" סיפר הגורם. \"כרגע זו התוכנית הכי מסודרת שיש לנו.\"",
+  "section": "אנרגיה",
+  "visual_brief": "גבר מבוגר עם משקפיים בחדר בקרה ישן ומאובק, מסתכל בספקנות על לוח מתגים ענק, כוס קפה שחור ביד",
+  "image_queries": [
+    "old control room",
+    "elderly engineer",
+    "big lever switch"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "A retired engineer in his seventies with reading glasses and a cardigan standing in a dusty old power plant control room, holding a small cup of black coffee and staring skeptically at a huge panel of analog dials and a giant lever, a younger worker in a hard hat waiting nervously behind him, fluorescent lighting, candid gritty documentary photo, natural light, slight grain, medium close-up, 4:3 landscape with clean space at top and bottom, no text, no logos, no real people"
+}
