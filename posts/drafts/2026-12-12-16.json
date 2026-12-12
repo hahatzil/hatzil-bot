@@ -1,0 +1,53 @@
+{
+  "layout": "social",
+  "section": "בריאות",
+  "headline": "השעון החכם בירך על 10,000 צעדים; כולם בין הספה למקרר",
+  "banners": [
+    "השעון החכם בירך אותו:",
+    "10,000 צעדים היום,",
+    "כולם בין הספה למקרר."
+  ],
+  "social": {
+    "style": "notify",
+    "date": "שבת, 12 בדצמבר",
+    "clock": "23:48",
+    "notifications": [
+      {
+        "app": "כושר",
+        "time": "14:10",
+        "title": "זמן לזוז! 🏃",
+        "text": "ישבת 4 שעות ברצף",
+        "color": "#e74c3c"
+      },
+      {
+        "app": "כושר",
+        "time": "21:30",
+        "text": "צעדת היום 7,200 צעדים. מתוכם 38 הליכות למטבח",
+        "color": "#e74c3c"
+      },
+      {
+        "app": "כושר",
+        "time": "23:47",
+        "title": "🎉 הגעת ליעד!",
+        "text": "10,000 צעדים! המקרר גאה בך",
+        "color": "#e74c3c"
+      },
+      {
+        "app": "כושר",
+        "time": "23:48",
+        "text": "זוהתה פעילות לילית. האם זו גלידה?",
+        "color": "#e74c3c"
+      }
+    ]
+  },
+  "caption": "לפי יצרני השעונים, ישראלי ממוצע מגיע ליעד הצעדים היומי ב-41% מהימים. ב-90% מהם, היעד הוא המקרר.",
+  "image_queries": [
+    "open fridge night kitchen",
+    "fridge light dark kitchen"
+  ],
+  "ai_prompt": "an open fridge glowing in a dark kitchen at night, a spoon and an ice cream tub on the counter, softly out of focus, no people",
+  "id": "2026-12-12-16",
+  "status": "new",
+  "created": "2026-12-12T07:55:00+02:00",
+  "story_url": ""
+}

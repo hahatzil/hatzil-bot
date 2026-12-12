@@ -1,0 +1,35 @@
+{
+  "section": "עבודה",
+  "headline": "סוגי האנשים בקבוצת הוואטסאפ של העבודה:",
+  "caption": "לפי סקר שערך החציל, 74% מהעובדים מעדיפים לקבל משימה בעל פה. 26% לא ענו, הם השתיקו את הקבוצה.",
+  "carousel": [
+    {
+      "text": "סוגי האנשים בקבוצת הוואטסאפ של העבודה:",
+      "query": "office workers phones"
+    },
+    {
+      "text": "זה שכותב \"בוקר טוב\" עם 11 אימוג'ים. כל יום. גם בשבת.",
+      "query": "woman smiling phone morning coffee"
+    },
+    {
+      "text": "זה ששולח \"מצורף\" ושוכח לצרף.",
+      "query": "man confused laptop"
+    },
+    {
+      "text": "המנהל שכותב ב-23:40 \"לא דחוף\".",
+      "query": "boss phone night"
+    },
+    {
+      "text": "זה שיצא מהקבוצה ב-2021. העובד המאושר בחברה.",
+      "query": "happy man relaxing hammock"
+    }
+  ],
+  "image_queries": [
+    "office workers phones"
+  ],
+  "ai_prompt": "a relaxed Israeli office worker leaning back in his chair with his feet on the desk, smiling at the camera, while colleagues behind him stare stressed at their phones, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-12-15",
+  "status": "new",
+  "created": "2026-12-12T07:55:00+02:00",
+  "story_url": ""
+}
