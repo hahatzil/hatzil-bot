@@ -64,7 +64,7 @@ def build_candidates(draft):
                     cands.append(f[i])
     prompt = draft.get("ai_prompt") or ", ".join(draft.get("stock_keywords", []))
     if prompt:
-        style = ", candid gritty documentary news photo, natural light, slight grain, person caught mid-moment, medium close-up, Israel, no text"
+        style = ", candid gritty snapshot from a 2001 2-megapixel compact digital camera, harsh direct flash, blown highlights, greenish-yellow tint, color noise, JPEG artifacts, person glancing at camera mid-motion, medium close-up, Israel, no text"
         for seed in range(1, 4):
             cands.append({"url": pollinations_url(prompt + style, seed), "credit": "AI", "ai": True})
     return cands

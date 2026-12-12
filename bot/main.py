@@ -214,7 +214,8 @@ def people_prompt(d):
     return (f"A collage of {len(chars)} separate photorealistic people standing side by side, each one clearly cut out "
             f"from a different photo, with slightly different lighting, color and sharpness, like a cheap tabloid news "
             f"collage. {who}. Waist-up, caught mid-moment (talking, thinking, moving), not posing, each photo looks like a "
-            "candid gritty documentary news photo: natural light, slight grain, no flash, Israeli setting and clothing. "
+            "candid gritty snapshot from a 2001 2-megapixel compact digital camera: harsh direct on-camera flash, blown highlights, "
+            "heavy color noise, JPEG artifacts, Israeli setting and clothing. "
             "Plain solid white background behind them, no shadows on the background, no text, no logos, "
             "not famous people. Portrait orientation.")
 
@@ -283,7 +284,7 @@ def gemini_prompt(d):
         frame = ("Composition: medium close-up, the person's face and upper body fill the frame, with clean breathing room "
                  "at the top and bottom so it sits well above a headline. Landscape 4:3.")
     return (f"Create a photorealistic image: {d['ai_prompt']}. "
-            "Style: candid, gritty documentary photo, like a real news feed photo: a realistic ordinary person who looks like someone from the scene, caught mid-moment (moving, thinking or talking naturally), not a frozen pose and not smiling at the camera. Natural light or existing indoor light (plain fluorescent is fine), unpolished textures, slight grain or natural sensor noise, no studio lighting, no glossy stock look, no flat direct flash. Everyday unbeautified Israeli setting with natural depth of field (background slightly soft, no heavy cinematic blur or drama). Medium close-up: face and upper body fill the frame. "
+            "Style: candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. A realistic ordinary person who looks like someone from the scene, caught mid-motion and glancing toward the camera, not posing. Harsh direct on-camera flash mixed with the existing light of the place, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in the shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Everyday unbeautified Israeli setting. Medium close-up: face and upper body fill the frame. "
             f"{frame} No text, no logos, no watermark, no real famous people.")
 
 

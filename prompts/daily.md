@@ -55,7 +55,7 @@
   "visual_brief": "תיאור התמונה בעברית",
   "image_queries": ["bus stop waiting", "birthday cake candles", "tired woman bench"],
   "needs_ai_image": false,
-  "ai_prompt": "English prompt for an AI image: medium close-up of a realistic ordinary person caught mid-moment, candid gritty documentary look, natural light, slight grain, no text, no real people"
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. <who, where, doing what, expression, glancing toward the camera mid-motion, scene details>. Harsh direct on-camera flash mixed with ... (the full style block below)"
 }
 ```
 
@@ -64,13 +64,15 @@
 -  3 חיפושים שונים באנגלית, **2–3 מילים כל אחד** (מאגרים מחזירים זבל על חיפושים ארוכים), למאגר תמונות. **התמונה מראה את הפאנץ', לא את הנושא.** שאל: מה הרגע האנושי בבדיחה? בכותרת "AI שיסביר לאמא שלך מה אתה עושה בעבודה" הנושא הוא סטארט-אפ, אבל הרגע הוא אמא מבולבלת. לכן מחפשים "confused grandmother", "grandma laptop", "mother son talking", ולא "startup office".
   כל חיפוש הוא זווית אחרת של אותו רגע: אנשים, חפץ מרכזי, מקום. מילים פשוטות שצלמי מאגר משתמשים בהן (confused, waiting, celebrating, office, family). בלי שמות של מקומות בישראל, כי מאגרים לא מכירים אותם.
 - `needs_ai_image`: true רק כשהסצנה בלתי אפשרית לצילום מאגר (עוגה בתחנת אוטובוס).
-- `ai_prompt`: תמיד למלא, באנגלית, 1–2 משפטים. העורך מדביק אותו באפליקציית Gemini כדי לקבל תמונה ריאליסטית, לכן תאר סצנה מצולמת ספציפית: מי, מה הם עושים, הבעת פנים, מקום, תאורה. למשל: "an elderly Israeli mother at her kitchen table squinting at a laptop while her adult son in a hoodie points at the screen, late afternoon light". לעולם לא אדם אמיתי מזוהה. בלי טקסט בתמונה. **סגנון התמונה (מ-9.12): צילום תיעודי מחוספס וטבעי, כמו פיד חדשות אמין, לא סטוק מבוים.**
-  - הדמות: אדם ריאליסטי שנראה כמו מישהו מהשטח, "באמצע משהו" (תנועה, מחשבה, דיבור). לא פוזה קפואה ולא חיוך מאולץ למצלמה.
-  - אור טבעי או תאורת פנים קיימת (פלורסנט רגיל), מרקמים לא מלוטשים, גרעיניות קלה. בלי תאורת סטודיו, בלי מראה סטוק נוצץ ובלי פלאש ישיר.
-  - סביבה יומיומית לא מיופייפת, עומק שדה טבעי (רקע מעט מטושטש, בלי טשטוש קולנועי).
-  - קלוז-אפ בינוני: פנים ופלג גוף עליון ממלאים את הפריים, פורמט 4:3 לרוחב עם מרווח נקי למעלה ולמטה.
+- `ai_prompt`: תמיד למלא, באנגלית, פרומפט מלא בסגנון שלמטה. העורך מדביק אותו באפליקציית Gemini כדי לקבל תמונה ריאליסטית, לכן תאר סצנה מצולמת ספציפית: מי, מה הם עושים, הבעת פנים, מקום, תאורה. למשל: "an elderly Israeli mother at her kitchen table squinting at a laptop while her adult son in a hoodie points at the screen, glancing toward the camera". לעולם לא אדם אמיתי מזוהה. בלי טקסט בתמונה. **סגנון התמונה (מ-13.12, יאיר כתב בעצמו): סנאפשוט חובבני ממצלמה דיגיטלית קומפקטית מ-2001. תמונה אמיתית ומכוערת היא "ראיה" אמינה, לא AI מלוטש ולא סטוק.**
+  - פתיחה קבועה: "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera."
+  - הדמות: ישראלי ריאליסטי באמצע פעולה, מעיף מבט למצלמה תוך כדי תנועה, לא מצטלם ("glancing toward the camera mid-motion, not posing"). פרטי סצנה ספציפיים ברקע.
+  - תאורה: פלאש ישיר מהמצלמה מעורבב עם האור הקיים במקום, הבזקים שרופים על העור, רקע מעט חשוך עם גוון ירקרק-צהבהב.
+  - אופטיקה: עומק שדה מלא, עדשה רכה, הילה סגולה סביב קצוות בהירים, רעש צבע כבד בצללים, ארטיפקטים של JPEG, רזולוציה נמוכה, בלי מראה סטוק.
+  - קלוז-אפ בינוני: פנים ופלג גוף עליון ממלאים את הפריים, 4:3 עם מרווח נקי למעלה ולמטה.
   - בלי טקסט, לוגואים, סימני מים או אנשים מוכרים.
-  כתוב את זה בכל `ai_prompt`.
+  דוגמה מלאה (של יאיר): "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his early 30s standing in a small, steamy bathroom, a white towel wrapped around his waist and wet hair dripping, typing quickly on his smartphone with a focused, slightly guilty expression, glancing toward the camera mid-motion, not posing. Fogged mirror behind him, shower still running in the background, toothbrush cup and shampoo bottles on the sink. Harsh direct on-camera flash mixed with dim bathroom light and a small window, blowing out highlights on wet skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  כתוב את כל זה בכל `ai_prompt` (פרומפט מלא באורך הדוגמה).
 
 ## שלב 4: דחיפה
 `git add posts/drafts && git commit -m "drafts: YYYY-MM-DD" && git push` לענף main.
