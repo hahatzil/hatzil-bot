@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-19",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-13T00:45:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -13,5 +13,16 @@
   "visual_brief": "ריל מבזק מוכן עם התמונה של יאיר מהמקלחת",
   "ai_prompt": "",
   "image_credit": "החציל",
-  "editor_note": "ריל מבזק עם התמונה שלך מהמקלחת, שלושה משפטים, בלי טקסט רץ למטה."
+  "editor_note": "ריל מבזק עם התמונה שלך מהמקלחת, שלושה משפטים, בלי טקסט רץ למטה.",
+  "tg_message_ids": [
+    2298
+  ],
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-12-19-r1.mp4",
+    "track": "news-breaking.mp3",
+    "msg": 2298
+  },
+  "active_message_id": 2298,
+  "kb": 5
 }
