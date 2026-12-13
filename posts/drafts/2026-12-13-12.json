@@ -1,0 +1,17 @@
+{
+  "section": "טכנולוגיה",
+  "headline": "אפליקציה חדשה מזכירה לישראלים לשתות מים; 70% השתיקו אותה, ושתו קפה",
+  "caption": "לפי המפתחים, האפליקציה שולחת תזכורת כל שעה. בממוצע, המשתמש הישראלי לחץ \"עוד 10 דקות\" 14 פעמים ביום. בגרסה הבאה תתווסף אפשרות \"גם קולה זה מים\".",
+  "visual_brief": "man drinking coffee ignoring phone",
+  "image_queries": [
+    "man drinking coffee ignoring phone",
+    "phone notification water reminder desk",
+    "office worker coffee cup"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli office worker drinking a big cup of coffee while ignoring a buzzing phone on the desk, an untouched water bottle next to it, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-13-12",
+  "status": "new",
+  "created": "2026-12-13T07:55:00+02:00",
+  "story_url": ""
+}

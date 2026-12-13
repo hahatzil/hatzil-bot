@@ -1,0 +1,35 @@
+{
+  "section": "עבודה",
+  "headline": "מה קורה במשרד ביום ראשון בבוקר:",
+  "caption": "לפי נתוני התעסוקה, יום ראשון הוא היום הכי פחות פרודוקטיבי בשבוע. בשני המקום השני והשלישי: שני וחמישי.",
+  "carousel": [
+    {
+      "text": "מה קורה במשרד ביום ראשון בבוקר:",
+      "query": "office monday morning tired"
+    },
+    {
+      "text": "08:31: מישהו כבר מספר \"מה עשית בסופ\"ש\". גם לך. פעמיים.",
+      "query": "coworkers chatting coffee"
+    },
+    {
+      "text": "09:20: הקפה השני. \"כי הראשון לא נחשב\".",
+      "query": "two coffee cups desk"
+    },
+    {
+      "text": "10:00: ישיבה שמטרתה לקבוע ישיבה.",
+      "query": "meeting room bored"
+    },
+    {
+      "text": "12:30: \"אז מה אוכלים?\". ההחלטה היחידה שהתקבלה השבוע.",
+      "query": "office lunch group"
+    }
+  ],
+  "image_queries": [
+    "office monday morning tired"
+  ],
+  "ai_prompt": "a sleepy open-space Israeli office on a Sunday morning, employees holding coffee mugs and staring at nothing, one looks at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-13-10",
+  "status": "new",
+  "created": "2026-12-13T07:55:00+02:00",
+  "story_url": ""
+}
