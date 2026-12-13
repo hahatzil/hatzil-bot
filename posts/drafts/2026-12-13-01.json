@@ -1,6 +1,6 @@
 {
   "id": "2026-12-13-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-13T07:40:00+02:00",
   "story_url": "https://www.jpost.com/israel-news/article-917966",
   "headline": "סקר הכנסת: יוקר המחיה מדאיג 65% מהישראלים; חברי הכנסת יצאו לסיור לימודי בסופר כדי להבין במה מדובר",
@@ -13,5 +13,81 @@
     "shopping cart aisle"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli politician in his late 50s in a dark suit and lanyard standing in a narrow supermarket aisle, holding up a carton of milk and squinting at the price sticker with wide-eyed astonishment, glancing toward the camera mid-motion, not posing. Behind him an aide holds a clipboard and a security guard with an earpiece stands by the dairy fridge, fluorescent price tags and half-empty shelves in the background. Harsh direct on-camera flash mixed with flat fluorescent supermarket light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli politician in his late 50s in a dark suit and lanyard standing in a narrow supermarket aisle, holding up a carton of milk and squinting at the price sticker with wide-eyed astonishment, glancing toward the camera mid-motion, not posing. Behind him an aide holds a clipboard and a security guard with an earpiece stands by the dairy fridge, fluorescent price tags and half-empty shelves in the background. Harsh direct on-camera flash mixed with flat fluorescent supermarket light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g27170cc207fc95d28c11070a1cf633c6cda87be693ee096906b117d3112f41a351227e70c215d0a2e2ccd6c5481ac747cf51cb48a40045dff4b8d8bd727a579c_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/g98b6a02cb4581179df31b23b4b0ea73bf348c5f90fe08e750598ab74662f7c3b79d3d9b2e48cdbff734790b584f47af121295fd6ff8a36f268dcdca977ccfd06_1280.jpg",
+      "credit": "Pixabay / RENATOK"
+    },
+    {
+      "url": "https://pixabay.com/get/g1301925bd3d6fe7010f27d7107b417fd1c4afd6056412b394f48f7f7d27fa7ad00b1adeb8b7b4dede0a2e72fb95289ca289c1f63756394eebe01c13b84cb1c98_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g60df3b1cb00a9658d5b3e636cd25797d09f4fa145bfc0cb138549a942d878ad34a1b6464356fb103af71e97166769ae9ce036d5649637179d171dfcd74b265f5_1280.jpg",
+      "credit": "Pixabay / itay-verchik"
+    },
+    {
+      "url": "https://pixabay.com/get/g12a10bb8b7786322157cc64eba3e853e5241e7784b4e6584e5f47f326bae72c2b5256a3ffb51c9292266b5d0253456d7d6b441c4d5dd9bb2446720400fb5aadc_1280.jpg",
+      "credit": "Pixabay / Bru-nO"
+    },
+    {
+      "url": "https://pixabay.com/get/gda6324ac07b623cf3e917c5b5e1d9417a886f866cc0284ad86f9e63ebdac24897602198eea1add6d5505aacffbe62823564823637ca4624f9e92f88f8efc6b7d_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g95738d28dbde10f829180b9c6794adfeb9f9aec46aa424316e4b48823edf16b42dedbd3c6910ca3f64f6feab2239b588f4e7eee91be17ff3d77de5292dd7ffd5_1280.jpg",
+      "credit": "Pixabay / RingoStudio"
+    },
+    {
+      "url": "https://pixabay.com/get/g3482cc1413d09c4599ebf7a53f9ba3ccbb45c86fd8e9d4d7702a5040e85177fc6a480a5c76a6020ef25977783f98fa1b5593697391fb237617b5d92d2be1e299_1280.jpg",
+      "credit": "Pixabay / elizadean"
+    },
+    {
+      "url": "https://pixabay.com/get/gd9d2ce71a6577938155d48fdd615126c1a4e82bb8abba36487b0d0e5f41894b3e9bb9a0dbd6575244059f74d5392db503df4979340a12806e5fb4a35c7ab2db0_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g3dc61f2d64208ec58b06a384de14daee6e7df02085767539ca75d144188c8be8db0c801e041ab052b4cbdbd7325627e0ca8c58e873055b90619af62de64da01e_1280.jpg",
+      "credit": "Pixabay / googles"
+    },
+    {
+      "url": "https://pixabay.com/get/g25c1b828a3378002857e5a49a6190b5cece2d8b2de9993681e19f8d760e4f1a1011a94e621b33cb1388a35c2e7bd3be25f18f021a6f8855529a1c4d5b58cc355_1280.jpg",
+      "credit": "Pixabay / Squirrel_photos"
+    },
+    {
+      "url": "https://pixabay.com/get/g889c821d04276a20c177e0a47c771da731fc177d469683a0565131ae8af0e78981007a5f0e840e2183268df8b6da66faeb839f75e778d0fd944709240513dc95_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20politician%20in%20his%20late%2050s%20in%20a%20dark%20suit%20and%20lanyard%20standing%20in%20a%20narrow%20supermarket%20aisle%2C%20holding%20up%20a%20carton%20of%20milk%20and%20squinting%20at%20the%20price%20sticker%20with%20wide-eyed%20astonishment%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20an%20aide%20holds%20a%20clipboard%20and%20a%20security%20guard%20with%20an%20earpiece%20stands%20by%20the%20dairy%20fridge%2C%20fluorescent%20price%20tags%20and%20half-empty%20shelves%20in%20the%20background.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20flat%20fluorescent%20supermarket%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20politician%20in%20his%20late%2050s%20in%20a%20dark%20suit%20and%20lanyard%20standing%20in%20a%20narrow%20supermarket%20aisle%2C%20holding%20up%20a%20carton%20of%20milk%20and%20squinting%20at%20the%20price%20sticker%20with%20wide-eyed%20astonishment%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20an%20aide%20holds%20a%20clipboard%20and%20a%20security%20guard%20with%20an%20earpiece%20stands%20by%20the%20dairy%20fridge%2C%20fluorescent%20price%20tags%20and%20half-empty%20shelves%20in%20the%20background.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20flat%20fluorescent%20supermarket%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20politician%20in%20his%20late%2050s%20in%20a%20dark%20suit%20and%20lanyard%20standing%20in%20a%20narrow%20supermarket%20aisle%2C%20holding%20up%20a%20carton%20of%20milk%20and%20squinting%20at%20the%20price%20sticker%20with%20wide-eyed%20astonishment%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20an%20aide%20holds%20a%20clipboard%20and%20a%20security%20guard%20with%20an%20earpiece%20stands%20by%20the%20dairy%20fridge%2C%20fluorescent%20price%20tags%20and%20half-empty%20shelves%20in%20the%20background.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20flat%20fluorescent%20supermarket%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / RyanMcGuire",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-13-01-v1.jpg",
+  "tg_message_ids": [
+    2302,
+    2303
+  ],
+  "active_message_id": 2302,
+  "kb": 5
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-13-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-13T07:40:00+02:00",
   "story_url": "https://www.ice.co.il/auto/news/article/1139202",
   "headline": "אב מראשון לציון שילם 1,140 שקל על הפסטיגל לשלושה ילדים; לדבריהם, החלק הכי טוב היה המדרגות הנעות בתחנת הרכבת",
@@ -13,5 +13,81 @@
     "glow sticks kids"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. A tired Israeli father in his early 40s riding an escalator in a busy train station at night, holding three empty popcorn buckets, while three excited children in front of him wave glow sticks and lean over the moving handrail, shrieking with joy; he glances toward the camera mid-motion with an exhausted, defeated half-smile, not posing. Station signage blur, crowds of parents and kids with glowing toys in the background. Harsh direct on-camera flash mixed with greenish station fluorescent light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. A tired Israeli father in his early 40s riding an escalator in a busy train station at night, holding three empty popcorn buckets, while three excited children in front of him wave glow sticks and lean over the moving handrail, shrieking with joy; he glances toward the camera mid-motion with an exhausted, defeated half-smile, not posing. Station signage blur, crowds of parents and kids with glowing toys in the background. Harsh direct on-camera flash mixed with greenish station fluorescent light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g1902528ed69474f7b7f6a01b2e10e6e577513e4ac25c8ab15c19a69fcfd8239f88294b16f19d8c088aa133c2ea287ed509eedf76a18bea76f338afc82e5b8665_1280.jpg",
+      "credit": "Pixabay / Activedia"
+    },
+    {
+      "url": "https://pixabay.com/get/gb82044a2f461b5d07a85fb74757100ee3e14b16fca097abb8860eb50521aae7ca2c93cb49ffca644448f54b6395c0c9faa6c54a00fe40b432eec44fe7ad6b87d_1280.jpg",
+      "credit": "Pixabay / sarahbernier3140"
+    },
+    {
+      "url": "https://pixabay.com/get/gf342cea7e17709eda98348104e4e5bb78ae037d39d1a43d27528d8bcb49981f2fca05b01f33665f0b2392074462c57c52e048c7f9aa215268148ddedcd15fff1_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/gf92478a67cd2efb7b9c4884724bc228bb2f427aa61833cc2d04bc7b6acb83746042d1a8b46582ac8002314086b848d3cb0563bade067765369bd351e3d3ca02c_1280.jpg",
+      "credit": "Pixabay / Tho-Ge"
+    },
+    {
+      "url": "https://pixabay.com/get/g9bacacdfeebe7e360f29d25fda453f3f6dcd3ee6d5f75c1aaa1b6bfbd861885ecfc328741c093d1858154448bb6acd9602eec1b76a8f202dc2b1bbb4c59c77b9_1280.jpg",
+      "credit": "Pixabay / ljcor"
+    },
+    {
+      "url": "https://pixabay.com/get/g55bd0e3a2b30067e360c7532ab312fdcdecc0b79808b02bafe47d899642df85a13fd97373f72606e5d6b9a0ac2960200_1280.jpg",
+      "credit": "Pixabay / weinstock"
+    },
+    {
+      "url": "https://pixabay.com/get/g2daa0c903424214f749b50cb21db3d4cc60a09ec7611b47c035f9541c4ac31dc962cb1e518e9920ea6fd2e8febf133275e67e80301892910389281465bb22a70_1280.jpg",
+      "credit": "Pixabay / Wolfgang-1958"
+    },
+    {
+      "url": "https://pixabay.com/get/g11f66f76bc0a85c0d8437f99459589929d3487d43d5235089645835a3a1992182df3a572b8f8f97d367e931856bd099b45aa2d6cdd6aff73410785f68f6bf533_1280.jpg",
+      "credit": "Pixabay / 1899441"
+    },
+    {
+      "url": "https://pixabay.com/get/gbc9574a8dc5819d6dc4fc666d4bbcc6ccd55e92b1b25cdeb41f03a52b2cb9477b2ac82bce40254a9ccb33e09c299117449c835c67f5cd5831779c59e9b22d10b_1280.jpg",
+      "credit": "Pixabay / xuanduongvan87"
+    },
+    {
+      "url": "https://pixabay.com/get/gdb6983db58bf91e5817f96306889e7bbc6b1162dff7647c56a6dca27ff8e2f68e7aaf4587f225274aaa281ddd02208202cc5f4c7a90fd37453546faa7d587d24_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/ge36157eef1f4d9e73458d9016a11f456f19882dfc5c27b6554d4fc58e6a9841bf827b9f39b32419fb9721471c1895c1855b8b134c8b809fc8af294bad0e1678e_1280.jpg",
+      "credit": "Pixabay / Olichel"
+    },
+    {
+      "url": "https://pixabay.com/get/g7450330b8bbe4ebbc91658cb606b3b4848d6a8cb26b88d95b84d97381c7e312386797c3d31084b9ff2f063ec83efa47be7d1cdcc1998602ba97c869a18d3e7c6_1280.jpg",
+      "credit": "Pixabay / Greyerbaby"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20tired%20Israeli%20father%20in%20his%20early%2040s%20riding%20an%20escalator%20in%20a%20busy%20train%20station%20at%20night%2C%20holding%20three%20empty%20popcorn%20buckets%2C%20while%20three%20excited%20children%20in%20front%20of%20him%20wave%20glow%20sticks%20and%20lean%20over%20the%20moving%20handrail%2C%20shrieking%20with%20joy%3B%20he%20glances%20toward%20the%20camera%20mid-motion%20with%20an%20exhausted%2C%20defeated%20half-smile%2C%20not%20posing.%20Station%20signage%20blur%2C%20crowds%20of%20parents%20and%20kids%20with%20glowing%20toys%20in%20the%20background.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20greenish%20station%20fluorescent%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20tired%20Israeli%20father%20in%20his%20early%2040s%20riding%20an%20escalator%20in%20a%20busy%20train%20station%20at%20night%2C%20holding%20three%20empty%20popcorn%20buckets%2C%20while%20three%20excited%20children%20in%20front%20of%20him%20wave%20glow%20sticks%20and%20lean%20over%20the%20moving%20handrail%2C%20shrieking%20with%20joy%3B%20he%20glances%20toward%20the%20camera%20mid-motion%20with%20an%20exhausted%2C%20defeated%20half-smile%2C%20not%20posing.%20Station%20signage%20blur%2C%20crowds%20of%20parents%20and%20kids%20with%20glowing%20toys%20in%20the%20background.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20greenish%20station%20fluorescent%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20tired%20Israeli%20father%20in%20his%20early%2040s%20riding%20an%20escalator%20in%20a%20busy%20train%20station%20at%20night%2C%20holding%20three%20empty%20popcorn%20buckets%2C%20while%20three%20excited%20children%20in%20front%20of%20him%20wave%20glow%20sticks%20and%20lean%20over%20the%20moving%20handrail%2C%20shrieking%20with%20joy%3B%20he%20glances%20toward%20the%20camera%20mid-motion%20with%20an%20exhausted%2C%20defeated%20half-smile%2C%20not%20posing.%20Station%20signage%20blur%2C%20crowds%20of%20parents%20and%20kids%20with%20glowing%20toys%20in%20the%20background.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20greenish%20station%20fluorescent%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Activedia",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-13-03-v1.jpg",
+  "tg_message_ids": [
+    2306,
+    2307
+  ],
+  "active_message_id": 2306,
+  "kb": 5
 }

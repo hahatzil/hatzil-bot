@@ -1,6 +1,6 @@
 {
   "id": "2026-12-13-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-13T07:40:00+02:00",
   "story_url": "https://israeluncovered.substack.com/p/israelis-are-switching-supermarkets",
   "headline": "ישראלים עוזבים את רשת השיווק הגדולה לטובת רשתות זולות; ברשת הגיבו בהעלאת מחירים כדי לפצות על הלקוחות שעזבו",
@@ -13,5 +13,81 @@
     "price tag shelf"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli woman in her 70s with a fabric shopping trolley standing almost alone in a half-empty neighborhood supermarket, holding a jar of coffee and staring at the shelf price label with a resigned, unimpressed expression, glancing toward the camera mid-motion, not posing. A bored cashier at the only open register behind her, bright promotional sale signs hanging over empty aisles. Harsh direct on-camera flash mixed with cold fluorescent store lighting, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli woman in her 70s with a fabric shopping trolley standing almost alone in a half-empty neighborhood supermarket, holding a jar of coffee and staring at the shelf price label with a resigned, unimpressed expression, glancing toward the camera mid-motion, not posing. A bored cashier at the only open register behind her, bright promotional sale signs hanging over empty aisles. Harsh direct on-camera flash mixed with cold fluorescent store lighting, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g88f51765bddf41f747a877565f7bb72fbc682fb52ca6fdbd8827b3d20b7b5fe5c5c426c95bd63b018df23f435bc0e1697cc0aef513f64ddccc8bd37209b89c31_1280.jpg",
+      "credit": "Pixabay / wurliburli"
+    },
+    {
+      "url": "https://pixabay.com/get/g89bbdb9afeba41574b34b72f4fb23949c926f36f134984f379fd991e9892fdc2a3a4c7e7e86f0e79c30bd874e71883cff3c18e664c5dd8e5afd25c7f5095df47_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g4d466bc3e3eb9ea2f990becf79df09d1dbdad1db14a2472997191130e32d5cbe0fc53659f63b6298801f5a339dcc3493ffc91d5dd9896eaa899cc362c8886da1_1280.jpg",
+      "credit": "Pixabay / Squirrel_photos"
+    },
+    {
+      "url": "https://pixabay.com/get/g2c2055ee4cfa3e6f093092525c1c642c6ba3721b92511bfe80b0fc18c72fc99923b1cece19f2736577f2ac3d41ee556eb3aec2a4b6ef4ed61b2340513b0194aa_1280.jpg",
+      "credit": "Pixabay / thangshooter"
+    },
+    {
+      "url": "https://pixabay.com/get/g51cd6cea86ed2ede899e643c0557b7fa6c0ee276a325c7e92d0da5343b6a2480bc4bc6217160a66ed71cbd57e164ab20de6be0504d0667d3332c35cd427bea0b_1280.png",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gb7e682c47569b2d7a289445d05cb15eee5f76cd409a339868dc7f8d0c000fc0edb94a20d332910f4e40de28abce0c8d15b991ca3338dfd635ea4a119b74d1351_1280.jpg",
+      "credit": "Pixabay / reverent"
+    },
+    {
+      "url": "https://pixabay.com/get/g9763a19d1af92a1c4a512d4b631a43ac9abad7e38a806e1f3815aec17a5f03a0b7c2d5f58adfb643c78e62eebd92e2d02a5671ea8e47fe51855aec7b5633e454_1280.jpg",
+      "credit": "Pixabay / pmdesign_"
+    },
+    {
+      "url": "https://pixabay.com/get/gf7c0bba0a4f5da74b43b0f62d06d8aaebf106570c27ffa207fea117b98733658a2ae2e6cc93282e71b7cc57939ae7f06695576918e9f6b60fb394df6e969b1d3_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gd3b5c3f603cd7826a1cc36ee80eb5d1f9788c64d4397b42d4db5d5c488399eb6dd3989ffbafcd0ba63191dabc54475a28c5ae143ec180252e7cedcc9f2128533_1280.jpg",
+      "credit": "Pixabay / Joenomias"
+    },
+    {
+      "url": "https://pixabay.com/get/geafc54bdbb39f5cf2cac514aa17a0f3dca4eb8abd8658a91c95bf8bba2df161f9b3b0d6da684fb0d82f762d217d36ac42f7bc5eed8bb1fe8bf6879a613e70d86_1280.jpg",
+      "credit": "Pixabay / sahinsezerdincer"
+    },
+    {
+      "url": "https://pixabay.com/get/g9dfad8baf9646740918aaeffe881eebe9c976190683c94d2730af1e9c0f2217b42642611546377f9a457cf79dd69c2b27f73c0cb80a1df4dd1c95219a5854c7f_1280.jpg",
+      "credit": "Pixabay / PIRO4D"
+    },
+    {
+      "url": "https://pixabay.com/get/g7162f2b0fb1d0e30c0a69e73de00298188bca31845cc5f470e5cbcb6ea90246998fec9893e7a38636f8a4963f309f71b68575b14a513f40c3479e930688f5a2d_1280.jpg",
+      "credit": "Pixabay / anaterate"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20woman%20in%20her%2070s%20with%20a%20fabric%20shopping%20trolley%20standing%20almost%20alone%20in%20a%20half-empty%20neighborhood%20supermarket%2C%20holding%20a%20jar%20of%20coffee%20and%20staring%20at%20the%20shelf%20price%20label%20with%20a%20resigned%2C%20unimpressed%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20A%20bored%20cashier%20at%20the%20only%20open%20register%20behind%20her%2C%20bright%20promotional%20sale%20signs%20hanging%20over%20empty%20aisles.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20cold%20fluorescent%20store%20lighting%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20woman%20in%20her%2070s%20with%20a%20fabric%20shopping%20trolley%20standing%20almost%20alone%20in%20a%20half-empty%20neighborhood%20supermarket%2C%20holding%20a%20jar%20of%20coffee%20and%20staring%20at%20the%20shelf%20price%20label%20with%20a%20resigned%2C%20unimpressed%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20A%20bored%20cashier%20at%20the%20only%20open%20register%20behind%20her%2C%20bright%20promotional%20sale%20signs%20hanging%20over%20empty%20aisles.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20cold%20fluorescent%20store%20lighting%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20woman%20in%20her%2070s%20with%20a%20fabric%20shopping%20trolley%20standing%20almost%20alone%20in%20a%20half-empty%20neighborhood%20supermarket%2C%20holding%20a%20jar%20of%20coffee%20and%20staring%20at%20the%20shelf%20price%20label%20with%20a%20resigned%2C%20unimpressed%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20A%20bored%20cashier%20at%20the%20only%20open%20register%20behind%20her%2C%20bright%20promotional%20sale%20signs%20hanging%20over%20empty%20aisles.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20cold%20fluorescent%20store%20lighting%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / wurliburli",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-13-02-v1.jpg",
+  "tg_message_ids": [
+    2304,
+    2305
+  ],
+  "active_message_id": 2304,
+  "kb": 5
 }
