@@ -1,6 +1,6 @@
 {
   "id": "2026-12-13-14",
-  "status": "new",
+  "status": "published",
   "created": "2026-12-13T20:45:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -17,5 +17,19 @@
   "needs_ai_image": false,
   "image_queries": [],
   "ai_prompt": "",
-  "editor_note": "ריל רגיל, יאיר ביקש שיעלה ישר לאינסטגרם."
+  "editor_note": "ריל רגיל, יאיר ביקש שיעלה ישר לאינסטגרם.",
+  "tg_message_ids": [
+    2336,
+    2337
+  ],
+  "active_message_id": 2336,
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-13-14-r1.mp4",
+    "track": "comedy-awkward-pause.mp3",
+    "msg": 2337
+  },
+  "ig_post_id": "17973152274209872",
+  "published_as": "reel"
 }
