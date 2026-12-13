@@ -470,6 +470,9 @@ def auto_reel(d):
     try:
         make_reel(d)
         store.save(d)
+        if d.get("publish_now"):   # the editor asked to skip the approval buttons for this one draft
+            publish_reel(d, None)
+            store.save(d)
     except Exception as e:
         print("reel failed", d.get("id"), e)
         WARNINGS.append(f"reel {d.get('id')}: {str(e)[:300]}")
