@@ -1,6 +1,6 @@
 {
   "id": "2026-12-13-13",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-13T08:40:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -16,5 +16,17 @@
   "needs_ai_image": false,
   "image_queries": [],
   "ai_prompt": "",
-  "editor_note": "\"אני בדרך\" בפורמט הריל הרגיל, עם התמונה שלך בכרטיס."
+  "editor_note": "\"אני בדרך\" בפורמט הריל הרגיל, עם התמונה שלך בכרטיס.",
+  "tg_message_ids": [
+    2332,
+    2333
+  ],
+  "active_message_id": 2332,
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-13-13-r1.mp4",
+    "track": "comedy-awkward-pause.mp3",
+    "msg": 2333
+  }
 }
