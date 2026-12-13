@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-13-01",
+  "status": "new",
+  "created": "2026-12-13T07:40:00+02:00",
+  "story_url": "https://www.jpost.com/israel-news/article-917966",
+  "headline": "סקר הכנסת: יוקר המחיה מדאיג 65% מהישראלים; חברי הכנסת יצאו לסיור לימודי בסופר כדי להבין במה מדובר",
+  "caption": "כך עולה מסקר שפרסם מרכז המחקר והמידע של הכנסת, לפיו יוקר המחיה עקף את כל שאר הנושאים ברשימת הדאגות של הציבור. בעקבות הממצאים הודיעו היום (ראשון) בכנסת כי משלחת של חברי כנסת תצא בשבוע הבא לסיור לימודי בסניף סופרמרקט במרכז, בליווי מדריך, מאבטח ושני צלמים. \"קראנו את הדוח ואנחנו לוקחים אותו ברצינות מלאה,\" אמר גורם בכנסת. \"חשוב לנו לראות את התופעה הזאת מקרוב, בסביבה הטבעית שלה.\"\nלפי התוכנית, הסיור יימשך 40 דקות ויכלול עצירה ליד מקרר החלב, הסבר על מבצעי 1+1 ומפגש קצר עם קופאית. בסיום הסיור תגיש המשלחת המלצות, ובהן הצעה לבחון אם אפשר לקבל החזר על הקנייה דרך ועדת הכספים.",
+  "section": "פוליטיקה",
+  "visual_brief": "חבר כנסת בחליפה עומד מול מדף בסופר ומחזיק קרטון חלב בפליאה, כאילו ראה מוצג במוזיאון",
+  "image_queries": [
+    "man suit supermarket",
+    "milk carton price",
+    "shopping cart aisle"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli politician in his late 50s in a dark suit and lanyard standing in a narrow supermarket aisle, holding up a carton of milk and squinting at the price sticker with wide-eyed astonishment, glancing toward the camera mid-motion, not posing. Behind him an aide holds a clipboard and a security guard with an earpiece stands by the dairy fridge, fluorescent price tags and half-empty shelves in the background. Harsh direct on-camera flash mixed with flat fluorescent supermarket light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+}
