@@ -1,6 +1,6 @@
 {
   "id": "2026-12-13-15",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-13T23:58:00+02:00",
   "story_url": "",
   "section": "תרבות",
@@ -16,5 +16,17 @@
   "needs_ai_image": false,
   "image_queries": [],
   "ai_prompt": "",
-  "editor_note": "ריל רגיל עם התמונה שלך מהחניון."
+  "editor_note": "ריל רגיל עם התמונה שלך מהחניון.",
+  "tg_message_ids": [
+    2340,
+    2341
+  ],
+  "active_message_id": 2340,
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-13-15-r1.mp4",
+    "track": "drama-countdown.mp3",
+    "msg": 2341
+  }
 }
