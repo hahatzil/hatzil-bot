@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "two Israeli parents dancing joyfully next to their car in a school parking lot in the morning, kids walking into school in the background, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-13-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-13T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gdae24360f7ea6321bed7c3cc86f18584c24b0b928c039480e0728df547c7b2dc1f5050ba833ba5289db34e582dfc7371cffe9bdf7d86c7f1308035436dacc6ca_1280.jpg",
+      "credit": "Pixabay / RebaSpike"
+    },
+    {
+      "url": "https://pixabay.com/get/g9b94bc32609813d64e285ef3210becfb8586f0875bac234ea22581c33c077b7b1e66c4c4c98aea2ae9005f7c979ee7d4a2ad627b3cbe260ebf6be11f23f685ca_1280.jpg",
+      "credit": "Pixabay / Olichel"
+    },
+    {
+      "url": "https://pixabay.com/get/gb01b74f3c5cf48049b1ac983f85e4353cc9152a5b8020f39a3d461b109a871be6d1495f92138585ea72e5bf76888acf047ab269b4487bccce1758031e1c7b43f_1280.jpg",
+      "credit": "Pixabay / neildodhia"
+    },
+    {
+      "url": "https://pixabay.com/get/gfaa1258bef93521c2a337d19289f0a9326c467fc51fd8b9b104a26fc8fe28f20f45c5134ec654b85d0f3d0594a4db0510dee6592afa14fcd29007fb0d934d91c_1280.jpg",
+      "credit": "Pixabay / neelam279"
+    },
+    {
+      "url": "https://pixabay.com/get/g9137d136a928b08940ec8e542f02e763095f5d26a09962b820f6b7006ee5b94d1d854bdc58ef94ab65bd16f7919c1771b28234dc74ad953693699581566f607d_1280.jpg",
+      "credit": "Pixabay / chillla70"
+    },
+    {
+      "url": "https://pixabay.com/get/gfcfa8c48a74cc61d7cd0e6152f9c4a489d31ac0f5ae152a51f8833146eb4cfab1b3e62a78f3c4c9096292601d2e78350cbd085c2bb5f512d131437675a163194_1280.jpg",
+      "credit": "Pixabay / shubham_photogrophy_rbg"
+    },
+    {
+      "url": "https://pixabay.com/get/ge42d0dbf8151f8dc097e3e8ebb53b2b7cc48c4f3793a509311a1ba543aa4473735f0e771f89d7bb99f6254fc71a7b2559f7a500ee10fa49b7c8608dc094f3b31_1280.jpg",
+      "credit": "Pixabay / MabelAmber"
+    },
+    {
+      "url": "https://pixabay.com/get/ge5188abed455c5f9c3b8e94c3eb69a9704052c44e394af371007bd64694b22dd5838cb4bc10da81100d7a65e1be585211c295d8a309e8f8fff216f3de2a02768_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g8865a88c9fd161e57c3a3a6eaca76e4ed1529768a0870487aa2f2db6f08db6d1a5a5f979048a4b7beb8f68930f352eb10c6f0e943894495c815756fdb1c8777c_1280.jpg",
+      "credit": "Pixabay / Jupilu"
+    },
+    {
+      "url": "https://pixabay.com/get/gac679bb0e78a1037716dbf2460c0aefee44b5909b6304e7b8374346c0fbcab1fafbd60140a2bfb201a33a24f752175776ef77f70f25057b5122729bf1a38685e_1280.jpg",
+      "credit": "Pixabay / edsavi30"
+    },
+    {
+      "url": "https://pixabay.com/get/g4d13f4ebb81d554759f3a48efeed9c0f3b9d835f2fbf242bb2af3aadbe2dfada87341f247915bb3e1c4437fc487cb536e710fd3b500dd996b1bae609d043bf93_1280.jpg",
+      "credit": "Pixabay / serrano1004"
+    },
+    {
+      "url": "https://pixabay.com/get/g6f5ff84ec01ba645939e1458a6ed37fa5d1dd5770d8cc373b6f676073d7a896ce4f3873ea0d8f96bbc2f2eec6e02506bf425c7b9acc828f2a68085003efc10dd_1280.jpg",
+      "credit": "Pixabay / AlisaDyson"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20Israeli%20parents%20dancing%20joyfully%20next%20to%20their%20car%20in%20a%20school%20parking%20lot%20in%20the%20morning%2C%20kids%20walking%20into%20school%20in%20the%20background%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20Israeli%20parents%20dancing%20joyfully%20next%20to%20their%20car%20in%20a%20school%20parking%20lot%20in%20the%20morning%2C%20kids%20walking%20into%20school%20in%20the%20background%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/two%20Israeli%20parents%20dancing%20joyfully%20next%20to%20their%20car%20in%20a%20school%20parking%20lot%20in%20the%20morning%2C%20kids%20walking%20into%20school%20in%20the%20background%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / RebaSpike",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-13-07-v1.jpg",
+  "tg_message_ids": [
+    2315,
+    2316
+  ],
+  "active_message_id": 2315,
+  "kb": 5
 }

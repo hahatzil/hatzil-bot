@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a smiling Israeli couple standing at a friend's front door with their coats on, waving goodbye after dinner, the hosts looking at the camera with tired eyes, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-13-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-13T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g0c5da3eadb09c4d595dda0c29d1c42d71dc371c41212ca82ee2d3560bb6f07512f97add6e3131eb2387517c0362405c35b142deded9bf35d187e2d27ae0c66cc_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/ge0b9674a7e22618f34a698a6e6140e71c3d43c3b13b4119dfeef95e58857990a7b50dcbc75b3f72f19cac51544f4ab2f4220029519714748f192dd3eee2aa345_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g2f95a7112ebb43237f81900610976ad83823d3067e7d9d70f351cf9c037cf620c1346514e89f46cf0422d4762be1feb7938945882e577f73fe7e0d0097459550_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/g47d8d5050d9388ff77fcc882ffc45ebc5bf7b4003c111f27ed1f77b753d2252cf86f17d1fab28a3106368426bfe64d0106b63fa180bdddbfeead0cf50ee3d834_1280.jpg",
+      "credit": "Pixabay / mairaali1121"
+    },
+    {
+      "url": "https://pixabay.com/get/gdb1b25a3f7baaaa4b4894aaefe896bcf417d382fe47f2503d9330cb86c67ff5eb7c52d7a09af3d254054bb16d5d5891d1eb03fc69003f4a26f25ab4413c608a3_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/g691be099f6c9d8efa293760cd8d96a9dc1b1acbaba70aa37624f7c153059bd4efca583a5149a883c5fb84b0e33622d4225d14ad12ff8d4840b02987c8bc2ccca_1280.jpg",
+      "credit": "Pixabay / mairaali1121"
+    },
+    {
+      "url": "https://pixabay.com/get/g6cc47a005298a8f715af959fa3194101179de6d1524734c3bdcf22191f12828697e5424705d20f63b50f0d4e769c0670b54636cec6a831234fcd13be959b91cf_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g97bba21223af86be9860149630f19899d958ee2593f9172501352f85dc0ad7ab227f0ed702aa452f5aed02ff5c3b5c25340177607ce2970896f0be6ee1848aa4_1280.jpg",
+      "credit": "Pixabay / Max_Dormann"
+    },
+    {
+      "url": "https://pixabay.com/get/g17f8e38506a0ff321582bc690f4c1ab8db2eeb1c22510d15daa23022516f0135aebf778bc15a205468e6abc2a1e694d3265e7c8cacccf3ed6d9b0fefec765e56_1280.jpg",
+      "credit": "Pixabay / allenchann"
+    },
+    {
+      "url": "https://pixabay.com/get/ged273ff7d6b4a689966f2c5d5fd0247c016d30369f9a0db835b2fec29f58a8f879419ed83aa117e00ddc1ec5ca08fd4aaedffcd5f55599af2839c7edc7c0cfd7_1280.jpg",
+      "credit": "Pixabay / ShuttrJake"
+    },
+    {
+      "url": "https://pixabay.com/get/gf65e4dfe52734207d789c241dc61ff7a0c95f1e4dc258cb860d51517ea18a2591b52e799d590881ff57d0978c92ddfd8b6748f64cc77eaadcf2c436d7388b69a_1280.jpg",
+      "credit": "Pixabay / ShuttrJake"
+    },
+    {
+      "url": "https://pixabay.com/get/g1ae36477f9f72fcad055d42d7383a17515f92d06319f8d75650ea2a58a32be410acc496cb8abceae5270a634269b05b1ebc8753997c7f2ecb916e68e31cd718c_1280.jpg",
+      "credit": "Pixabay / allenchann"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smiling%20Israeli%20couple%20standing%20at%20a%20friend%27s%20front%20door%20with%20their%20coats%20on%2C%20waving%20goodbye%20after%20dinner%2C%20the%20hosts%20looking%20at%20the%20camera%20with%20tired%20eyes%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smiling%20Israeli%20couple%20standing%20at%20a%20friend%27s%20front%20door%20with%20their%20coats%20on%2C%20waving%20goodbye%20after%20dinner%2C%20the%20hosts%20looking%20at%20the%20camera%20with%20tired%20eyes%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20smiling%20Israeli%20couple%20standing%20at%20a%20friend%27s%20front%20door%20with%20their%20coats%20on%2C%20waving%20goodbye%20after%20dinner%2C%20the%20hosts%20looking%20at%20the%20camera%20with%20tired%20eyes%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StarFlames",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-13-08-v1.jpg",
+  "tg_message_ids": [
+    2317,
+    2318
+  ],
+  "active_message_id": 2317,
+  "kb": 5
 }

@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli office worker drinking a big cup of coffee while ignoring a buzzing phone on the desk, an untouched water bottle next to it, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-13-12",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-13T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g772c552653ee9cc7da1ac025c8a091fe07a98056d72cb983720c5672c6a20eae092b1a85f98d9a7391118c4e3908e3bb3a3fc19e38c71d1c309dd817861a7d6f_1280.jpg",
+      "credit": "Pixabay / Averyanovphoto"
+    },
+    {
+      "url": "https://pixabay.com/get/gf8fe0629b0c016b139debcbb811a17593c9af90f903f49904916775ffc966158f32d468eb91650aea2830d85b1c99c5d87ca1de588d407b3e77d52d1cd6add4a_1280.jpg",
+      "credit": "Pixabay / tranmautritam"
+    },
+    {
+      "url": "https://pixabay.com/get/g2d6852cbc8f1ff8beabe3f4666233786bdfe2b9a213620ce995edfc3318637413f7425efd77179c7618256046a00695816fa220103e1279b19647e968e232854_1280.jpg",
+      "credit": "Pixabay / freephotocc"
+    },
+    {
+      "url": "https://pixabay.com/get/gdd1b9a713fb8b5342842fd0d17b9cda08682cfefcef9e3338475454ace84bfdd75a204715f27875e9ae883717c291017b5338980326639eee279c19fe368ff38_1280.jpg",
+      "credit": "Pixabay / MarieXMartin"
+    },
+    {
+      "url": "https://pixabay.com/get/g20ee4978464a630b12df2539a2af019913a0ca8ecc2247f904f675c0fbc3e2baac17b8fdbee73f718d604da6b6ec492940ea8bcb8edb38ef225cc22bea1fe440_1280.jpg",
+      "credit": "Pixabay / Rodrigo_SalomonHC"
+    },
+    {
+      "url": "https://pixabay.com/get/g1933b3d2a77f064fb82db84ce617c59c8974cdbf55e73ac56cedb4981ad86f55be3890c98cd4872bca0a5c143df2fc81f2d4410e0ad5fd3f4032591ec8d3b69f_1280.jpg",
+      "credit": "Pixabay / cocoparisienne"
+    },
+    {
+      "url": "https://pixabay.com/get/g2254b01b8ff384751add6f9f9969a126fd00811984290b862d3ad23efbada2ac9dd5600687c68a517e343019dfa7646bb3628816fcdf872d02da76c186a2d4e1_1280.jpg",
+      "credit": "Pixabay / husien_pro"
+    },
+    {
+      "url": "https://pixabay.com/get/g3bd1a115016769ac60cbadbaee22f066aec7afcda41a0b489642bcfa9e6673afba40a24da36b8560754e3b7a2c7234500f11a42b0460edd887f97e8915a2adf5_1280.jpg",
+      "credit": "Pixabay / 526663"
+    },
+    {
+      "url": "https://pixabay.com/get/g6bf6fc6fc2599a5d034cdca794318202e9fa99561fc6e8d0494201d60c77237dd7daadc9868d6f3cbb87124327c53ed9c10fe50ddadd6b4f34f781597279f93f_1280.jpg",
+      "credit": "Pixabay / freephotocc"
+    },
+    {
+      "url": "https://pixabay.com/get/g764a277c2537a41c414ab54d4a630b59f92be110248d180327b69fb69486dc4d03882defa75eef1017539a187d75f9cd81ebbeac564820756cf7278c750fc301_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g29e0fbee08a32afb83dd3f3676820ed2a6cce76b0e1c0a4f2e14e882ff4b9c0c3b9af83dcdeee3709db71711142a60dbf96bfacfbfd70cd6493cd831fd666099_1280.jpg",
+      "credit": "Pixabay / rupixen"
+    },
+    {
+      "url": "https://pixabay.com/get/g98436e8668c51fd7d1fdd82ddbdbb0017a3514e52f5ad1067ea0a1050c8c249235d081288ad70a1a80db6abec2ff00d59dd4abc23ae2fbf15f66a48bc091e805_1280.jpg",
+      "credit": "Pixabay / Foundry"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20office%20worker%20drinking%20a%20big%20cup%20of%20coffee%20while%20ignoring%20a%20buzzing%20phone%20on%20the%20desk%2C%20an%20untouched%20water%20bottle%20next%20to%20it%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20office%20worker%20drinking%20a%20big%20cup%20of%20coffee%20while%20ignoring%20a%20buzzing%20phone%20on%20the%20desk%2C%20an%20untouched%20water%20bottle%20next%20to%20it%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20office%20worker%20drinking%20a%20big%20cup%20of%20coffee%20while%20ignoring%20a%20buzzing%20phone%20on%20the%20desk%2C%20an%20untouched%20water%20bottle%20next%20to%20it%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Averyanovphoto",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-13-12-v1.jpg",
+  "tg_message_ids": [
+    2329,
+    2330
+  ],
+  "active_message_id": 2329,
+  "kb": 5
 }

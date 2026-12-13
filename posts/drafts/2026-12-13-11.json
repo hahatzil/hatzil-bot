@@ -50,7 +50,67 @@
   ],
   "ai_prompt": "a fat ginger cat sitting proudly in the stairwell of an old Israeli apartment building between several food bowls, softly out of focus",
   "id": "2026-12-13-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-13T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g876c7e77afa463af5b0ddc10938d2ce0e0495537db351a3bf3fa0b323e0e3d9866ed21feef27ee9160a5722cfdcc6f938a6633e395e781f281d30e85af40c796_1280.jpg",
+      "credit": "Pixabay / pfreedom"
+    },
+    {
+      "url": "https://pixabay.com/get/g6a8a6d9322f83f81ea3fbdf77778b92177160ed7f95d0564e6013c7ea58a4de400efc5cab3b2addf07c23e261d8d50893d2b583145c4d971bbfba1b058b7b2e7_1280.jpg",
+      "credit": "Pixabay / Sara32_jabar"
+    },
+    {
+      "url": "https://pixabay.com/get/g91e4184d08bc5f2b081f3ba6895654e263f154bff194c3840c667694fca0d996de0d27939749fe770b76e58c1ea416067d886bd37dcdade0fce2924b2f64b2d5_1280.jpg",
+      "credit": "Pixabay / TeamK"
+    },
+    {
+      "url": "https://pixabay.com/get/g1b094343ed5c7a27bb9596f7d887bb6ab6c3d3f0e3e62974ee4ab5dcc2c6daf7d012eba5113ef2cf34c1ed0e81d6b752b1ac6588c96d85f7bdd7710724375d83_1280.jpg",
+      "credit": "Pixabay / sobima"
+    },
+    {
+      "url": "https://pixabay.com/get/g01ecd01265bb06218bd33e35b07c5c4904f4cb2effd1335f6f94d836247e0cfb378a3a8c8e4dd002d925e091db7a3e2f88f3f3cd479a97291a53e842ab53379d_1280.jpg",
+      "credit": "Pixabay / 00luvicecream"
+    },
+    {
+      "url": "https://pixabay.com/get/ga896b461ae8a443f80b5020783788f7292b1f18a7aa78398124bdcfa39a159b91cd73ab2eb24a2cf65a1a0c30c4de5be1bdfc2e56f74722b8fe22907f82006a6_1280.jpg",
+      "credit": "Pixabay / AlisaDyson"
+    },
+    {
+      "url": "https://pixabay.com/get/gbe026925a5488a7fe279e05c2831ab4569b5cd61bbf19eec448745a889b8dc008c9574e1c3e266a4bf64ce41e312b9605e8a7035726ee1cdad89ef55695bec6e_1280.jpg",
+      "credit": "Pixabay / Tikovka1355"
+    },
+    {
+      "url": "https://pixabay.com/get/g7faec46a7ea04b7626dbf514a5a07533507fbdb9e6a919caff5340b775129a0d734de1c8505531df0a06c76321d159c78b3041907037b710ae8df1bd95db0923_1280.jpg",
+      "credit": "Pixabay / KEAR_770"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20fat%20ginger%20cat%20sitting%20proudly%20in%20the%20stairwell%20of%20an%20old%20Israeli%20apartment%20building%20between%20several%20food%20bowls%2C%20softly%20out%20of%20focus%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20fat%20ginger%20cat%20sitting%20proudly%20in%20the%20stairwell%20of%20an%20old%20Israeli%20apartment%20building%20between%20several%20food%20bowls%2C%20softly%20out%20of%20focus%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20fat%20ginger%20cat%20sitting%20proudly%20in%20the%20stairwell%20of%20an%20old%20Israeli%20apartment%20building%20between%20several%20food%20bowls%2C%20softly%20out%20of%20focus%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / pfreedom",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-13-11-v1.jpg",
+  "tg_message_ids": [
+    2327,
+    2328
+  ],
+  "active_message_id": 2327,
+  "kb": 5
 }

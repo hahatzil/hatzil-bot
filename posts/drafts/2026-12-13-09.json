@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an amateur Israeli football player lying on a muddy pitch holding his leg during warm-up, teammates in mismatched kits around him, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-13-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-13T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g54e166d488a9b9c8a22fa1d662de8f7830fb9fc13b2dedc4932db8ecc533603e9409e6488452fc5a483d69961a7e7638f97445d38961566bee1918d17d215247_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ge684852461b4841f7d78bdfa54c4adafc7b5fd7791c7ffcc12180224af3abbca27f3282d3753bdc2f86fe399704bfe28e2f06492e345705011dfc8d40001652d_1280.jpg",
+      "credit": "Pixabay / bottomlayercz0"
+    },
+    {
+      "url": "https://pixabay.com/get/g93d862a68b471766d2dff63b5fea3686d9d3caabe2cd814647f9bcddc4d1103853c2951c0590e9149a0c60ea09035868c6be017654204162b1609860470a57d4_1280.jpg",
+      "credit": "Pixabay / ThomasWolter"
+    },
+    {
+      "url": "https://pixabay.com/get/g3c39ac8895b5778c5881a8e68a29866e024a7cbff225d8f1eae30249edc87e69c1238983d4c573d62aa9193b25a918c6eb552972b291b6837f9c92d7007bd887_1280.jpg",
+      "credit": "Pixabay / planet_fox"
+    },
+    {
+      "url": "https://pixabay.com/get/g3e714bd5d94166e47b71bb56831c0f84d254d5236a5b14ee3d7817df0ae05248b31cbc4b9c0295d5f0636fbf707afa22d3ee831a8027bc5e1925e4b9bfe01a7e_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/g0aed5e25bfadebaf2340b58d4c2394cdd6ac497eb0c7757f4098dfd0df9ded1d1292cc27d479ea0ad187abaaa4fd64d6b9179cc26d29c351e421a326921c31e7_1280.jpg",
+      "credit": "Pixabay / tookapic"
+    },
+    {
+      "url": "https://pixabay.com/get/g72c718be27d736f76eaaec8daa6fee99762bfe5b631f4e88865d52750d53fceb148b38f9ae9677ccf37d630f44278674980c90a5d5fea209ac1f71d9cf1a0f1b_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gadcc1a3cefff917721416ac317a4687703e107b47726b19dc1928e4edfb0536a10238c5b37595e5874321b7755e7ba9c62ad128bdff07597192334352ef94510_1280.jpg",
+      "credit": "Pixabay / 822640"
+    },
+    {
+      "url": "https://pixabay.com/get/g79b2af0564e97f0c2094e459db1f9cdd179d13e5c3764729da319280d603bf01134564e70af0f7c861170be2d359fee5b89bba14bc91fb7a7a9b2e0954c933da_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc9382d2017548621d416ed66e232948643f493031c766666753cbd5bb4fc9ee25ad5ca30eae773333fa456f3aff170ab_1280.jpg",
+      "credit": "Pixabay / WikiImages"
+    },
+    {
+      "url": "https://pixabay.com/get/g883142d1f9d7a001b7a3e7b45c83cc7ac38abde0338be2c922210f9581e7dca9136f3e7099b5777e980c5bf6eee1731df72fdf5c9371a0a58c3af8f37206a8da_1280.jpg",
+      "credit": "Pixabay / Taimako_Samuel_auta"
+    },
+    {
+      "url": "https://pixabay.com/get/g82a688b1df222f30967e184d3ab67abf829529e6a5f922589dfb800ca7ef42f969dfec729003a746f5b4c283e089f50a_1280.jpg",
+      "credit": "Pixabay / WikiImages"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20amateur%20Israeli%20football%20player%20lying%20on%20a%20muddy%20pitch%20holding%20his%20leg%20during%20warm-up%2C%20teammates%20in%20mismatched%20kits%20around%20him%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20amateur%20Israeli%20football%20player%20lying%20on%20a%20muddy%20pitch%20holding%20his%20leg%20during%20warm-up%2C%20teammates%20in%20mismatched%20kits%20around%20him%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20amateur%20Israeli%20football%20player%20lying%20on%20a%20muddy%20pitch%20holding%20his%20leg%20during%20warm-up%2C%20teammates%20in%20mismatched%20kits%20around%20him%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-13-09-v1.jpg",
+  "tg_message_ids": [
+    2319,
+    2320
+  ],
+  "active_message_id": 2319,
+  "kb": 5
 }
