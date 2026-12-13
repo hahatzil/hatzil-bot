@@ -1,6 +1,6 @@
 {
   "id": "2026-12-13-13",
-  "status": "sent",
+  "status": "published",
   "created": "2026-12-13T08:40:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -28,5 +28,7 @@
     "media": "media/reels/2026-12-13-13-r1.mp4",
     "track": "comedy-awkward-pause.mp3",
     "msg": 2333
-  }
+  },
+  "ig_post_id": "18140822344649277",
+  "published_as": "reel"
 }
