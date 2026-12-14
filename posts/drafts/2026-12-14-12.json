@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli man in a suit wandering alone in a huge multi-level parking garage at night pressing his car key remote, looking at the camera in confusion, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-14-12",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-14T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf7ef364d5fb5326cdd129c840fbcb9ace921a818a96940c608322d3497848a69edd8bacf9c9290c4c3acd01206a0d7fee2095b5dfe04be611212cd35c1a83c80_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g3738ccdd5a597b87e99c151c79881bb344e2cd850da74c309489b0f682f906464c16bbf244ca770521a5e492b0bd2e725433d976c10625b21c8c0bb23f3e5402_1280.jpg",
+      "credit": "Pixabay / 18007684"
+    },
+    {
+      "url": "https://pixabay.com/get/g4a51c814a1f12702cfea8e823cd5504ab696db97601dda09af7d260ff67d4fec1b2b5ff2cc88278e4961563f80c46ca647d20cad4ea87f1cbcc1753d30e11e16_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g43c4996884271f6d5d659b9f5568508532883ea01025a26f031a91599ee7b22e47aa70211ded5a77285f5a3deba66e518a886408d5783dafa81268273decb0a9_1280.jpg",
+      "credit": "Pixabay / DAVID_UNDERLAND"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb2498fb9002d9e08bfb838e5f7fa2beb5672a2162e1bc6568c2b8d88617fa10bb9466c318e9d314cfc00829e16d109bd898306e18be8040182db2a0508000fd_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/gf150ab12e515a4149bbc936357caff9c0b94f101409e42b2721c3016bb5a732401adf8c774701f1f6a18349b284a9a45f8f3bdd41ddb50004d105b4df5795ae9_1280.jpg",
+      "credit": "Pixabay / harutmovsisyan"
+    },
+    {
+      "url": "https://pixabay.com/get/ge4549405cc1c5112eb6581e5f8fafa386d0e2d437bb82455c1e7f8c105e264981bb73462a4f01355c98c1393895c13a56fb503c3a29ca0eb9c51ca1c10ed1182_1280.jpg",
+      "credit": "Pixabay / opollophotography"
+    },
+    {
+      "url": "https://pixabay.com/get/g44d658700a28d8f7330ee0383ef3915fe127a0359b48b1d2e492ff7736c914e00043e55429b2cc6687ade6c4075694d93cbeac8c51ac0da5aeeb91c95d2c904e_1280.jpg",
+      "credit": "Pixabay / FunkyFocus"
+    },
+    {
+      "url": "https://pixabay.com/get/ga6ec2d439b1c59a0b4cf4fc321ee2e78c02f24ccf5cdaea295de6eff3e9cb05a017014ccda0adc0e20e7df8ba35d3748a56fecdd06b69c3f54d0da5634faf2ae_1280.jpg",
+      "credit": "Pixabay / blickpixel"
+    },
+    {
+      "url": "https://pixabay.com/get/gb66e2a594512d6648df13aaee3deca578b90aa1196c3c0f45bad262fb70855af453d5f3fa40131ba06c36d6340d8975faffc30a0bd31c564cf55f2149614d514_1280.jpg",
+      "credit": "Pixabay / LifeOfDapo"
+    },
+    {
+      "url": "https://pixabay.com/get/g8d08ebf1232dd368b2ede41a977bad7fe4b2fc436706799290c2928f6c7a81e78be67958fd4f5b288fe25ea5e33b9f0e504bd5438b8e2ac09b88f12cae77f895_1280.jpg",
+      "credit": "Pixabay / josealbafotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gbbe8b0ad468d4ff3a4cf108556a74d5254b8c0139bd28d157a15d35ba03747404bb6cfef522daa4491078b478d891d6910da7b2fe0c2be64d7681518f48913b7_1280.jpg",
+      "credit": "Pixabay / AlLes"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20a%20suit%20wandering%20alone%20in%20a%20huge%20multi-level%20parking%20garage%20at%20night%20pressing%20his%20car%20key%20remote%2C%20looking%20at%20the%20camera%20in%20confusion%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20a%20suit%20wandering%20alone%20in%20a%20huge%20multi-level%20parking%20garage%20at%20night%20pressing%20his%20car%20key%20remote%2C%20looking%20at%20the%20camera%20in%20confusion%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20a%20suit%20wandering%20alone%20in%20a%20huge%20multi-level%20parking%20garage%20at%20night%20pressing%20his%20car%20key%20remote%2C%20looking%20at%20the%20camera%20in%20confusion%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / wal_172619",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-14-12-v1.jpg",
+  "tg_message_ids": [
+    2370,
+    2371
+  ],
+  "active_message_id": 2370,
+  "kb": 5
 }

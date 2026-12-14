@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli grandmother in her late 70s zooming past on an electric scooter holding a market bag, overtaking a serious cyclist in full professional gear who looks shocked, in a city park, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-14-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-14T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7288671f9a4671684d8c26611e4905315e0cc038a74dd29c5d64413e22dd07ffd4848bd43d7de9f295051dea41072553cc67b18947811bfc0bb01b0699ea037c_1280.jpg",
+      "credit": "Pixabay / Randgruppe"
+    },
+    {
+      "url": "https://pixabay.com/get/gb1238052c102a2e0295bdf93d54804db483dfa7b2f927902a463dc6894c48efad2e487907bbc760f8521b3a3023b5e6d2bad106bae554aac15a2efee72498a32_1280.jpg",
+      "credit": "Pixabay / LAZERKONG"
+    },
+    {
+      "url": "https://pixabay.com/get/g1b1359f7730b9f3d6247ff156a3486e52d2cefcd57d7bb452f4b3b8382b5e767f39277d91144d9c0aff548381ccd2b11b2165873f5dc1678fbb5bded5a9389f6_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g8c4c1580dadadf821443be0a4bb1b0c77eabe8680acb727beaae556f5cab3afceebd5ee7d827c169e507580d69607e3b56d2f227243a40bbe8e61d95328aa1d4_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g06543ea3c68567b86254d2501999112f529b6207e310b0b24f1c069909b034e71493f53cd10ad5aaf5014c467d515ef0b3971f93cd8aacebe293c79a9632d636_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g9b893125e5285479d8508bea3182c6e82a57ad864043db42a04389af92a1fd12fcf9d04a6edef3c90b03103dd4705942cab272d2023bd58b7e44408dd1128d8e_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/g2fc88816792454a7dc54c2949feaa18e1feab6d17193d35b78ce9f3a793f92836dd7f5cf3b4187454ba400a66d3bb9b96b41af3ae0294cde51c07f980ff8e083_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/g859edad15f10c5934f3ce3a8e10a1590bd2263f7ac4766ffe02e8a26d9190b94f76e0dca7bca223d59a65973bb69e91e12ae20278f65d7f9b0375d0a26f945f4_1280.jpg",
+      "credit": "Pixabay / Trinity_Elektroroller"
+    },
+    {
+      "url": "https://pixabay.com/get/g602cad5717e83a194ce197a5e4480fe1e98e36e46025f00322035048144a84ba92c92060e4b2b1174de3599b8238a8fb1e665cb76c03009fb769f9afaa6c5395_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g4a2db057867026a1fcf9331b5b7bab17565461651539c12742573a19239505960a7875d11c210fb533437fda288a1f200c3384c3dba0413d222b179d82d0c998_1280.jpg",
+      "credit": "Pixabay / ahmetyuksek"
+    },
+    {
+      "url": "https://pixabay.com/get/gfa0a940485b27269a3dcedc3daffaba89e0055985a1b66ea3f6db5bfa54b375422b15dffc77f56215e90effbbc84723357aee3c30cd913033561d30a6c5e123c_1280.jpg",
+      "credit": "Pixabay / Tho-Ge"
+    },
+    {
+      "url": "https://pixabay.com/get/g496833de8eae6e1e62d53f79ca6abd77f46c198067f20d57b631f94c98048c71dcbe20e22c8e153560d8e1dd4f423d7940cd0a6545f1e2d0f70b36679de607ba_1280.jpg",
+      "credit": "Pixabay / ahmetyuksek"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20grandmother%20in%20her%20late%2070s%20zooming%20past%20on%20an%20electric%20scooter%20holding%20a%20market%20bag%2C%20overtaking%20a%20serious%20cyclist%20in%20full%20professional%20gear%20who%20looks%20shocked%2C%20in%20a%20city%20park%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20grandmother%20in%20her%20late%2070s%20zooming%20past%20on%20an%20electric%20scooter%20holding%20a%20market%20bag%2C%20overtaking%20a%20serious%20cyclist%20in%20full%20professional%20gear%20who%20looks%20shocked%2C%20in%20a%20city%20park%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20grandmother%20in%20her%20late%2070s%20zooming%20past%20on%20an%20electric%20scooter%20holding%20a%20market%20bag%2C%20overtaking%20a%20serious%20cyclist%20in%20full%20professional%20gear%20who%20looks%20shocked%2C%20in%20a%20city%20park%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Randgruppe",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-14-07-v1.jpg",
+  "tg_message_ids": [
+    2356,
+    2357
+  ],
+  "active_message_id": 2356,
+  "kb": 5
 }

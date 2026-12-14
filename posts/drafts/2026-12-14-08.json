@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a dark theater audience during a play, dozens of faces lit by bright phone screens, one woman looking up at the camera caught in the act, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-14-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-14T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8dcdc64be12ce3d3de0e0a9b1209bcfdc34a696fb16bfb86b24980b836bf6d4a8c5c0a021ed7d96f036a6b5b3fc7ecdc5bb3abe80269103f2ba2dd79a7cdd6c4_1280.jpg",
+      "credit": "Pixabay / crystal710"
+    },
+    {
+      "url": "https://pixabay.com/get/gd4ac47bb5b302e1fc216b854530f00a619f8fa6e56536ea8446da4b5eb91c5b3a480dd07aa4ec27e5668cf97ca1fa4119d6fa7416ecb2d579d09190e97325ea4_1280.jpg",
+      "credit": "Pixabay / x-readingman"
+    },
+    {
+      "url": "https://pixabay.com/get/gda33d49b954323cb4b19adc9278a858714e2bd6af3b5eb288bcabd99e1989e0eea8e4ab227febbea1823e554dff6c7b5ce3cc4188277f192363a47a45e1e2c7a_1280.jpg",
+      "credit": "Pixabay / juergen-polle"
+    },
+    {
+      "url": "https://pixabay.com/get/gd81abac4a91246029a20810fa4596cf74ef81e3bf4ffb40121b873a45aaec540f070a9133c129ada43b76000516ec0ce14cecfbcab15df842f16d59a83b6d451_1280.jpg",
+      "credit": "Pixabay / imaginacioncreativos"
+    },
+    {
+      "url": "https://pixabay.com/get/gb0421ab7cd807a79f169b7a906c75fa8b9ff6d0ba3ba02815bc15ac45e674f94e53119984be429cffc8d6bce3f8678d47f2bc19bee73f4f38b123c724f31b951_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g5b947de9685f1d7239270024de0e96ec848ede21546f49b0bb7ca27a5cd2a9e70dae1c6348db31b28c1e874fec11abe17ee6d34378775841c8d2b24251d355bf_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/g5ae54e7319f6372a792161584f4a4da1e9a9d420533a684435f65f62b01aa48ac2746473cace138f1f4927b9ea735d5bcf312eb0a3ff8b8d12e8f126fdebd7cd_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gd8a6aca23de4e322b98e93c535bcefc7e82724e7be4a940dfa790498c64e2c463444afa62c148f854cd5092334c2e9164d2f737c14e93c812f869557d452706e_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/g9001b07f9f6048bcb11f27831da9678f36fff96bfd51339eb2faf2b49e2f4ecd3f03142423d12e9c67155b43c9c08603b8ee7bbc1d7020d2058222255632ede8_1280.jpg",
+      "credit": "Pixabay / igorovsyannykov"
+    },
+    {
+      "url": "https://pixabay.com/get/g89950c646f1a15850a658be94ea6f243f2117f5161bf075f9f599aa078c0066948f80ff10a6660bb90382ecc57b495b720344bbb3a45aa3821551b7e073bb507_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g58890b0de12981375556b24c8fe70a4c6f858c7a662ae1e6f591f03c76d4045fe85822a9a0cd2be7b4951de72ed83ce8ca795ba724789f6f02b34e0fd9b2935d_1280.jpg",
+      "credit": "Pixabay / MartinPhotography"
+    },
+    {
+      "url": "https://pixabay.com/get/g29ec9d2b9fb6a492895edf650c7bbacfd0476805de061b6974aa954fcc94f82a7c0791d57e1107c46a5ea33be00acccc9d2c5e3993db24d3c52e93ef70ac14fa_1280.jpg",
+      "credit": "Pixabay / MartinPhotography"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20dark%20theater%20audience%20during%20a%20play%2C%20dozens%20of%20faces%20lit%20by%20bright%20phone%20screens%2C%20one%20woman%20looking%20up%20at%20the%20camera%20caught%20in%20the%20act%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20dark%20theater%20audience%20during%20a%20play%2C%20dozens%20of%20faces%20lit%20by%20bright%20phone%20screens%2C%20one%20woman%20looking%20up%20at%20the%20camera%20caught%20in%20the%20act%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20dark%20theater%20audience%20during%20a%20play%2C%20dozens%20of%20faces%20lit%20by%20bright%20phone%20screens%2C%20one%20woman%20looking%20up%20at%20the%20camera%20caught%20in%20the%20act%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / crystal710",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-14-08-v1.jpg",
+  "tg_message_ids": [
+    2358,
+    2359
+  ],
+  "active_message_id": 2358,
+  "kb": 5
 }

@@ -49,7 +49,67 @@
   ],
   "ai_prompt": "an empty dentist chair in a bright clinic, the lamp switched on, softly out of focus, no people",
   "id": "2026-12-14-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-14T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf38ad1d4ae755a12258251f1b00da8de9bc700718ba7db53bd63bcd171ffe8539f2766e79fa9ad5973f69d7c7935f87e787d7fd219ba8353500e806544968a61_1280.jpg",
+      "credit": "Pixabay / drshohmelian"
+    },
+    {
+      "url": "https://pixabay.com/get/gb7e69e1c6c6a3b11192f85341f9be0c2e56b93e93c650b50ca4a340d57945fcb3a206b6d1b2e5c15a0cac8988c87fd34b5468a03151ee8c7af72860c8ea375ca_1280.jpg",
+      "credit": "Pixabay / juancarlospacheco"
+    },
+    {
+      "url": "https://pixabay.com/get/g06454d8bca204baf91925975e6a57e027e3ba3d86f7fcb0f13b79cf5b55bae264c94ea6185fb11c155647d436f0c6a6f452ce1f35dd4e8de7ff257c9b8550897_1280.jpg",
+      "credit": "Pixabay / ArtisticOperations"
+    },
+    {
+      "url": "https://pixabay.com/get/g8b07da9199db813ce0120a25747a8c8c84917f885aabfe39c0565d95f1f4c99f29a8865afbab3f4f4315e1188fb7c055e2807beb4dcacd9d0014f9521858f3a8_1280.jpg",
+      "credit": "Pixabay / DarkoStojanovic"
+    },
+    {
+      "url": "https://pixabay.com/get/g1f84c47aa6b7ad06e9b1a51a0506a1f82e51865d43c142c5e1f259562baf996a8720cf75c4475b83e62debc2b81281ea6837c460279b0bc49a97faaa06eba8ef_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g36b9a7c2bbd02f14b77b143620c9101036655af0b7c5a275a63a09a37e19e48141de01cdfbe22203c8f8d04893b826cda89ab57c3c28754590f3f9bd7d96c381_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g38b3846504425fb3496d5fb514a4f680b378389656562c5750cab2be8b2a74ba131652677e0188a38d4b51ae5357c3568b47e20ae8c7681bf4f69a9dace17dbc_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g58366774fbb354d95815a23863dc848c3a7940ac7fd5e41356443ba5a6a9d667858e9b45460f0b6d3e5f48627764b72b022f0e761f6c340502a7c7981b5002a2_1280.jpg",
+      "credit": "Pixabay / Movidagrafica"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20dentist%20chair%20in%20a%20bright%20clinic%2C%20the%20lamp%20switched%20on%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20dentist%20chair%20in%20a%20bright%20clinic%2C%20the%20lamp%20switched%20on%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20empty%20dentist%20chair%20in%20a%20bright%20clinic%2C%20the%20lamp%20switched%20on%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / drshohmelian",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-14-11-v1.jpg",
+  "tg_message_ids": [
+    2368,
+    2369
+  ],
+  "active_message_id": 2368,
+  "kb": 5
 }

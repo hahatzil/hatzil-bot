@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a group of Israeli tech employees crammed into a meeting room, a whiteboard behind them with the words crossed out, one of them looking at the camera in despair, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-14-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-14T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g0be568e871ca634a7cf55457e02bef48c1f067d22e02593c9f780bf2cd90c6321720319391badad5c796f390fcbfc37d3458a6a47662ef92f4824b642a531f5b_1280.jpg",
+      "credit": "Pixabay / This_is_Engineering"
+    },
+    {
+      "url": "https://pixabay.com/get/ge248e1d34fce37c90d7f5f334156dd6776b63f42f8ecda2eaec81389617e4bdc5fedd378229457522d197cf8754c6e0419156f258469ff30d104f73f51e3b101_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gb6d665e40e2cf908932bd95b21e1529c2e48ab36f76bcb96b357e7b61a4585c8ad052a4816c8d2fcdbc57f063ebff8d428a0feb1e6d48f2e6e6aea3e7cccec21_1280.jpg",
+      "credit": "Pixabay / uh_yeah_20101995"
+    },
+    {
+      "url": "https://pixabay.com/get/g39b67fba9ec7a2a395b033c148b5848f3851429bbeccc0e82aab4a2f262dc02bd0224d2564dd74d8fbd2b94108ea5a35df67f30eaff890dab7454e77212a5e44_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gb8105d284f9b1aa9912bce694a61365f7e348771f5c1aca28a4a215adf8ccd3290e943b7a2086cb17b94d7ed91c5705799176098f719fb761df107e028b68f70_1280.jpg",
+      "credit": "Pixabay / davscokno"
+    },
+    {
+      "url": "https://pixabay.com/get/g74847f3dc1c71a4673b8cf047a8a6b2f321ba9445be593e9430f44a037756e54196f6d8c73ebb348c3ceb2257e96a9c9a39aa612ed9be3577b4744f00dd7aa52_1280.jpg",
+      "credit": "Pixabay / Shlomaster"
+    },
+    {
+      "url": "https://pixabay.com/get/g82a180503fa164b5aecc0d9d6a919720de573e6516f2fc43bb8d2f64b5900ef872e8c9b99ff791360d5e83ede87b4b75f11a54ed5dac6134de452046bbb17843_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g3877dacd4c71887ab8ff119a5d9de21b6cc9bc74979d89e5339895e0f72acc205621bb72a4245c8dc4957a70eaf621e63751ec40524a6a66e843c293fb9cafa9_1280.jpg",
+      "credit": "Pixabay / u_bb5pp3oyar"
+    },
+    {
+      "url": "https://pixabay.com/get/g9d6083eec633de2f46928f8972ff3daae8edb07f92555f334e87b3128ca45ac1fc731dc1c1b465bb331f8b9a88d6d4047dd6f3f0a7ae7a91d5756e4f765bac36_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g4428170046268bed62e034d55ac6f8b2267274035b8b1cca0268c02ff2f8f8af736429bf34b6be2b85b711edcb53e14a613c66e1c394b39ccaa363c76e87f41d_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gb238ed99a0a754af415a0badb2753fc880df4144bdb1b8695fdfe3aa2326b04dcb83a247b4510c2b278c9a73449cde5bf42786d48b7b0fcdb122779a5e0235fc_1280.jpg",
+      "credit": "Pixabay / u_w24h9b9v3p"
+    },
+    {
+      "url": "https://pixabay.com/get/g7260fcff838d24aea4a58101d077a97f02c4f480bf3c0c44134b949c1a68ae2a5d34e23cf9036566415f8c27fdad924bb9f7b4ae4271a7c1c2bf3e8074d1bc03_1280.jpg",
+      "credit": "Pixabay / Pitsch"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20group%20of%20Israeli%20tech%20employees%20crammed%20into%20a%20meeting%20room%2C%20a%20whiteboard%20behind%20them%20with%20the%20words%20crossed%20out%2C%20one%20of%20them%20looking%20at%20the%20camera%20in%20despair%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20group%20of%20Israeli%20tech%20employees%20crammed%20into%20a%20meeting%20room%2C%20a%20whiteboard%20behind%20them%20with%20the%20words%20crossed%20out%2C%20one%20of%20them%20looking%20at%20the%20camera%20in%20despair%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20group%20of%20Israeli%20tech%20employees%20crammed%20into%20a%20meeting%20room%2C%20a%20whiteboard%20behind%20them%20with%20the%20words%20crossed%20out%2C%20one%20of%20them%20looking%20at%20the%20camera%20in%20despair%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / This_is_Engineering",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-14-09-v1.jpg",
+  "tg_message_ids": [
+    2360,
+    2361
+  ],
+  "active_message_id": 2360,
+  "kb": 5
 }
