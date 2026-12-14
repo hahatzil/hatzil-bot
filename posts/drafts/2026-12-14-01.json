@@ -1,6 +1,6 @@
 {
   "id": "2026-12-14-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-14T07:45:00+02:00",
   "story_url": "https://www.israelnationalnews.com/news/437798",
   "headline": "החשמל יתייקר בינואר ב-2.17%; תושב פתח תקווה נשבע לחסוך, ונזכר באמצע ישיבה שהשאיר את הדוד דולק מאתמול",
@@ -13,5 +13,81 @@
     "man video call"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his early 40s in a button-up shirt and pajama pants sitting at a cramped home desk during a video call, suddenly clutching his forehead with a horrified realization, half-rising from his chair, glancing toward the camera mid-motion, not posing. Laptop with a grid of tiny faces in front of him, and on the hallway wall behind him the classic red-lit water heater switch glowing, a towel hanging on the door, a mug of cold coffee on the desk. Harsh direct on-camera flash mixed with cold daylight from a window and a weak desk lamp, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his early 40s in a button-up shirt and pajama pants sitting at a cramped home desk during a video call, suddenly clutching his forehead with a horrified realization, half-rising from his chair, glancing toward the camera mid-motion, not posing. Laptop with a grid of tiny faces in front of him, and on the hallway wall behind him the classic red-lit water heater switch glowing, a towel hanging on the door, a mug of cold coffee on the desk. Harsh direct on-camera flash mixed with cold daylight from a window and a weak desk lamp, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g4c1f6a483abd55febc1ba223a41024684ef5d03057f6eb81cede8bd854ecf8ce2365819253182cd68f224301d68ae86d72087fcea0a694383df0169c0b910465_1280.jpg",
+      "credit": "Pixabay / Alexandra_Koch"
+    },
+    {
+      "url": "https://pixabay.com/get/g8ec9e8cbd43bbbbb3dae59e9ec1dbbe3a273892743333aa2c67a9c848b44f44a4a451dc88619fa205ee0419f4b42571adbe1571819fbf55d37071784a5897f8f_1280.jpg",
+      "credit": "Pixabay / semihnural"
+    },
+    {
+      "url": "https://pixabay.com/get/g58fd1f0656ca5bd1f730d02c6efb06774925aa1accdf74f95b5bd5464e07346e5847fe30879f7a842e4fc8576188d4cb72bc5ca32b02c56f51c8827bf43c9c74_1280.jpg",
+      "credit": "Pixabay / twg_theworldgrad"
+    },
+    {
+      "url": "https://pixabay.com/get/g51a01ea2631a4fa52fd8941b96edd65c164e1d2b6bc35e4e014968d38c51f631c4b80064b8e2342ea7fddbad1d959b5b663b5887d559587ca9f20be0e1eded6c_1280.jpg",
+      "credit": "Pixabay / tommyzwartjes"
+    },
+    {
+      "url": "https://pixabay.com/get/g74842fd243b48036395a4de340a92790db22e2eadc58414838eec1351426837efae53c6f52439d76ebf55fd54f6c4ff860f1c5fd6bb7e24717b1935835c44f16_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/g3d2dd9832fe610e6ff1c54dda43a05568e21ed675fb375879363c2aa00e514b7ac0969796d5ed47846903aff66c2887fa86966c6cfcdb7c8d8d8cd656beb54b7_1280.jpg",
+      "credit": "Pixabay / u_0g8jlojnaj"
+    },
+    {
+      "url": "https://pixabay.com/get/g194976dbff9b72726199042cef72f63eacefd4b023fc0539c8acd53fc4c7477a60fd28ba625baa86f9d6022afd9ec92819cdde49a0c1f453dc57b523795f93ea_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g4d93a8fc6b60bd4f7115ebc578e01030147356f49b0c89792146b0776368286f8bee684d0e30590c11c9c97dd25961a45d02ba9f60a8f897849b81f477061d9b_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/ge14bcf4110a487a07ba4aabb8e5a1d87c81d77384151079e38d7ef57e0f24e3e4a20f107e710bb0be89d744537afb12122177135045bb41b910248bcd0c81a80_1280.png",
+      "credit": "Pixabay / Ayajiw"
+    },
+    {
+      "url": "https://pixabay.com/get/gd1e945056135fc4a780ef2c15e6f0a1d668b7119b10f296ea0276d57d847c2e760394a8c8641f9815a6d5f5a8c0c68c78244146b07bb3e732e15bc3968e4c8d9_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/ge91b7a432c41e06ef2a5ce54f40c1a23915463db6d9fed4a7f8f958dd14a53759331d01b0ec2aefa373d8ee5de82335bd5dfe451c5f82c0888799acf11244217_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g5f8002d950c119e7eee84caaecfdc0a7474e074f252c7048e8effdcd19fc27ea5fd831c9a2468f2601336dcae6e28fdf1b4d68c7beb72bc91a19dcb6bc012e51_1280.jpg",
+      "credit": "Pixabay / Sdbtyyy"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2040s%20in%20a%20button-up%20shirt%20and%20pajama%20pants%20sitting%20at%20a%20cramped%20home%20desk%20during%20a%20video%20call%2C%20suddenly%20clutching%20his%20forehead%20with%20a%20horrified%20realization%2C%20half-rising%20from%20his%20chair%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Laptop%20with%20a%20grid%20of%20tiny%20faces%20in%20front%20of%20him%2C%20and%20on%20the%20hallway%20wall%20behind%20him%20the%20classic%20red-lit%20water%20heater%20switch%20glowing%2C%20a%20towel%20hanging%20on%20the%20door%2C%20a%20mug%20of%20cold%20coffee%20on%20the%20desk.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20cold%20daylight%20from%20a%20window%20and%20a%20weak%20desk%20lamp%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2040s%20in%20a%20button-up%20shirt%20and%20pajama%20pants%20sitting%20at%20a%20cramped%20home%20desk%20during%20a%20video%20call%2C%20suddenly%20clutching%20his%20forehead%20with%20a%20horrified%20realization%2C%20half-rising%20from%20his%20chair%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Laptop%20with%20a%20grid%20of%20tiny%20faces%20in%20front%20of%20him%2C%20and%20on%20the%20hallway%20wall%20behind%20him%20the%20classic%20red-lit%20water%20heater%20switch%20glowing%2C%20a%20towel%20hanging%20on%20the%20door%2C%20a%20mug%20of%20cold%20coffee%20on%20the%20desk.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20cold%20daylight%20from%20a%20window%20and%20a%20weak%20desk%20lamp%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2040s%20in%20a%20button-up%20shirt%20and%20pajama%20pants%20sitting%20at%20a%20cramped%20home%20desk%20during%20a%20video%20call%2C%20suddenly%20clutching%20his%20forehead%20with%20a%20horrified%20realization%2C%20half-rising%20from%20his%20chair%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Laptop%20with%20a%20grid%20of%20tiny%20faces%20in%20front%20of%20him%2C%20and%20on%20the%20hallway%20wall%20behind%20him%20the%20classic%20red-lit%20water%20heater%20switch%20glowing%2C%20a%20towel%20hanging%20on%20the%20door%2C%20a%20mug%20of%20cold%20coffee%20on%20the%20desk.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20cold%20daylight%20from%20a%20window%20and%20a%20weak%20desk%20lamp%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Alexandra_Koch",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-14-01-v1.jpg",
+  "tg_message_ids": [
+    2343,
+    2344
+  ],
+  "active_message_id": 2343,
+  "kb": 5
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-14-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-14T07:49:00+02:00",
   "story_url": "",
   "headline": "אם מקריית אונו שלחה את בנה הביתה עם 11 קופסאות אוכל; היא דורשת שיחזיר 14",
@@ -13,5 +13,81 @@
     "leftovers plastic boxes"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. A young Israeli man in his late 20s standing in the doorway of his parents' apartment, struggling to balance a wobbling tower of mismatched plastic food containers filled with rice, schnitzel and salads, a foil-wrapped cake on top, glancing toward the camera mid-motion, not posing. Behind him his mother in her early 60s with reading glasses on her head is pushing one more container onto the pile and holding up three fingers, a cluttered hallway with family photos, a shoe rack and a mezuzah on the doorframe. Harsh direct on-camera flash mixed with warm yellow hallway bulb, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. A young Israeli man in his late 20s standing in the doorway of his parents' apartment, struggling to balance a wobbling tower of mismatched plastic food containers filled with rice, schnitzel and salads, a foil-wrapped cake on top, glancing toward the camera mid-motion, not posing. Behind him his mother in her early 60s with reading glasses on her head is pushing one more container onto the pile and holding up three fingers, a cluttered hallway with family photos, a shoe rack and a mezuzah on the doorframe. Harsh direct on-camera flash mixed with warm yellow hallway bulb, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g5c215a01f0e7fbb5c721b63aa8f9e240e1371f663e64fe1a1fb817bebef336893f728af8ae807cae3b09dcde2e56093ebf7a5d8c59d820ffc389912d5136be1d_1280.jpg",
+      "credit": "Pixabay / Hans"
+    },
+    {
+      "url": "https://pixabay.com/get/g5ece2adb3a469109f70c98a39583961a8f4af60b10fae95146855d9df68aab4cfad8bd8fec144fe2db03c7f39e0972f7_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g316d11950012ccdc8e08a48ca3ad5cbd10b03ac36884edf2bb38737e403115bcb6423ee7e2aa82e21b00f2994f7ee91b7e00eb32cfaad43296675b2f7aada571_1280.jpg",
+      "credit": "Pixabay / shinichi4849"
+    },
+    {
+      "url": "https://pixabay.com/get/g79c7ab819ee6d10d246543cf6096e26dd456d1f0642ca722d414383da883b61b19b15965bd3c73afd9498bc7d5b5fa9db033dfb5d1791c21bfb363d6fa8aaaf5_1280.jpg",
+      "credit": "Pixabay / jackmac34"
+    },
+    {
+      "url": "https://pixabay.com/get/gcd34a6177687e8bcdfb682e5759164986e17c49b9cd2f2d0ba0003cada0627086c363dfa618b48a27afd29ef657d0c8211ec1a0ba05a77042a6c85a3464b14d0_1280.jpg",
+      "credit": "Pixabay / AdinaVoicu"
+    },
+    {
+      "url": "https://pixabay.com/get/g175002040a3372a16d5f5ba66af124ec63ccb86752c2cdded50229447cd8fa7374b957d96f26cd96505884b4a5cb7c77c5c6efc027d19f448ef734df473828ff_1280.jpg",
+      "credit": "Pixabay / eak_kkk"
+    },
+    {
+      "url": "https://pixabay.com/get/g0209da430cc1b57f10d63b638e627922a9745ef7cdd34594508c168a5be585388a2e3879a37a19e72ea105ded9647efcdfeb714109ffaac5e2c2ea07c147d3d7_1280.jpg",
+      "credit": "Pixabay / WOKANDAPIX"
+    },
+    {
+      "url": "https://pixabay.com/get/g3c5d4eb5b904216333e4556b2ad98b881c1e0c6044d04812950cf675231cea58c15a8221938190b62e879a5271646e05545fd47a0f45e4fccb8add4f9ccdfaf5_1280.jpg",
+      "credit": "Pixabay / 1Anna1"
+    },
+    {
+      "url": "https://pixabay.com/get/gd9b2bb2b6e4afe43aeb6612b9a22a2699ba0855ade9066b7883dc0d3384acba24c72847f970fc28484cfb0bacb22596570e2107e432d5e8b031e5d14d40b7239_1280.jpg",
+      "credit": "Pixabay / FeeLoona"
+    },
+    {
+      "url": "https://pixabay.com/get/gb0a10ff92f292704495e90c9efed3eb825af414e1ac24a2b5fd85b8a623033bd70b7ee2a07876024182adf667eb3a6df884f1e12a2c6a19c07a14d9a1331546b_1280.jpg",
+      "credit": "Pixabay / ds_30"
+    },
+    {
+      "url": "https://pixabay.com/get/g6963b530b17dbc4cdd9cffa5ac644a398d5e4bcb92c104f3d0386c8e3ddf2ea4abe4d78ec18fcd86b847976d3916ac85e9f8d28afb0d95086b10a47aa0b1645a_1280.jpg",
+      "credit": "Pixabay / suessmoments"
+    },
+    {
+      "url": "https://pixabay.com/get/g5325849aab03385d865232fd4630fcabb1543f05330cbea67c4e7a66b113af16e0855db346c8e82ebace0688fc60a8fa3750b9d60737b25368b48f3c1f882e39_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20young%20Israeli%20man%20in%20his%20late%2020s%20standing%20in%20the%20doorway%20of%20his%20parents%27%20apartment%2C%20struggling%20to%20balance%20a%20wobbling%20tower%20of%20mismatched%20plastic%20food%20containers%20filled%20with%20rice%2C%20schnitzel%20and%20salads%2C%20a%20foil-wrapped%20cake%20on%20top%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20his%20mother%20in%20her%20early%2060s%20with%20reading%20glasses%20on%20her%20head%20is%20pushing%20one%20more%20container%20onto%20the%20pile%20and%20holding%20up%20three%20fingers%2C%20a%20cluttered%20hallway%20with%20family%20photos%2C%20a%20shoe%20rack%20and%20a%20mezuzah%20on%20the%20doorframe.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20warm%20yellow%20hallway%20bulb%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20young%20Israeli%20man%20in%20his%20late%2020s%20standing%20in%20the%20doorway%20of%20his%20parents%27%20apartment%2C%20struggling%20to%20balance%20a%20wobbling%20tower%20of%20mismatched%20plastic%20food%20containers%20filled%20with%20rice%2C%20schnitzel%20and%20salads%2C%20a%20foil-wrapped%20cake%20on%20top%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20his%20mother%20in%20her%20early%2060s%20with%20reading%20glasses%20on%20her%20head%20is%20pushing%20one%20more%20container%20onto%20the%20pile%20and%20holding%20up%20three%20fingers%2C%20a%20cluttered%20hallway%20with%20family%20photos%2C%20a%20shoe%20rack%20and%20a%20mezuzah%20on%20the%20doorframe.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20warm%20yellow%20hallway%20bulb%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20young%20Israeli%20man%20in%20his%20late%2020s%20standing%20in%20the%20doorway%20of%20his%20parents%27%20apartment%2C%20struggling%20to%20balance%20a%20wobbling%20tower%20of%20mismatched%20plastic%20food%20containers%20filled%20with%20rice%2C%20schnitzel%20and%20salads%2C%20a%20foil-wrapped%20cake%20on%20top%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20his%20mother%20in%20her%20early%2060s%20with%20reading%20glasses%20on%20her%20head%20is%20pushing%20one%20more%20container%20onto%20the%20pile%20and%20holding%20up%20three%20fingers%2C%20a%20cluttered%20hallway%20with%20family%20photos%2C%20a%20shoe%20rack%20and%20a%20mezuzah%20on%20the%20doorframe.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20warm%20yellow%20hallway%20bulb%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Hans",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-14-05-v1.jpg",
+  "tg_message_ids": [
+    2351,
+    2352
+  ],
+  "active_message_id": 2351,
+  "kb": 5
 }

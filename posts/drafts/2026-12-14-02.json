@@ -1,6 +1,6 @@
 {
   "id": "2026-12-14-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-14T07:46:00+02:00",
   "story_url": "https://www.ynetnews.com/real-estate/article/bkyb1vobme",
   "headline": "121 רשויות ביקשו לייקר את הארנונה מעבר להצמדה; עירייה במרכז נימקה את הבקשה בעלויות הכנת הבקשה",
@@ -13,5 +13,81 @@
     "tax bill envelope"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. A middle-aged Israeli municipal clerk with reading glasses on a cord sitting behind a desk buried under towering stacks of thick binders and folders, proudly pressing a rubber stamp onto a fat bound document, glancing toward the camera mid-motion, not posing. Behind him a dusty municipal office with a wall calendar, a wilting plant, a whiteboard full of arrows and a coffee urn on a filing cabinet. Harsh direct on-camera flash mixed with flickering fluorescent office light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. A middle-aged Israeli municipal clerk with reading glasses on a cord sitting behind a desk buried under towering stacks of thick binders and folders, proudly pressing a rubber stamp onto a fat bound document, glancing toward the camera mid-motion, not posing. Behind him a dusty municipal office with a wall calendar, a wilting plant, a whiteboard full of arrows and a coffee urn on a filing cabinet. Harsh direct on-camera flash mixed with flickering fluorescent office light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g174480793bb089d28339dd376da168cd4f31ef57eff99f92027f4908627e127de21c78ac0e75c64a28cbf77587d6fedbec4034370a0ea4bafee4a620661ac36a_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g252d9bbc207692f396184ca5f8b6f232488a84f2d9f951e942929a93224157455d28ec3e521bba60c9c4ec162abd74d6_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/ga1cdf6e28e4d0352a7b6a6311dd843b4f52a3f9dfb50fa2e60ed4b12313e44039ce3eba688da73deee0f6511798b82e52d6c7164e4d80e09160c2a24718f4060_1280.jpg",
+      "credit": "Pixabay / rdelarosa0"
+    },
+    {
+      "url": "https://pixabay.com/get/g802617b57aa3da67562c0cbfb9108df1663f1498657f14f0ea5655dcdf0501b670daa6be909c6a14cb9e8d29b842500e9eb7db5ea3e84f2dce4d8ccd93966a30_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/ge878221f2ae1025c3545a86d1477b718650906a4af9de8969dbd68b445d76099e8d21616df6665d9dc1762fff9445c5c45a71472f7ed9708fd917488a061ffff_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g02517f841b2d1aeec5236677350ed9ac75d2d5f9df9b59b99e1c85dd9fa3903a1ae75fb76854e1adaf1a3edff95b6a4ae2b34a0ff92994316d29861eb1aa839a_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g9a0087cb559fe7fc2b6dbcd966642956a8a4b5f1e48b8e47e53ed2472a4e7f464128f6081945772a0ffd2905bbee105f189b3a6038ceb0c9ac7d7bfb04389726_1280.jpg",
+      "credit": "Pixabay / myrfa"
+    },
+    {
+      "url": "https://pixabay.com/get/g429f802c66bbbc2045eb364859b1e5b13f29d1cd35e3ba728b2b540a18192ecd916b9f516ecd7cf05b0eb8cf0b5282d3_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/g763e3978d40d7d557429df5eb8804653d6cb507b8ab74ca1b00ddb6bde9b3665244d16561925f997e2624c7d982a8289c103cdb67c211ec9b84b6543cde03fe2_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/gc47135c9b864a418744e90816dae4c961cc944fd3b07333d9f4243f93fa02dc0fb784953c429844d321eef9afee5939a75014be671a67cc3fa6144797d9155aa_1280.jpg",
+      "credit": "Pixabay / RosZie"
+    },
+    {
+      "url": "https://pixabay.com/get/g6830e2cb4fdcc648785462b80d7a2fcf66f2e401ecf2a1012932421f245fee914a0a86b4495f54d4c81e401f76556b380ed237305baade41d6ed647b3d1e4b63_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g924812859d01f152849abba5c0df11a034840c146192d6584c457cfd20d146bd9b1fe1633d88983b0485a23ecf31fade9c8647e728ad9b8aa96ced8baafe9c6a_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20middle-aged%20Israeli%20municipal%20clerk%20with%20reading%20glasses%20on%20a%20cord%20sitting%20behind%20a%20desk%20buried%20under%20towering%20stacks%20of%20thick%20binders%20and%20folders%2C%20proudly%20pressing%20a%20rubber%20stamp%20onto%20a%20fat%20bound%20document%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20a%20dusty%20municipal%20office%20with%20a%20wall%20calendar%2C%20a%20wilting%20plant%2C%20a%20whiteboard%20full%20of%20arrows%20and%20a%20coffee%20urn%20on%20a%20filing%20cabinet.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20flickering%20fluorescent%20office%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20middle-aged%20Israeli%20municipal%20clerk%20with%20reading%20glasses%20on%20a%20cord%20sitting%20behind%20a%20desk%20buried%20under%20towering%20stacks%20of%20thick%20binders%20and%20folders%2C%20proudly%20pressing%20a%20rubber%20stamp%20onto%20a%20fat%20bound%20document%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20a%20dusty%20municipal%20office%20with%20a%20wall%20calendar%2C%20a%20wilting%20plant%2C%20a%20whiteboard%20full%20of%20arrows%20and%20a%20coffee%20urn%20on%20a%20filing%20cabinet.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20flickering%20fluorescent%20office%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20middle-aged%20Israeli%20municipal%20clerk%20with%20reading%20glasses%20on%20a%20cord%20sitting%20behind%20a%20desk%20buried%20under%20towering%20stacks%20of%20thick%20binders%20and%20folders%2C%20proudly%20pressing%20a%20rubber%20stamp%20onto%20a%20fat%20bound%20document%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20a%20dusty%20municipal%20office%20with%20a%20wall%20calendar%2C%20a%20wilting%20plant%2C%20a%20whiteboard%20full%20of%20arrows%20and%20a%20coffee%20urn%20on%20a%20filing%20cabinet.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20flickering%20fluorescent%20office%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / stevepb",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-14-02-v1.jpg",
+  "tg_message_ids": [
+    2345,
+    2346
+  ],
+  "active_message_id": 2345,
+  "kb": 5
 }
