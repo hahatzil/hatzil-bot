@@ -55,7 +55,9 @@ def make_version(d, new_image=None, reuse_source=False):
     src.write_bytes(img)
     v = d.get("version", 0) + 1
     rel = f"media/{d['id']}-v{v}.jpg"
-    if d.get("layout") in ("collage", "social", "tv", "clip", "listing", "fridge"):
+    if d.get("layout") == "news":
+        render.render_news(d, img, config.ROOT / rel)
+    elif d.get("layout") in ("collage", "social", "tv", "clip", "listing", "fridge"):
         cut = None
         if d["layout"] == "collage" and d.get("cutout_prompt"):
             cpath = config.MEDIA / "src" / f"{d['id']}-cutout.png"
@@ -261,6 +263,8 @@ def ask_missing_people():
 
 def gemini_prompt(d):
     """Prompt the editor pastes into Gemini. Composition depends on where text will sit, so the image is easy to use."""
+    if d.get("layout") == "news":
+        return news_gemini_prompt(d)
     if d.get("layout") == "social":
         frame = ("Composition: this is only a BACKGROUND photo. A phone screen / social post will cover the upper "
                  "two thirds and red headline strips the lower third, so keep the scene simple and readable around "
@@ -286,6 +290,28 @@ def gemini_prompt(d):
     return (f"Create a photorealistic image: {d['ai_prompt']}. "
             "Style: candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. A realistic ordinary person who looks like someone from the scene, caught mid-motion and glancing toward the camera, not posing. Harsh direct on-camera flash mixed with the existing light of the place, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in the shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Everyday unbeautified Israeli setting. Medium close-up: face and upper body fill the frame. "
             f"{frame} No text, no logos, no watermark, no real famous people.")
+
+
+STYLE_2001 = ("Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. Harsh direct on-camera "
+              "flash mixed with the existing light of the place, blown highlights on skin, slightly underexposed "
+              "background with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic "
+              "aberration around bright edges, heavy digital color noise in the shadows, visible JPEG compression "
+              "artifacts, low resolution, no stock-photo look. Everyday unbeautified Israeli setting.")
+
+
+def news_gemini_prompt(d):
+    """One prompt for the IG-news card (Yair 14.12: everything in a single prompt): the main photo and,
+    when the draft has "inset_prompt", a circle pasted on it."""
+    p = ("Create one vertical 4:5 image" + (": an Instagram-news style photo with a circular inset pasted on it."
+                                             if d.get("inset_prompt") else ".") +
+         f"\n\nMAIN PHOTO (fills the whole frame): {STYLE_2001} {d['ai_prompt']} The person glances toward the camera "
+         "mid-motion, not posing. Medium close-up, face and upper body fill the middle of the frame. The bottom third "
+         "of the image is simple and dark, with nothing important in it (it fades into black under the headline).")
+    if d.get("inset_prompt"):
+        p += ("\n\nCIRCULAR INSET (pasted on top, in the upper area on the side away from the main face, about 35% of "
+              "the image width, thick clean white circular border, soft drop shadow, like a news page graphic): a tight "
+              f"close-up in the same flash-snapshot look of {d['inset_prompt']} The inset must not cover any face.")
+    return p + "\n\nNo text, no letters, no logos, no watermarks, no real famous people."
 
 
 def send_alternatives(d, max_stock=5, max_ai=0):

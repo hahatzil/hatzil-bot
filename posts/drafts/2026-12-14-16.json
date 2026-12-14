@@ -1,0 +1,20 @@
+{
+  "status": "new",
+  "created": "2026-12-14T18:10:00+02:00",
+  "layout": "news",
+  "needs_ai_image": false,
+  "id": "2026-12-14-16",
+  "section": "בריאות",
+  "story_url": "",
+  "headline": "תושב חולון בן 38 *נבהל לגלות* שהוא עלול *לחיות עד 117*",
+  "sub": "לדבריו, אין לו מספיק תוכן לעוד 79 שנים.",
+  "caption": "רועי אלמוג, 38, מחולון, קרא בסוף השבוע ידיעה על מותה של האישה המבוגרת בעולם בגיל 117, ומאז הוא \"לא מצליח לישון\", כך סיפר היום (שני). \"עשיתי חשבון: עוד 79 שנה. עוד 79 ימי הולדת שאמא שלי שואלת בהם אם יש משהו חדש,\" אמר. \"אין משהו חדש. לא יהיה.\"\nאלמוג פנה לקופת החולים וביקש לדעת אם יש דרך \"לקצר קצת, בלי לעשות דרמה\". בקופה הציעו לו תור לרופא משפחה בעוד ארבעה חודשים, \"אם הוא עוד יהיה רלוונטי\".",
+  "visual_brief": "גבר בן 38 על קצה המיטה בלילה, מחזיק טלפון ובוהה בבהלה",
+  "image_queries": [
+    "man sitting bed night phone worried",
+    "insomnia man phone dark bedroom",
+    "anxious man reading phone"
+  ],
+  "ai_prompt": "A 38-year-old Israeli man in a stretched-out t-shirt and boxer shorts sits on the edge of an unmade bed in a small Holon bedroom late at night, phone glowing in his hand, eyes wide with dread as he looks up from the screen. Laundry on a chair, a cheap wardrobe, a dim bedside lamp.",
+  "inset_prompt": "a birthday cake absolutely crowded with dozens and dozens of lit candles, wax dripping everywhere, on a plastic tablecloth."
+}
