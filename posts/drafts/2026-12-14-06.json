@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-14-06",
+  "status": "new",
+  "created": "2026-12-14T07:50:00+02:00",
+  "story_url": "",
+  "headline": "השליח עדכן שהחבילה \"הושארה ליד הדלת\"; תושבת נתניה עדיין מנסה להבין של איזו דלת",
+  "caption": "תושבת נתניה, מיכל ששון, 38, קיבלה אתמול בשעה 14:06 הודעת SMS שלפיה החבילה שהזמינה \"נמסרה בהצלחה והושארה ליד הדלת\", בצירוף תמונה מטושטשת של קרטון חום על רצפת שיש. מאז, היא בדקה את הדלת שלה, של השכנים, של חדר האשפה ושל המקלט. \"השיש בתמונה לא דומה לשום שיש בבניין,\" סיפרה. \"יש שם עציץ. אין לנו עציצים. אנחנו לא אנשים של עציצים.\"\nששון הקימה קבוצת וואטסאפ בשם \"איפה החבילה של מיכל\", שמונה כרגע 46 חברים מארבעה בניינים ברחוב. לדבריה, בעזרת הקבוצה אותרו עד כה שלוש חבילות של אחרים, מזרן יוגה שאף אחד לא הזמין ושכן שאיש לא הכיר. חברת השילוח מסרה בתגובה כי \"החבילה נמסרה בהתאם לנוהל\", וכי לפי המערכת, היא אכן הושארה ליד דלת.",
+  "section": "צרכנות",
+  "visual_brief": "אישה בחדר מדרגות משווה את התמונה בטלפון לדלת של שכנים, מתכופפת ומחפשת",
+  "image_queries": [
+    "woman looking phone hallway",
+    "package front door",
+    "apartment stairwell"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli woman in her late 30s in a hoodie standing in a dim apartment building stairwell, holding her phone up at arm's length and squinting as she compares a blurry photo on the screen to a stranger's front door, frustrated and suspicious, glancing toward the camera mid-motion, not posing. Several closed apartment doors with doormats around her, a stroller and a bicycle chained to the railing, peeling paint and a row of electricity meters on the wall, no package anywhere in sight. Harsh direct on-camera flash mixed with a buzzing timer-switch stairwell bulb, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+}

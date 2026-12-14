@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-14-03",
+  "status": "new",
+  "created": "2026-12-14T07:47:00+02:00",
+  "story_url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
+  "headline": "ראש הממשלה הוזמן לפגישה במאר-א-לאגו; בלשכה כבר מעבירים ליועצים השתלמות מזורזת במחמאות",
+  "caption": "על רקע ההודעה כי ראש הממשלה ייפגש בשבוע הבא עם נשיא ארה\"ב באחוזתו בפלורידה, החלה הלשכה היום (שני) בסדרת הכנות אינטנסיבית לקראת הביקור. לדברי גורם בלשכה, היועצים מתרגלים מדי בוקר מחמאות על מגרש הגולף, על השטיחים ועל \"גודל הסלון\", ומקבלים ציון בסולם של 1 עד 10. \"יש לנו מסמך של 40 עמודים,\" אמר הגורם. \"פרק שלם רק על הנברשות.\"\nלפי ההנחיות, כל מחמאה צריכה להיות \"ספציפית, כנה ולא קצרה מ-90 שניות\". בלשכה הוקם גם חדר סימולציות, שבו יועץ בכיר מגלם את המארח ומדי פעם קם באמצע משפט כדי לבדוק משהו בטלפון. \"כרגע אנחנו בממוצע של 6.2,\" הסביר הגורם. \"השאלה הגדולה היא אם נספיק להגיע לסעיף של הביטחון, או שהזמן ייגמר כבר בשטיחים.\"",
+  "section": "פוליטיקה",
+  "visual_brief": "יועץ בחליפה עומד מול שטיח מפואר בחדר ישיבות ומתרגל מחמאה בהתלהבות, יועץ אחר מחזיק לוח ציונים",
+  "image_queries": [
+    "man suit rehearsing",
+    "chandelier luxury room",
+    "golf course flag"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. A nervous Israeli government aide in his late 30s in a slightly too-big dark suit standing in a drab government conference room, gesturing enthusiastically with both hands toward a rolled-out ornate gold-patterned carpet as if delivering a heartfelt compliment, glancing toward the camera mid-motion, not posing. Behind him another aide holds up a handwritten scorecard, a printed photo of a chandelier is taped to the wall, a stack of thick briefing binders and a miniature putting green on the conference table. Harsh direct on-camera flash mixed with cold overhead fluorescent light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+}
