@@ -1,0 +1,19 @@
+{
+  "status": "new",
+  "created": "2026-12-14T18:10:00+02:00",
+  "layout": "news",
+  "needs_ai_image": false,
+  "id": "2026-12-14-15",
+  "section": "פוליטיקה",
+  "story_url": "",
+  "headline": "גבר בן 52 מרחובות *נשאר בלי אף אחד להאשים* בחיים שלו אחרי חילופי השלטון",
+  "sub": "בני המשפחה חוששים שבקרוב הוא יתחיל להסתכל על עצמו.",
+  "caption": "יגאל שטרן, 52, מרחובות, שהאשים מאז 2009 את הממשלה במשכנתא, בגב התחתון ובכך שלא עבר את הבחינה בהנהלת חשבונות, נמצא מאז ההשבעה \"במצב של ריק\", כך מסרו היום (שני) בני משפחתו. \"ביום ראשון הוא הרים את השלט של המזגן, התחיל להגיד 'זה הכול בגלל...', ונתקע,\" סיפרה אשתו, אורנה, 50. \"עשרים דקות הוא עמד ככה.\"\nלדברי פסיכולוג קליני מנס ציונה, מדובר בתופעה נפוצה. \"ההמלצה היא לתת לו זמן,\" אמר. \"בעוד כמה חודשים תהיה ממשלה חדשה להאשים.\"",
+  "visual_brief": "גבר בן 52 בכורסה בסלון, שלט ביד, בוהה בטלוויזיה בפנים ריקות",
+  "image_queries": [
+    "middle aged man armchair remote staring",
+    "man watching tv blank expression",
+    "tired man living room evening"
+  ],
+  "ai_prompt": "A 52-year-old Israeli man with a grey stubble and a faded polo shirt sits frozen in a worn brown armchair in a cramped Rehovot living room, TV remote raised mid-gesture, mouth half open as if he stopped mid-sentence, staring blankly. A news channel glows on an old TV, plastic-covered sofa and family photos on the wall behind."
+}

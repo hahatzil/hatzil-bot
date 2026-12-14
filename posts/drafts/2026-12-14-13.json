@@ -1,0 +1,20 @@
+{
+  "status": "new",
+  "created": "2026-12-14T18:10:00+02:00",
+  "layout": "news",
+  "needs_ai_image": false,
+  "id": "2026-12-14-13",
+  "section": "צרכנות",
+  "story_url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-14",
+  "headline": "*כל הנשים בשם רחל כהן* בשדרות הזמינו השבוע *בגדים מחו\"ל*",
+  "sub": "בסניף הדואר בעיר נוצר תור של 61 רחל כהן, ושתי רחל כהן שלא הזמינו כלום.",
+  "caption": "אחרי שמנכ\"ל רשת אופנה אמר השבוע שהוא \"לא רואה את רחל כהן משדרות\" מזמינה מאתרים בחו\"ל, דווח היום (שני) על גל הזמנות חריג בעיר. לפי נתוני סניף הדואר המרכזי, כל 61 תושבות שדרות בשם רחל כהן ביצעו בתוך 48 שעות לפחות הזמנה אחת מאתר זר. \"אני בכלל לא צריכה ג'ינס,\" אמרה רחל כהן, 58, שהזמינה שלושה. \"אבל עכשיו זה עקרוני.\"\nבסניף מסרו כי שתי רחל כהן שלא הזמינו כלום עומדות בתור בכל זאת, \"כדי שלא יגידו\".",
+  "visual_brief": "רחל כהן משדרות בסניף דואר עם חבילות, תור נשים מאחוריה",
+  "image_queries": [
+    "post office queue parcels women",
+    "woman holding plastic parcel",
+    "post office counter packages"
+  ],
+  "ai_prompt": "A determined Israeli woman in her late 50s with short dyed-red hair and reading glasses on a chain stands at the counter of a small, shabby Sderot post office, clutching three grey plastic-wrapped parcels to her chest. Behind her a long line of other middle-aged women, each holding similar small parcels. Fluorescent ceiling light, worn floor tiles, a ticket-number machine.",
+  "inset_prompt": "a heap of small grey and white plastic-wrapped shipping parcels with blank labels piled on a post office counter."
+}

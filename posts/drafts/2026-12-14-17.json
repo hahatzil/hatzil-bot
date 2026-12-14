@@ -1,0 +1,19 @@
+{
+  "status": "new",
+  "created": "2026-12-14T18:10:00+02:00",
+  "layout": "news",
+  "needs_ai_image": false,
+  "id": "2026-12-14-17",
+  "section": "מוסדות",
+  "story_url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-14",
+  "headline": "פקיד ברשות המסים *חזר מהשביתה,* *ואף אחד לא שם לב* שהוא נעדר",
+  "sub": "התיקים על השולחן שלו נמצאו בדיוק באותו מצב שבו השאיר אותם ב-2023.",
+  "caption": "עם סיום השביתה ברשות המסים חזר היום (שני) אהרון גבאי, 57, לשולחנו בסניף ירושלים, ולדבריו \"שום דבר לא זז\". \"הכוס תה עמדה באותו מקום, הפקס היה מכובה כמו תמיד, והאזרחים בתור לא ידעו שהייתה שביתה,\" סיפר. \"אחד מהם אמר לי שהוא מחכה מאז אוגוסט.\"\nברשות המסים מסרו כי בעקבות האירוע ייבחן מחדש הצורך בשביתה הבאה, \"כדי שתהיה לה השפעה\".",
+  "visual_brief": "פקיד מבוגר ליד שולחן עמוס תיקי קרטון, שותה תה",
+  "image_queries": [
+    "government clerk desk piles of files",
+    "old office clerk paperwork",
+    "bureaucracy office folders stack"
+  ],
+  "ai_prompt": "A 57-year-old Israeli government clerk with a moustache, a short-sleeved checked shirt and a lanyard sits behind a desk buried under towers of beige cardboard file folders in a grim Jerusalem tax office, calmly sipping tea from a glass with a tea bag string hanging out. Behind him a dusty fax machine, a wall calendar, and a waiting area with tired citizens on plastic chairs."
+}

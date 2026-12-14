@@ -1,0 +1,19 @@
+{
+  "status": "new",
+  "created": "2026-12-14T18:10:00+02:00",
+  "layout": "news",
+  "needs_ai_image": false,
+  "id": "2026-12-14-14",
+  "section": "תחבורה",
+  "story_url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-14",
+  "headline": "*קצין הבטיחות החדש של וולט* יגיע בעוד *35–45 דקות*",
+  "sub": "במשרד התחבורה הודו שאין להם מושג איפה הוא, אבל הוא כבר אסף את ההזמנה.",
+  "caption": "משרד התחבורה הורה השבוע לוולט למנות קציני בטיחות בדרכים, ובחברה מסרו היום (שני) כי המינוי \"בוצע ונמצא בדרך\". לפי האפליקציה, קצין הבטיחות יצא מרמת החייל ב-11:40, עבר על המדרכה בשדרות רוטשילד ונמצא כרגע \"ממש קרוב\". \"הוא מתקדם יפה,\" אמר גורם במשרד. \"ראינו אותו עובר באדום שלוש פעמים, אבל עם אפוד זוהר.\"\nבמשרד התחבורה שוקלים להוסיף לקצין טיפ, \"כדי שהבטיחות תגיע חמה\".",
+  "visual_brief": "שליח על קורקינט חשמלי על מדרכה עם אפוד בטיחות זוהר מעל תיק משלוחים",
+  "image_queries": [
+    "delivery courier electric scooter sidewalk",
+    "food delivery rider night city",
+    "courier safety vest scooter"
+  ],
+  "ai_prompt": "A young Israeli food-delivery courier in a fluorescent yellow safety vest pulled over a big insulated delivery backpack rides an electric scooter fast along a crowded Tel Aviv sidewalk at night, phone strapped to the handlebar, pedestrians stepping aside. Street lights, shop windows, a red traffic light behind him."
+}
