@@ -1,0 +1,17 @@
+{
+  "section": "חברה",
+  "headline": "\"אני רק אביא את האוטו\": בעל מבת ים יצא להביא את הרכב מחניון האולם; האורחים כבר הגיעו הביתה",
+  "caption": "לפי אשתו, הוא יצא אחרי הקינוח ואמר שיחכה בכניסה \"בעוד שתי דקות\". בחניון נאמר כי הרכב נמצא \"באחת מארבע הקומות, בצבע אפור, אולי כסוף\". האישה חזרה במונית.",
+  "visual_brief": "man searching parking garage",
+  "image_queries": [
+    "man searching parking garage",
+    "woman waiting outside venue night",
+    "huge parking lot night lost"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli man in a suit wandering alone in a huge multi-level parking garage at night pressing his car key remote, looking at the camera in confusion, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-14-12",
+  "status": "new",
+  "created": "2026-12-14T07:55:00+02:00",
+  "story_url": ""
+}

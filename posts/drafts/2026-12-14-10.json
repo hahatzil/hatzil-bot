@@ -1,0 +1,35 @@
+{
+  "section": "מזג אוויר",
+  "headline": "איך יודעים שהגיע החורף בישראל:",
+  "caption": "השירות המטאורולוגי צופה גשם השבוע. לפי ההערכות, הוא יימשך עד שמישהו יוציא מטרייה.",
+  "carousel": [
+    {
+      "text": "איך יודעים שהגיע החורף בישראל:",
+      "query": "rain window israel apartment"
+    },
+    {
+      "text": "השכן הוציא את התנור מהמחסן. הוא עדיין בניילון מ-2019.",
+      "query": "old electric heater plastic"
+    },
+    {
+      "text": "אמא שלכם שולחת \"קח סוודר\" כל בוקר. אתם בני 41.",
+      "query": "woman texting phone kitchen"
+    },
+    {
+      "text": "כל הארץ מזמינה מרק, וכל השליחים נעלמים.",
+      "query": "empty delivery scooter rain"
+    },
+    {
+      "text": "שבוע אחרי: 26 מעלות. החורף הסתיים.",
+      "query": "people beach sunny december"
+    }
+  ],
+  "image_queries": [
+    "rain window israel apartment"
+  ],
+  "ai_prompt": "an Israeli man in shorts and flip-flops standing on a sunny beach holding a folded umbrella and a winter coat, looking at the camera, confused, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-14-10",
+  "status": "new",
+  "created": "2026-12-14T07:55:00+02:00",
+  "story_url": ""
+}
