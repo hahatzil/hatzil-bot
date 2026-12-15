@@ -11,9 +11,21 @@
   "ai_prompt": "",
   "editor_note": "🎵 שיר מומלץ לריל: \"Dancing in the Dark\" של ברוס ספרינגסטין. חלופות: \"Light My Fire\" של הדורז, \"Don't Let the Sun Go Down on Me\" של אלטון ג'ון. הקפשן שמעל הוא הטקסט להעתקה.",
   "id": "2026-12-15-21",
-  "status": "new",
+  "status": "sent",
   "slides": [
     "media/formats/2026-12-15-21-1.jpg"
   ],
-  "media": "media/formats/2026-12-15-21-1.jpg"
+  "media": "media/formats/2026-12-15-21-1.jpg",
+  "tg_message_ids": [
+    2429,
+    2430
+  ],
+  "active_message_id": 2429,
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-15-21-r1.mp4",
+    "track": "lofi-coffee-break.mp3",
+    "msg": 2430
+  }
 }
