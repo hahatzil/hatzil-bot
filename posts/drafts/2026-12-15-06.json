@@ -1,6 +1,6 @@
 {
   "id": "2026-12-15-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-15T07:56:00+02:00",
   "story_url": "",
   "headline": "חנות בגדים בקניון ברעננה הכריזה על \"מבצע סוף עונה\" על מעילי החורף; העונה טרם התחילה",
@@ -13,5 +13,81 @@
     "winter coats rack"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli woman in her early 50s in a damp raincoat standing in a crowded mall clothing store, holding up a bright summer swimsuit on a hanger with a baffled expression, a rack of winter coats behind her plastered with red sale stickers, glancing toward the camera mid-motion, not posing. Mannequins in shorts and sun hats in the background, wet shopping bags hanging from her arm. Harsh direct on-camera flash mixed with cold mall fluorescent light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli woman in her early 50s in a damp raincoat standing in a crowded mall clothing store, holding up a bright summer swimsuit on a hanger with a baffled expression, a rack of winter coats behind her plastered with red sale stickers, glancing toward the camera mid-motion, not posing. Mannequins in shorts and sun hats in the background, wet shopping bags hanging from her arm. Harsh direct on-camera flash mixed with cold mall fluorescent light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g127ac834347459af687d4394ec72d1b51faa116f8e4bccf54e571f46e968d87de20e9138fa6255e7c822371ea11eefaab8cbc6470fa3db864a8719b08c0c0119_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g8a302ffe4824230ff79eec08b26e4b13f6588fe8c00b49e63ee69ae1eae93ed60f2a851c5ded9cedd4cbbf2dd53bc673873c4817b04d65073b6e6926b7198ffe_1280.jpg",
+      "credit": "Pixabay / gonghuimin468"
+    },
+    {
+      "url": "https://pixabay.com/get/gaae7ce1f8c0c1f99af78ce001f9306115b2fa6307abc6ba7b6c545269e799bce9dcc84697f06fc89856dabe0f7ba393cff7507b9b6f2b744f9ace9d60494a8c0_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gb773553218a73b31025c580012e3d46141b197162a0433781ef6352b2eabe00c0273e81ca160d702509b54cf8b69052d49e1e40b67fcde23e7068d84c970ff57_1280.jpg",
+      "credit": "Pixabay / webandi"
+    },
+    {
+      "url": "https://pixabay.com/get/gf08d3efee103c5f88bf002952340b7071077305ff0c3540b3ffcadbdefe28cc13161e7cf6f9a67a1eceab4e2180c83c232af54dd12d46ceccc7b656218964d48_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g156b388e15093600f3e28f1fb2717ada6c042a5599d08f5cdf7234e3f6bfe5fcff95c9525e59e9b8e4ee883c466a296b597f4e48cad40ededda6b74846d27881_1280.jpg",
+      "credit": "Pixabay / jackmac34"
+    },
+    {
+      "url": "https://pixabay.com/get/g0b4263d5e49ddef43bc303ba4544c3c7c0ed0d635786ebeb0dcfa527519bae6624ae493d9b6b1d1a87979d1157035ae8609387a51acc60febd8a3e7d03a29049_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/g3ad6cede67ba7e161fe538067db7428a6c68aba86e7a76ee84cc76b835c82cbdab596c9c2d26ec3865f161b0d2c14d4f0808702cc075c45248d96b5642ee95c5_1280.jpg",
+      "credit": "Pixabay / kasjanf"
+    },
+    {
+      "url": "https://pixabay.com/get/gf08e078333bc538cadedc3b4ef6787d332df6aec26f392dafe0590f15f6e751c5bcf49d7bb88a5fcec9a5554bad0546805aa5e15d8879dbe78c87db3df744e4d_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g45c97c23165e637390dd77549328786be246f6588372c607d18bd8a29095f2c634bb7547cb2c851e68345caa5cdb716b6ffad4dd307734dc5077eb032915197a_1280.jpg",
+      "credit": "Pixabay / Ogutier"
+    },
+    {
+      "url": "https://pixabay.com/get/g73e6e829c462a8e88f80cd6a24b06a687276f81c72ed32396709ac1918536fcc37f4ac26573113602d7063fa91f4fb172c019d80c800b786377fc91a9c551ec8_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g96e86a56dc5f5c38299e6ce12aaddbf380ac2d8361f2d448dadeaf22dd053e9fcf1c0249ba521b733664f002f432c64ee21c2148d240b0f834f72ec58ec5f3ab_1280.jpg",
+      "credit": "Pixabay / Printeboek"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20woman%20in%20her%20early%2050s%20in%20a%20damp%20raincoat%20standing%20in%20a%20crowded%20mall%20clothing%20store%2C%20holding%20up%20a%20bright%20summer%20swimsuit%20on%20a%20hanger%20with%20a%20baffled%20expression%2C%20a%20rack%20of%20winter%20coats%20behind%20her%20plastered%20with%20red%20sale%20stickers%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Mannequins%20in%20shorts%20and%20sun%20hats%20in%20the%20background%2C%20wet%20shopping%20bags%20hanging%20from%20her%20arm.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20cold%20mall%20fluorescent%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20woman%20in%20her%20early%2050s%20in%20a%20damp%20raincoat%20standing%20in%20a%20crowded%20mall%20clothing%20store%2C%20holding%20up%20a%20bright%20summer%20swimsuit%20on%20a%20hanger%20with%20a%20baffled%20expression%2C%20a%20rack%20of%20winter%20coats%20behind%20her%20plastered%20with%20red%20sale%20stickers%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Mannequins%20in%20shorts%20and%20sun%20hats%20in%20the%20background%2C%20wet%20shopping%20bags%20hanging%20from%20her%20arm.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20cold%20mall%20fluorescent%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20woman%20in%20her%20early%2050s%20in%20a%20damp%20raincoat%20standing%20in%20a%20crowded%20mall%20clothing%20store%2C%20holding%20up%20a%20bright%20summer%20swimsuit%20on%20a%20hanger%20with%20a%20baffled%20expression%2C%20a%20rack%20of%20winter%20coats%20behind%20her%20plastered%20with%20red%20sale%20stickers%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Mannequins%20in%20shorts%20and%20sun%20hats%20in%20the%20background%2C%20wet%20shopping%20bags%20hanging%20from%20her%20arm.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20cold%20mall%20fluorescent%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ClickerHappy",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-15-06-v1.jpg",
+  "tg_message_ids": [
+    2384,
+    2385
+  ],
+  "active_message_id": 2384,
+  "kb": 5
 }

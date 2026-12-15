@@ -1,6 +1,6 @@
 {
   "id": "2026-12-15-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-15T07:55:00+02:00",
   "story_url": "",
   "headline": "מחקר: ישראלי ממוצע אומר \"יאללה ביי\" 4.2 פעמים לפני שהוא מנתק שיחת טלפון; 11% מהשיחות לא הסתיימו מעולם",
@@ -13,5 +13,81 @@
     "phone ear hand"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his early 30s in a winter jacket and backpack standing half out of an apartment front door, one foot in the stairwell, a phone pressed to his ear, mouth open mid-'bye' with an exhausted, trapped expression, his free hand already reaching for the light switch, glancing toward the camera mid-motion, not posing. Stairwell with mailboxes and a flickering timed light behind him, keys dangling from the lock. Harsh direct on-camera flash mixed with dim yellow stairwell light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his early 30s in a winter jacket and backpack standing half out of an apartment front door, one foot in the stairwell, a phone pressed to his ear, mouth open mid-'bye' with an exhausted, trapped expression, his free hand already reaching for the light switch, glancing toward the camera mid-motion, not posing. Stairwell with mailboxes and a flickering timed light behind him, keys dangling from the lock. Harsh direct on-camera flash mixed with dim yellow stairwell light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g81ee3c44ed23ad25297044a8f8d636999b4dd56d66c4c915818263c3a24f78b6283c2c0822070a43e32a48a0157d26dce104b09ede4bea0915817d5ca0ad6683_1280.jpg",
+      "credit": "Pixabay / Mimzy"
+    },
+    {
+      "url": "https://pixabay.com/get/g50f90fc5f8cd1b91add7654a28bf3e7b75b394ce138ba1872c27e96bdd3583f1b9ce4d7787b937387fdeeb502c334c0f28e4c6e15f511f7ca5f0b59d68a699da_1280.jpg",
+      "credit": "Pixabay / 15181329"
+    },
+    {
+      "url": "https://pixabay.com/get/g0a22e5a09321aa30eb86ce925bdba19e072355d410f484a6c1d376ea77111997ef5ad777d70bc65d62e7857c123745fbcfdf9332a0b74b8cbfb4416c69579b3e_1280.jpg",
+      "credit": "Pixabay / rpeppi"
+    },
+    {
+      "url": "https://pixabay.com/get/g4ca909cf51fcd35919e7374b8cc6cced4c7310636dac68f7a4296e1b72aa6602e404a8767aa4e4ad1dc511f9678704a33f3de67413c2f840f1f64e4afdd72ebb_1280.jpg",
+      "credit": "Pixabay / 16544962"
+    },
+    {
+      "url": "https://pixabay.com/get/g58e70caead629237d0e090f6cbad7f273de17d9258ad409d79d29ab2fc0b66c2315d271024b7463104c93ab61229356b7604639960c47cdb119450419135317a_1280.jpg",
+      "credit": "Pixabay / rinkujareda93"
+    },
+    {
+      "url": "https://pixabay.com/get/g65dbcb5425c4749da41a3c11c82f80b4974ae893d11784286b615b5e45f576c445f9d06c0044495f7d659908db1c8fafd0b1da6ae76f223a6f9ac4e3bade9d3c_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g893ece868c7ffe4b66aa9df1bee8322bd3077f363430bfa6cd01302bdb6c088baeddb76374318b99799c402f96b392af6bdeb5272eaa5018d418077e3a18d8ac_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g563e292870fa5339b635711f12602dba351d76529d9c35a43d126ef18d6446bcb0a2b70d9081b1a7e2ba5eaaf45198bec3f8da646654354f1e50266b77e4ad29_1280.jpg",
+      "credit": "Pixabay / Icsilviu"
+    },
+    {
+      "url": "https://pixabay.com/get/g08872f46b190b259f40c33945578d656c94a0b81720b10d930c6371cd87879c80d9d0c51e3cfbc5b36330cbd2569dc8eaf755cbbe3f0d36040d3505d9f542691_1280.jpg",
+      "credit": "Pixabay / romyrwood"
+    },
+    {
+      "url": "https://pixabay.com/get/g9495d1a9219a9e91504fae9358b37870b4f88ab67cbbce1362d854720c32d9a105203384c7f624bbab93b31794e29da17744dbd2351504f44bd72b529dc949d6_1280.jpg",
+      "credit": "Pixabay / michael_schueller"
+    },
+    {
+      "url": "https://pixabay.com/get/g2c1282e4f9637d6aaa67d6f6eefae6b04a2bbf7bb652ab3aba0b304d13bfeb1ea3d2304654588c9817461b02920baf4b0d81c03bbc2d63c574471fc54d67381b_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g71bf8ee4a2b4b1a193f0518ddf507813055758364307b12781b5d23b7afa830871229814d95a6ea2f1ada944961ad50c41793f4aa393fcae3ba8983aabf4cfe5_1280.jpg",
+      "credit": "Pixabay / andreas160578"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2030s%20in%20a%20winter%20jacket%20and%20backpack%20standing%20half%20out%20of%20an%20apartment%20front%20door%2C%20one%20foot%20in%20the%20stairwell%2C%20a%20phone%20pressed%20to%20his%20ear%2C%20mouth%20open%20mid-%27bye%27%20with%20an%20exhausted%2C%20trapped%20expression%2C%20his%20free%20hand%20already%20reaching%20for%20the%20light%20switch%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Stairwell%20with%20mailboxes%20and%20a%20flickering%20timed%20light%20behind%20him%2C%20keys%20dangling%20from%20the%20lock.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20dim%20yellow%20stairwell%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2030s%20in%20a%20winter%20jacket%20and%20backpack%20standing%20half%20out%20of%20an%20apartment%20front%20door%2C%20one%20foot%20in%20the%20stairwell%2C%20a%20phone%20pressed%20to%20his%20ear%2C%20mouth%20open%20mid-%27bye%27%20with%20an%20exhausted%2C%20trapped%20expression%2C%20his%20free%20hand%20already%20reaching%20for%20the%20light%20switch%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Stairwell%20with%20mailboxes%20and%20a%20flickering%20timed%20light%20behind%20him%2C%20keys%20dangling%20from%20the%20lock.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20dim%20yellow%20stairwell%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2030s%20in%20a%20winter%20jacket%20and%20backpack%20standing%20half%20out%20of%20an%20apartment%20front%20door%2C%20one%20foot%20in%20the%20stairwell%2C%20a%20phone%20pressed%20to%20his%20ear%2C%20mouth%20open%20mid-%27bye%27%20with%20an%20exhausted%2C%20trapped%20expression%2C%20his%20free%20hand%20already%20reaching%20for%20the%20light%20switch%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Stairwell%20with%20mailboxes%20and%20a%20flickering%20timed%20light%20behind%20him%2C%20keys%20dangling%20from%20the%20lock.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20dim%20yellow%20stairwell%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Mimzy",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-15-05-v1.jpg",
+  "tg_message_ids": [
+    2382,
+    2383
+  ],
+  "active_message_id": 2382,
+  "kb": 5
 }

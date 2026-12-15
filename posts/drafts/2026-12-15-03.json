@@ -1,6 +1,6 @@
 {
   "id": "2026-12-15-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-15T07:53:00+02:00",
   "story_url": "https://www.newsru.co.il/finance/10dec2026/turizm322.html",
   "headline": "ועדה ממשלתית תגביל את מספר הימים שמותר להשכיר דירה לתיירים; משכיר מיפו שאל אם אפשר להשכיר את הימים שנשארו",
@@ -13,5 +13,81 @@
     "keys hand"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his early 60s in a polo shirt and slippers standing in the doorway of a small renovated rental apartment with an old stone wall, holding a fat bundle of keys in one hand and a marker in the other, crossing days off a paper calendar taped to the fridge with an intense calculating expression, glancing toward the camera mid-motion, not posing. A tourist's rolling suitcase by the door, a folded towel set with a wrapped soap on the bed behind him. Harsh direct on-camera flash mixed with warm yellow light from a ceiling bulb and a narrow window, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his early 60s in a polo shirt and slippers standing in the doorway of a small renovated rental apartment with an old stone wall, holding a fat bundle of keys in one hand and a marker in the other, crossing days off a paper calendar taped to the fridge with an intense calculating expression, glancing toward the camera mid-motion, not posing. A tourist's rolling suitcase by the door, a folded towel set with a wrapped soap on the bed behind him. Harsh direct on-camera flash mixed with warm yellow light from a ceiling bulb and a narrow window, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gbcc3e9e822ad658e5f4474185b751d82b2d2ab0fb4d7770ae9cae3fd9f290d671abc2a7c6533694401a3c3abbcf1836e5e3f044d0506766a17b3fae4e0ea6689_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/gdb8fd81534012f069af25135a4fea22959e737ca86a6f6ff3fb43b528e4749df908e71c3f854abe05a808942f41275824988c57cbec8792562c746a07ea9a606_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/g6682871b44a39c30a87a0bc7bc5688d862722e087c5855957611e02403d051bd2329e3fbb5d9bf0d41b0342ea8af60d9185e418d3e46bf25b6b1d5d83d83d30f_1280.jpg",
+      "credit": "Pixabay / REFLEX_PRODUCTION"
+    },
+    {
+      "url": "https://pixabay.com/get/gfce35c1be754f2133ce5e28e421b218f7ada0a2817a13b9a38f094bba5a60b485517e02af582452a6f672b82341ae9046d84b4715410c51611e8f87b241e1f3e_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/ga2159d5d5e7af24df8079e8a1fb2a24b92eed12ccf92912e34e72fd34087fb3673c724933a48f03196962df6ec08fb415760a5ba838cd26080d2f2ca53fae5b6_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/gc35709204a7faa0012f2b310581a4218818f0973a5735eb413fbb05ebba6ad53b2271db1ad609c45dec2c2f35292da351452d47bde7dc22b58f8335809fa7379_1280.jpg",
+      "credit": "Pixabay / u_ojq9rdzqq7"
+    },
+    {
+      "url": "https://pixabay.com/get/g06a92a6eae375fede7ff30f12410a148bbe09ed87e5c901ae621144f152953eb95b1f6bb2e7e7a30ef96b40e34b2d7ab69f434785330e9b649bb80852a891cc9_1280.jpg",
+      "credit": "Pixabay / olkbp"
+    },
+    {
+      "url": "https://pixabay.com/get/gf4e18a5dd81a3d48b8ccfee898f181fbeda80bc76c1a4e23d7de5041382b3b0f648f2e7dbfa33b8ce5df3772ba18190a7eadc6cec247b25f917e3c1d4779c2ca_1280.jpg",
+      "credit": "Pixabay / stux"
+    },
+    {
+      "url": "https://pixabay.com/get/gd62a9dec6209e00e4d97bb8ef75f6c3cb9e3758c0e883a62e09f40053a8e1089525741ef9dd55462b374361391641e93be32f7b97db4ddac103dfb0ab87deb3a_1280.jpg",
+      "credit": "Pixabay / deni_eliash"
+    },
+    {
+      "url": "https://pixabay.com/get/g25599c17391ab3fb2d507052154bf7514dfd70bb8d1e6712cb37fcf12e230cc4b64f2b0ff1082fd94d2489dd08fb1dfdfe21c3572d381a42467c76157a7f1529_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gf6c874e2a79677ae20c50fa83a3e1ad07391394e5d25b4c4d334e9c78b58ef9fc4e938296a1d409ae919e35e5c1a82ff735d4989d9e77a4be55ecae1a0d6612b_1280.jpg",
+      "credit": "Pixabay / Laney5569"
+    },
+    {
+      "url": "https://pixabay.com/get/g18e9a3141fb4cb009b11ee339b2c2bfdbfea4ea17038924e438b3bdca45c97a778ff0ddbe2e3dc1f0e9db3e90dce3f36e3f859e1ef027886234c224431f119b8_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2060s%20in%20a%20polo%20shirt%20and%20slippers%20standing%20in%20the%20doorway%20of%20a%20small%20renovated%20rental%20apartment%20with%20an%20old%20stone%20wall%2C%20holding%20a%20fat%20bundle%20of%20keys%20in%20one%20hand%20and%20a%20marker%20in%20the%20other%2C%20crossing%20days%20off%20a%20paper%20calendar%20taped%20to%20the%20fridge%20with%20an%20intense%20calculating%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20A%20tourist%27s%20rolling%20suitcase%20by%20the%20door%2C%20a%20folded%20towel%20set%20with%20a%20wrapped%20soap%20on%20the%20bed%20behind%20him.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20warm%20yellow%20light%20from%20a%20ceiling%20bulb%20and%20a%20narrow%20window%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2060s%20in%20a%20polo%20shirt%20and%20slippers%20standing%20in%20the%20doorway%20of%20a%20small%20renovated%20rental%20apartment%20with%20an%20old%20stone%20wall%2C%20holding%20a%20fat%20bundle%20of%20keys%20in%20one%20hand%20and%20a%20marker%20in%20the%20other%2C%20crossing%20days%20off%20a%20paper%20calendar%20taped%20to%20the%20fridge%20with%20an%20intense%20calculating%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20A%20tourist%27s%20rolling%20suitcase%20by%20the%20door%2C%20a%20folded%20towel%20set%20with%20a%20wrapped%20soap%20on%20the%20bed%20behind%20him.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20warm%20yellow%20light%20from%20a%20ceiling%20bulb%20and%20a%20narrow%20window%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2060s%20in%20a%20polo%20shirt%20and%20slippers%20standing%20in%20the%20doorway%20of%20a%20small%20renovated%20rental%20apartment%20with%20an%20old%20stone%20wall%2C%20holding%20a%20fat%20bundle%20of%20keys%20in%20one%20hand%20and%20a%20marker%20in%20the%20other%2C%20crossing%20days%20off%20a%20paper%20calendar%20taped%20to%20the%20fridge%20with%20an%20intense%20calculating%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20A%20tourist%27s%20rolling%20suitcase%20by%20the%20door%2C%20a%20folded%20towel%20set%20with%20a%20wrapped%20soap%20on%20the%20bed%20behind%20him.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20warm%20yellow%20light%20from%20a%20ceiling%20bulb%20and%20a%20narrow%20window%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / congerdesign",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-15-03-v1.jpg",
+  "tg_message_ids": [
+    2378,
+    2379
+  ],
+  "active_message_id": 2378,
+  "kb": 5
 }

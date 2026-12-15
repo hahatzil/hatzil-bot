@@ -1,6 +1,6 @@
 {
   "id": "2026-12-15-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-15T07:54:00+02:00",
   "story_url": "https://www.newsru.co.il/finance/10dec2026/kg_143.html",
   "headline": "84 אלף דירות חדשות עומדות בישראל בלי קונים; קבלן מבת ים הוריד את המחיר ב-0.3% וזומן לשימוע בהתאחדות הקבלנים",
@@ -13,5 +13,81 @@
     "empty new apartment"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. A heavyset Israeli building contractor in his late 50s with a white hard hat in his lap and a dusty fleece vest, sitting alone on one side of a long boardroom table, sweating and looking ashamed like a schoolboy in the principal's office, clutching a glossy architectural rendering of a tower, glancing toward the camera mid-motion, not posing. Across from him the blurred backs of several men in suits, bottled water and a plate of rugelach on the table, a window with construction cranes outside. Harsh direct on-camera flash mixed with grey overcast daylight from the window, blowing out highlights on his sweaty forehead and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. A heavyset Israeli building contractor in his late 50s with a white hard hat in his lap and a dusty fleece vest, sitting alone on one side of a long boardroom table, sweating and looking ashamed like a schoolboy in the principal's office, clutching a glossy architectural rendering of a tower, glancing toward the camera mid-motion, not posing. Across from him the blurred backs of several men in suits, bottled water and a plate of rugelach on the table, a window with construction cranes outside. Harsh direct on-camera flash mixed with grey overcast daylight from the window, blowing out highlights on his sweaty forehead and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g6ba9b19a5fe45b0ad74922ec1bc6751153ded2d19c8d2bf76f692ef971d3d22147676d41e6ab08a6561a254d21a6bf3d96335275b35584c23a9993176a1c3c85_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g01ddf3d581a2e2bf28e28c24c51f8283008a35ec53d9bc92c5976ca8abb758647293c3aa5035f26a1747fd406266e0bc2e11cacf71d621dbaa99d76e9abfc396_1280.jpg",
+      "credit": "Pixabay / ArtisticOperations"
+    },
+    {
+      "url": "https://pixabay.com/get/g59b227aad239de4a109977e72f55765f69082e93b88c33ce411f1c2fc02d331f08b568ab83e6e77f2c528c1d14cc1c59465cbb12d019a9845432d0cbbe16a663_1280.jpg",
+      "credit": "Pixabay / donterase"
+    },
+    {
+      "url": "https://pixabay.com/get/gfabe927ead30ba4b71e2372110aaaed51be5f61c71b82e6113b8eb7020b30f0aa794dd802697c1d9cd1fab49319968a9316b25598daf59fb8bb63db1e3fedace_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g37107dcf84c605b6b814dcc2b0e665678f12deb543c635fdd4f55b24fa79d1d319d20527fd1dbc2a35c47b16f7b268cd0d15de26acad6ffbae053173e50eaf41_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g367a1a8a5d72c4d905f0e5c0a9bd68a83881e63cc5aed03f6b25b24e2ca260d04ddaf6623744b2348c263659f1fce538b3cfe7f59ee1ea922a951e2c3fb87abd_1280.jpg",
+      "credit": "Pixabay / RandyJost"
+    },
+    {
+      "url": "https://pixabay.com/get/gc2f1db0904f629e874039bbf41af9532c30478f14fa0516393bb4d5e32dffea701d120801d7b6c568b905c2f6ac5667bf444bbae5c2a879ad161d317d8192274_1280.jpg",
+      "credit": "Pixabay / Nickbar"
+    },
+    {
+      "url": "https://pixabay.com/get/g1002ef8a89b69069db473f45053a84989f04a82454f002ff22e515452d356562b53a2016bd0f0dbc6f9969d9eba34c48045ba0aea8777d2263a1e8a065a17a78_1280.jpg",
+      "credit": "Pixabay / dimitrisvetsikas1969"
+    },
+    {
+      "url": "https://pixabay.com/get/g3870193759f14a99a0c9340c81eabdef1cc775d3f09097c15835f626dadb04bc7d036d5609bcd2cf2c0b349ebafbdc2f69d988e4b94d3e620e7ef04e11b0b870_1280.jpg",
+      "credit": "Pixabay / wiggijo"
+    },
+    {
+      "url": "https://pixabay.com/get/gc1ca46259f8ce74aa24a305e709dd2b6259880233fe56fd200969415f3e0413c13dab43d2739da0fb43e19825bc6ab62efe2bd13fb3665d8e5a1161c898c9225_1280.jpg",
+      "credit": "Pixabay / RonaldCandonga"
+    },
+    {
+      "url": "https://pixabay.com/get/gf403f7de1559e1587ea54b5aa5176d48e3253632d2472a872eaa063b2af17088f22c4914e3869c5929ac9151f34e1c061279f1f1548698123e61165f051e828e_1280.jpg",
+      "credit": "Pixabay / cegoh"
+    },
+    {
+      "url": "https://pixabay.com/get/g9b7f11ee942f132d9854f56b08747a2232ce87bdf2d512f1dd8a33d6320445399e855a727425d3efbf442718976fa5d27b99953fcb7ba2322e7c61ba8af8491c_1280.jpg",
+      "credit": "Pixabay / jothamsutharson"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20heavyset%20Israeli%20building%20contractor%20in%20his%20late%2050s%20with%20a%20white%20hard%20hat%20in%20his%20lap%20and%20a%20dusty%20fleece%20vest%2C%20sitting%20alone%20on%20one%20side%20of%20a%20long%20boardroom%20table%2C%20sweating%20and%20looking%20ashamed%20like%20a%20schoolboy%20in%20the%20principal%27s%20office%2C%20clutching%20a%20glossy%20architectural%20rendering%20of%20a%20tower%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Across%20from%20him%20the%20blurred%20backs%20of%20several%20men%20in%20suits%2C%20bottled%20water%20and%20a%20plate%20of%20rugelach%20on%20the%20table%2C%20a%20window%20with%20construction%20cranes%20outside.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20grey%20overcast%20daylight%20from%20the%20window%2C%20blowing%20out%20highlights%20on%20his%20sweaty%20forehead%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20heavyset%20Israeli%20building%20contractor%20in%20his%20late%2050s%20with%20a%20white%20hard%20hat%20in%20his%20lap%20and%20a%20dusty%20fleece%20vest%2C%20sitting%20alone%20on%20one%20side%20of%20a%20long%20boardroom%20table%2C%20sweating%20and%20looking%20ashamed%20like%20a%20schoolboy%20in%20the%20principal%27s%20office%2C%20clutching%20a%20glossy%20architectural%20rendering%20of%20a%20tower%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Across%20from%20him%20the%20blurred%20backs%20of%20several%20men%20in%20suits%2C%20bottled%20water%20and%20a%20plate%20of%20rugelach%20on%20the%20table%2C%20a%20window%20with%20construction%20cranes%20outside.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20grey%20overcast%20daylight%20from%20the%20window%2C%20blowing%20out%20highlights%20on%20his%20sweaty%20forehead%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20heavyset%20Israeli%20building%20contractor%20in%20his%20late%2050s%20with%20a%20white%20hard%20hat%20in%20his%20lap%20and%20a%20dusty%20fleece%20vest%2C%20sitting%20alone%20on%20one%20side%20of%20a%20long%20boardroom%20table%2C%20sweating%20and%20looking%20ashamed%20like%20a%20schoolboy%20in%20the%20principal%27s%20office%2C%20clutching%20a%20glossy%20architectural%20rendering%20of%20a%20tower%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Across%20from%20him%20the%20blurred%20backs%20of%20several%20men%20in%20suits%2C%20bottled%20water%20and%20a%20plate%20of%20rugelach%20on%20the%20table%2C%20a%20window%20with%20construction%20cranes%20outside.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20grey%20overcast%20daylight%20from%20the%20window%2C%20blowing%20out%20highlights%20on%20his%20sweaty%20forehead%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / geralt",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-15-04-v1.jpg",
+  "tg_message_ids": [
+    2380,
+    2381
+  ],
+  "active_message_id": 2380,
+  "kb": 5
 }
