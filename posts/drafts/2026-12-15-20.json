@@ -1,6 +1,6 @@
 {
   "id": "2026-12-15-20",
-  "status": "sent",
+  "status": "rejected",
   "created": "2026-12-15T19:10:00+02:00",
   "story_url": "",
   "section": "כלכלה",
@@ -15,7 +15,7 @@
   "needs_ai_image": false,
   "image_queries": [],
   "ai_prompt": "",
-  "editor_note": "🎵 שיר מומלץ לריל: \"Dancing in the Dark\" של ברוס ספרינגסטין. חלופות: \"Light My Fire\" של הדורז, \"Don't Let the Sun Go Down on Me\" של אלטון ג'ון. הקפשן שמעל הוא הטקסט להעתקה.",
+  "editor_note": "🎵 שיר מומלץ לריל: \"Dancing in the Dark\" של ברוס ספרינגסטין. חלופות: \"Light My Fire\" של הדורז, \"Don't Let the Sun Go Down on Me\" של אלטון ג'ון. הקפשן שמעל הוא הטקסט להעתקה. (נשלח מחדש כ-21)",
   "tg_message_ids": [
     2426,
     2427
