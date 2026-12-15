@@ -27,5 +27,6 @@
     "media": "media/reels/2026-12-15-20-r1.mp4",
     "track": "drama-suspense.mp3",
     "msg": 2427
-  }
+  },
+  "rerender": true
 }
