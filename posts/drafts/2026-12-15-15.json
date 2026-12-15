@@ -1,0 +1,35 @@
+{
+  "section": "כלכלה",
+  "headline": "איך להתכונן להתייקרויות של ינואר",
+  "caption": "משרד האוצר מזכיר שאין סיבה להיכנס לפאניקה. יש סיבה להיכנס למינוס, אבל זה כבר קרה.",
+  "carousel": [
+    {
+      "text": "איך להתכונן להתייקרויות של ינואר",
+      "query": "man looking at bills kitchen"
+    },
+    {
+      "text": "החשמל מתייקר ב-2.17%: עברו לגור אצל ההורים. החשבון שלהם.",
+      "query": "adult son moving into parents home boxes"
+    },
+    {
+      "text": "הארנונה עולה: צאו מהבית כמה שיותר, כדי להרגיש שאתם משתמשים במשהו.",
+      "query": "man standing on sidewalk alone"
+    },
+    {
+      "text": "הנסיעה באוטובוס עולה ל-9 שקלים: לכו ברגל. ממילא הוא לא מגיע.",
+      "query": "man walking next to bus stop"
+    },
+    {
+      "text": "המים מתייקרים: תבכו פחות. ואם אין ברירה, לתוך כוס.",
+      "query": "man crying holding glass kitchen"
+    }
+  ],
+  "image_queries": [
+    "man looking at bills kitchen"
+  ],
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his late 30s at a cluttered kitchen table at night, surrounded by electricity, water and municipal tax bills, holding a calculator and staring at it in dead-serious concentration, glancing toward the camera mid-motion. Harsh direct on-camera flash mixed with the existing light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "id": "2026-12-15-15",
+  "status": "new",
+  "created": "2026-12-15T08:40:00+02:00",
+  "story_url": ""
+}

@@ -1,0 +1,17 @@
+{
+  "section": "חברה",
+  "headline": "ישראלי בן 40 גילה שיש לו בטלפון 3,000 תמונות של שניצל ושלוש של אבא שלו",
+  "caption": "הגילוי התרחש כשניסה לפנות מקום בזיכרון. לפי הגלריה, הוא תיעד שניצלים ב-14 מסעדות, בשלוש מדינות ובחתונה של בן דוד. את אבא שלו צילם פעמיים בטעות, ופעם אחת ברקע של שניצל. \"אני אוהב אותו,\" אמר, \"פשוט השניצל יותר מצטלם.\" בהמשך היום התקשר לאבא שלו, שסיפר לו שאכל שניצל.",
+  "visual_brief": "man scrolling phone gallery",
+  "image_queries": [
+    "man scrolling phone gallery",
+    "man looking at phone sad sofa",
+    "schnitzel plate restaurant photo"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man around 40 sitting on a sofa scrolling through a phone gallery full of food photos, a slowly dawning guilty expression on his face, glancing toward the camera mid-motion. Harsh direct on-camera flash mixed with the existing light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "story_url": "",
+  "id": "2026-12-15-17",
+  "status": "new",
+  "created": "2026-12-15T08:40:00+02:00"
+}
