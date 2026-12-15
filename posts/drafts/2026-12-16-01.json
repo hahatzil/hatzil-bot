@@ -1,6 +1,6 @@
 {
   "id": "2026-12-16-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-16T01:05:00+02:00",
   "story_url": "",
   "section": "כלכלה",
@@ -15,5 +15,17 @@
   "needs_ai_image": false,
   "image_queries": [],
   "ai_prompt": "",
-  "editor_note": "🎵 שיר מומלץ לריל: \"Food, Glorious Food\" מהמחזמר אוליבר!. חלופות: \"Hungry Like the Wolf\" של דוראן דוראן, \"Money\" של פינק פלויד. הקפשן שמעל הוא הטקסט להעתקה."
+  "editor_note": "🎵 שיר מומלץ לריל: \"Food, Glorious Food\" מהמחזמר אוליבר!. חלופות: \"Hungry Like the Wolf\" של דוראן דוראן, \"Money\" של פינק פלויד. הקפשן שמעל הוא הטקסט להעתקה.",
+  "tg_message_ids": [
+    2432,
+    2433
+  ],
+  "active_message_id": 2432,
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-16-01-r1.mp4",
+    "track": "news-urgent-pulse.mp3",
+    "msg": 2433
+  }
 }
