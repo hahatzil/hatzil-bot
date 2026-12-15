@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-15-05",
+  "status": "new",
+  "created": "2026-12-15T07:55:00+02:00",
+  "story_url": "",
+  "headline": "מחקר: ישראלי ממוצע אומר \"יאללה ביי\" 4.2 פעמים לפני שהוא מנתק שיחת טלפון; 11% מהשיחות לא הסתיימו מעולם",
+  "caption": "כך עולה ממחקר שפרסם היום (שלישי) מכון לחקר התקשורת הבין-אישית, שעקב אחרי 3,000 שיחות טלפון של ישראלים לאורך שנה. לפי המחקר, שיחה ממוצעת נמשכת 4 דקות, ואחריהן עוד 6 דקות של סיום. \"יש 'יאללה', יש 'יאללה ביי', יש 'טוב, יאללה', ואז מישהו נזכר בעוד משהו,\" אמרה ראש צוות המחקר, ד\"ר מיכל גבאי, 44. \"מבחינה מדעית, ישראלי לא מנתק. הוא רק מתרחק מהטלפון.\"\nבין המקרים המתועדים: אם ובנה מכפר סבא שנמצאים מאז מרץ באמצע ה\"יאללה ביי\" של שיחה על חניה. \"אני כבר לא זוכר על מה דיברנו,\" סיפר הבן, תומר, 33. \"אבל כל פעם שאני מתקרב לכפתור, היא אומרת 'רגע, עוד דבר אחד'.\" צוות המחקר ביקש מימון להמשך, אך השיחה עם הקרן עדיין לא הסתיימה.",
+  "section": "חברה",
+  "visual_brief": "גבר בפתח הדלת עם מעיל ומפתחות, טלפון צמוד לאוזן, רגל אחת בחוץ, מבט מותש",
+  "image_queries": [
+    "man phone call",
+    "tired man phone",
+    "phone ear hand"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his early 30s in a winter jacket and backpack standing half out of an apartment front door, one foot in the stairwell, a phone pressed to his ear, mouth open mid-'bye' with an exhausted, trapped expression, his free hand already reaching for the light switch, glancing toward the camera mid-motion, not posing. Stairwell with mailboxes and a flickering timed light behind him, keys dangling from the lock. Harsh direct on-camera flash mixed with dim yellow stairwell light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+}

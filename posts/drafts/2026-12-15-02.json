@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-15-02",
+  "status": "new",
+  "created": "2026-12-15T07:52:00+02:00",
+  "story_url": "https://www.newsru.co.il/finance/10dec2026/bast321.html",
+  "headline": "עובדי רשות המסים עצרו את הטיפול בהחזרי מס במסגרת עיצומים; באוצר בוחנים להפוך את העיצומים לקבועים",
+  "caption": "עובדי רשות המסים עצרו את הטיפול בהחזרי מס במסגרת עיצומים; באוצר בוחנים להפוך את העיצומים לקבועים",
+  "section": "כלכלה",
+  "visual_brief": "דלפק קבלת קהל ריק במשרד ממשלתי, מכונת מספרים, ערימת תיקים, פקיד באוצר מחייך מול מחשבון",
+  "image_queries": [
+    "empty government office",
+    "tax forms stack",
+    "man calculator smiling"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. A balding Israeli government official in his 50s in a short-sleeve button-up shirt sitting at a cluttered desk in a dim ministry office, grinning with quiet satisfaction while tapping a large desk calculator, a tall stack of unopened refund request folders beside him, glancing toward the camera mid-motion, not posing. Behind him an empty public reception counter with a dead queue-number display and rows of plastic chairs. Harsh direct on-camera flash mixed with tired overhead office fluorescents, blowing out highlights on his forehead and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+}
