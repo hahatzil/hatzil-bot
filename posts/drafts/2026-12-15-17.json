@@ -82,13 +82,13 @@
   "image_index": 0,
   "image_credit": "Pixabay / StockSnap",
   "ai_image": false,
-  "version": 1,
-  "media": "media/2026-12-15-17-v1.jpg",
+  "version": 2,
+  "media": "media/2026-12-15-17-v2.jpg",
   "tg_message_ids": [
     2416,
-    2417
+    2417,
+    2421
   ],
-  "active_message_id": 2416,
-  "kb": 5,
-  "rerender": true
+  "active_message_id": 2421,
+  "kb": 5
 }
