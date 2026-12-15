@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "a proud Israeli grandmother at her kitchen table with an enormous printed album thicker than a phone book, grandchildren staring at it, she looks at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-15-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-15T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gbd3827fe38b8a169a937f40f88f7358f7934efde7a6cc7213a704c074ab4aafbc5e2b99dfaba447be3f67ac3d96569838597327dc077f184b9df5f326abece8e_1280.jpg",
+      "credit": "Pixabay / fotoblend"
+    },
+    {
+      "url": "https://pixabay.com/get/gfa948cc6120b656cd975527254a5d7637bb2431936ca9b88a03f152a20e98ad21266cc09f6b4d4b05f162cb30ecd422ad05cf23878ce4ac52381d1ba4dd90f0a_1280.jpg",
+      "credit": "Pixabay / DariuszSankowski"
+    },
+    {
+      "url": "https://pixabay.com/get/g317de13c126f8f973baefecc75996e956cb629787600162bd3397705bb87118ed913de0993e83753c899cbe3e1c102e68d5e0587c20a68595b31d01890016ad5_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/gf3d1b01d0dbb2b0200ea894a1b36f03b4cf383ce6a39a88743b23fd37098f23a8eaafaeec293694c7320679fc9c3a2f2ba020e6db0f939192defe89d76d68c9e_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g84ee2c6344a99368e177e78109473586ab1f1030bccd19c0bc0fdc6b3c7918b629496379873a78f0f9193068ada29cf2bb1a1b3457b30a63de61b55dfe791ff0_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/gb4fd333713de1793495780ffdff7749f518d09c3b8db5df96fa220d9ad7dc3f15377a094be00f72ba5cf44bbf4e1118b6076b44d424c00ae99dad36fae3bf232_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g85d6277b74f3bd18700366ce6f320865fc3f0c1f7b96814601048ae6319bcc5ff483f669545feb8adaa57f37ad00a2010d24ef2fa06db637ec29f7ac3e183509_1280.jpg",
+      "credit": "Pixabay / vyvolejto"
+    },
+    {
+      "url": "https://pixabay.com/get/gbfbed6f46fc9fd38c82785d6d102ddf86f94126c62a2da0ba4007d24bc010bc8878c3680e772d3f0ef334b590ca719e7220bd7ce2eac8cfb9bdc00fca68b863d_1280.jpg",
+      "credit": "Pixabay / DariuszSankowski"
+    },
+    {
+      "url": "https://pixabay.com/get/g8546b5beb7759fed85d3d6d7aa06e1c8371fe82d7724f57d755cb82529f30af8f9e648e5886766124efefaa69ad0eced48b8e65f55b0865f5d31b5f838d117dd_1280.jpg",
+      "credit": "Pixabay / cocoparisienne"
+    },
+    {
+      "url": "https://pixabay.com/get/g6e2c59732e42fef49882714cb5cbb7e48311c363cdca4bd02ad3af6fcbe1029791ac885a276506abe9466a159dce210ce89bf11e94ba3056ebc2067c7f6cdc87_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g6af7e608715a95c3b63b10d846b7481596752c263ef049a9f3a8c4360319d791972188a8249f415b87f2f8b3cf47eba14218a12c8226377adb008abe148357d2_1280.jpg",
+      "credit": "Pixabay / josealbafotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gcde9f82ae8ec3a76afc0aa7988bf1d7e4b4da8f4bf3106542669a6b9d37b9f4e7c70beff6f2e6718851f6ad528b6c6e2dbe841141fda983b78fa8459f3c40204_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20proud%20Israeli%20grandmother%20at%20her%20kitchen%20table%20with%20an%20enormous%20printed%20album%20thicker%20than%20a%20phone%20book%2C%20grandchildren%20staring%20at%20it%2C%20she%20looks%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20proud%20Israeli%20grandmother%20at%20her%20kitchen%20table%20with%20an%20enormous%20printed%20album%20thicker%20than%20a%20phone%20book%2C%20grandchildren%20staring%20at%20it%2C%20she%20looks%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20proud%20Israeli%20grandmother%20at%20her%20kitchen%20table%20with%20an%20enormous%20printed%20album%20thicker%20than%20a%20phone%20book%2C%20grandchildren%20staring%20at%20it%2C%20she%20looks%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / fotoblend",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-15-08-v1.jpg",
+  "tg_message_ids": [
+    2389,
+    2390
+  ],
+  "active_message_id": 2389,
+  "kb": 5
 }

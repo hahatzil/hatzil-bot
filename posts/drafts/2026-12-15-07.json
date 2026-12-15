@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli man in a bathrobe at his front door signing a clipboard held by a smiling neighbor, looking at the camera with sudden regret, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-15-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-15T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gcc566c4c721051c0c67632ccba2e391d69ca5e6e24845c6c4f758e54110fa9dff2468a024c9fcd4139418187c26cc3bb2bf66f04129af5cb18603e5a77e55da2_1280.jpg",
+      "credit": "Pixabay / Maximilianovich"
+    },
+    {
+      "url": "https://pixabay.com/get/g8d9e729b6037d3896a11b5f992ce9778be0b5718da0c99535898b5f6bfa05c0bcc7739a2e5d70c0a0142523f083a0d3ddf34141c1c25c6321116986e3e74d0d9_1280.jpg",
+      "credit": "Pixabay / stokpic"
+    },
+    {
+      "url": "https://pixabay.com/get/g334461aecdaffe504135c00b34d1b290b2bc837837a27169a9ca8e75515439e84b1bca9ac707a2486af568a98f502eacaba119e812706068d97bf3034b37c314_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/g6cc2b4fb8bf01b867a0197f5902639e3637fdc948944c95848e71e7093a380290277b6e44c9256ae2752bb4118915562c7ee6e6de98601fc21647d2a5338295a_1280.jpg",
+      "credit": "Pixabay / jplenio"
+    },
+    {
+      "url": "https://pixabay.com/get/g0460ffda1778a43248e9a6b39691b497de79c76de9974ab0fa7408de847556cdd3ff6088235ace40571f056cb3fcedafb58772c7eb2ce633d0a2a88af64fbc01_1280.jpg",
+      "credit": "Pixabay / olkbp"
+    },
+    {
+      "url": "https://pixabay.com/get/g53cffb8b09cc771c3b2d2eed723d125118aa23186764378afe81853a6b47565baaf01f4b9e22cc19430cd681fe205080dfed1792962f7de2ae82155dc6663ee0_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g1c762c05b12498ab58cc85e4f11648ba5cccee5de47a84875008e1bbaccf225cbfea0a48e2c67d58c3c2e6087d3b603963fb96c4119b20b9ff7b7aac419b2e90_1280.jpg",
+      "credit": "Pixabay / moshehar"
+    },
+    {
+      "url": "https://pixabay.com/get/gb9908718c04349847a1fccaad5962538a67dbc94009e776a604f278a8c6571b9b0ec0835a8327e209a0dcec0c117f73730dff9b4e9c193ce22f3d0d0164af24b_1280.jpg",
+      "credit": "Pixabay / MyriChagnon"
+    },
+    {
+      "url": "https://pixabay.com/get/g7c16bd3b3093ab50daeaf5223d9a2dc6950f362765b81650235c1735db6b50d581dbd727d79347d508e6025ea15372df327012107e218f18e724416905f9177b_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://pixabay.com/get/g83e829f35ab3b6ca0c7729b019a99b74d7eec9c2140bc50113e3de086a51219cc70fa71fe2a58c7969a4e26841fa5265ba65625b254b00f64cfc9f15fe684a5d_1280.jpg",
+      "credit": "Pixabay / AymaneJed"
+    },
+    {
+      "url": "https://pixabay.com/get/g2d98fe2a2aae12c88a3ba09caa719ec7ba77b4e12d8aa104508de8cc8d9c4f67652460e5d0ee190fe706b48f64fa8900279177f95ff615d8b8f81513caef5556_1280.jpg",
+      "credit": "Pixabay / Regards_Et_Partages"
+    },
+    {
+      "url": "https://pixabay.com/get/gb296b2b0b8421c3687dbc5d3abfd713ee3f78a537647c15f2a6dcc5c01f6c4d78570261e429f56790be5216b691c2f3cd1bbc44b3cd6ddec1d902970fc101fd6_1280.jpg",
+      "credit": "Pixabay / Domihattenberger"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20a%20bathrobe%20at%20his%20front%20door%20signing%20a%20clipboard%20held%20by%20a%20smiling%20neighbor%2C%20looking%20at%20the%20camera%20with%20sudden%20regret%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20a%20bathrobe%20at%20his%20front%20door%20signing%20a%20clipboard%20held%20by%20a%20smiling%20neighbor%2C%20looking%20at%20the%20camera%20with%20sudden%20regret%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20man%20in%20a%20bathrobe%20at%20his%20front%20door%20signing%20a%20clipboard%20held%20by%20a%20smiling%20neighbor%2C%20looking%20at%20the%20camera%20with%20sudden%20regret%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Maximilianovich",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-15-07-v1.jpg",
+  "tg_message_ids": [
+    2387,
+    2388
+  ],
+  "active_message_id": 2387,
+  "kb": 5
 }

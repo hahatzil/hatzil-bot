@@ -46,7 +46,67 @@
   ],
   "ai_prompt": "a wall air conditioner above a bed in a dim Israeli bedroom at night, its small display glowing, a remote on the nightstand, softly out of focus, no people",
   "id": "2026-12-15-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-15T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g99b4860d3ba0c9389daf3d136a4f5a686d14e304a26399b9edcd7fa03dcd6fba779c20d4b650d1fe659469ce12c1deb07067cca530baf5d06964ca9877cb1135_1280.jpg",
+      "credit": "Pixabay / peterweideman"
+    },
+    {
+      "url": "https://pixabay.com/get/g39eaddb0249e85f8659a1cfb328efd8fde738dd7283a699b90bd5ff8dc7a84801df1e8ec6e9d1e8dfccc960550a59915a15ca30239b141be46b23b90d428b140_1280.jpg",
+      "credit": "Pixabay / ElasticComputeFarm"
+    },
+    {
+      "url": "https://pixabay.com/get/g26c4ce544a62f4cd762f060d508c61be7ac9dcd092a433be367b9d48085d8e5e2670bb800ddfa1a9e62649fcb79ce27ecf02fbb6a4d1a1c94fd1eaeab1741911_1280.jpg",
+      "credit": "Pixabay / huynguyenlambao"
+    },
+    {
+      "url": "https://pixabay.com/get/gea114fc457b13de3656a5f42a389ddfd454f72ce687e744a213e4b0b8886be58731255618377757bf2fb577c561d914cca74952926922f53e97b38b3e3657dbe_1280.jpg",
+      "credit": "Pixabay / newhouse"
+    },
+    {
+      "url": "https://pixabay.com/get/g17f83ace601b4c78c6aaea5a089d559c7e77863398e640624527f422a07adae680d43519fc98ee67b03e2aa70a3a58bdbb094c932fdaebf01fc0ccdb348e57eb_1280.jpg",
+      "credit": "Pixabay / Engin_Akyurt"
+    },
+    {
+      "url": "https://pixabay.com/get/g62352aff38b32088e0eb7122b2c118ad81d26d354cfdd902251c748a24a556b860db05350ddce99c96eca08e7a50502a4ca539351349c394557e313e705adc63_1280.jpg",
+      "credit": "Pixabay / planet_fox"
+    },
+    {
+      "url": "https://pixabay.com/get/g2dfc6a78418ecac34b45cb49da1184ae0e027c2dec2a7c79ce329a7124936052a711cbf2a09fcff765caee8745dae35becc1e2f06e7eaff06f3ac18b0392cca9_1280.jpg",
+      "credit": "Pixabay / cfesd"
+    },
+    {
+      "url": "https://pixabay.com/get/gc574cde1dcdc85fbe265c0074bf000b656cc327dfb085d5dda7ac8a983b45c8a08469a87447033d9a76cc58f8ca2a0d21e8ea8f09652022452e838455e4dcbcf_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20wall%20air%20conditioner%20above%20a%20bed%20in%20a%20dim%20Israeli%20bedroom%20at%20night%2C%20its%20small%20display%20glowing%2C%20a%20remote%20on%20the%20nightstand%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20wall%20air%20conditioner%20above%20a%20bed%20in%20a%20dim%20Israeli%20bedroom%20at%20night%2C%20its%20small%20display%20glowing%2C%20a%20remote%20on%20the%20nightstand%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/a%20wall%20air%20conditioner%20above%20a%20bed%20in%20a%20dim%20Israeli%20bedroom%20at%20night%2C%20its%20small%20display%20glowing%2C%20a%20remote%20on%20the%20nightstand%2C%20softly%20out%20of%20focus%2C%20no%20people%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / peterweideman",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-15-11-v1.jpg",
+  "tg_message_ids": [
+    2399,
+    2400
+  ],
+  "active_message_id": 2399,
+  "kb": 5
 }

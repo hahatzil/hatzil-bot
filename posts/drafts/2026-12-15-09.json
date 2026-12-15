@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an Israeli family lying on the living room floor peering under the sofa with a flashlight at a stuck robot vacuum, the father looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-15-09",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-15T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gc992b1f917f875710f387f6cfb0a51cc0921bff29908878e078727b0db1e87d42c1de0a76cecefe68daaf53edb621a3e3da656d54c8f346fa2a4595da74c2b0f_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g24290ec91badb00d89b4fde701f119609c77a8a58b3bb04b5adb5e573ab98bd0d393f77d9e2aa4c460fcf9737a735165dddd8550bcf4f066e258a4feff3b6d0f_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g0c0698c95a3bc90fa4463afab2ea373c70d6ea19b2e1ef0d82e4a944aae15ba9a32af186ce025affcbae8b4c8500471f414425653dc2cea517de15b99c123e34_1280.jpg",
+      "credit": "Pixabay / PicsbyFran"
+    },
+    {
+      "url": "https://pixabay.com/get/gb19f0fda99f2f69534d10e35b262c02afd24a0a0afdaf18831d2363c070c0b09c16d1948a957ce11b59fc36cc1b9b92173257fb581d3c065c581cb1237f7d921_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/gebb25192f0f63ccde4ca2dc4a2a079f5904c0dfe447f896892b7c868946c2016e2a6ad1401274a569c2c3bfb5043dce85fee09e6c583001aa35660cb05aa22c1_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g3d6d87db2e914a2bc9daf5481aebab631918fb2bafea667beabd946611a797d0b97e9199f27c7dc7c38590aee7876012771c806cdb2655a84a28d72cee672a4f_1280.jpg",
+      "credit": "Pixabay / ituzaingo"
+    },
+    {
+      "url": "https://pixabay.com/get/g43c1928bd9a5968db0afeccb8a8172212f402d04392f12db0657b48c90511a3ad1afa7c29509cdd1671a9e8467492294699457519bb70ecfffc162faf4072cb1_1280.jpg",
+      "credit": "Pixabay / NickyPe"
+    },
+    {
+      "url": "https://pixabay.com/get/g2529ce5da66f3f22e7c31b7d5e0645a591f23b2a6cfa67a2185234d134f241268c9e858392bac6ec8ae556cc882a7ee4d5b3b337b9aa2997ab89846b8c05d157_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/g002568d999e47dcae522307048e646331a581b99c32ddbdef7350a364329da15394cac9a3e4db92373daf4c6cccd3a7c3f43e7e30f7ffb56d886e7b3a8bbfffe_1280.jpg",
+      "credit": "Pixabay / billycm"
+    },
+    {
+      "url": "https://pixabay.com/get/g8b67d83d562674325b7fbfff1fe457bf86d4de3b242dccaa45f8b92f17a0a174cfc4cd45d5b90f89605087d7ec86f26b3e269af611ea5fd7f52e50a6ab0f7bb5_1280.jpg",
+      "credit": "Pixabay / 23555986"
+    },
+    {
+      "url": "https://pixabay.com/get/g3088b493d111c9b77f939de437dfe54294040545ae2d23d136141ac5054604f6bdcfeecb25a1149ff2a43c12723138e4365fdd2aa9e8f32ca9a93d3f62dd790a_1280.jpg",
+      "credit": "Pixabay / RyanMcGuire"
+    },
+    {
+      "url": "https://pixabay.com/get/gf42f9dcb09cfa5d8cb10598cb796c1e73033f4e2c0504c382759fc1e06249d148794266d392da87cb9aca93ddce347585a57f72e402b353f7b3f00b84a8bc4c0_1280.jpg",
+      "credit": "Pixabay / serrano1004"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20family%20lying%20on%20the%20living%20room%20floor%20peering%20under%20the%20sofa%20with%20a%20flashlight%20at%20a%20stuck%20robot%20vacuum%2C%20the%20father%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20family%20lying%20on%20the%20living%20room%20floor%20peering%20under%20the%20sofa%20with%20a%20flashlight%20at%20a%20stuck%20robot%20vacuum%2C%20the%20father%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%20Israeli%20family%20lying%20on%20the%20living%20room%20floor%20peering%20under%20the%20sofa%20with%20a%20flashlight%20at%20a%20stuck%20robot%20vacuum%2C%20the%20father%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / jarmoluk",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-15-09-v1.jpg",
+  "tg_message_ids": [
+    2391,
+    2392
+  ],
+  "active_message_id": 2391,
+  "kb": 5
 }

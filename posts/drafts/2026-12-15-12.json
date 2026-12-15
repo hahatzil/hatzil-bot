@@ -11,7 +11,83 @@
   "needs_ai_image": false,
   "ai_prompt": "an 8-year-old Israeli boy filming himself with a ring light in his bedroom, his parents standing behind him hopefully holding a stack of bills, looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
   "id": "2026-12-15-12",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-15T07:55:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g52b3f2f4396f9695b9154f2e11dfe5fe1cbe6cd32557fc4773c3f54cd0f8b42e26b07c3a24015a484637e4dfd70fab26abe7ee704b47c74622d7409fa3e60607_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g885166f319c7c2c96be9fb3dbe14d1e5c25fee0ac2d86cd7d99c5efb2a948437b01ab3ecbf1cf10cc87ab74ad86a9399b8eee024acaf7e774ec239e3c52dbf8d_1280.jpg",
+      "credit": "Pixabay / mengyan198"
+    },
+    {
+      "url": "https://pixabay.com/get/g86ff2a816799d89be9ab6eb14d95118b7a06340959455dab19256e6577b82517bb44bb4523ccf98e02e6cd9d96fbaa5710a645c95fd0f07b77430e69132971a7_1280.jpg",
+      "credit": "Pixabay / 822640"
+    },
+    {
+      "url": "https://pixabay.com/get/g7849a9246c1b48958103fa97b417e1432ce13c2ad446715f07bd8b79ee43c6d2e206b72868818a421578db5ed91bcfaa448f3316850d7fdfc863528d9c33a5a5_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/gb0fe8ef31d26ad9149ec915abe0644f11b295a4ee30c0e8ab658cf9888aa818b99e3cdb445abfd22567468cfd82309cb_1280.jpg",
+      "credit": "Pixabay / PublicDomainPictures"
+    },
+    {
+      "url": "https://pixabay.com/get/gbb475253d4b07a9f8695468a216ae2a9ce1b842f8421fabe9cd50315e7fe4670e96b812e234e889edf784e259dc55f8c2cf488d19160d9dcf6800191da65cda2_1280.jpg",
+      "credit": "Pixabay / Fotorech"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd733019e4b2220dd234d94740697f86146354c36f034ffab90c8a8b9bc539b5cac60c1c7ff3fe809b9c6f8518a80e71438214431c048ed617c45b2b06bafba0_1280.jpg",
+      "credit": "Pixabay / scansven"
+    },
+    {
+      "url": "https://pixabay.com/get/g652744f4b3329fcf33ef73a59e3b5eaa041219abe4e5ddac76baa047ac65be709270763be70e3af17270bb8379c6cc91e4b30f715821682796183ec07bcba80f_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g2bcd61342c9b540c88beebff7993d52f2769801fb9ff581310a0a367b7aeaf5de2ab782df24d1455a14064809356dc1fb935d217bba8213a81a7d87d4c271238_1280.jpg",
+      "credit": "Pixabay / neelam279"
+    },
+    {
+      "url": "https://pixabay.com/get/g37914ba1e48f040396f9298276443bd0a1cfbcdb1e1a906b956c625c069ac3e00f39dbbaf6ad66f2faee41da8f937165905ed9907365fec51036b92d79834370_1280.jpg",
+      "credit": "Pixabay / SplitShire"
+    },
+    {
+      "url": "https://pixabay.com/get/g1caec45ff28f706c3fba8068d8ae55ad915c7aacbb2e7ae897cfbb7fff9a4d0962a2e65aec6b3f9947fc85a008c2a0545d250f82e5aa6d8b7eb1c4ad5ee68998_1280.jpg",
+      "credit": "Pixabay / Alexandra_Koch"
+    },
+    {
+      "url": "https://pixabay.com/get/g1aa6bbe411ccb3b7130c30e25f3b38c8afe4faa4e614674bbdaf5e09a64bc60e424cf3ffcdf904b3771537a15448bfbbadcf0df32f22bcbc77a87946cba150a4_1280.jpg",
+      "credit": "Pixabay / serrano1004"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%208-year-old%20Israeli%20boy%20filming%20himself%20with%20a%20ring%20light%20in%20his%20bedroom%2C%20his%20parents%20standing%20behind%20him%20hopefully%20holding%20a%20stack%20of%20bills%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%208-year-old%20Israeli%20boy%20filming%20himself%20with%20a%20ring%20light%20in%20his%20bedroom%2C%20his%20parents%20standing%20behind%20him%20hopefully%20holding%20a%20stack%20of%20bills%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/an%208-year-old%20Israeli%20boy%20filming%20himself%20with%20a%20ring%20light%20in%20his%20bedroom%2C%20his%20parents%20standing%20behind%20him%20hopefully%20holding%20a%20stack%20of%20bills%2C%20looking%20at%20the%20camera%2C%20shot%20on%20a%20cheap%20point-and-shoot%20camera%2C%20direct%20flash%2C%20slightly%20grainy%2C%20everyday%20news-photo%20feel%2C%20no%20text%2C%20no%20logos%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-15-12-v1.jpg",
+  "tg_message_ids": [
+    2401,
+    2402
+  ],
+  "active_message_id": 2401,
+  "kb": 5
 }
