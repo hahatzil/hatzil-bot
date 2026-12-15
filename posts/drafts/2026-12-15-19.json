@@ -1,6 +1,6 @@
 {
   "id": "2026-12-15-19",
-  "status": "new",
+  "status": "published",
   "created": "2026-12-15T08:35:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -17,5 +17,19 @@
   "needs_ai_image": false,
   "image_queries": [],
   "ai_prompt": "",
-  "editor_note": "יאיר ביקש לפרסם מיד כרילז, עם התמונה שלו."
+  "editor_note": "יאיר ביקש לפרסם מיד כרילז, עם התמונה שלו.",
+  "tg_message_ids": [
+    2422,
+    2423
+  ],
+  "active_message_id": 2422,
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-15-19-r1.mp4",
+    "track": "comedy-awkward-pause.mp3",
+    "msg": 2423
+  },
+  "ig_post_id": "18151474132588019",
+  "published_as": "reel"
 }
