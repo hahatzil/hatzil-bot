@@ -11,9 +11,21 @@
   "ai_prompt": "",
   "editor_note": "🎵 שיר מומלץ לריל: \"Food, Glorious Food\" מהמחזמר אוליבר!. חלופות: \"Hungry Like the Wolf\" של דוראן דוראן, \"Money\" של פינק פלויד. הקפשן שמעל הוא הטקסט להעתקה.",
   "id": "2026-12-16-03",
-  "status": "new",
+  "status": "sent",
   "slides": [
     "media/formats/2026-12-16-03-1.jpg"
   ],
-  "media": "media/formats/2026-12-16-03-1.jpg"
+  "media": "media/formats/2026-12-16-03-1.jpg",
+  "tg_message_ids": [
+    2438,
+    2439
+  ],
+  "active_message_id": 2438,
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-16-03-r1.mp4",
+    "track": "upbeat-handclap.mp3",
+    "msg": 2439
+  }
 }
