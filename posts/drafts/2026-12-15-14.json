@@ -12,6 +12,82 @@
   "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. A young Israeli couple in their early 30s with a backpack and sandwiches standing in an empty new neighborhood of identical unoccupied apartment towers, looking up at the dark windows like tourists in a museum, the woman glancing toward the camera mid-motion. Harsh direct on-camera flash mixed with the existing light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
   "story_url": "",
   "id": "2026-12-15-14",
-  "status": "new",
-  "created": "2026-12-15T08:40:00+02:00"
+  "status": "sent",
+  "created": "2026-12-15T08:40:00+02:00",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gfcb61487ba874b9b2f8c674270940d7f1d429b04965cc8c0073368b7abad9e7aec281c91b77bf504958d64858192ab7864fb2b2d3dbbbe895c9740be1c83ff60_1280.jpg",
+      "credit": "Pixabay / ptthanh0710"
+    },
+    {
+      "url": "https://pixabay.com/get/gce8fe3136570341b5a362af3cb08c4e06b0f28ed2c56c3835034b41bff7ce125c3dd0f7971efa6fb8968a73af09c4726b408898d99ee63fc8bb138204c5fe404_1280.jpg",
+      "credit": "Pixabay / Ludo-Photos"
+    },
+    {
+      "url": "https://pixabay.com/get/gb2a67e5428db9c842c45edf384a2d18cf165974cae2e2cd369396ffef28eb07fc8240ca611471d6c6b099b4f0b2c5e4f9aa202de74ac1e00a4887a4b5a071a0e_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g72bb913447664093675addd78215083b1ea9f21c87d4ce4719de2aa6f2f1d672ed642e99296fdf4b78412ec59c5deb70a2d4928e8b0afabb931df6638250a54a_1280.jpg",
+      "credit": "Pixabay / PICNIC-Foto"
+    },
+    {
+      "url": "https://pixabay.com/get/gcdb1a9b1af15197625f3c68a7efdb08d38da218883624b06f12eb8dbf2fd1d204c005443225e87e2c785a540b1651d5f838c5a57f955f2f47c1f7d73440883f4_1280.jpg",
+      "credit": "Pixabay / scottwebb"
+    },
+    {
+      "url": "https://pixabay.com/get/g24d66effe9ba5c52b2ce0a26410ffce9a291b3492b503fe19791a6e3cad1d4d479fcf5dbcceab0a212e02a47ccd4cb252e50f657e837ccd4156233c8bc46f3d7_1280.jpg",
+      "credit": "Pixabay / dimitrisvetsikas1969"
+    },
+    {
+      "url": "https://pixabay.com/get/gbcf945a1ed7232a34dc944d8955156200b47e25f31f3e595df5fbca559e94a070fdf13bec9e40bde13a164b247e93e0b3437b1e1e67a1e3b7c3926331776e873_1280.jpg",
+      "credit": "Pixabay / MabelAmber"
+    },
+    {
+      "url": "https://pixabay.com/get/g2c2b72e390b574e69513e4cdf751961036dcbea568c9ec559f10045bdcee905413c38ec7dfa95923ea5da36d39901b46a9c9412bd3b2278547fa9a0a86f667b8_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/gafc5c84255544487d1d5b880ac2297250605107bc97ace9ae2a5402ff09765020a6c91a0c14a6380e340ec45b9039da278b552341d1399c675cfe0059248ac1b_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga7caf33c82bf4fef25f149704d95124e6a9fd2629f8408e2559a2676548018b074bf8fe4db0731890c9225498dfd4808eb9637691a36da3a2e4e36671325f1ca_1280.jpg",
+      "credit": "Pixabay / AlešHáva"
+    },
+    {
+      "url": "https://pixabay.com/get/g4162b2514784e1c42709020624de6a0bcd1749f6fd0ede7cff69690461c1e17a6113b5e018b1c849672f46f9795c8d05b3ab90d82a64fef2a65b9c12db5606ae_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g56b7c7ab24e17424a487dc27b37dfa2b9f5075f38024b17a834102e6a60adf1833a2bcf057c0e6b16ac087219f6542db32674460a35db359522ab3af437d6d76_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20young%20Israeli%20couple%20in%20their%20early%2030s%20with%20a%20backpack%20and%20sandwiches%20standing%20in%20an%20empty%20new%20neighborhood%20of%20identical%20unoccupied%20apartment%20towers%2C%20looking%20up%20at%20the%20dark%20windows%20like%20tourists%20in%20a%20museum%2C%20the%20woman%20glancing%20toward%20the%20camera%20mid-motion.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20the%20existing%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20young%20Israeli%20couple%20in%20their%20early%2030s%20with%20a%20backpack%20and%20sandwiches%20standing%20in%20an%20empty%20new%20neighborhood%20of%20identical%20unoccupied%20apartment%20towers%2C%20looking%20up%20at%20the%20dark%20windows%20like%20tourists%20in%20a%20museum%2C%20the%20woman%20glancing%20toward%20the%20camera%20mid-motion.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20the%20existing%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20A%20young%20Israeli%20couple%20in%20their%20early%2030s%20with%20a%20backpack%20and%20sandwiches%20standing%20in%20an%20empty%20new%20neighborhood%20of%20identical%20unoccupied%20apartment%20towers%2C%20looking%20up%20at%20the%20dark%20windows%20like%20tourists%20in%20a%20museum%2C%20the%20woman%20glancing%20toward%20the%20camera%20mid-motion.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20the%20existing%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / ptthanh0710",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-15-14-v1.jpg",
+  "tg_message_ids": [
+    2406,
+    2407
+  ],
+  "active_message_id": 2406,
+  "kb": 5
 }

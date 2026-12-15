@@ -12,6 +12,82 @@
   "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his early 40s holding his phone at arm's length and squinting at it with reading glasses pushed up on his forehead, a sudden horrified realization on his face, glancing toward the camera mid-motion. Harsh direct on-camera flash mixed with the existing light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
   "story_url": "",
   "id": "2026-12-15-18",
-  "status": "new",
-  "created": "2026-12-15T08:40:00+02:00"
+  "status": "sent",
+  "created": "2026-12-15T08:40:00+02:00",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g1c89cf493565aac1d161b13c4273c7001c80bb0f642178a3a8ad7a86026ee8efd6d445e9124a5413e3ad2f2cfc45f6561ad8c47a6f30b6d3e4398d8368a65ac2_1280.jpg",
+      "credit": "Pixabay / isakarakus"
+    },
+    {
+      "url": "https://pixabay.com/get/gbc32288a689a404748be010b3df833880aba2e546735b83f6a9e670e20b01a56b34f98c57a4b32751f4067084efa7751923cef67d61a62245e6d100c2195537b_1280.jpg",
+      "credit": "Pixabay / FunkyFocus"
+    },
+    {
+      "url": "https://pixabay.com/get/g6fbbb9d53da3e3f2db449ab4e8c2fde2aa4f612975658209e088dfff381bfa91b4cdd69c4ac147c7684ba639902059d228d07577748288e3562a0455c9f9b4cc_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/gc948bbe472e20fb1563e91a2833b6a605cda2e6071967640aa26421e85813a8eb18428e7bc4de54c6ad2777f3c154b0c2de4f9a770552c301689a18aa5f5c5dd_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g98a702ccc8347ccfa5124ebe879ea818c619570ca70deb129fcbb66b68332481d9aeb0a83c3557248bb3769da80e909541bd68aff0c3d2e04f2e0774a56942f0_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gc3c8b3dada0a156313c3ba45e4ecc8e3fa9ef6290612407e012d0a0ea68896ae27b6b6d3c5a4e65bc3eeeecb6a07259d753e7e21fa6e06794aca1c1bcd7ee5f5_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2b4ae6b73916e648bd1774ad11dbb9a04d4b540da966b0ede5fbb043a85354302a3eec515e147e37d00f825b4705b6c8239e5c2a187d0a2236274ac3d1130666_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/gdb425a1196df59ff5378cbe554fa1eac6af9d204d6cf048af5ca0d9d34200aca52196ea4304e7685937383564f517f2ed6fead6b8d2cba8fc72da718ac388756_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/gf057ba70a6f81c51d8a270082ad211ab281eb8841e4001824d144662b1832b60a704a32c0f3b3985ea8e85ae8b519fb60ce2e5bb80050187204b0be6cbe757b8_1280.jpg",
+      "credit": "Pixabay / mahbubhasan2550"
+    },
+    {
+      "url": "https://pixabay.com/get/g75264236448b002335c085c43271469fd4ecc407f2765a8b9261549790d4372e9a8cb81d8ba835108d33d4ca62c0d9f2119c9f132e19f46a3434387c03d1b9de_1280.jpg",
+      "credit": "Pixabay / ChristopherPluta"
+    },
+    {
+      "url": "https://pixabay.com/get/g5198721e05be6102d003077ac739bcb9bb20422d7c50ad1dc9d397dd7a8791dfcae490e28e31c6fe6bef42d710616c3af1105bfffcdc6693f8dfa9745fa0e5c3_1280.jpg",
+      "credit": "Pixabay / Onyotomo"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb1c8e92b18edba009cb81d6d1101a213096442453a9a9b0f44eaaf245f28cfb9e9125a44e3fd49bd5ee5615980854b0fabc5d28208e9f8072625d9d19f3c594_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2040s%20holding%20his%20phone%20at%20arm%27s%20length%20and%20squinting%20at%20it%20with%20reading%20glasses%20pushed%20up%20on%20his%20forehead%2C%20a%20sudden%20horrified%20realization%20on%20his%20face%2C%20glancing%20toward%20the%20camera%20mid-motion.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20the%20existing%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2040s%20holding%20his%20phone%20at%20arm%27s%20length%20and%20squinting%20at%20it%20with%20reading%20glasses%20pushed%20up%20on%20his%20forehead%2C%20a%20sudden%20horrified%20realization%20on%20his%20face%2C%20glancing%20toward%20the%20camera%20mid-motion.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20the%20existing%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2040s%20holding%20his%20phone%20at%20arm%27s%20length%20and%20squinting%20at%20it%20with%20reading%20glasses%20pushed%20up%20on%20his%20forehead%2C%20a%20sudden%20horrified%20realization%20on%20his%20face%2C%20glancing%20toward%20the%20camera%20mid-motion.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20the%20existing%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / isakarakus",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-15-18-v1.jpg",
+  "tg_message_ids": [
+    2418,
+    2419
+  ],
+  "active_message_id": 2418,
+  "kb": 5
 }

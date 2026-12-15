@@ -29,7 +29,26 @@
   ],
   "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his late 30s at a cluttered kitchen table at night, surrounded by electricity, water and municipal tax bills, holding a calculator and staring at it in dead-serious concentration, glancing toward the camera mid-motion. Harsh direct on-camera flash mixed with the existing light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
   "id": "2026-12-15-15",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-15T08:40:00+02:00",
-  "story_url": ""
+  "story_url": "",
+  "slides": [
+    "media/formats/2026-12-15-15-1.jpg",
+    "media/formats/2026-12-15-15-2.jpg",
+    "media/formats/2026-12-15-15-3.jpg",
+    "media/formats/2026-12-15-15-4.jpg",
+    "media/formats/2026-12-15-15-5.jpg"
+  ],
+  "media": "media/formats/2026-12-15-15-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    2408,
+    2409,
+    2410,
+    2411,
+    2412,
+    2413
+  ],
+  "active_message_id": 2413,
+  "kb": 5
 }

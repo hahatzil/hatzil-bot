@@ -12,6 +12,82 @@
   "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli woman in her 50s standing on a residential street in Hadera holding her breath with puffed cheeks, a wristwatch raised to check the time, tall power-plant chimneys hazy in the background, glancing toward the camera mid-motion, not posing. Harsh direct on-camera flash mixed with the existing light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
   "story_url": "",
   "id": "2026-12-15-13",
-  "status": "new",
-  "created": "2026-12-15T08:40:00+02:00"
+  "status": "sent",
+  "created": "2026-12-15T08:40:00+02:00",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g9722ab863dbf617f7731701ef8d2d8981f446cc43b3362f560c2dd061fcae46c65e02851ef8d7519c39cf6688df2c657352ee936d76c6235c978138afc521a50_1280.jpg",
+      "credit": "Pixabay / Chuotanhls"
+    },
+    {
+      "url": "https://pixabay.com/get/g829f9b087741f3505065eecd8487a1cf2dda77a62730c97371086dc6cae31b2460a63680c67c3a83718919ff224ae8868480cd9c21db721d5dc5b80ccda71c1f_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/gf08ef82078bafba4565b9b687188abbacd6a81d302dd254096e707f5193916d3f2b95141491699a814d7c98bcf9de8eadd57d2e458fd60dc176dbf426a2a4634_1280.jpg",
+      "credit": "Pixabay / NickCollins"
+    },
+    {
+      "url": "https://pixabay.com/get/g19d7f89f9f8b784f730cbd4ddd27f3e3140fdc356b06c960bea47f8ee4b0fbc38deed9381d98c3366a6c1940fa7b07b7d56d35078ee20d09020481e709d9ff47_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/gcc7def5526b416b49e8452506776b4f40f67af153c4aa936b49739be166c506c437cb587276e439b955eda3b5a3bed7cbd0c631e5e05d38bc3bb6b3ec0fb6b71_1280.jpg",
+      "credit": "Pixabay / omaralnahi"
+    },
+    {
+      "url": "https://pixabay.com/get/g61c09ef54dfcc9dc5f512dfa3539e03efaf83c1f485d1296e2e81134d9847a9a2b13ff16134bc3b11827ce94ff3d188a2165da644f31d203ebb74705dc31ca04_1280.jpg",
+      "credit": "Pixabay / AriaFilm"
+    },
+    {
+      "url": "https://pixabay.com/get/gf0289b2fa0329d85210be94bed8e8bba94efa005297ce5f8db9f274a59fc1bebfc5b43def7425065e0100cf6be134971779c009a5509319977ee13ab5d4092c9_1280.jpg",
+      "credit": "Pixabay / gonghuimin468"
+    },
+    {
+      "url": "https://pixabay.com/get/g4df6ee43090d4d0b3cef214323fa672102be62a2ab8807d56ccd73bbd4831078692e027d41f353d14905d5022166dc1182614b7f61e7278320ffef87e8b074fd_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/gc764dadcfcede7f44efdb991c69061cf47641a5d28f92772726f559787326ed56eee5a02740afacd2416f2b237709134d66d5e928f15b7067d7c51edaada9a11_1280.jpg",
+      "credit": "Pixabay / JuergenPM"
+    },
+    {
+      "url": "https://pixabay.com/get/gccc6f56cd070b5ee8188f536ec98f30d12042c11a23035f5f59b6b9af27159496a29aeab08be4c7ca2600b6c8bcc10723bf45f10e05e8e4e8163c7e3de9989d8_1280.jpg",
+      "credit": "Pixabay / dangkhoa1848"
+    },
+    {
+      "url": "https://pixabay.com/get/g5d43d032c7a06f6ec182c5252bb10937d8464ed916209322848a930c14eb6cbaa3ae805aea39f6c0b49c5eeffd84d992a64dcfe908edd966cb2c148ad3fca32d_1280.jpg",
+      "credit": "Pixabay / SydVirus"
+    },
+    {
+      "url": "https://pixabay.com/get/g6dd6d797bc4cf49f6c6858dde2e2d5d3184d9041210e8b2bf0ac1db1926be124e533ddb286e76592ef07b7644036647b0041cdaa93ce75a61af7553bb66eb421_1280.png",
+      "credit": "Pixabay / SD-Pictures"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20woman%20in%20her%2050s%20standing%20on%20a%20residential%20street%20in%20Hadera%20holding%20her%20breath%20with%20puffed%20cheeks%2C%20a%20wristwatch%20raised%20to%20check%20the%20time%2C%20tall%20power-plant%20chimneys%20hazy%20in%20the%20background%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20the%20existing%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20woman%20in%20her%2050s%20standing%20on%20a%20residential%20street%20in%20Hadera%20holding%20her%20breath%20with%20puffed%20cheeks%2C%20a%20wristwatch%20raised%20to%20check%20the%20time%2C%20tall%20power-plant%20chimneys%20hazy%20in%20the%20background%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20the%20existing%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20woman%20in%20her%2050s%20standing%20on%20a%20residential%20street%20in%20Hadera%20holding%20her%20breath%20with%20puffed%20cheeks%2C%20a%20wristwatch%20raised%20to%20check%20the%20time%2C%20tall%20power-plant%20chimneys%20hazy%20in%20the%20background%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20the%20existing%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Chuotanhls",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-15-13-v1.jpg",
+  "tg_message_ids": [
+    2404,
+    2405
+  ],
+  "active_message_id": 2404,
+  "kb": 5
 }

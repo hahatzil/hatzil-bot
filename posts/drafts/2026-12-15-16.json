@@ -12,6 +12,82 @@
   "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his mid-40s sitting on a plastic chair in a government waiting room holding a tax refund letter, with an unfamiliar look of quiet entitlement, glancing toward the camera mid-motion. Harsh direct on-camera flash mixed with the existing light, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
   "story_url": "",
   "id": "2026-12-15-16",
-  "status": "new",
-  "created": "2026-12-15T08:40:00+02:00"
+  "status": "sent",
+  "created": "2026-12-15T08:40:00+02:00",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g5687c7834715d0a08054388142334eede326198c515dadf0e9f4713116ad9dd294b81aff0c708ebaf704056880afad723a54a263b152144ec5f1331f8ada289e_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/gd638393b2522f4557aff74e4c29d7d5cfce6caef91051189d209d9aa2a7170de8e01b6637621f4e30916d29dcff35ea3bcb68d378e3648c7fa284c292dbf873e_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/g145c7635879223c6f43e4c6d814c080b4d3cead39a501c9ee7c223c7927443e761627eb633d669b4a57734336217d216bb6bfde4a9c6bc50a6b5491be7c9f5c6_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/ga6f74e71b610c0b178341b86d6ab323f21191924a2237bb87a7db3e089c8ea7850b216ffa730d287adb2916be09a8661abf743715d2116d6af7749aeff2e1308_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g32fddb54c61f905fce0e7717604f94851dab9b04daaa8c0b332ccbd3d3f7575d08c82794b9efe6ebe793dd3ce7ff8e31cd7fe2fa1812551fae71c0985a9b4826_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/geed76891c9effae9b98aa824da8d8c68950ccabfb7028eb23ad6fe2a2f9fabf8da93d5e4eba694bd344f73b9413df7af2edcf50b1df1f9c083d75807b36c0a5c_1280.jpg",
+      "credit": "Pixabay / tranmautritam"
+    },
+    {
+      "url": "https://pixabay.com/get/gbd4f2586febd7741f7db568d7f9b5a67d8b3dbba33a6317de2ca360092f04a75a27ddce60bce3e5ac5ef2fed12f5084ac1868b67819415030e0d99ca61f8faf0_1280.jpg",
+      "credit": "Pixabay / LoboStudioHamburg"
+    },
+    {
+      "url": "https://pixabay.com/get/g6d69757af0c73c29b7ffe1522c7cd11ac1a0ff344273839f1146ff05ad09757f78cf9433dc71684d2d468a0a759ee003f731b352e1046a59bda54854710f7fd5_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/gef1a2b768ef0a07b879d81878ede71495c98417a060ae42c77e04b4772cc4c121b0fb596cc82493305cb153f6e0271cb9fbab059c38076abc88b8d446cabf536_1280.jpg",
+      "credit": "Pixabay / JESHOOTS-com"
+    },
+    {
+      "url": "https://pixabay.com/get/g63c3e3c90519df52adbc163c64ed71cd2c0bfdf1a401946eca815244a4a9dd3c649b168452917a489265b6d8d002e747976641945d2e53448fdc8fd3a1c6b88f_1280.jpg",
+      "credit": "Pixabay / thangshooter"
+    },
+    {
+      "url": "https://pixabay.com/get/g7e91c410847c32dfc187985381b87e7c1f370fdb3316ac21f05e6e41b20c4f2948e9fc725b7b43dbf5ed1b20f696146b1999faf403984e10d586abedda2fb569_1280.jpg",
+      "credit": "Pixabay / CHENA"
+    },
+    {
+      "url": "https://pixabay.com/get/gbbb89250b4b6b562dd18b162f4743b696f87be254290a458405dbc35a1446efbacd1e38e664a8782ae39589b9cfb4a155b9a1afede847af256b57505be809135_1280.jpg",
+      "credit": "Pixabay / niekverlaan"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20mid-40s%20sitting%20on%20a%20plastic%20chair%20in%20a%20government%20waiting%20room%20holding%20a%20tax%20refund%20letter%2C%20with%20an%20unfamiliar%20look%20of%20quiet%20entitlement%2C%20glancing%20toward%20the%20camera%20mid-motion.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20the%20existing%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20mid-40s%20sitting%20on%20a%20plastic%20chair%20in%20a%20government%20waiting%20room%20holding%20a%20tax%20refund%20letter%2C%20with%20an%20unfamiliar%20look%20of%20quiet%20entitlement%2C%20glancing%20toward%20the%20camera%20mid-motion.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20the%20existing%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20mid-40s%20sitting%20on%20a%20plastic%20chair%20in%20a%20government%20waiting%20room%20holding%20a%20tax%20refund%20letter%2C%20with%20an%20unfamiliar%20look%20of%20quiet%20entitlement%2C%20glancing%20toward%20the%20camera%20mid-motion.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20the%20existing%20light%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Peggy_Marco",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-15-16-v1.jpg",
+  "tg_message_ids": [
+    2414,
+    2415
+  ],
+  "active_message_id": 2414,
+  "kb": 5
 }
