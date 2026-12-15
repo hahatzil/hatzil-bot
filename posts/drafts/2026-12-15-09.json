@@ -1,0 +1,17 @@
+{
+  "section": "טכנולוגיה",
+  "headline": "שואב אבק רובוטי בגבעתיים נתקע מתחת לספה שלושה ימים; המשפחה שמה לב רק כשהבית התלכלך",
+  "caption": "לפי המשפחה, הרובוט שלח 14 התראות מצוקה, וכולן סומנו כ\"נקרא\". אחרי שחולץ, הוא סירב לחזור לסלון ועבר לנקות רק את חדר העבודה.",
+  "visual_brief": "robot vacuum under sofa",
+  "image_queries": [
+    "robot vacuum under sofa",
+    "robot vacuum stuck",
+    "family looking under couch"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "an Israeli family lying on the living room floor peering under the sofa with a flashlight at a stuck robot vacuum, the father looking at the camera, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-15-09",
+  "status": "new",
+  "created": "2026-12-15T07:55:00+02:00",
+  "story_url": ""
+}

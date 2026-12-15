@@ -1,0 +1,35 @@
+{
+  "section": "שכונה",
+  "headline": "מה קורה במכולת השכונתית ב-22:00:",
+  "caption": "לפי איגוד המכולות, 62% מהקניות אחרי עשר בלילה כוללות חלב, במבה ומשהו שלא היה ברשימה.",
+  "carousel": [
+    {
+      "text": "מה קורה במכולת השכונתית ב-22:00:",
+      "query": "small grocery store night"
+    },
+    {
+      "text": "המוכר יודע מה תקנה לפני שנכנסת.",
+      "query": "shopkeeper smiling counter"
+    },
+    {
+      "text": "יש לחם. \"של אתמול, אבל טוב\".",
+      "query": "bread shelf small shop"
+    },
+    {
+      "text": "מבצע: 3 ב-10 על משהו שאף אחד לא צריך.",
+      "query": "discount sign odd product"
+    },
+    {
+      "text": "יש לו גם מפתח לדירה שלך. מ-2014.",
+      "query": "keys on hook shop"
+    }
+  ],
+  "image_queries": [
+    "small grocery store night"
+  ],
+  "ai_prompt": "a small Israeli neighborhood grocery store at night, an older shopkeeper behind the counter holding a set of keys, looking at the camera knowingly, shot on a cheap point-and-shoot camera, direct flash, slightly grainy, everyday news-photo feel, no text, no logos",
+  "id": "2026-12-15-10",
+  "status": "new",
+  "created": "2026-12-15T07:55:00+02:00",
+  "story_url": ""
+}
