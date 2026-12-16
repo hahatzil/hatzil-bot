@@ -1,6 +1,6 @@
 {
   "id": "2026-12-16-18",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-17T00:06:00+02:00",
   "story_url": "",
   "section": "כלכלה",
@@ -15,5 +15,17 @@
   "needs_ai_image": false,
   "image_queries": [],
   "ai_prompt": "",
-  "editor_note": "🎵 שיר מומלץ לריל: \"Price Tag\" של Jessie J. חלופה: \"Home\" של מייקל בובלה. הקפשן שמעל הוא הטקסט להעתקה."
+  "editor_note": "🎵 שיר מומלץ לריל: \"Price Tag\" של Jessie J. חלופה: \"Home\" של מייקל בובלה. הקפשן שמעל הוא הטקסט להעתקה.",
+  "tg_message_ids": [
+    2477,
+    2478
+  ],
+  "active_message_id": 2477,
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-16-18-r1.mp4",
+    "track": "drama-standoff.mp3",
+    "msg": 2478
+  }
 }
