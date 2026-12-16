@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-16-13",
+  "status": "new",
+  "created": "2026-12-16T08:00:00+02:00",
+  "story_url": "",
+  "section": "כלכלה",
+  "headline": "בגיל 36: ישראלי סיים לשלם את ההלוואה על הרכב - ולקח הלוואה כדי לחגוג",
+  "caption": "לדבריו, הרכב עדיין במצב מצוין, ובסבירות גבוהה יחזיק עד ההלוואה הבאה.",
+  "visual_brief": "קולאז' בסגנון חדשות טלוויזיה: דמויות גזורות על רקע הנושא",
+  "image_queries": [
+    "man celebrating next to old car"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a dented silver 2014 family hatchback parked in a residential Israeli parking lot, a few deflated balloons tied to its side mirror, upper part of the frame. Foreground: a cut-out press portrait of a tired Israeli man about 36 wearing a party hat, holding a bank loan form and a pen, smiling with forced relief, slight white outline and soft shadow around the cut-out, sharp editorial lighting. Composition: his face, the party hat, the loan form and the car with balloons are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his t-shirt and the asphalt, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}

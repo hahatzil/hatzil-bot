@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-16-15",
+  "status": "new",
+  "created": "2026-12-16T08:00:00+02:00",
+  "story_url": "",
+  "section": "כלכלה",
+  "headline": "המדריך לשרוד את התייקרויות 2026",
+  "caption": "אל תתייאשו. זה בדיוק מה שהם רוצים, וזה גם הדבר היחיד שעוד לא התייקר.",
+  "visual_brief": "קולאז' בסגנון חדשות טלוויזיה: דמויות גזורות על רקע הנושא",
+  "image_queries": [
+    "woman supermarket shocked price"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a supermarket shelf with bright yellow shelf price tags, upper part of the frame. Foreground: a cut-out press portrait of an Israeli woman about 40 holding a carton of milk and staring at the camera in quiet shock, slight white outline and soft shadow around the cut-out, sharp editorial lighting. Composition: her face, the milk carton and the price tags are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: her coat and the shop floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "carousel": [
+    {
+      "text": "המדריך לשרוד את התייקרויות 2026",
+      "query": "woman supermarket shocked price"
+    },
+    {
+      "text": "קנו רק מה שאתם צריכים. בדקנו: אתם לא צריכים כלום.",
+      "query": "empty shopping cart supermarket"
+    },
+    {
+      "text": "בשלו בבית ותחסכו. רק אל תדליקו את הכיריים.",
+      "query": "man cooking cold kitchen dark"
+    },
+    {
+      "text": "חסכו לפנסיה. היא תגיע בדיוק כשהכל יעלה יותר ממנה.",
+      "query": "old man counting coins"
+    },
+    {
+      "text": "והשוו את עצמכם לאחרים. למשל, לחברים מהתיכון שעוד גרים אצל ההורים. רגע, זה אתם.",
+      "query": "adult man childhood bedroom"
+    }
+  ]
+}
