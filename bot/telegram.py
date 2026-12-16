@@ -148,6 +148,14 @@ def send_picker(text, draft_id, options):
                                       "reply_markup": json.dumps({"inline_keyboard": rows})})["message_id"]
 
 
+def send_text(text, reply_to=None):
+    """A plain message holding only this text, so the editor can copy it as is."""
+    data = {"chat_id": TELEGRAM_CHAT_ID, "text": text}
+    if reply_to:
+        data["reply_to_message_id"] = reply_to
+    return _post("sendMessage", data=data)["message_id"]
+
+
 def send_code(title, code, reply_to=None):
     """A message whose body is tap-to-copy in Telegram."""
     import html

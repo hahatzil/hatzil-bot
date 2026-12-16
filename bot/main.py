@@ -85,6 +85,19 @@ def send(d):
     mid = telegram.send_post(config.ROOT / d["media"], tg_caption(d), d["id"], simple=bool(d.get("slides")))
     d.setdefault("tg_message_ids", []).append(mid)
     d["active_message_id"] = mid
+    send_copy_caption(d, mid)
+
+
+def send_copy_caption(d, reply_to):
+    """Right after the post: a separate message with ONLY the caption, ready to paste into Instagram."""
+    cap = (d.get("caption") or "").strip()
+    if not cap:
+        return
+    try:
+        cid = telegram.send_text(cap, reply_to=reply_to)
+        d.setdefault("tg_message_ids", []).append(cid)
+    except Exception as e:
+        WARNINGS.append(f"copy caption {d['id']}: {str(e)[:200]}")
 
 
 def send_slides(d):
@@ -461,6 +474,7 @@ def make_reel(d, silent=False, send_preview=True):
                               reply_to=d.get("active_message_id"))
     d.setdefault("tg_message_ids", []).append(mid)
     d["reel_video"] = {"n": n, "media": rel, "track": track.name if track else "", "msg": mid}
+    send_copy_caption(d, mid)
 
 
 def auto_reel(d):
