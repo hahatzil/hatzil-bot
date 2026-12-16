@@ -1,6 +1,6 @@
 {
   "id": "2026-12-16-17",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-16T23:45:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -15,5 +15,17 @@
   "needs_ai_image": false,
   "image_queries": [],
   "ai_prompt": "",
-  "editor_note": "🎵 שיר מומלץ לריל: \"Here Comes the Sun\" של הביטלס. חלופה: \"Purple Rain\" של פרינס. הקפשן שמעל הוא הטקסט להעתקה."
+  "editor_note": "🎵 שיר מומלץ לריל: \"Here Comes the Sun\" של הביטלס. חלופה: \"Purple Rain\" של פרינס. הקפשן שמעל הוא הטקסט להעתקה.",
+  "tg_message_ids": [
+    2474,
+    2475
+  ],
+  "active_message_id": 2474,
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-16-17-r1.mp4",
+    "track": "comedy-silly-march.mp3",
+    "msg": 2475
+  }
 }
