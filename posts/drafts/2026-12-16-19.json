@@ -10,10 +10,22 @@
   "editor_note": "🎵 שיר מומלץ לריל: \"Price Tag\" של Jessie J. חלופה: \"Home\" של מייקל בובלה. הקפשן שמעל הוא הטקסט להעתקה.",
   "story_url": "",
   "id": "2026-12-16-19",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-17T00:12:00+02:00",
   "slides": [
     "media/formats/2026-12-16-19-1.jpg"
   ],
-  "media": "media/formats/2026-12-16-19-1.jpg"
+  "media": "media/formats/2026-12-16-19-1.jpg",
+  "tg_message_ids": [
+    2480,
+    2481
+  ],
+  "active_message_id": 2480,
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-16-19-r1.mp4",
+    "track": "comedy-pizzicato.mp3",
+    "msg": 2481
+  }
 }
