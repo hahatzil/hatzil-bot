@@ -1,6 +1,6 @@
 {
   "id": "2026-12-16-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-16T07:45:00+02:00",
   "story_url": "https://www.israelhayom.co.il/news/politics/article/22058334",
   "headline": "שם המשרד לביטחון לאומי יוחלף בעלות של עד מיליון שקל; השלטים הישנים יאוחסנו לקראת הממשלה הבאה",
@@ -13,5 +13,81 @@
     "worker wrapping package"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli government maintenance worker in his late 50s with a grey mustache, wearing a faded blue work vest over a button-down shirt, standing in a cramped fluorescent-lit storage room and wrapping a large blank office wall sign in bubble wrap, a roll of packing tape in his teeth and a sticker in his hand, with a weary bureaucratic expression, glancing toward the camera mid-motion, not posing. Metal shelves behind him packed with dozens of identical bubble-wrapped signs stacked upright, a dusty office chair, cardboard boxes and an old filing cabinet. Harsh direct on-camera flash mixed with flickering fluorescent tube light in a windowless storeroom, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli government maintenance worker in his late 50s with a grey mustache, wearing a faded blue work vest over a button-down shirt, standing in a cramped fluorescent-lit storage room and wrapping a large blank office wall sign in bubble wrap, a roll of packing tape in his teeth and a sticker in his hand, with a weary bureaucratic expression, glancing toward the camera mid-motion, not posing. Metal shelves behind him packed with dozens of identical bubble-wrapped signs stacked upright, a dusty office chair, cardboard boxes and an old filing cabinet. Harsh direct on-camera flash mixed with flickering fluorescent tube light in a windowless storeroom, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g2fd285893feb2f6102bea1ed9efc314000785eeb3d161c6a41e94eba849383b0519e35ee5d47c988350e5283f6fb8f31d5bbc600d6536dff1f017fbc55e6e83e_1280.jpg",
+      "credit": "Pixabay / rihaij"
+    },
+    {
+      "url": "https://pixabay.com/get/gd87546a935baaf2e6e8eef601910c16c5c0507a9065f77e66a827a4890bfe59c87db323d051999e855260191b8f64de65e93ffcc5da20ef3db221d5cbef0407f_1280.jpg",
+      "credit": "Pixabay / AJS1"
+    },
+    {
+      "url": "https://pixabay.com/get/g413806551d379b431e31aa4a5598b6d4ad38ba4d3a94df95daf9e38dd6adcd703d1f5199c81dd02e61f8560d7d4a091b1110cc805bd0e2cbff013ddff87adcb7_1280.jpg",
+      "credit": "Pixabay / luxstorm"
+    },
+    {
+      "url": "https://pixabay.com/get/g5136c4f47b203cfcd4609b052e1e91bcf0d6186a88214f42627b955ae71b1d3e731f9f387d1a59fcae0549389dce5b938c3b886adf048312115e7ab8fcbfd01f_1280.jpg",
+      "credit": "Pixabay / platinumportfolio"
+    },
+    {
+      "url": "https://pixabay.com/get/g38d22d07bfbeb63fff401a5ebcb9d7bac0e1c7949d6da703cebdb55d5cf64641fb4ec8fdd162b2036651b8cf90d31c23e852acaa71103c6d74ae8a6f3e788706_1280.jpg",
+      "credit": "Pixabay / RobbieWi"
+    },
+    {
+      "url": "https://pixabay.com/get/gbfd08e9c901f727d132602744b9eb44ee6354402c9340f21b637604a216eb0d4d0fc2fedf6f1b34e8ff4910587d9d1f39029a92b98b7fb95eec00ab5dd65ca3e_1280.jpg",
+      "credit": "Pixabay / luxstorm"
+    },
+    {
+      "url": "https://pixabay.com/get/g0db11a2d73eae28120ff4a1208db1d8e98906c8a7c993e3111cba0ee08a649ab2207f863f8789707cb7c20dcaf0d90e7dd0038f519e6c50267d9272e32ce0e72_1280.jpg",
+      "credit": "Pixabay / Myriams-Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g8c03cf35e29005f62105f84305c07bcc57460f9c11339b1713683f1b3c94f6cd66ac8992247c7b90b40704430188808004aa7ec350c383379678e3b2345e2b11_1280.jpg",
+      "credit": "Pixabay / FIONASUN"
+    },
+    {
+      "url": "https://pixabay.com/get/g16fbcf9469ca7a81364fa4c91383a84f8f420d343313a1dc399596d92404f8a56d9af514306549b0c40bb92491acd66a43e21b85d1ffeaf4dc27b22394413447_1280.jpg",
+      "credit": "Pixabay / luxstorm"
+    },
+    {
+      "url": "https://pixabay.com/get/g22c0081e0be2d000169710aeccd4ae97dffced61c3da74e2c97a0d475ac28341e4b62de6ad7916a523cf026c3afd21e5987a3792ee5c68b4b27bd3e8076245d2_1280.jpg",
+      "credit": "Pixabay / rihaij"
+    },
+    {
+      "url": "https://pixabay.com/get/gb154ab4e384196113e457c7d6ddeb6ca11b4ab05c06f7ce4e3f414f0d6526017f184b75d32ab56485092e29d333fb9ba756fbbbbb1287818fe583d3554605d6f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gcd97589b30ceaa72145aa57cf84e12c2565a2e9f343dc99259ebf25215e19b452c129733072c6441adde28f6aa2c64f5c3558c23f4821b061c1ee75156bd7a5f_1280.jpg",
+      "credit": "Pixabay / blickpixel"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20government%20maintenance%20worker%20in%20his%20late%2050s%20with%20a%20grey%20mustache%2C%20wearing%20a%20faded%20blue%20work%20vest%20over%20a%20button-down%20shirt%2C%20standing%20in%20a%20cramped%20fluorescent-lit%20storage%20room%20and%20wrapping%20a%20large%20blank%20office%20wall%20sign%20in%20bubble%20wrap%2C%20a%20roll%20of%20packing%20tape%20in%20his%20teeth%20and%20a%20sticker%20in%20his%20hand%2C%20with%20a%20weary%20bureaucratic%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Metal%20shelves%20behind%20him%20packed%20with%20dozens%20of%20identical%20bubble-wrapped%20signs%20stacked%20upright%2C%20a%20dusty%20office%20chair%2C%20cardboard%20boxes%20and%20an%20old%20filing%20cabinet.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20flickering%20fluorescent%20tube%20light%20in%20a%20windowless%20storeroom%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20government%20maintenance%20worker%20in%20his%20late%2050s%20with%20a%20grey%20mustache%2C%20wearing%20a%20faded%20blue%20work%20vest%20over%20a%20button-down%20shirt%2C%20standing%20in%20a%20cramped%20fluorescent-lit%20storage%20room%20and%20wrapping%20a%20large%20blank%20office%20wall%20sign%20in%20bubble%20wrap%2C%20a%20roll%20of%20packing%20tape%20in%20his%20teeth%20and%20a%20sticker%20in%20his%20hand%2C%20with%20a%20weary%20bureaucratic%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Metal%20shelves%20behind%20him%20packed%20with%20dozens%20of%20identical%20bubble-wrapped%20signs%20stacked%20upright%2C%20a%20dusty%20office%20chair%2C%20cardboard%20boxes%20and%20an%20old%20filing%20cabinet.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20flickering%20fluorescent%20tube%20light%20in%20a%20windowless%20storeroom%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20government%20maintenance%20worker%20in%20his%20late%2050s%20with%20a%20grey%20mustache%2C%20wearing%20a%20faded%20blue%20work%20vest%20over%20a%20button-down%20shirt%2C%20standing%20in%20a%20cramped%20fluorescent-lit%20storage%20room%20and%20wrapping%20a%20large%20blank%20office%20wall%20sign%20in%20bubble%20wrap%2C%20a%20roll%20of%20packing%20tape%20in%20his%20teeth%20and%20a%20sticker%20in%20his%20hand%2C%20with%20a%20weary%20bureaucratic%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Metal%20shelves%20behind%20him%20packed%20with%20dozens%20of%20identical%20bubble-wrapped%20signs%20stacked%20upright%2C%20a%20dusty%20office%20chair%2C%20cardboard%20boxes%20and%20an%20old%20filing%20cabinet.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20flickering%20fluorescent%20tube%20light%20in%20a%20windowless%20storeroom%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / rihaij",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-16-04-v1.jpg",
+  "tg_message_ids": [
+    2441,
+    2442
+  ],
+  "active_message_id": 2441,
+  "kb": 5
 }

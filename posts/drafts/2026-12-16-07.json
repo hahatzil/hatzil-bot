@@ -1,6 +1,6 @@
 {
   "id": "2026-12-16-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-16T07:45:00+02:00",
   "story_url": "https://www.mivzaklive.co.il/archives/1020859",
   "headline": "השירות המטאורולוגי צופה הצפות במישור החוף; בעירייה במרכז הבטיחו שהניקוז ישופץ מיד אחרי החורף, כמו בכל שנה מאז 1996",
@@ -13,5 +13,81 @@
     "man umbrella rain"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his mid 40s in a soaked office shirt and tie, trousers rolled up, standing knee-deep in brown floodwater at a city intersection, holding a leather briefcase over his head with one hand and squinting at his phone in the other with a resigned, deadpan expression, glancing toward the camera mid-motion, not posing. Behind him a half-submerged municipal storm drain, a stalled hatchback with hazard lights on, a bus stop shelter with water rising past the bench, heavy rain streaks. Harsh direct on-camera flash mixed with grey stormy daylight and orange streetlights reflecting on the water, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his mid 40s in a soaked office shirt and tie, trousers rolled up, standing knee-deep in brown floodwater at a city intersection, holding a leather briefcase over his head with one hand and squinting at his phone in the other with a resigned, deadpan expression, glancing toward the camera mid-motion, not posing. Behind him a half-submerged municipal storm drain, a stalled hatchback with hazard lights on, a bus stop shelter with water rising past the bench, heavy rain streaks. Harsh direct on-camera flash mixed with grey stormy daylight and orange streetlights reflecting on the water, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g3408cdac917a785c2b5adfa4a2c5f8170b2d6740f88d3118146ff1016bd8a7d9c863c06a0e71842b250521af06647bff8d25ee93cdf0886d9306f734de6cb327_1280.jpg",
+      "credit": "Pixabay / trilemedia"
+    },
+    {
+      "url": "https://pixabay.com/get/gbebdefc871ecb56a1fe9fc41539cdfa13513166696ca59355a97806b87bd674ca22ec2664b45e3581dbe93c455e603e00d8c3c6a5bb9f3cc6e9c2ae3bfba6823_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g74ee55401ad52c87b2f2eed46a46d1ff96ffe221942135860256f639c929107196f443af33108e94449be8b8efc655fbbed4f2f60ab5154944576d1de9320e51_1280.jpg",
+      "credit": "Pixabay / guvo59"
+    },
+    {
+      "url": "https://pixabay.com/get/gf1fc69b222878dae9c4886e6d256d8f77c6ca462fd760fd0302f1a1f4357e83f332cc6b35f8ec2b3f8606a5f483a028cb00b10f22a3c29e87fc071ee8566804d_1280.jpg",
+      "credit": "Pixabay / BMeyendriesch"
+    },
+    {
+      "url": "https://pixabay.com/get/gb28e35c809f4860aec49ee4fd25300863ddd4eb787892be3ea0dc6c9f2e2b513ba1cd44bd400abe4cb9f92247c599cffaf48f10b6af3e447ecc9884c303892e2_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/gccc070644b26ba3d7dce17da701eee7ece8c7fb31341665915ac0af664d779f11f53703381a3bc296395c204a9609eb778391f620622d0101e3f28f36ecfc80a_1280.jpg",
+      "credit": "Pixabay / Familieportræt"
+    },
+    {
+      "url": "https://pixabay.com/get/g1142968f4e9165d32895395ba2a4362a97900c6fe622c9f8986bd2a9450170cff9273454162d75f31eeef262242460e78901cbfdca191e577ae12f8fd611ed75_1280.jpg",
+      "credit": "Pixabay / trilemedia"
+    },
+    {
+      "url": "https://pixabay.com/get/g71e479ff477502a1c31074945acc51418e3797b44a25ed8bff148a66ae418a0074a2121157bce6bf3ca8ab82361c65150c3fefb8ab08aa8d8b2fbe326c3e2a90_1280.jpg",
+      "credit": "Pixabay / OnzeCreativitijd"
+    },
+    {
+      "url": "https://pixabay.com/get/g707fcf6cc73c9b1d027572ff08f8f2b5e080cfd8bce82a5ae454d42c6e07f5d83cf735f97bae5225643fdf3cafa7743691b78d516a85b23d1c50b4561ce69a62_1280.jpg",
+      "credit": "Pixabay / MoosGruen"
+    },
+    {
+      "url": "https://pixabay.com/get/g26d22fc11f5a8a76e8029dc4a61c4caccd5eeaea9316890018d3ecbbad22e65531e205534a8bedf6a28e083b141048b16273a424b432dbaf406026058c57619b_1280.jpg",
+      "credit": "Pixabay / JeanetteAtherton"
+    },
+    {
+      "url": "https://pixabay.com/get/g3489f6249a184f005b5d188eafe9fae54e01e2d4a205e2f60a8b7bebd5c7cf4ef23c522bcb0b39d943c8b5c9d9ab154be393b354c206d078b51c4fa8deac8045_1280.jpg",
+      "credit": "Pixabay / NickyPe"
+    },
+    {
+      "url": "https://pixabay.com/get/g3cdaa5d01116bef78163a197f7153b51e8d48b1ef0c5a2a89073417f29091f79e742e81d2aab645efa7566c7c9a9288f996582eeaaef325c6decc38b90a632af_1280.jpg",
+      "credit": "Pixabay / yossiconic"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20mid%2040s%20in%20a%20soaked%20office%20shirt%20and%20tie%2C%20trousers%20rolled%20up%2C%20standing%20knee-deep%20in%20brown%20floodwater%20at%20a%20city%20intersection%2C%20holding%20a%20leather%20briefcase%20over%20his%20head%20with%20one%20hand%20and%20squinting%20at%20his%20phone%20in%20the%20other%20with%20a%20resigned%2C%20deadpan%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20a%20half-submerged%20municipal%20storm%20drain%2C%20a%20stalled%20hatchback%20with%20hazard%20lights%20on%2C%20a%20bus%20stop%20shelter%20with%20water%20rising%20past%20the%20bench%2C%20heavy%20rain%20streaks.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20grey%20stormy%20daylight%20and%20orange%20streetlights%20reflecting%20on%20the%20water%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20mid%2040s%20in%20a%20soaked%20office%20shirt%20and%20tie%2C%20trousers%20rolled%20up%2C%20standing%20knee-deep%20in%20brown%20floodwater%20at%20a%20city%20intersection%2C%20holding%20a%20leather%20briefcase%20over%20his%20head%20with%20one%20hand%20and%20squinting%20at%20his%20phone%20in%20the%20other%20with%20a%20resigned%2C%20deadpan%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20a%20half-submerged%20municipal%20storm%20drain%2C%20a%20stalled%20hatchback%20with%20hazard%20lights%20on%2C%20a%20bus%20stop%20shelter%20with%20water%20rising%20past%20the%20bench%2C%20heavy%20rain%20streaks.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20grey%20stormy%20daylight%20and%20orange%20streetlights%20reflecting%20on%20the%20water%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20mid%2040s%20in%20a%20soaked%20office%20shirt%20and%20tie%2C%20trousers%20rolled%20up%2C%20standing%20knee-deep%20in%20brown%20floodwater%20at%20a%20city%20intersection%2C%20holding%20a%20leather%20briefcase%20over%20his%20head%20with%20one%20hand%20and%20squinting%20at%20his%20phone%20in%20the%20other%20with%20a%20resigned%2C%20deadpan%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20a%20half-submerged%20municipal%20storm%20drain%2C%20a%20stalled%20hatchback%20with%20hazard%20lights%20on%2C%20a%20bus%20stop%20shelter%20with%20water%20rising%20past%20the%20bench%2C%20heavy%20rain%20streaks.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20grey%20stormy%20daylight%20and%20orange%20streetlights%20reflecting%20on%20the%20water%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / trilemedia",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-16-07-v1.jpg",
+  "tg_message_ids": [
+    2447,
+    2448
+  ],
+  "active_message_id": 2447,
+  "kb": 5
 }

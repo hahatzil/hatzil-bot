@@ -1,6 +1,6 @@
 {
   "id": "2026-12-16-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-16T07:45:00+02:00",
   "story_url": "https://www.calcalist.co.il/local_news/article/ryxfz54pfg",
   "headline": "מפעל הפיס מייקר את המנוי ל-70 שקל ומקצץ 40% מחופשות הזוגות; במפעל מדגישים שהחלום נשאר בגודל מלא",
@@ -13,5 +13,81 @@
     "dreaming man window"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his early 60s with a slight belly, wearing a checked flannel shirt and reading glasses pushed up on his forehead, standing at the cluttered counter of a small neighborhood kiosk, holding a blank lottery slip in one hand and a glossy beach-vacation brochure in the other, staring at the brochure with a hopeful, slightly sad dreamy expression, glancing toward the camera mid-motion, not posing. Behind him racks of sunflower seeds, cigarette shelves, a scratched glass counter with chewing gum boxes and a small TV on the wall. Harsh direct on-camera flash mixed with warm yellowish kiosk ceiling light and grey street light from the open door, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his early 60s with a slight belly, wearing a checked flannel shirt and reading glasses pushed up on his forehead, standing at the cluttered counter of a small neighborhood kiosk, holding a blank lottery slip in one hand and a glossy beach-vacation brochure in the other, staring at the brochure with a hopeful, slightly sad dreamy expression, glancing toward the camera mid-motion, not posing. Behind him racks of sunflower seeds, cigarette shelves, a scratched glass counter with chewing gum boxes and a small TV on the wall. Harsh direct on-camera flash mixed with warm yellowish kiosk ceiling light and grey street light from the open door, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gba5285aef514bde29b1e06cd4e61be7dff738fc6679db2876cd5c613a54ae2ccebbd1e7a9e647b76592c6edfdb720c6f8cfcf8fb31ded2fd06df011e0069cdf6_1280.jpg",
+      "credit": "Pixabay / binmassam"
+    },
+    {
+      "url": "https://pixabay.com/get/g43282f778564abcc6c77f0bd4c327c64f7474001eff37f30c04cd73eca739dbf73605a5df10c1e593da4bdbe5ea551f412ded1fa0db3c13e15c0da4fae59aa87_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2c0479743b97c8b8240954ebd45c86cc00d9adb87a3fa36ab6d6e0bc642723c895624b8831fdace0775d854ac070f11d8074ba369531e552f56105de35c98502_1280.jpg",
+      "credit": "Pixabay / ryypurnama"
+    },
+    {
+      "url": "https://pixabay.com/get/g93e86e50abab3d232b6572c2f0978cbaef50b9b9230af6f32020c58e0700696aa7403d98d55b677e9b9c665d253fcd1c64d19eba40f6d499e19cf5a16899a787_1280.jpg",
+      "credit": "Pixabay / JoshuaWoroniecki"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd9145f4347023bd58b557d949b3b8a28c7031c1488380e32cba2b6386b7f4cfb8db2f1b2c06ce110ac8adaafce41a2b5268daa4cf1792ffd9e3248a0efbc853_1280.jpg",
+      "credit": "Pixabay / kconcha"
+    },
+    {
+      "url": "https://pixabay.com/get/g1d02c867c4c9201783f4d377557115da299c3d06d1e025d8388a45afa73a838db8491ef31873308ce70cdf02c838126ccf28774f5501f59603ec68bff8aabacd_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g158d5dbf45848ecb9ecee902a379545d03f53cdad13e788ff967f541fd5d31d6776cb0ce5eecfa1e1fdebb0c46271f43f48261b244e4b2b5433fb4dbd471f66c_1280.jpg",
+      "credit": "Pixabay / Hermann"
+    },
+    {
+      "url": "https://pixabay.com/get/gd03a5f89fd89cd410702ad7549ba47768e357a2ea81b6764dd11efd9c15f7a88b4cde89a236f9733f0540d45b8be3ea5a5d82b106fbd35b8c335da7ffb8132d2_1280.jpg",
+      "credit": "Pixabay / moorpheus"
+    },
+    {
+      "url": "https://pixabay.com/get/g70f65d196e51b899ab970a7745849d68fff3fd0b56fd93a6133733d9217b61545f803899000cf8cb9cc98eac111b9e3e8d1f60f42fc0d9ce409bf9d7bd6fbc5e_1280.jpg",
+      "credit": "Pixabay / Cryptid"
+    },
+    {
+      "url": "https://pixabay.com/get/gea68f2f7518a2f2625b8e0e867902a36463a59b6343bbc97e50b92ef6da4a259d736bbdbaf4184e794de2021ba1d35818df968b0bee6600416e1d7eaf51e2a1f_1280.jpg",
+      "credit": "Pixabay / jackmac34"
+    },
+    {
+      "url": "https://pixabay.com/get/g28f717faac3750eae6c04e1ff7ef7fb137e0cb05689663fe1c8ef1ff4d399b3b1233d8bbf47403a486b2f67da9094557d0242d54d885eae0f9817f4f0d578588_1280.jpg",
+      "credit": "Pixabay / juliasorokina"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd747b331a7d5d1fb97049c8a7a245712bb51fdb9024b553d627c52d9dd9980a55345e786e3de46420d7c8bc15942302e74de42bf23b9f04d7b4fe43672a74a0_1280.jpg",
+      "credit": "Pixabay / AD_Images"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2060s%20with%20a%20slight%20belly%2C%20wearing%20a%20checked%20flannel%20shirt%20and%20reading%20glasses%20pushed%20up%20on%20his%20forehead%2C%20standing%20at%20the%20cluttered%20counter%20of%20a%20small%20neighborhood%20kiosk%2C%20holding%20a%20blank%20lottery%20slip%20in%20one%20hand%20and%20a%20glossy%20beach-vacation%20brochure%20in%20the%20other%2C%20staring%20at%20the%20brochure%20with%20a%20hopeful%2C%20slightly%20sad%20dreamy%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20racks%20of%20sunflower%20seeds%2C%20cigarette%20shelves%2C%20a%20scratched%20glass%20counter%20with%20chewing%20gum%20boxes%20and%20a%20small%20TV%20on%20the%20wall.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20warm%20yellowish%20kiosk%20ceiling%20light%20and%20grey%20street%20light%20from%20the%20open%20door%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2060s%20with%20a%20slight%20belly%2C%20wearing%20a%20checked%20flannel%20shirt%20and%20reading%20glasses%20pushed%20up%20on%20his%20forehead%2C%20standing%20at%20the%20cluttered%20counter%20of%20a%20small%20neighborhood%20kiosk%2C%20holding%20a%20blank%20lottery%20slip%20in%20one%20hand%20and%20a%20glossy%20beach-vacation%20brochure%20in%20the%20other%2C%20staring%20at%20the%20brochure%20with%20a%20hopeful%2C%20slightly%20sad%20dreamy%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20racks%20of%20sunflower%20seeds%2C%20cigarette%20shelves%2C%20a%20scratched%20glass%20counter%20with%20chewing%20gum%20boxes%20and%20a%20small%20TV%20on%20the%20wall.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20warm%20yellowish%20kiosk%20ceiling%20light%20and%20grey%20street%20light%20from%20the%20open%20door%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2060s%20with%20a%20slight%20belly%2C%20wearing%20a%20checked%20flannel%20shirt%20and%20reading%20glasses%20pushed%20up%20on%20his%20forehead%2C%20standing%20at%20the%20cluttered%20counter%20of%20a%20small%20neighborhood%20kiosk%2C%20holding%20a%20blank%20lottery%20slip%20in%20one%20hand%20and%20a%20glossy%20beach-vacation%20brochure%20in%20the%20other%2C%20staring%20at%20the%20brochure%20with%20a%20hopeful%2C%20slightly%20sad%20dreamy%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20Behind%20him%20racks%20of%20sunflower%20seeds%2C%20cigarette%20shelves%2C%20a%20scratched%20glass%20counter%20with%20chewing%20gum%20boxes%20and%20a%20small%20TV%20on%20the%20wall.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20warm%20yellowish%20kiosk%20ceiling%20light%20and%20grey%20street%20light%20from%20the%20open%20door%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / binmassam",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-16-05-v1.jpg",
+  "tg_message_ids": [
+    2443,
+    2444
+  ],
+  "active_message_id": 2443,
+  "kb": 5
 }

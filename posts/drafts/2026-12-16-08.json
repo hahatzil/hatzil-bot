@@ -1,6 +1,6 @@
 {
   "id": "2026-12-16-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-16T07:45:00+02:00",
   "story_url": "",
   "headline": "עובד מרמת גן ענה \"בדיוק התכוונתי לכתוב לך\" ל-31 הודעות ביום אחד; הוא לא התכוון לכתוב לאף אחת",
@@ -13,5 +13,81 @@
     "typing smartphone"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his early 30s with a short beard and a company fleece vest, slouched in an office chair in an open-space office, thumb-typing fast on a smartphone whose screen glows with a long stack of unread notifications, with a guilty, slightly smug expression, glancing toward the camera mid-motion, not posing. A cold cup of coffee, a sticky-note-covered monitor and a tangle of charger cables on the desk behind him, coworkers' empty chairs in the background. Harsh direct on-camera flash mixed with cold overhead office fluorescent light and the bluish glow of the phone screen, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his early 30s with a short beard and a company fleece vest, slouched in an office chair in an open-space office, thumb-typing fast on a smartphone whose screen glows with a long stack of unread notifications, with a guilty, slightly smug expression, glancing toward the camera mid-motion, not posing. A cold cup of coffee, a sticky-note-covered monitor and a tangle of charger cables on the desk behind him, coworkers' empty chairs in the background. Harsh direct on-camera flash mixed with cold overhead office fluorescent light and the bluish glow of the phone screen, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g3b702e94d994a65324139678e6c604d6d73faa8b79c15de1bb5aa32a91c4c7c46f1c91f1439383b3a71bfc248a89831e6740591f190b455ea824044a47267adb_1280.jpg",
+      "credit": "Pixabay / tranmautritam"
+    },
+    {
+      "url": "https://pixabay.com/get/g8c236bd94bb33e49f4768d15e20ee1b5d047289697c36e173f6c27f0975659047a03d9c41f3c9b798b0d689b568e763d87e3ca862ad8161756132037a0bcf4ef_1280.jpg",
+      "credit": "Pixabay / Rodrigo_SalomonHC"
+    },
+    {
+      "url": "https://pixabay.com/get/gf935d57cd71d1132357d38879217697d03efbdbe19f252b118930589f653970375c3aed64a8ce6c3066d063377be46175061eaccd84eb1917de10ff8cb48557e_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/gb0146e5ff7f209a51e996aeed8fa44c9df959c2ebf7ba7dc2235c460e5152d2585ea130d9ee14aa3afafcf5454df88fc46d9af9fe92b06efe71ff873d00c0a85_1280.jpg",
+      "credit": "Pixabay / antonbe"
+    },
+    {
+      "url": "https://pixabay.com/get/gac665135b7f30ed4ee29bface8edd03ac520aa45c7c023da69df1010b2debdcbb9c47b04aa269a441eee5014ab694f3df38c3189f927b22a71a6d232c28d98ed_1280.jpg",
+      "credit": "Pixabay / Foundry"
+    },
+    {
+      "url": "https://pixabay.com/get/g190c97e62504f9f7d4fbe8086912b14aada9209dd01352e49835789413bac017248c37cfb4b855f5c346c0f5843c3e52aa916fe17d38013bb503c9146143ebf8_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g5180150c91587126c109db33a56ab58ec5698271fb60b4be2daefb9ac6266dea0567aa638094fd585c7de61bc688d98c7eb19490c1cd93f6454dc6c88af13d5e_1280.jpg",
+      "credit": "Pixabay / nvtrlab"
+    },
+    {
+      "url": "https://pixabay.com/get/gc9374c2d06b539993167d3ff57531bb2b79322d3f6ec2f9460c987ca24907268f07eb5ed774e322bde4e9658bff18dac8272eae97d3b6f037b2214507f78b149_1280.jpg",
+      "credit": "Pixabay / Firmbee"
+    },
+    {
+      "url": "https://pixabay.com/get/g97c63dd5f412006549b3375636dd2dea71a594ead5cf18ea175c42f35b977ec4dc4c7be15764632657c20eb99d88df68bdf277c32e110bb6906e202ad5596fbf_1280.jpg",
+      "credit": "Pixabay / ThorstenF"
+    },
+    {
+      "url": "https://pixabay.com/get/ga8ea4f1ccb3804564bb368d4dd974255dd7325a27668be53ac33f1bed33e7b1ef3ed3cccc3509c4d693b8adff9618b6f692c32c569d8bf9fca6dea4043671b84_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g966a9b8306dd5394ab843a6a76d7e9724825095e8bafbdf274faf8f6255f858a76f6ab164b45732f447adf8bc0df5fbdd0759b01c5efe3a853bf4989b3bb2f0d_1280.jpg",
+      "credit": "Pixabay / rupixen"
+    },
+    {
+      "url": "https://pixabay.com/get/g07bbe2045e12ea765eb9ae61bab5b3bfb2d34c756f5ce831becf5217b9a47e50091c4e3e334c30261dca98dab75ca1cb619f0e660072b586093f2f9439fce0c7_1280.jpg",
+      "credit": "Pixabay / Free-Photos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2030s%20with%20a%20short%20beard%20and%20a%20company%20fleece%20vest%2C%20slouched%20in%20an%20office%20chair%20in%20an%20open-space%20office%2C%20thumb-typing%20fast%20on%20a%20smartphone%20whose%20screen%20glows%20with%20a%20long%20stack%20of%20unread%20notifications%2C%20with%20a%20guilty%2C%20slightly%20smug%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20A%20cold%20cup%20of%20coffee%2C%20a%20sticky-note-covered%20monitor%20and%20a%20tangle%20of%20charger%20cables%20on%20the%20desk%20behind%20him%2C%20coworkers%27%20empty%20chairs%20in%20the%20background.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20cold%20overhead%20office%20fluorescent%20light%20and%20the%20bluish%20glow%20of%20the%20phone%20screen%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2030s%20with%20a%20short%20beard%20and%20a%20company%20fleece%20vest%2C%20slouched%20in%20an%20office%20chair%20in%20an%20open-space%20office%2C%20thumb-typing%20fast%20on%20a%20smartphone%20whose%20screen%20glows%20with%20a%20long%20stack%20of%20unread%20notifications%2C%20with%20a%20guilty%2C%20slightly%20smug%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20A%20cold%20cup%20of%20coffee%2C%20a%20sticky-note-covered%20monitor%20and%20a%20tangle%20of%20charger%20cables%20on%20the%20desk%20behind%20him%2C%20coworkers%27%20empty%20chairs%20in%20the%20background.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20cold%20overhead%20office%20fluorescent%20light%20and%20the%20bluish%20glow%20of%20the%20phone%20screen%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Candid%2C%20gritty%20snapshot%20taken%20on%20a%202001%202-megapixel%20CCD%20compact%20digital%20camera.%20An%20Israeli%20man%20in%20his%20early%2030s%20with%20a%20short%20beard%20and%20a%20company%20fleece%20vest%2C%20slouched%20in%20an%20office%20chair%20in%20an%20open-space%20office%2C%20thumb-typing%20fast%20on%20a%20smartphone%20whose%20screen%20glows%20with%20a%20long%20stack%20of%20unread%20notifications%2C%20with%20a%20guilty%2C%20slightly%20smug%20expression%2C%20glancing%20toward%20the%20camera%20mid-motion%2C%20not%20posing.%20A%20cold%20cup%20of%20coffee%2C%20a%20sticky-note-covered%20monitor%20and%20a%20tangle%20of%20charger%20cables%20on%20the%20desk%20behind%20him%2C%20coworkers%27%20empty%20chairs%20in%20the%20background.%20Harsh%20direct%20on-camera%20flash%20mixed%20with%20cold%20overhead%20office%20fluorescent%20light%20and%20the%20bluish%20glow%20of%20the%20phone%20screen%2C%20blowing%20out%20highlights%20on%20skin%20and%20leaving%20the%20background%20slightly%20underexposed%20with%20a%20faint%20greenish-yellow%20tint.%20Deep%20depth%20of%20field%2C%20soft%20lens%2C%20slight%20purple%20chromatic%20aberration%20around%20bright%20edges%2C%20heavy%20digital%20color%20noise%20in%20shadows%2C%20visible%20JPEG%20compression%20artifacts%2C%20low%20resolution%2C%20no%20stock-photo%20look.%20Medium%20close-up%2C%20face%20and%20upper%20body%20filling%20the%20frame.%204%3A3%2C%20clean%20empty%20space%20at%20top%20and%20bottom.%20No%20text%2C%20no%20logos%2C%20no%20watermarks%2C%20no%20recognizable%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / tranmautritam",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-16-08-v1.jpg",
+  "tg_message_ids": [
+    2449,
+    2450
+  ],
+  "active_message_id": 2449,
+  "kb": 5
 }
