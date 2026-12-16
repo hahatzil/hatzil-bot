@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-16-07",
+  "status": "new",
+  "created": "2026-12-16T07:45:00+02:00",
+  "story_url": "https://www.mivzaklive.co.il/archives/1020859",
+  "headline": "השירות המטאורולוגי צופה הצפות במישור החוף; בעירייה במרכז הבטיחו שהניקוז ישופץ מיד אחרי החורף, כמו בכל שנה מאז 1996",
+  "caption": "השירות המטאורולוגי הזהיר היום (רביעי) מפני גשמים עזים והצפות במישור החוף המרכזי והדרומי, הלילה ומחר בבוקר. בעירייה במרכז הארץ מסרו כי הם \"ערוכים לכל תרחיש\", וכי תוכנית השיפוץ של מערכת הניקוז העירונית תצא לדרך מיד עם סיום החורף. \"זה פרויקט שאנחנו מאמינים בו מאוד,\" אמר גורם בעירייה. \"כל כך מאמינים, שאנחנו מאשרים אותו מחדש בכל אפריל כבר שלושים שנה.\"\nלדברי הגורם, העירייה גם השיקה השנה מערכת התרעה חכמה, שתשלח לתושבים הודעה ברגע שהמים בצומת המרכזי יגיעו לגובה הברך. \"ההודעה מגיעה תוך 40 דקות בערך,\" אמר. \"עד אז אנחנו ממליצים לתושבים לבדוק בעצמם. פשוט להסתכל למטה, על הברך.\"",
+  "section": "מזג אוויר",
+  "visual_brief": "גבר עומד בצומת מוצף עם מים עד הברכיים, מכנסיים מקופלים, מחזיק תיק מעל הראש ומסתכל בטלפון",
+  "image_queries": [
+    "flooded street",
+    "rain boots water",
+    "man umbrella rain"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli man in his mid 40s in a soaked office shirt and tie, trousers rolled up, standing knee-deep in brown floodwater at a city intersection, holding a leather briefcase over his head with one hand and squinting at his phone in the other with a resigned, deadpan expression, glancing toward the camera mid-motion, not posing. Behind him a half-submerged municipal storm drain, a stalled hatchback with hazard lights on, a bus stop shelter with water rising past the bench, heavy rain streaks. Harsh direct on-camera flash mixed with grey stormy daylight and orange streetlights reflecting on the water, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+}

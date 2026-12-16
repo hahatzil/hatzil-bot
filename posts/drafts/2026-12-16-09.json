@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-16-09",
+  "status": "new",
+  "created": "2026-12-16T07:45:00+02:00",
+  "story_url": "",
+  "headline": "תושבת מודיעין הזמינה משלוח מהסופר; במקום חלב 3% היא קיבלה קרם הגנה, כי \"שניהם לבנים\"",
+  "caption": "רשת שיווק גדולה אישרה כי במשלוח שהגיע אמש (שלישי) לבית במודיעין הוחלפו 19 מתוך 26 המוצרים שהוזמנו ב\"מוצרים דומים\". \"התקשרתי לשאול מה דומה בין חלב לקרם הגנה,\" סיפרה מיכל אברהמי, 41. \"הנציגה אמרה 'שניהם לבנים, שניהם בבקבוק ושניהם פגי תוקף בקיץ'. האמת, היה לי קשה להתווכח.\"\nלפי הרשימה שצורפה למשלוח, הפסטה הוחלפה בשרוכים, הלחם בספוג כלים (\"אותו מרקם\"), והביצים בכדורי פינג פונג. ברשת מסרו כי מערכת ההחלפות החדשה מבוססת בינה מלאכותית, וכי שביעות הרצון ממנה \"גבוהה במיוחד בקרב לקוחות שעוד לא פתחו את השקיות\". אברהמי אמרה שבפעם הבאה היא תזמין קרם הגנה, בתקווה לקבל חלב.",
+  "section": "צרכנות",
+  "visual_brief": "אישה במטבח מוציאה משקית משלוח בקבוק קרם הגנה במקום חלב, על השיש שרוכים, ספוג כלים וכדורי פינג פונג",
+  "image_queries": [
+    "grocery bags kitchen",
+    "sunscreen bottle",
+    "woman unpacking groceries"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Candid, gritty snapshot taken on a 2001 2-megapixel CCD compact digital camera. An Israeli woman in her early 40s in a home sweater and reading glasses, standing in a small suburban kitchen pulling a white sunscreen bottle out of a plastic supermarket delivery bag, holding it up next to the open fridge with a baffled, deadpan expression, glancing toward the camera mid-motion, not posing. On the counter beside her: a pair of shoelaces, a yellow dish sponge, a carton filled with ping pong balls instead of eggs, and a crumpled printed substitution receipt. Kids' drawings on the fridge door. Harsh direct on-camera flash mixed with the fridge's interior light and a warm kitchen ceiling bulb, blowing out highlights on skin and leaving the background slightly underexposed with a faint greenish-yellow tint. Deep depth of field, soft lens, slight purple chromatic aberration around bright edges, heavy digital color noise in shadows, visible JPEG compression artifacts, low resolution, no stock-photo look. Medium close-up, face and upper body filling the frame. 4:3, clean empty space at top and bottom. No text, no logos, no watermarks, no recognizable people."
+}
