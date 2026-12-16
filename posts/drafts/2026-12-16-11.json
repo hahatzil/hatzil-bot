@@ -1,6 +1,6 @@
 {
   "id": "2026-12-16-11",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-16T08:00:00+02:00",
   "story_url": "",
   "section": "פוליטיקה",
@@ -11,5 +11,33 @@
     "apartment building residents meeting stairwell"
   ],
   "needs_ai_image": true,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: the stairwell lobby of an old Israeli apartment block, row of metal mailboxes and a cork notice board in the upper part of the frame, fluorescent light. Foreground: a cut-out press portrait of a stern Israeli man about 60, building-committee chairman type, reading glasses on a cord, holding a thick binder against his chest, looking firmly at the camera, slight white outline and soft shadow around the cut-out, sharp editorial lighting. Composition: his face, glasses and the binder, plus the mailboxes and notice board are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his shirt and the tiled lobby floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: the stairwell lobby of an old Israeli apartment block, row of metal mailboxes and a cork notice board in the upper part of the frame, fluorescent light. Foreground: a cut-out press portrait of a stern Israeli man about 60, building-committee chairman type, reading glasses on a cord, holding a thick binder against his chest, looking firmly at the camera, slight white outline and soft shadow around the cut-out, sharp editorial lighting. Composition: his face, glasses and the binder, plus the mailboxes and notice board are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his shirt and the tiled lobby floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20the%20stairwell%20lobby%20of%20an%20old%20Israeli%20apartment%20block%2C%20row%20of%20metal%20mailboxes%20and%20a%20cork%20notice%20board%20in%20the%20upper%20part%20of%20the%20frame%2C%20fluorescent%20light.%20Foreground%3A%20a%20cut-out%20press%20portrait%20of%20a%20stern%20Israeli%20man%20about%2060%2C%20building-committee%20chairman%20type%2C%20reading%20glasses%20on%20a%20cord%2C%20holding%20a%20thick%20binder%20against%20his%20chest%2C%20looking%20firmly%20at%20the%20camera%2C%20slight%20white%20outline%20and%20soft%20shadow%20around%20the%20cut-out%2C%20sharp%20editorial%20lighting.%20Composition%3A%20his%20face%2C%20glasses%20and%20the%20binder%2C%20plus%20the%20mailboxes%20and%20notice%20board%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20shirt%20and%20the%20tiled%20lobby%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20the%20stairwell%20lobby%20of%20an%20old%20Israeli%20apartment%20block%2C%20row%20of%20metal%20mailboxes%20and%20a%20cork%20notice%20board%20in%20the%20upper%20part%20of%20the%20frame%2C%20fluorescent%20light.%20Foreground%3A%20a%20cut-out%20press%20portrait%20of%20a%20stern%20Israeli%20man%20about%2060%2C%20building-committee%20chairman%20type%2C%20reading%20glasses%20on%20a%20cord%2C%20holding%20a%20thick%20binder%20against%20his%20chest%2C%20looking%20firmly%20at%20the%20camera%2C%20slight%20white%20outline%20and%20soft%20shadow%20around%20the%20cut-out%2C%20sharp%20editorial%20lighting.%20Composition%3A%20his%20face%2C%20glasses%20and%20the%20binder%2C%20plus%20the%20mailboxes%20and%20notice%20board%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20shirt%20and%20the%20tiled%20lobby%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20the%20stairwell%20lobby%20of%20an%20old%20Israeli%20apartment%20block%2C%20row%20of%20metal%20mailboxes%20and%20a%20cork%20notice%20board%20in%20the%20upper%20part%20of%20the%20frame%2C%20fluorescent%20light.%20Foreground%3A%20a%20cut-out%20press%20portrait%20of%20a%20stern%20Israeli%20man%20about%2060%2C%20building-committee%20chairman%20type%2C%20reading%20glasses%20on%20a%20cord%2C%20holding%20a%20thick%20binder%20against%20his%20chest%2C%20looking%20firmly%20at%20the%20camera%2C%20slight%20white%20outline%20and%20soft%20shadow%20around%20the%20cut-out%2C%20sharp%20editorial%20lighting.%20Composition%3A%20his%20face%2C%20glasses%20and%20the%20binder%2C%20plus%20the%20mailboxes%20and%20notice%20board%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20shirt%20and%20the%20tiled%20lobby%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "AI",
+  "ai_image": true,
+  "version": 1,
+  "media": "media/2026-12-16-11-v1.jpg",
+  "tg_message_ids": [
+    2456,
+    2457
+  ],
+  "active_message_id": 2456,
+  "kb": 5
 }

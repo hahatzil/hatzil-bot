@@ -1,6 +1,6 @@
 {
   "id": "2026-12-16-15",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-16T08:00:00+02:00",
   "story_url": "",
   "section": "כלכלה",
@@ -33,5 +33,24 @@
       "text": "והשוו את עצמכם לאחרים. למשל, לחברים מהתיכון שעוד גרים אצל ההורים. רגע, זה אתם.",
       "query": "adult man childhood bedroom"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-12-16-15-1.jpg",
+    "media/formats/2026-12-16-15-2.jpg",
+    "media/formats/2026-12-16-15-3.jpg",
+    "media/formats/2026-12-16-15-4.jpg",
+    "media/formats/2026-12-16-15-5.jpg"
+  ],
+  "media": "media/formats/2026-12-16-15-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    2464,
+    2465,
+    2466,
+    2467,
+    2468,
+    2469
+  ],
+  "active_message_id": 2469,
+  "kb": 5
 }
