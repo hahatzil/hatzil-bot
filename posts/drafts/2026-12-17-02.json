@@ -1,6 +1,6 @@
 {
   "id": "2026-12-17-02",
-  "status": "new",
+  "status": "needs_image",
   "created": "2026-12-17T08:00:00+02:00",
   "story_url": "",
   "section": "עירוני",
@@ -11,5 +11,23 @@
     "jerusalem flooded street ancient stone channel"
   ],
   "needs_ai_image": true,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a flooded Jerusalem street in heavy rain, cars half in brown water, a city bus pushing a wave, Jerusalem-stone buildings, upper part of the frame. Foreground: a cut-out of an ancient stone water channel fragment, as if from an archaeological dig, floating over the scene with a soft drop shadow, no outline. Composition: the flooded cars, the bus and the ancient channel cut-out are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only muddy water and wet asphalt below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a flooded Jerusalem street in heavy rain, cars half in brown water, a city bus pushing a wave, Jerusalem-stone buildings, upper part of the frame. Foreground: a cut-out of an ancient stone water channel fragment, as if from an archaeological dig, floating over the scene with a soft drop shadow, no outline. Composition: the flooded cars, the bus and the ancient channel cut-out are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only muddy water and wet asphalt below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20flooded%20Jerusalem%20street%20in%20heavy%20rain%2C%20cars%20half%20in%20brown%20water%2C%20a%20city%20bus%20pushing%20a%20wave%2C%20Jerusalem-stone%20buildings%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20an%20ancient%20stone%20water%20channel%20fragment%2C%20as%20if%20from%20an%20archaeological%20dig%2C%20floating%20over%20the%20scene%20with%20a%20soft%20drop%20shadow%2C%20no%20outline.%20Composition%3A%20the%20flooded%20cars%2C%20the%20bus%20and%20the%20ancient%20channel%20cut-out%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20muddy%20water%20and%20wet%20asphalt%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20flooded%20Jerusalem%20street%20in%20heavy%20rain%2C%20cars%20half%20in%20brown%20water%2C%20a%20city%20bus%20pushing%20a%20wave%2C%20Jerusalem-stone%20buildings%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20an%20ancient%20stone%20water%20channel%20fragment%2C%20as%20if%20from%20an%20archaeological%20dig%2C%20floating%20over%20the%20scene%20with%20a%20soft%20drop%20shadow%2C%20no%20outline.%20Composition%3A%20the%20flooded%20cars%2C%20the%20bus%20and%20the%20ancient%20channel%20cut-out%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20muddy%20water%20and%20wet%20asphalt%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20flooded%20Jerusalem%20street%20in%20heavy%20rain%2C%20cars%20half%20in%20brown%20water%2C%20a%20city%20bus%20pushing%20a%20wave%2C%20Jerusalem-stone%20buildings%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20an%20ancient%20stone%20water%20channel%20fragment%2C%20as%20if%20from%20an%20archaeological%20dig%2C%20floating%20over%20the%20scene%20with%20a%20soft%20drop%20shadow%2C%20no%20outline.%20Composition%3A%20the%20flooded%20cars%2C%20the%20bus%20and%20the%20ancient%20channel%20cut-out%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20muddy%20water%20and%20wet%20asphalt%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 3
 }
