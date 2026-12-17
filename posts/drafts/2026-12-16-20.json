@@ -10,7 +10,7 @@
   "editor_note": "🎵 שיר מומלץ לריל: \"Price Tag\" של Jessie J. חלופה: \"Home\" של מייקל בובלה. הקפשן שמעל הוא הטקסט להעתקה.",
   "story_url": "",
   "id": "2026-12-16-20",
-  "status": "sent",
+  "status": "published",
   "created": "2026-12-17T00:18:00+02:00",
   "slides": [
     "media/formats/2026-12-16-20-1.jpg"
@@ -27,5 +27,7 @@
     "media": "media/reels/2026-12-16-20-r1.mp4",
     "track": "lofi-rainy-window.mp3",
     "msg": 2484
-  }
+  },
+  "ig_post_id": "18092828735290801",
+  "published_as": "reel"
 }
