@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-17-02",
+  "status": "new",
+  "created": "2026-12-17T08:00:00+02:00",
+  "story_url": "",
+  "section": "עירוני",
+  "headline": "תגלית בעיר דוד: מערכת הניקוז של ירושלים תוכננה לפני 2,800 שנה - ומאז לא שופצה",
+  "caption": "בעירייה הדגישו שהמערכת עדיין עובדת כמתוכנן, והתושבים מתבקשים לא להוריד מים עד סוף החורף.",
+  "visual_brief": "קולאז' בסגנון חדשות טלוויזיה: דמויות גזורות על רקע הנושא",
+  "image_queries": [
+    "jerusalem flooded street ancient stone channel"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a flooded Jerusalem street in heavy rain, cars half in brown water, a city bus pushing a wave, Jerusalem-stone buildings, upper part of the frame. Foreground: a cut-out of an ancient stone water channel fragment, as if from an archaeological dig, floating over the scene with a soft drop shadow, no outline. Composition: the flooded cars, the bus and the ancient channel cut-out are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only muddy water and wet asphalt below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}

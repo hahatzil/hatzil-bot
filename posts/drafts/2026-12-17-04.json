@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-17-04",
+  "status": "new",
+  "created": "2026-12-17T08:00:00+02:00",
+  "story_url": "",
+  "section": "עבודה",
+  "headline": "סיכום שנה בלינקדאין: הכלי החדש ניתח את הפרופיל שלך - והציע לכתוב על השנה של מישהו אחר",
+  "caption": "אל תתייאשו. לפי הכלי, 2027 יכולה להיות השנה שלכם, אם תעבירו אותה למישהו אחר.",
+  "visual_brief": "קולאז' בסגנון חדשות טלוויזיה: דמויות גזורות על רקע הנושא",
+  "image_queries": [
+    "man laptop disappointed linkedin"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a dim Israeli apartment at night, a laptop on a cluttered kitchen table glowing, a half-eaten bowl of instant noodles beside it, upper part of the frame. Foreground: a cut-out press portrait (head and shoulders) of an Israeli man about 35 in a hoodie, staring at the screen with a blank, quietly defeated face, soft drop shadow behind the cut-out, no outline. Composition: his face, the glowing laptop and the noodles are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only his hoodie and the table edge below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}

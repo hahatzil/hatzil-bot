@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-17-06",
+  "status": "new",
+  "created": "2026-12-17T08:00:00+02:00",
+  "story_url": "",
+  "section": "צרכנות",
+  "headline": "טיפים לנסיעה לאירופה ב-2027",
+  "caption": "אל תוותרו על החלום. פשוט תחלקו אותו ל-36 תשלומים.",
+  "visual_brief": "קולאז' בסגנון חדשות טלוויזיה: דמויות גזורות על רקע הנושא",
+  "image_queries": [
+    "israeli tourist airport passport queue"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a crowded Ben Gurion airport departures hall, long check-in queues, departure boards glowing, upper part of the frame. Foreground: a cut-out press portrait (head and shoulders) of an Israeli woman about 40 clutching two passports and a stack of printed forms, looking up at the departure board with tense determination, soft drop shadow behind the cut-out, no outline. Composition: her face, the passports and the departure boards are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only her coat and the floor below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "carousel": [
+    {
+      "text": "טיפים לנסיעה לאירופה ב-2027",
+      "query": "israeli tourist airport passport queue"
+    },
+    {
+      "text": "מלאו את טופס הכניסה מראש. ככה תשלמו על החופשה עוד לפני שהיא התחילה.",
+      "query": "man filling form laptop airport"
+    },
+    {
+      "text": "בגבול ישאלו מה מטרת הביקור. \"לבדוק אם אפשר לגור פה\" זו לא התשובה.",
+      "query": "border control officer passport"
+    },
+    {
+      "text": "הצטלמו ליד כל אתר. זו ההוכחה היחידה, כי בחשבון הבנק זה ייראה כמו טעות.",
+      "query": "tourist selfie eiffel tower"
+    },
+    {
+      "text": "והכי חשוב, תיהנו. בעוד שנתיים, כשתסיימו לשלם את הטיסה, זה יהיה זיכרון נפלא.",
+      "query": "family airport tired luggage"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-17-03",
+  "status": "new",
+  "created": "2026-12-17T08:00:00+02:00",
+  "story_url": "",
+  "section": "רווחה",
+  "headline": "מחקר של משרד הרווחה: ייתכן שהעוני בישראל נגרם בחלקו ממחסור בכסף",
+  "caption": "במשרד מבהירים שהמחקר רק בשלב ראשוני, ושצוות מיוחד כבר בודק אם יש קשר גם בין רעב לבין חוסר באוכל.",
+  "visual_brief": "קולאז' בסגנון חדשות טלוויזיה: דמויות גזורות על רקע הנושא",
+  "image_queries": [
+    "researchers lab coat empty wallet"
+  ],
+  "needs_ai_image": true,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a plain government office meeting room with a whiteboard covered in arrows and a projector screen showing a simple bar chart, upper part of the frame. Foreground: cut-out press portraits (head and shoulders) of two serious Israeli officials in their 50s in suits, one holding up an open empty brown leather wallet and examining it closely with a magnifying glass, the other taking notes, soft drop shadow behind the cut-outs, no outline. Composition: both faces, the empty wallet and the magnifying glass are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only their suits and the meeting table below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}
