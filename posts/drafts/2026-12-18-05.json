@@ -1,6 +1,6 @@
 {
   "id": "2026-12-18-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-18T08:00:00+02:00",
   "story_url": "",
   "section": "כלכלה",
@@ -12,5 +12,65 @@
     "kitchen marble counter"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a glossy new white quartz kitchen countertop in an Israeli apartment, gleaming, nothing on it, upper part of the frame. Foreground: cut-out press portraits (head and shoulders) of an Israeli couple in their late 30s, both leaning on the countertop and hugging it protectively, with tired, devoted faces, soft drop shadow behind the cut-outs, no outline. Composition: both faces, their arms and the gleaming counter are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only the kitchen cabinets below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a glossy new white quartz kitchen countertop in an Israeli apartment, gleaming, nothing on it, upper part of the frame. Foreground: cut-out press portraits (head and shoulders) of an Israeli couple in their late 30s, both leaning on the countertop and hugging it protectively, with tired, devoted faces, soft drop shadow behind the cut-outs, no outline. Composition: both faces, their arms and the gleaming counter are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only the kitchen cabinets below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb8028daa3cf8d9f8ea484e6c67783ceea8e599386cbc43fa60918865690e0d03e8840ebc11cc3c3c2e207e218f1851785902aa582e4de8016f17c933990c00bd_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://pixabay.com/get/gbdf9ddb2e04bfb42b4f4ac504d0260c668450e99f3cdf9dc73e6d620d1331aaeee73c5cd82d8bf22f3b6cd2db4058cd3c446ab8a4e77c0713dea8d5f5dd971d3_1280.jpg",
+      "credit": "Pixabay / kathrin_"
+    },
+    {
+      "url": "https://pixabay.com/get/g895bd970166cdb9773e3597c98953da54ef610d0743813a4325e361d41f4aa93f51d3fa0a125e7447c8b3e99bade10b9eb3ccc776b82be837cf5b05c2f48fc7b_1280.jpg",
+      "credit": "Pixabay / jlcimagery"
+    },
+    {
+      "url": "https://pixabay.com/get/ga8d5f8572b58b5a028122e0e33d4c7efd2f9704792969b29de3e071323b9cecde23c7b4bd9cf030743b0ee0aabddaaee1758e9fc7e28eb71e3b22ae10daa5b82_1280.jpg",
+      "credit": "Pixabay / binmassam"
+    },
+    {
+      "url": "https://pixabay.com/get/g9a0457349cbf726f555e8ffe8b33ac9a0001b3042649a12cfaef15c8da9dd3c3eba2350a5f18dced8f582f3fe4cdb5c45f7e8e4017b2a23faa527baf4362a60c_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gaef97d97dca389c7f8b32354964bcd55ec3e1e049d008fff321942d4e9ce518fd069fce18d48fa60cc073f4c9e1320805de40aca95e0b00dc03a1a772f743b67_1280.jpg",
+      "credit": "Pixabay / jrydertr"
+    },
+    {
+      "url": "https://pixabay.com/get/g4b5283b3037bf9be6578ea6396230cadf1d81933c4d5befce76309d7134b8fd491518a006a39a0c270732212db6fbcd234d5cd0f2a8e34db475b485f1e4927a6_1280.jpg",
+      "credit": "Pixabay / Michelle-Maria"
+    },
+    {
+      "url": "https://pixabay.com/get/g87abe7203066d31b565c87052dd961cd020e1dcf6869470cc5bdcdc9f4571b747eb530d2bfe76d20e6b7681c388a5da99b2af966decbec020f36c960ebb4c5bf_1280.jpg",
+      "credit": "Pixabay / LoboStudioHamburg"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20glossy%20new%20white%20quartz%20kitchen%20countertop%20in%20an%20Israeli%20apartment%2C%20gleaming%2C%20nothing%20on%20it%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%20late%2030s%2C%20both%20leaning%20on%20the%20countertop%20and%20hugging%20it%20protectively%2C%20with%20tired%2C%20devoted%20faces%2C%20soft%20drop%20shadow%20behind%20the%20cut-outs%2C%20no%20outline.%20Composition%3A%20both%20faces%2C%20their%20arms%20and%20the%20gleaming%20counter%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20the%20kitchen%20cabinets%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20glossy%20new%20white%20quartz%20kitchen%20countertop%20in%20an%20Israeli%20apartment%2C%20gleaming%2C%20nothing%20on%20it%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%20late%2030s%2C%20both%20leaning%20on%20the%20countertop%20and%20hugging%20it%20protectively%2C%20with%20tired%2C%20devoted%20faces%2C%20soft%20drop%20shadow%20behind%20the%20cut-outs%2C%20no%20outline.%20Composition%3A%20both%20faces%2C%20their%20arms%20and%20the%20gleaming%20counter%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20the%20kitchen%20cabinets%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20glossy%20new%20white%20quartz%20kitchen%20countertop%20in%20an%20Israeli%20apartment%2C%20gleaming%2C%20nothing%20on%20it%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%20late%2030s%2C%20both%20leaning%20on%20the%20countertop%20and%20hugging%20it%20protectively%2C%20with%20tired%2C%20devoted%20faces%2C%20soft%20drop%20shadow%20behind%20the%20cut-outs%2C%20no%20outline.%20Composition%3A%20both%20faces%2C%20their%20arms%20and%20the%20gleaming%20counter%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20the%20kitchen%20cabinets%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 089photoshootings",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-18-05-v1.jpg",
+  "tg_message_ids": [
+    2512,
+    2513
+  ],
+  "active_message_id": 2512,
+  "kb": 5
 }

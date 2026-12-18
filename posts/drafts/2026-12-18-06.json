@@ -1,6 +1,6 @@
 {
   "id": "2026-12-18-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-18T08:00:00+02:00",
   "story_url": "",
   "section": "צרכנות",
@@ -33,5 +33,24 @@
       "text": "והכי חשוב, זכרו שזה זמני. עוד חודשיים קיץ, ואז תצטרכו את המדריך למזגן.",
       "query": "man fan heat summer"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-12-18-06-1.jpg",
+    "media/formats/2026-12-18-06-2.jpg",
+    "media/formats/2026-12-18-06-3.jpg",
+    "media/formats/2026-12-18-06-4.jpg",
+    "media/formats/2026-12-18-06-5.jpg"
+  ],
+  "media": "media/formats/2026-12-18-06-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    2514,
+    2515,
+    2516,
+    2517,
+    2518,
+    2519
+  ],
+  "active_message_id": 2519,
+  "kb": 5
 }

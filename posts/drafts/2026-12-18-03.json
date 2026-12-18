@@ -1,6 +1,6 @@
 {
   "id": "2026-12-18-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-18T08:00:00+02:00",
   "story_url": "",
   "section": "כלכלה",
@@ -12,5 +12,65 @@
     "couple calculator bills"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a small Israeli kitchen table covered with unpaid bills, bank letters and a calculator, a fridge covered in magnets behind, upper part of the frame. Foreground: cut-out press portraits (head and shoulders) of an Israeli couple in their early 40s sitting side by side, the man holding a calculator, the woman a bank letter, both staring at the camera with calm, totally resigned faces, soft drop shadow behind the cut-outs, no outline. Composition: both faces, the calculator and the bills are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only their sweaters and the table edge below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a small Israeli kitchen table covered with unpaid bills, bank letters and a calculator, a fridge covered in magnets behind, upper part of the frame. Foreground: cut-out press portraits (head and shoulders) of an Israeli couple in their early 40s sitting side by side, the man holding a calculator, the woman a bank letter, both staring at the camera with calm, totally resigned faces, soft drop shadow behind the cut-outs, no outline. Composition: both faces, the calculator and the bills are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only their sweaters and the table edge below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g807e87dc65b62e9765d9b8a46fe0053c2aaf9151ad4a3f49b2d026641d86bb3d3e3d3b84d513aa7ec17e313a4f5cfc73f0012cce3f1c73598c35b2a739448ec4_1280.jpg",
+      "credit": "Pixabay / PixelWanderer"
+    },
+    {
+      "url": "https://pixabay.com/get/gb2bdcae3f864944308213b777264cc6e1043855d6096f1e966278a05e9477097189771b700852805a14aaebfec42da82872796fde650c397569edaccc9c6fea5_1280.jpg",
+      "credit": "Pixabay / PixelWanderer"
+    },
+    {
+      "url": "https://pixabay.com/get/ga996e8b339d9512cf25d86625d970e6fc831361a14074720309684d4547d7c2d6f8eb2ca9161942e3e31c64549b9cbdaa99bd921af2a8bbc5fee2c9d5df581e2_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g530b6bac593fcb73263a168d4cd254cd99d372a7764fd8308dc8a88bc2af828b786bb4edad2f529f46c7e76c6b9e9be96673ec592688ac18bebaf7ccb31f42c4_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/ge0b2c4ce246152c864a4088c06bd81b6f2ee8d1c16d6e6ca78790844c259d69fefb725f614ac80bf8d55b5f3c05e663261a9959f44807110d5d0038a28626a34_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2633d7ad909cf24d93d5d2297857a7dbff98654853d3f6af1977cdd625575e058d8e0692d7b18a0446d133ef69876a7643220b08c93a81d164b4527a89ab0f7a_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/ga765d7e1a24432fff2f0d65f2fde9cca7e3e2a0c791eb038bee1d2b4e7f61e31f8071e3cce4266f54e02c72b4f32401d5044b4186d9be3ae28b9b33730442564_1280.jpg",
+      "credit": "Pixabay / midascode"
+    },
+    {
+      "url": "https://pixabay.com/get/g590f0352825236320b0e909c68d9a72855ec589bbf35f5b0c7895d1a798451c8c98371551fb194cb4b8dd4e16ce5808a81f96e7cf1f7e425c97c58b1d1dc6c71_1280.jpg",
+      "credit": "Pixabay / PixelWanderer"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20small%20Israeli%20kitchen%20table%20covered%20with%20unpaid%20bills%2C%20bank%20letters%20and%20a%20calculator%2C%20a%20fridge%20covered%20in%20magnets%20behind%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%20early%2040s%20sitting%20side%20by%20side%2C%20the%20man%20holding%20a%20calculator%2C%20the%20woman%20a%20bank%20letter%2C%20both%20staring%20at%20the%20camera%20with%20calm%2C%20totally%20resigned%20faces%2C%20soft%20drop%20shadow%20behind%20the%20cut-outs%2C%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20calculator%20and%20the%20bills%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20their%20sweaters%20and%20the%20table%20edge%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20small%20Israeli%20kitchen%20table%20covered%20with%20unpaid%20bills%2C%20bank%20letters%20and%20a%20calculator%2C%20a%20fridge%20covered%20in%20magnets%20behind%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%20early%2040s%20sitting%20side%20by%20side%2C%20the%20man%20holding%20a%20calculator%2C%20the%20woman%20a%20bank%20letter%2C%20both%20staring%20at%20the%20camera%20with%20calm%2C%20totally%20resigned%20faces%2C%20soft%20drop%20shadow%20behind%20the%20cut-outs%2C%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20calculator%20and%20the%20bills%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20their%20sweaters%20and%20the%20table%20edge%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20small%20Israeli%20kitchen%20table%20covered%20with%20unpaid%20bills%2C%20bank%20letters%20and%20a%20calculator%2C%20a%20fridge%20covered%20in%20magnets%20behind%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%20early%2040s%20sitting%20side%20by%20side%2C%20the%20man%20holding%20a%20calculator%2C%20the%20woman%20a%20bank%20letter%2C%20both%20staring%20at%20the%20camera%20with%20calm%2C%20totally%20resigned%20faces%2C%20soft%20drop%20shadow%20behind%20the%20cut-outs%2C%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20calculator%20and%20the%20bills%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20their%20sweaters%20and%20the%20table%20edge%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / PixelWanderer",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-18-03-v1.jpg",
+  "tg_message_ids": [
+    2508,
+    2509
+  ],
+  "active_message_id": 2508,
+  "kb": 5
 }

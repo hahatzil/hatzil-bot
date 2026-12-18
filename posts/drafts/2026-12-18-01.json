@@ -1,6 +1,6 @@
 {
   "id": "2026-12-18-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-18T08:00:00+02:00",
   "story_url": "",
   "section": "צרכנות",
@@ -12,5 +12,65 @@
     "small yogurt cup hand"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: an Israeli supermarket dairy fridge with rows of white cottage-cheese tubs, bright fluorescent light, upper part of the frame. Foreground: a cut-out press portrait (head and shoulders) of an Israeli woman about 45 holding up between two fingers an absurdly tiny cottage-cheese tub the size of a bottle cap, studying it with a flat, unimpressed face, soft drop shadow behind the cut-out, no outline. Composition: her face, the tiny tub and the fridge shelves are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only her coat and the shopping cart edge below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: an Israeli supermarket dairy fridge with rows of white cottage-cheese tubs, bright fluorescent light, upper part of the frame. Foreground: a cut-out press portrait (head and shoulders) of an Israeli woman about 45 holding up between two fingers an absurdly tiny cottage-cheese tub the size of a bottle cap, studying it with a flat, unimpressed face, soft drop shadow behind the cut-out, no outline. Composition: her face, the tiny tub and the fridge shelves are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only her coat and the shopping cart edge below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g2646a82dd456166e63ea2925cb537c5cead80aeff2f734c12dfd3eee3c5fb1b8805a458acb44656e00ebc5fd3ed704b205a69fd12805324225d1b3e8b61e08c8_1280.jpg",
+      "credit": "Pixabay / Einladung_zum_Essen"
+    },
+    {
+      "url": "https://pixabay.com/get/gc4df6e499acae4e3e7373285a687d104ed6fc93f89022fee5f1eb4ed37eae0f36a816d158187b739c330b66d08be3fc67fef6951cc4245724638744c21657702_1280.jpg",
+      "credit": "Pixabay / scronfinixio"
+    },
+    {
+      "url": "https://pixabay.com/get/g9d5273d9961f1cc0e37248a8b6c14fd64f42bbb0486734013d083b691ac7de6ef093ba620b8c55e0b668e60d125605e9d65bb55a2f64258521c8fc08624af0a3_1280.jpg",
+      "credit": "Pixabay / Wounds_and_Cracks"
+    },
+    {
+      "url": "https://pixabay.com/get/g03bede46a8f25a9451926203c78c2435886fced4425365a6eb1b71f8740e2ff7c510049dfb4410edfb0eafa39e1aa049a811ad1353b31377a8e9037a1876e3e8_1280.jpg",
+      "credit": "Pixabay / ponce_photography"
+    },
+    {
+      "url": "https://pixabay.com/get/gcc842e4c370e3298fadc8ef9fd303e197ef3aa37c07cc4776b6977018c20ff9aecc7c6030ad72b67bb3d36cd09b335d475ebb6712d5b4c09a0c73f0ebb5ea6c9_1280.jpg",
+      "credit": "Pixabay / Daria-Yakovleva"
+    },
+    {
+      "url": "https://pixabay.com/get/g589525efdac4a9351539007f3a585afc1bc07d65a7aecdb29db72d3e090ac26f190f430ac60f59ff2205fe8e56c1fd8dee156594ee1ed943474a310de4631f35_1280.jpg",
+      "credit": "Pixabay / adege"
+    },
+    {
+      "url": "https://pixabay.com/get/ga3840d14c55a12a4b503bcfaa0d22f77b6bb12676cac5f62a2bd1ff56eaa8c959dd15d41324a5860a6acef986c850e68b4ccf266023f87d00dc8d97075ee8a66_1280.jpg",
+      "credit": "Pixabay / Einladung_zum_Essen"
+    },
+    {
+      "url": "https://pixabay.com/get/gc5ec104c54585bed65d0ee35a43075fa4289f86a92223a14269f1ede994ea7d0c637877e57a7f5c12b1b504b2cd5cdf14f2dd58039956e13a324aeb26473f0b3_1280.jpg",
+      "credit": "Pixabay / neelam279"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20an%20Israeli%20supermarket%20dairy%20fridge%20with%20rows%20of%20white%20cottage-cheese%20tubs%2C%20bright%20fluorescent%20light%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20woman%20about%2045%20holding%20up%20between%20two%20fingers%20an%20absurdly%20tiny%20cottage-cheese%20tub%20the%20size%20of%20a%20bottle%20cap%2C%20studying%20it%20with%20a%20flat%2C%20unimpressed%20face%2C%20soft%20drop%20shadow%20behind%20the%20cut-out%2C%20no%20outline.%20Composition%3A%20her%20face%2C%20the%20tiny%20tub%20and%20the%20fridge%20shelves%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20her%20coat%20and%20the%20shopping%20cart%20edge%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20an%20Israeli%20supermarket%20dairy%20fridge%20with%20rows%20of%20white%20cottage-cheese%20tubs%2C%20bright%20fluorescent%20light%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20woman%20about%2045%20holding%20up%20between%20two%20fingers%20an%20absurdly%20tiny%20cottage-cheese%20tub%20the%20size%20of%20a%20bottle%20cap%2C%20studying%20it%20with%20a%20flat%2C%20unimpressed%20face%2C%20soft%20drop%20shadow%20behind%20the%20cut-out%2C%20no%20outline.%20Composition%3A%20her%20face%2C%20the%20tiny%20tub%20and%20the%20fridge%20shelves%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20her%20coat%20and%20the%20shopping%20cart%20edge%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20an%20Israeli%20supermarket%20dairy%20fridge%20with%20rows%20of%20white%20cottage-cheese%20tubs%2C%20bright%20fluorescent%20light%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20woman%20about%2045%20holding%20up%20between%20two%20fingers%20an%20absurdly%20tiny%20cottage-cheese%20tub%20the%20size%20of%20a%20bottle%20cap%2C%20studying%20it%20with%20a%20flat%2C%20unimpressed%20face%2C%20soft%20drop%20shadow%20behind%20the%20cut-out%2C%20no%20outline.%20Composition%3A%20her%20face%2C%20the%20tiny%20tub%20and%20the%20fridge%20shelves%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20her%20coat%20and%20the%20shopping%20cart%20edge%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Einladung_zum_Essen",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-18-01-v1.jpg",
+  "tg_message_ids": [
+    2504,
+    2505
+  ],
+  "active_message_id": 2504,
+  "kb": 5
 }

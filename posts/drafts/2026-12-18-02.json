@@ -1,6 +1,6 @@
 {
   "id": "2026-12-18-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-18T08:00:00+02:00",
   "story_url": "",
   "section": "עירוני",
@@ -12,5 +12,65 @@
     "excavator hole road"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a large fresh sinkhole at the edge of an Israeli construction site, a yellow excavator parked right at its rim with its bucket still dirty, a beige residential building behind with police tape, upper part of the frame. Foreground: a cut-out of a single shiny shovel standing upright beside the hole, soft drop shadow, no outline. No people. Composition: the hole, the excavator and the building are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only dirt and gravel below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a large fresh sinkhole at the edge of an Israeli construction site, a yellow excavator parked right at its rim with its bucket still dirty, a beige residential building behind with police tape, upper part of the frame. Foreground: a cut-out of a single shiny shovel standing upright beside the hole, soft drop shadow, no outline. No people. Composition: the hole, the excavator and the building are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only dirt and gravel below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7934be3631f33467bc5c00fa19814d65256c92dcaf05fb7aacc795bf5a02b1a08ea90d027bfb96080fdc92156d72afd1b4fa9a419da43cece0ee0896568f8a2b_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g5639f94cf526cc76b30286e030b28a02f34ef14eb124e62ca86030e55beaf51c9be5ea123deb8eb059c89b54643ef7272c0888c6a110fab9cb13812bb8e9acce_1280.jpg",
+      "credit": "Pixabay / xusenru"
+    },
+    {
+      "url": "https://pixabay.com/get/gfbbbc638d72b32e3cb97f261f9c3e956f14866470507b08503dc11cba2e69a18f63b64fc88654ec1d6f474d9d729286095a315d93f1bae9d4725413185950231_1280.jpg",
+      "credit": "Pixabay / dimitrisvetsikas1969"
+    },
+    {
+      "url": "https://pixabay.com/get/g6269a3c4f7cea85da39124c433b114dcbfcccb8e17c497161d6d1ae6e8f5f3cfb8070b16eccaaf6ddff3e5e634a86f38793caa4a72d1c7efbbd5a21e2d46958d_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/g2673bba1742019c868fce40c3c87c0bb93b5b84a7b7449bd176af5882351c80e94538c9dd68a74c59850dec9ee6f0398b6a469a98dba4ddf0be867ef56d92aa5_1280.jpg",
+      "credit": "Pixabay / Didgeman"
+    },
+    {
+      "url": "https://pixabay.com/get/ga1d51f38a4d1fb557f2f05342f85f89b86e68526ffcaacc7bcd0323346376fd33ccfe8afb6cf0ad67eb25376cbd354b99a62a8ed820e84233cf77d952da13aef_1280.jpg",
+      "credit": "Pixabay / Darkmoon_Art"
+    },
+    {
+      "url": "https://pixabay.com/get/g1f3b9ad8bb3ddeb3f29e94de624be23e9a77d726e7186ac90421959d89b5c74da737ff14eeded0e4abc8e21ee880517edf2a3bc3c516546f61ee53a972921fa1_1280.jpg",
+      "credit": "Pixabay / Hans"
+    },
+    {
+      "url": "https://pixabay.com/get/gab15fffdee75785f2ca6e6fc57509abb625e62c838809aa5108600d8f3c183f095efbe058f49bdeb774b52a48c9300e36b7719c75aaadd85bb150a4038296e21_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20large%20fresh%20sinkhole%20at%20the%20edge%20of%20an%20Israeli%20construction%20site%2C%20a%20yellow%20excavator%20parked%20right%20at%20its%20rim%20with%20its%20bucket%20still%20dirty%2C%20a%20beige%20residential%20building%20behind%20with%20police%20tape%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20a%20single%20shiny%20shovel%20standing%20upright%20beside%20the%20hole%2C%20soft%20drop%20shadow%2C%20no%20outline.%20No%20people.%20Composition%3A%20the%20hole%2C%20the%20excavator%20and%20the%20building%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20dirt%20and%20gravel%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20large%20fresh%20sinkhole%20at%20the%20edge%20of%20an%20Israeli%20construction%20site%2C%20a%20yellow%20excavator%20parked%20right%20at%20its%20rim%20with%20its%20bucket%20still%20dirty%2C%20a%20beige%20residential%20building%20behind%20with%20police%20tape%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20a%20single%20shiny%20shovel%20standing%20upright%20beside%20the%20hole%2C%20soft%20drop%20shadow%2C%20no%20outline.%20No%20people.%20Composition%3A%20the%20hole%2C%20the%20excavator%20and%20the%20building%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20dirt%20and%20gravel%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20large%20fresh%20sinkhole%20at%20the%20edge%20of%20an%20Israeli%20construction%20site%2C%20a%20yellow%20excavator%20parked%20right%20at%20its%20rim%20with%20its%20bucket%20still%20dirty%2C%20a%20beige%20residential%20building%20behind%20with%20police%20tape%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20a%20single%20shiny%20shovel%20standing%20upright%20beside%20the%20hole%2C%20soft%20drop%20shadow%2C%20no%20outline.%20No%20people.%20Composition%3A%20the%20hole%2C%20the%20excavator%20and%20the%20building%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20dirt%20and%20gravel%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / wal_172619",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-18-02-v1.jpg",
+  "tg_message_ids": [
+    2506,
+    2507
+  ],
+  "active_message_id": 2506,
+  "kb": 5
 }

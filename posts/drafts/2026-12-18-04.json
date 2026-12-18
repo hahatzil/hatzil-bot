@@ -1,6 +1,6 @@
 {
   "id": "2026-12-18-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-18T08:00:00+02:00",
   "story_url": "",
   "section": "עבודה",
@@ -12,5 +12,65 @@
     "young man airport window"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a crowded Tel Aviv co-working space with startup posters and beanbags, upper part of the frame. Foreground: a cut-out press portrait (head and shoulders) of an Israeli man about 33 in a startup hoodie, sitting on a half-packed suitcase that has clearly been half-packed for years (dusty, with a coffee mug on top), looking thoughtfully into the distance, soft drop shadow behind the cut-out, no outline. Composition: his face, the dusty suitcase and the mug are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only his jeans and the floor below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a crowded Tel Aviv co-working space with startup posters and beanbags, upper part of the frame. Foreground: a cut-out press portrait (head and shoulders) of an Israeli man about 33 in a startup hoodie, sitting on a half-packed suitcase that has clearly been half-packed for years (dusty, with a coffee mug on top), looking thoughtfully into the distance, soft drop shadow behind the cut-out, no outline. Composition: his face, the dusty suitcase and the mug are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only his jeans and the floor below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g91426a6a5786785c1cae9301f6e4197910e9162a7a75f07affba7c52f87f66bbe8e26b03c8b91b1b888643ccd4b8adab99afc222ad806059bfa91e3e7340432b_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g0655218a9467e76444c49ec36a3ae897fe0ada9dd88bd191546966d3e9645079605e19022820e08cd981ae3f9b2a353f7bfbedfa1d7ab17b6b87044022889960_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/geb398a8bfa62f7b44e6ce2b03f8517c6ee265c31290e1bfb7eb77c7d1f45eed65951d78a89dabae1d55736577ff9c8a9a03c447c5d277fdf44adb2e98afb361e_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2f34f8f10d3c668432710a9c0e0123f8c1629f27505826d10423b60d5132c7ce123d2bd5c84d953c0bed4a52c28099ed35efcde5cc4df56b43649cba35615c2e_1280.jpg",
+      "credit": "Pixabay / OlyaLole"
+    },
+    {
+      "url": "https://pixabay.com/get/gdd3e89c0a2b81dc3f9bdea63c49ef4ab04028f013b417a56b14d5841a9748da20be43e10b8f52855601af52bdba89cc93313843e580ac0d2bd9b43a869dd6d06_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/g5b34f1f230f85897f0586777b78b450add05ba8d5b329852d4521d04208b8e3b4ac0f8483fc97ae830656387ca6df48103f9157ae04da2ac8a38b1545c89f199_1280.jpg",
+      "credit": "Pixabay / juno1412"
+    },
+    {
+      "url": "https://pixabay.com/get/g8f9ee7267249e3dc2d9ac2baea85d10038cd868bd7bb870f333daae60aa2af73cd6729a11a59c1d4bb2663b0d5ace22e507e76ca10f507f81474f8d445e7c064_1280.jpg",
+      "credit": "Pixabay / 51581"
+    },
+    {
+      "url": "https://pixabay.com/get/gb73b44b9b870313d0fbbceb8e0a4b40d147765269676bd7d49615914efb6a0c23712bbb2a61395de44ee6fb543f2b4187a68eb9c423c26e08ff94bf4b68f010b_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20crowded%20Tel%20Aviv%20co-working%20space%20with%20startup%20posters%20and%20beanbags%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2033%20in%20a%20startup%20hoodie%2C%20sitting%20on%20a%20half-packed%20suitcase%20that%20has%20clearly%20been%20half-packed%20for%20years%20%28dusty%2C%20with%20a%20coffee%20mug%20on%20top%29%2C%20looking%20thoughtfully%20into%20the%20distance%2C%20soft%20drop%20shadow%20behind%20the%20cut-out%2C%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20dusty%20suitcase%20and%20the%20mug%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20his%20jeans%20and%20the%20floor%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20crowded%20Tel%20Aviv%20co-working%20space%20with%20startup%20posters%20and%20beanbags%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2033%20in%20a%20startup%20hoodie%2C%20sitting%20on%20a%20half-packed%20suitcase%20that%20has%20clearly%20been%20half-packed%20for%20years%20%28dusty%2C%20with%20a%20coffee%20mug%20on%20top%29%2C%20looking%20thoughtfully%20into%20the%20distance%2C%20soft%20drop%20shadow%20behind%20the%20cut-out%2C%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20dusty%20suitcase%20and%20the%20mug%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20his%20jeans%20and%20the%20floor%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20crowded%20Tel%20Aviv%20co-working%20space%20with%20startup%20posters%20and%20beanbags%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2033%20in%20a%20startup%20hoodie%2C%20sitting%20on%20a%20half-packed%20suitcase%20that%20has%20clearly%20been%20half-packed%20for%20years%20%28dusty%2C%20with%20a%20coffee%20mug%20on%20top%29%2C%20looking%20thoughtfully%20into%20the%20distance%2C%20soft%20drop%20shadow%20behind%20the%20cut-out%2C%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20dusty%20suitcase%20and%20the%20mug%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20his%20jeans%20and%20the%20floor%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-18-04-v1.jpg",
+  "tg_message_ids": [
+    2510,
+    2511
+  ],
+  "active_message_id": 2510,
+  "kb": 5
 }
