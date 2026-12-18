@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-18-06",
+  "status": "new",
+  "created": "2026-12-18T08:00:00+02:00",
+  "story_url": "",
+  "section": "צרכנות",
+  "headline": "טיפים לחורף חסכוני",
+  "caption": "אל תוותרו. החורף עובר, החשבון נשאר.",
+  "visual_brief": "קולאז' בסגנון חדשות טלוויזיה",
+  "image_queries": [
+    "woman blanket cold apartment"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a dim Israeli apartment living room in winter, a switched-off air conditioner on the wall, upper part of the frame. Foreground: a cut-out press portrait (head and shoulders) of an Israeli woman about 35 wrapped in three blankets and a wool hat indoors, holding a mug, staring at the switched-off AC with determination, soft drop shadow behind the cut-out, no outline. Composition: her face, the mug and the AC are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only blankets and the sofa below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "carousel": [
+    {
+      "text": "טיפים לחורף חסכוני",
+      "query": "woman blanket cold apartment"
+    },
+    {
+      "text": "הדליקו את הדוד לעשר דקות בלבד. את שאר המקלחת תעשו עם כוח רצון.",
+      "query": "man shower cold"
+    },
+    {
+      "text": "אל תדליקו מזגן. תתחבקו עם בן הזוג. אין? הנה עוד סיבה להתקרר.",
+      "query": "woman alone sofa blanket"
+    },
+    {
+      "text": "תארחו את כל המשפחה בשישי. 14 איש מחממים סלון, ו\"מתי כבר דירה?\" מחמם את הדם.",
+      "query": "family dinner table crowded"
+    },
+    {
+      "text": "והכי חשוב, זכרו שזה זמני. עוד חודשיים קיץ, ואז תצטרכו את המדריך למזגן.",
+      "query": "man fan heat summer"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-18-02",
+  "status": "new",
+  "created": "2026-12-18T08:00:00+02:00",
+  "story_url": "",
+  "section": "עירוני",
+  "headline": "מחקר: ייתכן שהבולען ברעננה נפתח בגלל שחפרו שם בור",
+  "caption": "המחקר ימשיך לבדוק אם יש קשר גם בין הבניין שפונה לבין הבולען שמתחתיו. התוצאות צפויות אחרי החורף, או אחרי הבניין.",
+  "visual_brief": "קולאז' בסגנון חדשות טלוויזיה: דמויות גזורות על רקע הנושא",
+  "image_queries": [
+    "sinkhole construction site",
+    "excavator hole road"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a large fresh sinkhole at the edge of an Israeli construction site, a yellow excavator parked right at its rim with its bucket still dirty, a beige residential building behind with police tape, upper part of the frame. Foreground: a cut-out of a single shiny shovel standing upright beside the hole, soft drop shadow, no outline. No people. Composition: the hole, the excavator and the building are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only dirt and gravel below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}

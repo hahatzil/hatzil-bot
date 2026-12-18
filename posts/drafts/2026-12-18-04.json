@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-18-04",
+  "status": "new",
+  "created": "2026-12-18T08:00:00+02:00",
+  "story_url": "",
+  "section": "עבודה",
+  "headline": "מחקר של רשות החדשנות: 27.7% מהיזמים הישראלים עברו לחו\"ל - השאר עדיין מספרים שהם שוקלים",
+  "caption": "אל תתייאשו. גם לשקול זה שלב בפיתוח המוצר, ואצל רוב הישראלים הוא נמשך עד הפנסיה.",
+  "visual_brief": "קולאז' בסגנון חדשות טלוויזיה: דמויות גזורות על רקע הנושא",
+  "image_queries": [
+    "man suitcase apartment thinking",
+    "young man airport window"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a crowded Tel Aviv co-working space with startup posters and beanbags, upper part of the frame. Foreground: a cut-out press portrait (head and shoulders) of an Israeli man about 33 in a startup hoodie, sitting on a half-packed suitcase that has clearly been half-packed for years (dusty, with a coffee mug on top), looking thoughtfully into the distance, soft drop shadow behind the cut-out, no outline. Composition: his face, the dusty suitcase and the mug are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only his jeans and the floor below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}

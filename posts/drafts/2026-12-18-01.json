@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-18-01",
+  "status": "new",
+  "created": "2026-12-18T08:00:00+02:00",
+  "story_url": "",
+  "section": "צרכנות",
+  "headline": "חוויה מתקנת: הממשלה החדשה הבטיחה להוריד את מחירי המזון - והיצרנים כבר הורידו את משקל הקוטג'",
+  "caption": "לדברי היצרנים, הקוטג' עדיין בגודל משפחתי, אם המשפחה קטנה ומבינה את המצב.",
+  "visual_brief": "קולאז' בסגנון חדשות טלוויזיה: דמויות גזורות על רקע הנושא",
+  "image_queries": [
+    "tiny cottage cheese cup supermarket",
+    "small yogurt cup hand"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: an Israeli supermarket dairy fridge with rows of white cottage-cheese tubs, bright fluorescent light, upper part of the frame. Foreground: a cut-out press portrait (head and shoulders) of an Israeli woman about 45 holding up between two fingers an absurdly tiny cottage-cheese tub the size of a bottle cap, studying it with a flat, unimpressed face, soft drop shadow behind the cut-out, no outline. Composition: her face, the tiny tub and the fridge shelves are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only her coat and the shopping cart edge below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}
