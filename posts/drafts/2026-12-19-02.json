@@ -1,6 +1,6 @@
 {
   "id": "2026-12-19-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-19T08:00:00+02:00",
   "story_url": "",
   "section": "ארכיאולוגיה",
@@ -12,5 +12,65 @@
     "archaeologist pottery"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: an Israeli archaeological dig in sandy soil, string grid lines, brushes and buckets, upper part of the frame. Foreground: a cut-out of a perfectly whole ancient clay bowl, very clean, with a modern folded piece of aluminum foil resting inside it, as if it once held leftovers, soft drop shadow, no outline. No people. Composition: the bowl, the foil and the dig grid are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only sand and soil below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: an Israeli archaeological dig in sandy soil, string grid lines, brushes and buckets, upper part of the frame. Foreground: a cut-out of a perfectly whole ancient clay bowl, very clean, with a modern folded piece of aluminum foil resting inside it, as if it once held leftovers, soft drop shadow, no outline. No people. Composition: the bowl, the foil and the dig grid are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only sand and soil below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g42620507f74f56d66ba302fe42aca6e2c3f4b1d634e1dbc31264d0d2af69fc508ae8530a57483b6b3eddde28a3315b2fb9326dda6f013131083ad3836d08a499_1280.jpg",
+      "credit": "Pixabay / LubosHouska"
+    },
+    {
+      "url": "https://pixabay.com/get/g1cc2c1d78e18e61599dbd13aef711bea12060123615ec6f0bfaa53fd3c0cd97b1c41fbc59964ffe8f20b49ade34f991afe23c233c95975ddf884b9f6121ac5aa_1280.jpg",
+      "credit": "Pixabay / NadineDoerle"
+    },
+    {
+      "url": "https://pixabay.com/get/gb5226d457b8175ada61595e6bf23cb6caff0bf2330822dc801bedf607aa6225016475a927968beabccd73350ac441f86721c0126f5a953b3c484d569304cd690_1280.jpg",
+      "credit": "Pixabay / LubosHouska"
+    },
+    {
+      "url": "https://pixabay.com/get/g4b9673f1236b821c4b476cc39f2a120c6107363bb4d839e67ba0a0c3d91899df4152ece9a2020ad3d1b08c4329aeb6e8d02872fab61f8d53c9bed96bd4707ad3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gf66e98bf8e03290902f5bd6bb3d1b7db6bf0fa6eb98ea8fac7498523087392bc1a073345e2c6c561068be9cbce5ae91619523237734259ebf298e762f4cfbf24_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga6f4e6f289f1e27bd0026676195cdd6c0dfedc8efec53cfd815664bc32997bcd5062d9d036c13fa8a9cba2f331246eff1bed0d6045dc69317fd36177a629874a_1280.jpg",
+      "credit": "Pixabay / MrHà"
+    },
+    {
+      "url": "https://pixabay.com/get/g7a3903288ee2bda4f7f7a74b806595b0a1c888addaa6dcaacb051d8839a1e48c8d15e4a3d1f1bcbd3fed83f6e0ae0b0418187e477bd05ebe0e9f15f89e4b5cef_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/gde3387b1ca7178284577f17c77c45e0ba619f07187340a1ae8e608e0caec8d3a008aa10faa7847b58a516723a9d7b65847e8b1b668db238abe64213f93c544a7_1280.jpg",
+      "credit": "Pixabay / u_zxva745y03"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20an%20Israeli%20archaeological%20dig%20in%20sandy%20soil%2C%20string%20grid%20lines%2C%20brushes%20and%20buckets%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20a%20perfectly%20whole%20ancient%20clay%20bowl%2C%20very%20clean%2C%20with%20a%20modern%20folded%20piece%20of%20aluminum%20foil%20resting%20inside%20it%2C%20as%20if%20it%20once%20held%20leftovers%2C%20soft%20drop%20shadow%2C%20no%20outline.%20No%20people.%20Composition%3A%20the%20bowl%2C%20the%20foil%20and%20the%20dig%20grid%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20sand%20and%20soil%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20an%20Israeli%20archaeological%20dig%20in%20sandy%20soil%2C%20string%20grid%20lines%2C%20brushes%20and%20buckets%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20a%20perfectly%20whole%20ancient%20clay%20bowl%2C%20very%20clean%2C%20with%20a%20modern%20folded%20piece%20of%20aluminum%20foil%20resting%20inside%20it%2C%20as%20if%20it%20once%20held%20leftovers%2C%20soft%20drop%20shadow%2C%20no%20outline.%20No%20people.%20Composition%3A%20the%20bowl%2C%20the%20foil%20and%20the%20dig%20grid%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20sand%20and%20soil%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20an%20Israeli%20archaeological%20dig%20in%20sandy%20soil%2C%20string%20grid%20lines%2C%20brushes%20and%20buckets%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20a%20perfectly%20whole%20ancient%20clay%20bowl%2C%20very%20clean%2C%20with%20a%20modern%20folded%20piece%20of%20aluminum%20foil%20resting%20inside%20it%2C%20as%20if%20it%20once%20held%20leftovers%2C%20soft%20drop%20shadow%2C%20no%20outline.%20No%20people.%20Composition%3A%20the%20bowl%2C%20the%20foil%20and%20the%20dig%20grid%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20sand%20and%20soil%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / LubosHouska",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-19-02-v1.jpg",
+  "tg_message_ids": [
+    2523,
+    2524
+  ],
+  "active_message_id": 2523,
+  "kb": 5
 }

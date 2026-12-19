@@ -1,6 +1,6 @@
 {
   "id": "2026-12-19-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-19T08:00:00+02:00",
   "story_url": "",
   "section": "עבודה",
@@ -12,5 +12,65 @@
     "empty office open space"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: an empty Israeli high-tech open space in Herzliya, rows of abandoned desks with dark monitors and pushed-in chairs, upper part of the frame. Foreground: a cut-out of a single potted office plant sitting proudly in a big leather manager's chair at the head of a meeting table, a lanyard with a blank badge hung on its pot, soft drop shadow, no outline. No people. Composition: the plant, the chair and the empty desks are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only the carpet and the table legs below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: an empty Israeli high-tech open space in Herzliya, rows of abandoned desks with dark monitors and pushed-in chairs, upper part of the frame. Foreground: a cut-out of a single potted office plant sitting proudly in a big leather manager's chair at the head of a meeting table, a lanyard with a blank badge hung on its pot, soft drop shadow, no outline. No people. Composition: the plant, the chair and the empty desks are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only the carpet and the table legs below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g741a8c490dea2bc197340327efae82fc469627db0f75b214108fae0f670e052e2901256d5fcdb72734a6284811ddea58d8f9874abbdcb378138c69cb6de50b5f_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8ab6c70b13d03ab1f328c04c3ab0a4bcd3e2c5462f40ce9b9f35f002108c7b1c4713673c447dabe37324ba1e3fdd88e211bc2dac0731aeee8714524f6cb71f58_1280.jpg",
+      "credit": "Pixabay / jorge1812andres"
+    },
+    {
+      "url": "https://pixabay.com/get/g5c22211f1632a1baab91957053c6dfd1b7a48e6ade92f48b8ab77451db00c28c7ac6d0cb5855bf01cef3a9bca1a72016287508e76b6f4bb7b280a8a3b63b397f_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g51a0576ec587a6bf27627e95a2c7642745552fbb0af3879c1584e08636a16f0185947767e5da55a27d4252f4669e359e8a7c62e9cc8e399365f7613a84885ee4_1280.jpg",
+      "credit": "Pixabay / markusspiske"
+    },
+    {
+      "url": "https://pixabay.com/get/g3ed757bed9352ca682b7e2c70e1805cdb44bee5702d2eaa6164a9128bf14813364082c0336a90a59b4547f37e82a9a7cf0329b574b5daf2b763af8e4abe7b535_1280.jpg",
+      "credit": "Pixabay / qimono"
+    },
+    {
+      "url": "https://pixabay.com/get/g5521aebfa33a89dbe687212a195ac64a10317eb9492eb2a5f19171e60307c4d1a171390c046961de9cfb6f969055b928d8dcb391c2348a4d3dc497ca9d16e37a_1280.jpg",
+      "credit": "Pixabay / Larisa-K"
+    },
+    {
+      "url": "https://pixabay.com/get/gdf292903d9c53d930de68a49b1238924b47e002cafd5b08b2c5695315fbe6e5b856b05991fc5024d332fa74207d73bfdc419647427d47f5ab6b0921fe3b10942_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g3be63f167e3b758ae77ecb45969dfcafb96aaa1a3251b4d5f3ba20052c7b7ec1d2d99b2a288fbaca5cacd7fa01bd2a24d59933c85b8a676569a1d540e53b459f_1280.jpg",
+      "credit": "Pixabay / MagicDesk"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20an%20empty%20Israeli%20high-tech%20open%20space%20in%20Herzliya%2C%20rows%20of%20abandoned%20desks%20with%20dark%20monitors%20and%20pushed-in%20chairs%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20a%20single%20potted%20office%20plant%20sitting%20proudly%20in%20a%20big%20leather%20manager%27s%20chair%20at%20the%20head%20of%20a%20meeting%20table%2C%20a%20lanyard%20with%20a%20blank%20badge%20hung%20on%20its%20pot%2C%20soft%20drop%20shadow%2C%20no%20outline.%20No%20people.%20Composition%3A%20the%20plant%2C%20the%20chair%20and%20the%20empty%20desks%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20the%20carpet%20and%20the%20table%20legs%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20an%20empty%20Israeli%20high-tech%20open%20space%20in%20Herzliya%2C%20rows%20of%20abandoned%20desks%20with%20dark%20monitors%20and%20pushed-in%20chairs%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20a%20single%20potted%20office%20plant%20sitting%20proudly%20in%20a%20big%20leather%20manager%27s%20chair%20at%20the%20head%20of%20a%20meeting%20table%2C%20a%20lanyard%20with%20a%20blank%20badge%20hung%20on%20its%20pot%2C%20soft%20drop%20shadow%2C%20no%20outline.%20No%20people.%20Composition%3A%20the%20plant%2C%20the%20chair%20and%20the%20empty%20desks%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20the%20carpet%20and%20the%20table%20legs%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20an%20empty%20Israeli%20high-tech%20open%20space%20in%20Herzliya%2C%20rows%20of%20abandoned%20desks%20with%20dark%20monitors%20and%20pushed-in%20chairs%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20a%20single%20potted%20office%20plant%20sitting%20proudly%20in%20a%20big%20leather%20manager%27s%20chair%20at%20the%20head%20of%20a%20meeting%20table%2C%20a%20lanyard%20with%20a%20blank%20badge%20hung%20on%20its%20pot%2C%20soft%20drop%20shadow%2C%20no%20outline.%20No%20people.%20Composition%3A%20the%20plant%2C%20the%20chair%20and%20the%20empty%20desks%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20the%20carpet%20and%20the%20table%20legs%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-19-04-v1.jpg",
+  "tg_message_ids": [
+    2526,
+    2527
+  ],
+  "active_message_id": 2526,
+  "kb": 5
 }

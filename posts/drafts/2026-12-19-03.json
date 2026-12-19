@@ -1,6 +1,6 @@
 {
   "id": "2026-12-19-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-19T08:00:00+02:00",
   "story_url": "",
   "section": "פלילים",
@@ -12,5 +12,64 @@
     "young couple apartment door broken"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a small Israeli rental apartment with a forced-open front door, a nearly empty fridge open in the kitchen, a mattress on the floor, upper part of the frame. Foreground: cut-out press portraits (head and shoulders) of an Israeli couple in their late 20s, the woman holding up two 100-shekel-style banknotes (blank, no text) and a small folded paper note, both looking at the camera stunned and a little moved, soft drop shadow behind the cut-outs, no outline. Composition: both faces, the banknotes and the empty fridge are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only their hoodies and the floor below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a small Israeli rental apartment with a forced-open front door, a nearly empty fridge open in the kitchen, a mattress on the floor, upper part of the frame. Foreground: cut-out press portraits (head and shoulders) of an Israeli couple in their late 20s, the woman holding up two 100-shekel-style banknotes (blank, no text) and a small folded paper note, both looking at the camera stunned and a little moved, soft drop shadow behind the cut-outs, no outline. Composition: both faces, the banknotes and the empty fridge are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only their hoodies and the floor below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gdc2c5ee1d4b9b643f8a82f5e27613c456d5646236f1fb8e9734be52e4ed0e2dfac535776bdf0c9cfa4423ac14a08aaebd11672a43bba138f005d01fb5a74e7fa_1280.jpg",
+      "credit": "Pixabay / donterase"
+    },
+    {
+      "url": "https://pixabay.com/get/ge1f4b14e9f07ecb803ed36908039023a2b677cb771861841f1f8cee6747ce88d48d3ab0ed4e1b68b143e64e467db7e9e442e7d763999ee04cd5386e48bcd1701_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/gcc7db65147dcfa3755e7133370a5e72333df0123e1a299caa2491a53d519290baa2b4e6453669fbb314cbf066e577d961c1c327d2eb5c4fb1340488486a1c59b_1280.jpg",
+      "credit": "Pixabay / RandyJost"
+    },
+    {
+      "url": "https://pixabay.com/get/g471a6099e29477ebd0d8a106e8fad8b20470ded763c458475e24b9ddbfbe9063a5a282c51b3bafd1a227889c0fc0964fb0101dc9761c7035cd95449ef8e3d64c_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/g97797f0c23623420f96287d1e9c6e0a6fefbf060d3ab9c99fd4527f5365015c222f73aae33781536e184833814c6aaba0861fea60b7d08638cffba628738e0cb_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g82192c34390c61a572b16680448b4a14f866aedc7757da1c9a105e9779eb882ba48619c47c42098a6c910abc24d492fd991357c70a184246915f52ff07bda6ce_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g11f51a9632096872fc41d0bd7d838300cc8aa5e049da05e97e0343e1be7b3124cc76f3095a5b8182e2bf0b3b403f37eee489743122d878d4cfafa4657ddb0ae0_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://pixabay.com/get/g94054613dc0b88a57ecf70f59a5bb8f78a02ccab05efac24933e3f0fc4dd8cefd4a2679f6701f6ac9e1d143e4fb6673b5ee10fbf32ef3d49faf3a1a9c4517d45_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20small%20Israeli%20rental%20apartment%20with%20a%20forced-open%20front%20door%2C%20a%20nearly%20empty%20fridge%20open%20in%20the%20kitchen%2C%20a%20mattress%20on%20the%20floor%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%20late%2020s%2C%20the%20woman%20holding%20up%20two%20100-shekel-style%20banknotes%20%28blank%2C%20no%20text%29%20and%20a%20small%20folded%20paper%20note%2C%20both%20looking%20at%20the%20camera%20stunned%20and%20a%20little%20moved%2C%20soft%20drop%20shadow%20behind%20the%20cut-outs%2C%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20banknotes%20and%20the%20empty%20fridge%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20their%20hoodies%20and%20the%20floor%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20small%20Israeli%20rental%20apartment%20with%20a%20forced-open%20front%20door%2C%20a%20nearly%20empty%20fridge%20open%20in%20the%20kitchen%2C%20a%20mattress%20on%20the%20floor%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%20late%2020s%2C%20the%20woman%20holding%20up%20two%20100-shekel-style%20banknotes%20%28blank%2C%20no%20text%29%20and%20a%20small%20folded%20paper%20note%2C%20both%20looking%20at%20the%20camera%20stunned%20and%20a%20little%20moved%2C%20soft%20drop%20shadow%20behind%20the%20cut-outs%2C%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20banknotes%20and%20the%20empty%20fridge%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20their%20hoodies%20and%20the%20floor%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20small%20Israeli%20rental%20apartment%20with%20a%20forced-open%20front%20door%2C%20a%20nearly%20empty%20fridge%20open%20in%20the%20kitchen%2C%20a%20mattress%20on%20the%20floor%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%20late%2020s%2C%20the%20woman%20holding%20up%20two%20100-shekel-style%20banknotes%20%28blank%2C%20no%20text%29%20and%20a%20small%20folded%20paper%20note%2C%20both%20looking%20at%20the%20camera%20stunned%20and%20a%20little%20moved%2C%20soft%20drop%20shadow%20behind%20the%20cut-outs%2C%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20banknotes%20and%20the%20empty%20fridge%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20their%20hoodies%20and%20the%20floor%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / donterase",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-19-03-v1.jpg",
+  "tg_message_ids": [
+    2525
+  ],
+  "active_message_id": 2525,
+  "kb": 5
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-19-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-19T08:00:00+02:00",
   "story_url": "",
   "section": "משטרה",
@@ -12,5 +12,65 @@
     "police station counter night"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: an empty Israeli police station front desk at night, a ringing old desk phone, a bell on the counter, fluorescent light, upper part of the frame. Foreground: cut-out press portraits (head and shoulders) of two Israeli men in dark hoodies and beanies, sitting politely in plastic waiting-room chairs holding a take-a-number paper slip (blank), looking patient and bored, soft drop shadow behind the cut-outs, no outline. Composition: both faces, the slip and the empty counter are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only their jeans and the floor tiles below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: an empty Israeli police station front desk at night, a ringing old desk phone, a bell on the counter, fluorescent light, upper part of the frame. Foreground: cut-out press portraits (head and shoulders) of two Israeli men in dark hoodies and beanies, sitting politely in plastic waiting-room chairs holding a take-a-number paper slip (blank), looking patient and bored, soft drop shadow behind the cut-outs, no outline. Composition: both faces, the slip and the empty counter are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only their jeans and the floor tiles below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ga872620dda9387a97980d388b052501b9a5b0c71b59b143c5712e70587b121c9839f8f5df01ba4805420a56a5370c4e04a6638109d6dc7c1e477f5828d9137a0_1280.jpg",
+      "credit": "Pixabay / Morgengry"
+    },
+    {
+      "url": "https://pixabay.com/get/g8d6b70072cf4ee2d44eab723803fc9c52ddcdbe0a4a396c1bb93d01cf0a9e199ac095a45e0bf55926b53a12236d8a1ffa5ca17f5e3d8ca97cbda7d897bcc055b_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g21808a9e0b43d8a95a2083a6a9f6af85af35725eb17b0e025ffa1df95132f4a22d7a929ae4ca905172e389d28ad4ddd3bbb058a8c674d27bb8016d233bc3c8ef_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g18ae1817bcbf910682371ae7dd9f6f0eb78515296ebc415e43787885490b3d9dac8f0d888a051050790d9f7a744d8ea3d00191768d53de282f31bddb171a4808_1280.jpg",
+      "credit": "Pixabay / strohmi"
+    },
+    {
+      "url": "https://pixabay.com/get/gc79ded07c90a5bd7f87b39333ff9214b026ef5b8138f7b1cb4fd93541c6b89646f1ae3ac301f188935928a3a42581dc726522452f6e6ab261dcac878438181a6_1280.jpg",
+      "credit": "Pixabay / JhonDL"
+    },
+    {
+      "url": "https://pixabay.com/get/gc7fff1a42afcc223121b614dfe61278f12567c7ac863a1d86d15d654ea3707b9a5183df2889a5257753e2180e100cf968c4afc9156e97fc31d5019925709acf7_1280.jpg",
+      "credit": "Pixabay / TheOtherKev"
+    },
+    {
+      "url": "https://pixabay.com/get/gb3a25eae738ae6e3fbbff7e9d58848052f6a3ced5db8d152c398d3ffc47643a8fda31c5401ca4e23be879bb5f0964c34160872d87cadad5385ca4ac40ca4131b_1280.jpg",
+      "credit": "Pixabay / MagicDesk"
+    },
+    {
+      "url": "https://pixabay.com/get/g2f2326ecc1dc13a9d77b49999455d89e4aa70d3f386ab6079da240e4d7415e57964ce2e6ce97c9037d9a07093da911da27c36b3a4c5dde272bd1e6574a591c6a_1280.jpg",
+      "credit": "Pixabay / binmassam"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20an%20empty%20Israeli%20police%20station%20front%20desk%20at%20night%2C%20a%20ringing%20old%20desk%20phone%2C%20a%20bell%20on%20the%20counter%2C%20fluorescent%20light%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20two%20Israeli%20men%20in%20dark%20hoodies%20and%20beanies%2C%20sitting%20politely%20in%20plastic%20waiting-room%20chairs%20holding%20a%20take-a-number%20paper%20slip%20%28blank%29%2C%20looking%20patient%20and%20bored%2C%20soft%20drop%20shadow%20behind%20the%20cut-outs%2C%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20slip%20and%20the%20empty%20counter%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20their%20jeans%20and%20the%20floor%20tiles%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20an%20empty%20Israeli%20police%20station%20front%20desk%20at%20night%2C%20a%20ringing%20old%20desk%20phone%2C%20a%20bell%20on%20the%20counter%2C%20fluorescent%20light%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20two%20Israeli%20men%20in%20dark%20hoodies%20and%20beanies%2C%20sitting%20politely%20in%20plastic%20waiting-room%20chairs%20holding%20a%20take-a-number%20paper%20slip%20%28blank%29%2C%20looking%20patient%20and%20bored%2C%20soft%20drop%20shadow%20behind%20the%20cut-outs%2C%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20slip%20and%20the%20empty%20counter%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20their%20jeans%20and%20the%20floor%20tiles%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20an%20empty%20Israeli%20police%20station%20front%20desk%20at%20night%2C%20a%20ringing%20old%20desk%20phone%2C%20a%20bell%20on%20the%20counter%2C%20fluorescent%20light%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20two%20Israeli%20men%20in%20dark%20hoodies%20and%20beanies%2C%20sitting%20politely%20in%20plastic%20waiting-room%20chairs%20holding%20a%20take-a-number%20paper%20slip%20%28blank%29%2C%20looking%20patient%20and%20bored%2C%20soft%20drop%20shadow%20behind%20the%20cut-outs%2C%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20slip%20and%20the%20empty%20counter%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20their%20jeans%20and%20the%20floor%20tiles%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Morgengry",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-19-05-v1.jpg",
+  "tg_message_ids": [
+    2528,
+    2529
+  ],
+  "active_message_id": 2528,
+  "kb": 5
 }

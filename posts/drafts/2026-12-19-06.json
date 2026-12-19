@@ -1,6 +1,6 @@
 {
   "id": "2026-12-19-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-19T08:00:00+02:00",
   "story_url": "",
   "section": "משפחה",
@@ -33,5 +33,24 @@
       "text": "וזכרו: בשבוע הבא תחזרו. זו הארוחה היחידה שלא עולה לכם כסף, רק נפש.",
       "query": "man leaving house night"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-12-19-06-1.jpg",
+    "media/formats/2026-12-19-06-2.jpg",
+    "media/formats/2026-12-19-06-3.jpg",
+    "media/formats/2026-12-19-06-4.jpg",
+    "media/formats/2026-12-19-06-5.jpg"
+  ],
+  "media": "media/formats/2026-12-19-06-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    2530,
+    2531,
+    2532,
+    2533,
+    2534,
+    2535
+  ],
+  "active_message_id": 2535,
+  "kb": 5
 }

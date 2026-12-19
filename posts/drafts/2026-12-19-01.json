@@ -1,6 +1,6 @@
 {
   "id": "2026-12-19-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-19T08:00:00+02:00",
   "story_url": "",
   "section": "סביבה",
@@ -12,5 +12,65 @@
     "forest clipboard ranger"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a dry Israeli pine forest on a hill, many brown dead trees and a few green ones, harsh afternoon light, upper part of the frame. Foreground: a cut-out of a single green pine tree with an official clipboard and a pen hanging on its trunk from a string, like a form waiting for a signature, soft drop shadow, no outline. No people. Composition: the dead forest, the green tree and the clipboard are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only dry pine needles and earth below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a dry Israeli pine forest on a hill, many brown dead trees and a few green ones, harsh afternoon light, upper part of the frame. Foreground: a cut-out of a single green pine tree with an official clipboard and a pen hanging on its trunk from a string, like a form waiting for a signature, soft drop shadow, no outline. No people. Composition: the dead forest, the green tree and the clipboard are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only dry pine needles and earth below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7f8ab651607b2d8782046d5907ce6f3d61a490e4d82e5eac01a89b6ed2ce244442fdf129d18cb06a1b338282d2d8f5b122173716e0bead6e1a043eddbd055ed2_1280.jpg",
+      "credit": "Pixabay / svetlanabar"
+    },
+    {
+      "url": "https://pixabay.com/get/g3631524550d1e419c87e3a34506952d3539bc2f165a4e3cccb0f35e749ccbb520428808c60528c14ccbb84bfc81b7201b096a598e0769334e8eb19831560dea0_1280.jpg",
+      "credit": "Pixabay / olkbp"
+    },
+    {
+      "url": "https://pixabay.com/get/ga8e6de3879f261a741df9b738d61946be289250188aa4fc1f87472dc32733e954b615d4fed14d2f4afb582f9193f27f848b421ca2f67e833549b80b9e024e842_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/g4f7aa1b1dec6c2595b403a312277ce1b86c02f3ed4ea30e3670517f7443a7168cea236593e69809b680e4048027fbb87f4a1ccee5cd25bcdea69701e7f77673e_1280.jpg",
+      "credit": "Pixabay / Free-Photos"
+    },
+    {
+      "url": "https://pixabay.com/get/gcf0ac1a1c257d8a305c20bbfc51a0a1f1c94098d0c2c357ed4129deb63c4b70529f04ad2894707ef18e70d046dc30dec779935ec7983915aa982149726ed4805_1280.jpg",
+      "credit": "Pixabay / Ri_Ya"
+    },
+    {
+      "url": "https://pixabay.com/get/g8b72a8c2ae1deff6f112dbea0cf12394560ffdc906b47c7b847ab463ccb5f407debee644815457d192acc35df85ddb630915d2bb1e28a3b19698a97a2a573e43_1280.jpg",
+      "credit": "Pixabay / borevina"
+    },
+    {
+      "url": "https://pixabay.com/get/g25b59acbb693fce49e79356feac4feaa0bb317e43a67310feaa61f8581bd9ff081c8a92bac18ec65588b2597ddbd46cadc6da9d40f1aaa3ec17740755b7f380c_1280.jpg",
+      "credit": "Pixabay / 14632436"
+    },
+    {
+      "url": "https://pixabay.com/get/g6a1d75f211686b74d7c139bef9e650ec539a28e8211955e25b55b2350101f22cc0a988470f89f9dfaadefd7b605aa81bc7f5e94a822c23a3860f1b1318612474_1280.jpg",
+      "credit": "Pixabay / Hansuan_Fabregas"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20dry%20Israeli%20pine%20forest%20on%20a%20hill%2C%20many%20brown%20dead%20trees%20and%20a%20few%20green%20ones%2C%20harsh%20afternoon%20light%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20a%20single%20green%20pine%20tree%20with%20an%20official%20clipboard%20and%20a%20pen%20hanging%20on%20its%20trunk%20from%20a%20string%2C%20like%20a%20form%20waiting%20for%20a%20signature%2C%20soft%20drop%20shadow%2C%20no%20outline.%20No%20people.%20Composition%3A%20the%20dead%20forest%2C%20the%20green%20tree%20and%20the%20clipboard%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20dry%20pine%20needles%20and%20earth%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20dry%20Israeli%20pine%20forest%20on%20a%20hill%2C%20many%20brown%20dead%20trees%20and%20a%20few%20green%20ones%2C%20harsh%20afternoon%20light%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20a%20single%20green%20pine%20tree%20with%20an%20official%20clipboard%20and%20a%20pen%20hanging%20on%20its%20trunk%20from%20a%20string%2C%20like%20a%20form%20waiting%20for%20a%20signature%2C%20soft%20drop%20shadow%2C%20no%20outline.%20No%20people.%20Composition%3A%20the%20dead%20forest%2C%20the%20green%20tree%20and%20the%20clipboard%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20dry%20pine%20needles%20and%20earth%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%3A%20a%20dry%20Israeli%20pine%20forest%20on%20a%20hill%2C%20many%20brown%20dead%20trees%20and%20a%20few%20green%20ones%2C%20harsh%20afternoon%20light%2C%20upper%20part%20of%20the%20frame.%20Foreground%3A%20a%20cut-out%20of%20a%20single%20green%20pine%20tree%20with%20an%20official%20clipboard%20and%20a%20pen%20hanging%20on%20its%20trunk%20from%20a%20string%2C%20like%20a%20form%20waiting%20for%20a%20signature%2C%20soft%20drop%20shadow%2C%20no%20outline.%20No%20people.%20Composition%3A%20the%20dead%20forest%2C%20the%20green%20tree%20and%20the%20clipboard%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%2C%20with%20nothing%20important%20there.%20Only%20dry%20pine%20needles%20and%20earth%20below.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / svetlanabar",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-19-01-v1.jpg",
+  "tg_message_ids": [
+    2521,
+    2522
+  ],
+  "active_message_id": 2521,
+  "kb": 5
 }
