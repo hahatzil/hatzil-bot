@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-19-06",
+  "status": "new",
+  "created": "2026-12-19T08:00:00+02:00",
+  "story_url": "",
+  "section": "משפחה",
+  "headline": "טיפים לארוחת שישי אצל ההורים אחרי גיל 35",
+  "caption": "אל תוותרו על ארוחת שישי. בסוף כולנו נהיה ההורים, ונשאל את הילדים מתי הם מתכוונים להתחיל לחיות.",
+  "visual_brief": "קולאז' בסגנון חדשות טלוויזיה",
+  "image_queries": [
+    "family friday dinner table"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: a loaded Israeli Friday-night dinner table in a parents' living room, challah, soup pot, plastic tablecloth, upper part of the frame. Foreground: a cut-out press portrait (head and shoulders) of an Israeli man about 36 sitting at the table holding a stack of empty plastic food containers, smiling a tight, tired smile at the camera, soft drop shadow behind the cut-out, no outline. Composition: his face, the containers and the table are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only his shirt and the tablecloth below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "carousel": [
+    {
+      "text": "טיפים לארוחת שישי אצל ההורים אחרי גיל 35",
+      "query": "family friday dinner table"
+    },
+    {
+      "text": "הגיעו מוקדם. ככה תספיקו לשמוע על הבן של השכנים עוד לפני המרק.",
+      "query": "mother talking son table"
+    },
+    {
+      "text": "כשאבא שואל איך בעבודה, תגידו \"בסדר\". ככה גם אתם לא תצטרכו להבין.",
+      "query": "father son dinner talking"
+    },
+    {
+      "text": "קחו קופסאות הביתה. זו התוכנית הכלכלית היחידה שעובדת לכם.",
+      "query": "food containers kitchen"
+    },
+    {
+      "text": "וזכרו: בשבוע הבא תחזרו. זו הארוחה היחידה שלא עולה לכם כסף, רק נפש.",
+      "query": "man leaving house night"
+    }
+  ]
+}

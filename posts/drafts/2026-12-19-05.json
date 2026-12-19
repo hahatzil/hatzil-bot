@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-19-05",
+  "status": "new",
+  "created": "2026-12-19T08:00:00+02:00",
+  "story_url": "",
+  "section": "משטרה",
+  "headline": "1,000 שוטרים להפגנה אחת: בתחנה בחולון ביקשו מהפורצים להמתין עד יום ראשון",
+  "caption": "הפורצים הביעו הבנה. לדבריהם, גם הם בסך הכל רוצים שמישהו יבוא.",
+  "visual_brief": "קולאז' בסגנון חדשות טלוויזיה",
+  "image_queries": [
+    "empty police station desk",
+    "police station counter night"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed: an empty Israeli police station front desk at night, a ringing old desk phone, a bell on the counter, fluorescent light, upper part of the frame. Foreground: cut-out press portraits (head and shoulders) of two Israeli men in dark hoodies and beanies, sitting politely in plastic waiting-room chairs holding a take-a-number paper slip (blank), looking patient and bored, soft drop shadow behind the cut-outs, no outline. Composition: both faces, the slip and the empty counter are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation, with nothing important there. Only their jeans and the floor tiles below. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}
