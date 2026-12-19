@@ -349,6 +349,9 @@ def process_new():
                 d["status"] = "sent"
                 d["kb"] = KEYBOARD_VERSION
                 store.save(d)
+                if d.get("publish_now") and not d.get("reel"):   # the editor asked to publish this image post right away
+                    publish(d, None)
+                    store.save(d)
                 auto_reel(d)
                 sent += 1
                 continue
