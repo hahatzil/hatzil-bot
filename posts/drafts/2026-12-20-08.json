@@ -4,7 +4,7 @@
   "image_credit": "user",
   "story_url": "",
   "id": "2026-12-20-08",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-20T17:08:00+02:00",
   "headline": "״נורא קר״: מפגיני הימין פנו למשטרה בבקשה להדליק את הדוד של המכת״זית כחצי שעה לפני תחילת ההתזה",
   "slides": [
@@ -14,5 +14,10 @@
   "needs_ai_image": false,
   "image_queries": [],
   "ai_prompt": "",
-  "editor_note": "גרסה חדשה של יאיר לפוסט 07 (אפשר לגנוז את 07)."
+  "editor_note": "גרסה חדשה של יאיר לפוסט 07 (אפשר לגנוז את 07).",
+  "tg_message_ids": [
+    2560
+  ],
+  "active_message_id": 2560,
+  "kb": 5
 }
