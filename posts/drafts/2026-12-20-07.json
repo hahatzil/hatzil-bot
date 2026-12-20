@@ -16,8 +16,15 @@
   "ai_prompt": "",
   "editor_note": "כותרת ותמונה של יאיר (20.12).",
   "tg_message_ids": [
-    2557
+    2557,
+    2559
   ],
   "active_message_id": 2557,
-  "kb": 5
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-20-07-r1.mp4",
+    "track": "drama-tension.mp3",
+    "msg": 2559
+  }
 }
