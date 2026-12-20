@@ -1,6 +1,6 @@
 {
   "id": "2026-12-20-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-20T08:00:00+02:00",
   "story_url": "",
   "section": "עבודה",
@@ -12,5 +12,65 @@
     "happy man park bench laptop"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a sunny Tel Aviv park on a weekday morning, joggers and dogs, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 38 in a company hoodie with a lanyard, stretching his arms up with a relieved, almost blissful face, and a cut-out of a cardboard box with office items (mug, small plant) beside him, each cut-out with a soft drop shadow and no outline. Composition: his face, his stretched arms and the box are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the hoodie and the grass, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a sunny Tel Aviv park on a weekday morning, joggers and dogs, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 38 in a company hoodie with a lanyard, stretching his arms up with a relieved, almost blissful face, and a cut-out of a cardboard box with office items (mug, small plant) beside him, each cut-out with a soft drop shadow and no outline. Composition: his face, his stretched arms and the box are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the hoodie and the grass, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gebc74d4b1e6ec28828080b0448f0e8952563dc6482640c53404f82c10c0acb866b360ee9345fd008f6cad59dfc9583f5ebb8465c2080c88573d9b98bd98cd286_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g0e70e3f17852f97893d2bfbb336ba351376a0fc33bfe3896ab5377f347dc609c7f3492a4b630dfa64c1b538e7d5725d8b2a3b45cb22d0c6c4e3c95c5cf83f7b6_1280.jpg",
+      "credit": "Pixabay / 51581"
+    },
+    {
+      "url": "https://pixabay.com/get/g4c891970e3fc49dbe05c6cdf452f799e4c9539c357fe1ecf3b6e9da544d7e2555dfa8bbb7d912534da77df62d88e5e40ca695043c1eafbfa07e18baca90632fd_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g77576c8e2cbfa705a54b2efe523c68b70b6d5c16b667a2d99f47bb59ba1e44f917bb8692d040f538eadd1e1d5fd189c34ce4a0b3701605cd236c435e47ebbde7_1280.jpg",
+      "credit": "Pixabay / OmarMedinaFilms"
+    },
+    {
+      "url": "https://pixabay.com/get/g6fe0dd7cb5d818aad9ebccb9c78b68688e20a6e319c9113205a75033adfbda072c94bcc031c41328a98c7ff3a7ddec07235801362203e6a6156cf7d61997ff90_1280.jpg",
+      "credit": "Pixabay / happyveganfit"
+    },
+    {
+      "url": "https://pixabay.com/get/g317f319bd21ad8f337dd694687943d0542b9948fa1afd17a91ba7720d789a003b9498e39d70e48152543aa34ab83e7ce6962265bd72fdad177db6410b212adca_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a9a9ba85fab72015335e1158aade143b4e82f410326025d4ea872ac91cf4edd657ab2088d46a9ac6abe7cc444ee597c1a21015d25e9026ba52d274cd068d8b4_1280.jpg",
+      "credit": "Pixabay / mlkbnl"
+    },
+    {
+      "url": "https://pixabay.com/get/g848cd36c1d0cece720958d91f4a0f764093f27dce67e9b0e01ef41fa0a0285bd7592067d8ef901e3a7075001d16c582fa11b13070a892b6fa235142ad71dc17f_1280.jpg",
+      "credit": "Pixabay / palinska"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20sunny%20Tel%20Aviv%20park%20on%20a%20weekday%20morning%2C%20joggers%20and%20dogs%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2038%20in%20a%20company%20hoodie%20with%20a%20lanyard%2C%20stretching%20his%20arms%20up%20with%20a%20relieved%2C%20almost%20blissful%20face%2C%20and%20a%20cut-out%20of%20a%20cardboard%20box%20with%20office%20items%20%28mug%2C%20small%20plant%29%20beside%20him%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20his%20stretched%20arms%20and%20the%20box%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20hoodie%20and%20the%20grass%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20sunny%20Tel%20Aviv%20park%20on%20a%20weekday%20morning%2C%20joggers%20and%20dogs%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2038%20in%20a%20company%20hoodie%20with%20a%20lanyard%2C%20stretching%20his%20arms%20up%20with%20a%20relieved%2C%20almost%20blissful%20face%2C%20and%20a%20cut-out%20of%20a%20cardboard%20box%20with%20office%20items%20%28mug%2C%20small%20plant%29%20beside%20him%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20his%20stretched%20arms%20and%20the%20box%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20hoodie%20and%20the%20grass%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20sunny%20Tel%20Aviv%20park%20on%20a%20weekday%20morning%2C%20joggers%20and%20dogs%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2038%20in%20a%20company%20hoodie%20with%20a%20lanyard%2C%20stretching%20his%20arms%20up%20with%20a%20relieved%2C%20almost%20blissful%20face%2C%20and%20a%20cut-out%20of%20a%20cardboard%20box%20with%20office%20items%20%28mug%2C%20small%20plant%29%20beside%20him%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20his%20stretched%20arms%20and%20the%20box%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20hoodie%20and%20the%20grass%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-20-04-v1.jpg",
+  "tg_message_ids": [
+    2546,
+    2547
+  ],
+  "active_message_id": 2546,
+  "kb": 5
 }

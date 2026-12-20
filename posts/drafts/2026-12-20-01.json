@@ -1,6 +1,6 @@
 {
   "id": "2026-12-20-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-20T08:00:00+02:00",
   "story_url": "",
   "section": "כלכלה",
@@ -12,5 +12,65 @@
     "man looking at bank statement shocked"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli bank branch hall with a queue of tired customers and a glowing number display, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 40 holding his bank statement at arm's length and squinting at it in quiet disbelief, and a cut-out of a single gold coin stack beside him, each cut-out with a soft drop shadow and no outline. Composition: his face, the statement and the coins are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his jacket and the bank floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli bank branch hall with a queue of tired customers and a glowing number display, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 40 holding his bank statement at arm's length and squinting at it in quiet disbelief, and a cut-out of a single gold coin stack beside him, each cut-out with a soft drop shadow and no outline. Composition: his face, the statement and the coins are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his jacket and the bank floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g48742f42e3ac36bf9a64180f7ee60cd18e315d42a255fdb210738c922343b929d3366c47da5845c418567406afe7ee7b0183f63028d272e8eee26769d1289f52_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/ga3cff9e44df1294188044de77a6051b50724e8e7a9b4734d360adc9731c89195dbb6bf5dff315e03429d4be898ac45311b37011a23d6041ccbf29bedb6ec0fd6_1280.jpg",
+      "credit": "Pixabay / Leroy_Skalstad"
+    },
+    {
+      "url": "https://pixabay.com/get/ge13e5bb47fbb440d995c2218f1c791784b9672adbe65066528adb62a602196f9d1f263f6760c484c9096f67bdd9d7cb493c1549c70fb675f9c44710640391d48_1280.jpg",
+      "credit": "Pixabay / alibon05"
+    },
+    {
+      "url": "https://pixabay.com/get/g9507931b60be1fb2341b5cd5de40634b3f8fc646fd22af7613922687f04588a4453532484c4e16950f8ddad2aca213b10137c1c69feb042226a9a0a37334dc4c_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/geebf62a61179a506e270a0f9087f47ae956f48c4a3b21a23b5379cc5aa9cdc8beb053a523d128d54092b70a8728716587b265409a64542422c0f8d26faa636b1_1280.jpg",
+      "credit": "Pixabay / Antonio_Cansino"
+    },
+    {
+      "url": "https://pixabay.com/get/g76ba88d2dfd94476d1c5f8bf1852ba7a3541e0e794dc6c66bf46a180935a6b74c8688dd0a68f09fbcc1cecc10ec30f4e95280c0c8b99df521a89ddb2261ef622_1280.jpg",
+      "credit": "Pixabay / 1857643"
+    },
+    {
+      "url": "https://pixabay.com/get/gd1e956c1ed48debc06c82799fbb87943884a61f0b16a12a71e4131887dc663d34300f7e6467eb2b1f0f91eaa29c2315fcc226eab9140291b673076fac2d6cf81_1280.jpg",
+      "credit": "Pixabay / svetlanabar"
+    },
+    {
+      "url": "https://pixabay.com/get/gdf5c3561a2f3d435418270170b21173152053a0d8f005dd846c6b9226515dd1e8aad71ab63d70eb850874457fe8648124eeab0f37956773a3fb791ff4f040d1a_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20bank%20branch%20hall%20with%20a%20queue%20of%20tired%20customers%20and%20a%20glowing%20number%20display%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2040%20holding%20his%20bank%20statement%20at%20arm%27s%20length%20and%20squinting%20at%20it%20in%20quiet%20disbelief%2C%20and%20a%20cut-out%20of%20a%20single%20gold%20coin%20stack%20beside%20him%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20statement%20and%20the%20coins%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20jacket%20and%20the%20bank%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20bank%20branch%20hall%20with%20a%20queue%20of%20tired%20customers%20and%20a%20glowing%20number%20display%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2040%20holding%20his%20bank%20statement%20at%20arm%27s%20length%20and%20squinting%20at%20it%20in%20quiet%20disbelief%2C%20and%20a%20cut-out%20of%20a%20single%20gold%20coin%20stack%20beside%20him%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20statement%20and%20the%20coins%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20jacket%20and%20the%20bank%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20bank%20branch%20hall%20with%20a%20queue%20of%20tired%20customers%20and%20a%20glowing%20number%20display%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2040%20holding%20his%20bank%20statement%20at%20arm%27s%20length%20and%20squinting%20at%20it%20in%20quiet%20disbelief%2C%20and%20a%20cut-out%20of%20a%20single%20gold%20coin%20stack%20beside%20him%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20statement%20and%20the%20coins%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20jacket%20and%20the%20bank%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / wal_172619",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-20-01-v1.jpg",
+  "tg_message_ids": [
+    2540,
+    2541
+  ],
+  "active_message_id": 2540,
+  "kb": 5
 }

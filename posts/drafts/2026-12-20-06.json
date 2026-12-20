@@ -1,6 +1,6 @@
 {
   "id": "2026-12-20-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-20T08:00:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -33,5 +33,24 @@
       "text": "אתם קוראים רשימה של 7 סימנים, ונעצרים ב-4. כי אין לכם כוח.",
       "query": "man yawning phone couch"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-12-20-06-1.jpg",
+    "media/formats/2026-12-20-06-2.jpg",
+    "media/formats/2026-12-20-06-3.jpg",
+    "media/formats/2026-12-20-06-4.jpg",
+    "media/formats/2026-12-20-06-5.jpg"
+  ],
+  "media": "media/formats/2026-12-20-06-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    2550,
+    2551,
+    2552,
+    2553,
+    2554,
+    2555
+  ],
+  "active_message_id": 2555,
+  "kb": 5
 }

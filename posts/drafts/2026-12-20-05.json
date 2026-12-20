@@ -1,6 +1,6 @@
 {
   "id": "2026-12-20-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-20T08:00:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -12,5 +12,65 @@
     "snowy copenhagen street"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a cozy snowy Scandinavian street at dusk, warm lit windows, bicycles, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli couple in their early 30s in heavy winter coats, holding a candle and a passport each, smiling with exaggerated calm, each cut-out with a soft drop shadow and no outline. Composition: both faces, the candle and the passports are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their coats and the snowy pavement, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a cozy snowy Scandinavian street at dusk, warm lit windows, bicycles, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli couple in their early 30s in heavy winter coats, holding a candle and a passport each, smiling with exaggerated calm, each cut-out with a soft drop shadow and no outline. Composition: both faces, the candle and the passports are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their coats and the snowy pavement, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g6715f8d97b9ae36ff17b68a2117a1002afb2b7057ecb75e94b34b2af1c4266efe7d54c4f96e4b7bc5ac23d83157a9910c5b1d2af85ee89c18ea57f926e2a83e7_1280.jpg",
+      "credit": "Pixabay / DagnyWalter"
+    },
+    {
+      "url": "https://pixabay.com/get/g4ada9b80b45ca9ab191034712018156436957d7a4866054c5aee0ce929ec92f25b0dc24d9879ca3915571ffdf98542f83f8bcdf4629913c13846fe2f2ba70cc9_1280.jpg",
+      "credit": "Pixabay / varsbergsrolands"
+    },
+    {
+      "url": "https://pixabay.com/get/gfb59da163fc930a7c17c7db251d67caf7efd503010505491294802b42f94a5baa8113e99e694bb1876a93d5ec70badc3a59f4e66f2e7bad7818008a2a0245051_1280.jpg",
+      "credit": "Pixabay / dr_brain"
+    },
+    {
+      "url": "https://pixabay.com/get/g0db4adc972b8577e90c2c7c8a2f9441b88456544a72a4afef2f564c4a61aa8bd5bf7668761486a4751ed5e656537e84d90925f2bc95f31ac1720b2cdbb284d68_1280.jpg",
+      "credit": "Pixabay / MICHOFF"
+    },
+    {
+      "url": "https://pixabay.com/get/gde8574b32b76eebceb2954ec20d49c0a7585be17267dddab3c88611273996e2400300a5826b954c4d74da8f4683776cfa0023a08fbbfdd23c540d6a7dcadef47_1280.jpg",
+      "credit": "Pixabay / JocelyneHautzPhotographie"
+    },
+    {
+      "url": "https://pixabay.com/get/gc6c4a7f8fa63aaa533de08bddb541e418be26613a907907d5a13d5d6a650313b7dd51ed692507d4418af174025f99509fb71a014f80bf48d99e9f7cafeaf8d2e_1280.jpg",
+      "credit": "Pixabay / DUCTINH91"
+    },
+    {
+      "url": "https://pixabay.com/get/ga1f93a29f309c8513da7163069cc4fe21c368382f562efc51711fdfc1096d26f39ed4f6c0901e133f879a6fd3d9378b175e3e01d2347642463f9869e81135ba4_1280.jpg",
+      "credit": "Pixabay / InteriorLens"
+    },
+    {
+      "url": "https://pixabay.com/get/gf22658ec4d8fa67472f8e372ae9fb22f956f959a9ceaa0c7e3037dd97837b8e1436a435c804b399ad72207b3483f9166f92447e12ba8e3e019ab6279f4b21dbd_1280.jpg",
+      "credit": "Pixabay / GoranH"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20cozy%20snowy%20Scandinavian%20street%20at%20dusk%2C%20warm%20lit%20windows%2C%20bicycles%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%20early%2030s%20in%20heavy%20winter%20coats%2C%20holding%20a%20candle%20and%20a%20passport%20each%2C%20smiling%20with%20exaggerated%20calm%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20candle%20and%20the%20passports%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20coats%20and%20the%20snowy%20pavement%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20cozy%20snowy%20Scandinavian%20street%20at%20dusk%2C%20warm%20lit%20windows%2C%20bicycles%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%20early%2030s%20in%20heavy%20winter%20coats%2C%20holding%20a%20candle%20and%20a%20passport%20each%2C%20smiling%20with%20exaggerated%20calm%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20candle%20and%20the%20passports%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20coats%20and%20the%20snowy%20pavement%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20cozy%20snowy%20Scandinavian%20street%20at%20dusk%2C%20warm%20lit%20windows%2C%20bicycles%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%20early%2030s%20in%20heavy%20winter%20coats%2C%20holding%20a%20candle%20and%20a%20passport%20each%2C%20smiling%20with%20exaggerated%20calm%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20candle%20and%20the%20passports%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20coats%20and%20the%20snowy%20pavement%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / DagnyWalter",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-20-05-v1.jpg",
+  "tg_message_ids": [
+    2548,
+    2549
+  ],
+  "active_message_id": 2548,
+  "kb": 5
 }

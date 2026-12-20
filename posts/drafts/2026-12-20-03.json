@@ -1,6 +1,6 @@
 {
   "id": "2026-12-20-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-20T08:00:00+02:00",
   "story_url": "",
   "section": "צרכנות",
@@ -12,5 +12,65 @@
     "woman holding one item supermarket"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli supermarket aisle full of products with yellow price tags, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 45 pushing a completely empty shopping cart with one lone cucumber in it, looking at the camera with a proud, responsible expression, each cut-out with a soft drop shadow and no outline. Composition: his face, the cucumber and the shelves are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the empty cart basket and the floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli supermarket aisle full of products with yellow price tags, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 45 pushing a completely empty shopping cart with one lone cucumber in it, looking at the camera with a proud, responsible expression, each cut-out with a soft drop shadow and no outline. Composition: his face, the cucumber and the shelves are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the empty cart basket and the floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8144b97c113cb21385220bf369e88bd0479e5f4729fd7cc3ce448ce46870e1e0a10f1ca3d6000d046f7055da30123b5fcb3c04ce91f368c3b1006f54e5774145_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/gad20ee5b7eeae87c0ff1551de1ae57d8462478930a70867a1609823700d7da5a3ba817ed06df061988a5ccc64e725b8cfbcdb3bd94fa7045e0758de27c39c362_1280.jpg",
+      "credit": "Pixabay / nghi123mt"
+    },
+    {
+      "url": "https://pixabay.com/get/g94d3a74e36352d4bc67e520ee18ad90c11e1e36f143bd7e507e0c5ec5b1d95f29704e1748b67afa25762ac7f8d3ba42952db79f2521a20dbca75e0651cd2e5ab_1280.png",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g617c9934e99914430655dcc39e7f060d990e07947c0ba66e5663dca16f77bd1da228d9105ef1cc39961907f9c942b8ee2d327aa2ba63fb475c1af72ba9ae3b44_1280.jpg",
+      "credit": "Pixabay / birgl"
+    },
+    {
+      "url": "https://pixabay.com/get/ga50bb0479225a14213a900f493e3890259be9f9369e817ca91c7ce8b0a250fb6cf4fcc9cce6e1cfe9d56c9496975721096723201480fa032f669f48dfd928fe8_1280.jpg",
+      "credit": "Pixabay / manfredrichter"
+    },
+    {
+      "url": "https://pixabay.com/get/g32a5a8b0c9b1269d10ecde91fda6081378a93110905f8d34c82a4f6b9deea8b8c8d35cbc771cb13da3a5ef208edb3bf5fe7e0b4eb0e5d1379b5026235f49e6c7_1280.jpg",
+      "credit": "Pixabay / fancycrave1"
+    },
+    {
+      "url": "https://pixabay.com/get/gc166bebc1365db79879777807477aeeabc51d938efc51c3638a9433adbcae4e0ffaab3cfceb4d148385f59630aee7fd5a13f785a165ab6eba1f12946bcba42bd_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g969f887cf385bb042d48fa800a4ecf18e4bd9103cb3f6b95c85dfaa60223f4b49803a2a0c7d06c52fef2897601d9b6f44cdba839786e628f047d074ab1e5e2b3_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20supermarket%20aisle%20full%20of%20products%20with%20yellow%20price%20tags%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2045%20pushing%20a%20completely%20empty%20shopping%20cart%20with%20one%20lone%20cucumber%20in%20it%2C%20looking%20at%20the%20camera%20with%20a%20proud%2C%20responsible%20expression%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20cucumber%20and%20the%20shelves%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20empty%20cart%20basket%20and%20the%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20supermarket%20aisle%20full%20of%20products%20with%20yellow%20price%20tags%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2045%20pushing%20a%20completely%20empty%20shopping%20cart%20with%20one%20lone%20cucumber%20in%20it%2C%20looking%20at%20the%20camera%20with%20a%20proud%2C%20responsible%20expression%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20cucumber%20and%20the%20shelves%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20empty%20cart%20basket%20and%20the%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20supermarket%20aisle%20full%20of%20products%20with%20yellow%20price%20tags%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2045%20pushing%20a%20completely%20empty%20shopping%20cart%20with%20one%20lone%20cucumber%20in%20it%2C%20looking%20at%20the%20camera%20with%20a%20proud%2C%20responsible%20expression%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20cucumber%20and%20the%20shelves%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20empty%20cart%20basket%20and%20the%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 652234",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-20-03-v1.jpg",
+  "tg_message_ids": [
+    2544,
+    2545
+  ],
+  "active_message_id": 2544,
+  "kb": 5
 }

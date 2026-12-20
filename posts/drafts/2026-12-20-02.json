@@ -1,6 +1,6 @@
 {
   "id": "2026-12-20-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-20T08:00:00+02:00",
   "story_url": "",
   "section": "עירוני",
@@ -12,5 +12,65 @@
     "bat yam beach promenade"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: the Bat Yam seaside promenade with its apartment towers on a sunny winter day, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli woman about 35 carrying a big moving box and a houseplant, looking back over her shoulder with determination, each cut-out with a soft drop shadow and no outline. Composition: her face, the box and the towers are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the box bottom and the promenade tiles, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: the Bat Yam seaside promenade with its apartment towers on a sunny winter day, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli woman about 35 carrying a big moving box and a houseplant, looking back over her shoulder with determination, each cut-out with a soft drop shadow and no outline. Composition: her face, the box and the towers are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the box bottom and the promenade tiles, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8df91e494ebf1ae3bfe8606fa0ad7be1cb99b7431723da682bc996c32a846ca7b0de15cea8a0f733c6d437c3a81efdc3ec02c3598f8375f77722acdfb31a8b20_1280.jpg",
+      "credit": "Pixabay / Pix-Off"
+    },
+    {
+      "url": "https://pixabay.com/get/g20967dae614976b1d00c312142584ac9dd4edbe90785d363eb31da815660e9f814919bbc752a165ea43f4204827ce76daf98dacd78d772ae3e72a8c11bf944a1_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g2e678dc4d158debf8bcdebb714b94934f5fcd3b94ee3ab42a02fdfff0e70d20a968f5e5a0d2b481ef4a05e756c6d738629a18bffd077142891c19e611e399990_1280.jpg",
+      "credit": "Pixabay / bobrov69"
+    },
+    {
+      "url": "https://pixabay.com/get/gbc6b836979b741e6aa04f8fc396147d0715a6cf8657eb832200db9b5b2042fa9c972c395366562331d33fe0e900f87ed5d85c1eea354d0c10e387ccfed01406f_1280.jpg",
+      "credit": "Pixabay / Pix-Off"
+    },
+    {
+      "url": "https://pixabay.com/get/g9ba3cfdebde0098129902f17c698b331ba9bfc9601401001b25dabef70285d8dfa61238af2892c9efd6e152d96e25cc98eba2662c4c8eca5f35cba28d8658ed6_1280.jpg",
+      "credit": "Pixabay / 495756"
+    },
+    {
+      "url": "https://pixabay.com/get/g0f1818ba2fc596462970d75e4a908c64be4f0cb0d16ae1f99372cc68628cf062522fd1fc4d34de0b489cb4b104c15d54d56fed56b0d7445748cf4563ddd39960_1280.jpg",
+      "credit": "Pixabay / Rodrigo_Olivas"
+    },
+    {
+      "url": "https://pixabay.com/get/g3e2429598449cf90e1b371454da4b54aaa175e6a073c6772072629131ec74b0ac8e7c453e205e86ec2a3222041df1ba70c56cf5f4c421ec22a1ff63fc68db325_1280.jpg",
+      "credit": "Pixabay / rliessum"
+    },
+    {
+      "url": "https://pixabay.com/get/g127c20de71dfc205f508cabd5a27fd868861510ce471bc12a93d5d11e4166b15f81d8482fd2815664741ed94828607741ec6bfeb41c4eda0482041c754e207c7_1280.jpg",
+      "credit": "Pixabay / Hans"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20the%20Bat%20Yam%20seaside%20promenade%20with%20its%20apartment%20towers%20on%20a%20sunny%20winter%20day%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20woman%20about%2035%20carrying%20a%20big%20moving%20box%20and%20a%20houseplant%2C%20looking%20back%20over%20her%20shoulder%20with%20determination%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20her%20face%2C%20the%20box%20and%20the%20towers%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20box%20bottom%20and%20the%20promenade%20tiles%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20the%20Bat%20Yam%20seaside%20promenade%20with%20its%20apartment%20towers%20on%20a%20sunny%20winter%20day%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20woman%20about%2035%20carrying%20a%20big%20moving%20box%20and%20a%20houseplant%2C%20looking%20back%20over%20her%20shoulder%20with%20determination%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20her%20face%2C%20the%20box%20and%20the%20towers%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20box%20bottom%20and%20the%20promenade%20tiles%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20the%20Bat%20Yam%20seaside%20promenade%20with%20its%20apartment%20towers%20on%20a%20sunny%20winter%20day%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20woman%20about%2035%20carrying%20a%20big%20moving%20box%20and%20a%20houseplant%2C%20looking%20back%20over%20her%20shoulder%20with%20determination%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20her%20face%2C%20the%20box%20and%20the%20towers%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20box%20bottom%20and%20the%20promenade%20tiles%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pix-Off",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-20-02-v1.jpg",
+  "tg_message_ids": [
+    2542,
+    2543
+  ],
+  "active_message_id": 2542,
+  "kb": 5
 }
