@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>החציל — כרטיס חדשות</title>
+<link rel="stylesheet" href="fonts/rubik_inline.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;background:#000}
+#post{position:relative;width:1080px;height:1350px;overflow:hidden;background:#000;font-family:'Rubik'}
+
+/* main photo + fade into black from the bottom */
+#photo{position:absolute;left:0;top:0;width:1080px;height:var(--ph,1010px);background:#333 center/cover no-repeat}
+#fade{position:absolute;left:0;top:0;width:1080px;height:var(--ph,1010px);
+  background:linear-gradient(to bottom,rgba(0,0,0,.10) 0%,rgba(0,0,0,0) 18%,rgba(0,0,0,0) 50%,rgba(0,0,0,.45) 64%,rgba(0,0,0,.85) 79%,rgba(0,0,0,.97) 90%,#000 100%)}
+
+/* tiny disclaimer, like "NOT REAL, ONLY FOR SATIRE" */
+#disc{position:absolute;top:26px;right:30px;font:500 19px 'Rubik';color:rgba(255,255,255,.42);letter-spacing:.3px}
+
+/* pasted inset: white-ring circle */
+#inset{position:absolute;width:var(--d,400px);height:var(--d,400px);border-radius:50%;
+  border:9px solid #fff;background:#555 center/cover no-repeat;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+/* or crude sticker: rough white edge, slight tilt, hard shadow */
+#inset.sticker{border-radius:4px;border-width:12px;transform:rotate(var(--rot,-5deg));box-shadow:6px 10px 0 rgba(0,0,0,.35)}
+
+/* headline + sub, sitting where the photo melts into black */
+#text{position:absolute;left:70px;right:70px;bottom:150px;text-align:center}
+#headline{font:700 62px/1.2 'Rubik';color:#fff;text-wrap:balance;text-shadow:0 2px 8px rgba(0,0,0,.35)}
+#headline mark.p{background:#c992c2;color:#2a0626}
+#headline mark{background:var(--marker,#a8704f);color:#fff;padding:1px 12px 3px;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone;text-shadow:none}
+#sub{margin-top:26px;font:400 29px/1.4 'Rubik';color:rgba(255,255,255,.92);text-wrap:balance}
+
+/* our footer, unchanged position: rule – logo – rule */
+#footer{position:absolute;left:0;right:0;bottom:40px;display:flex;align-items:center;gap:30px}
+#footer .rule{flex:1;height:3px;background:#fff}
+#footer img{height:46px;display:block}
+</style>
+</head>
+<body>
+<div id="post">
+  <div id="photo"></div>
+  <div id="fade"></div>
+  <div id="inset"></div>
+  <div id="disc">לא אמיתי. סאטירה בלבד.</div>
+  <div id="text"><h1 id="headline"></h1><div id="sub"></div></div>
+  <div id="footer"><div class="rule"></div><img src="logo_white.png" alt="החציל"><div class="rule"></div></div>
+</div>
+<script>
+/* window.POST = {headline:"... *marked words* ...", sub:"", image:"", inset:"",
+   inset_style:"circle"|"sticker"|"none", inset_side:"left"|"right", inset_top:200, inset_size:400 } */
+(function(){
+  const P=Object.assign({},window.POST||{}), $=id=>document.getElementById(id);
+  const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  // *words* → marker highlight; ';' → new line
+  $('headline').innerHTML=esc(P.headline||'כותרת').replace(/\^([^^]+)\^/g,'<mark class="p">$1</mark>').replace(/\*([^*]+)\*/g,'<mark>$1</mark>').replace(/;\s*/g,';<br>').replace(/\|/g,'<br>');
+  $('sub').textContent=P.sub||''; if(!P.sub) $('sub').style.display='none';
+  if(P.image) $('photo').style.backgroundImage=`url("${P.image}")`;
+  if(P.image_pos) $('photo').style.backgroundPosition=P.image_pos;
+  const ins=$('inset'), st=P.inset_style||'circle';
+  if(st==='none'||!P.inset) ins.style.display='none';
+  else{
+    ins.style.backgroundImage=`url("${P.inset}")`; if(st==='sticker') ins.classList.add('sticker');
+    const d=P.inset_size||400; ins.style.setProperty('--d',d+'px');
+    if(st==='sticker'){ins.style.width=(P.inset_w||d)+'px';ins.style.height=(P.inset_h||d)+'px';}
+    ins.style.top=(P.inset_top??200)+'px';
+    ins.style[(P.inset_side||'right')==='right'?'right':'left']=(P.inset_margin??55)+'px';
+  }
+  if(P.fade_late) $('fade').style.background='linear-gradient(to bottom,rgba(0,0,0,.10) 0%,rgba(0,0,0,0) 18%,rgba(0,0,0,0) 66%,rgba(0,0,0,.5) 76%,rgba(0,0,0,.9) 87%,#000 96%)';
+  if(!P.disclaimer) $('disc').style.display='none';
+  // auto-fit: shrink headline if text block climbs too high
+  const h=$('headline'), t=$('text'); let s=P.font_size||62; h.style.fontSize=s+'px';
+  document.fonts.ready.then(()=>{
+    while(t.getBoundingClientRect().top<760 && s>48){s-=2;h.style.fontSize=s+'px';}
+    // photo ends just under the first headline line so the fade sits behind the text
+    const top=t.getBoundingClientRect().top; document.documentElement.style.setProperty('--ph',Math.max(900,Math.min(1120,top+150))+'px');
+    document.body.dataset.ready='1';
+  });
+})();
+</script>
+</body>
+</html>

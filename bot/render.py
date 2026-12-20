@@ -7,6 +7,7 @@ from playwright.sync_api import sync_playwright
 from .config import TEMPLATE, ROOT
 
 LAYOUTS = ROOT / "template" / "hatzil_layouts.html"
+NEWS = ROOT / "template" / "news" / "news_card.html"
 
 
 def _chrome():
@@ -16,17 +17,23 @@ def _chrome():
     return None  # fall back to Playwright's bundled browser
 
 
-def render(headline, image_bytes, section, out_path, date="", theme="light"):
+def render(headline, image_bytes, section, out_path, date="", theme="news"):
+    """theme "news" (default since 20.12): photo melting into black, white headline, logo line at the bottom.
+    "light" / "dark": the older white / purple band card."""
     src = ""
     if image_bytes:
         src = "data:image/jpeg;base64," + base64.b64encode(image_bytes).decode()
     post = {"headline": headline, "image": src, "section": section or "", "date": date, "theme": theme}
+    page_url = TEMPLATE.as_uri()
+    if theme == "news":
+        post = {"headline": headline, "image": src, "inset_style": "none"}
+        page_url = NEWS.as_uri()
     with sync_playwright() as p:
         exe = _chrome()
         browser = p.chromium.launch(**({"executable_path": exe} if exe else {}))
         page = browser.new_page(viewport={"width": 1080, "height": 1350})
         page.add_init_script(f"window.POST = {json.dumps(post, ensure_ascii=False)};")
-        page.goto(TEMPLATE.as_uri())
+        page.goto(page_url)
         page.wait_for_selector("body[data-ready='1']", timeout=30000)
         page.wait_for_timeout(300)
         page.screenshot(path=str(out_path), type="jpeg", quality=90,
