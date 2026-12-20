@@ -1,16 +1,23 @@
 {
   "id": "2026-12-20-07",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-20T08:55:00+02:00",
   "story_url": "",
   "section": "פוליטיקה",
   "headline": "מפגיני הימין פנו למשטרה: ״תדליקו את הדוד של המכת״זית, נהיה מה זה קר״",
   "caption": "בין הדרישות הנוספות שהועברו למשטרה: מגבות נקיות, ולא לרסס בדיוק כשמתחילים לשיר. במשטרה מסרו שהבקשה תיבחן, אבל הבהירו שהדוד עדיין מכוון לפי הממשלה הקודמת.",
-  "slides": ["media/formats/2026-12-20-07-1.jpg"],
+  "slides": [
+    "media/formats/2026-12-20-07-1.jpg"
+  ],
   "media": "media/formats/2026-12-20-07-1.jpg",
   "image_credit": "user",
   "needs_ai_image": false,
   "image_queries": [],
   "ai_prompt": "",
-  "editor_note": "כותרת ותמונה של יאיר (20.12)."
+  "editor_note": "כותרת ותמונה של יאיר (20.12).",
+  "tg_message_ids": [
+    2557
+  ],
+  "active_message_id": 2557,
+  "kb": 5
 }
