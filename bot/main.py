@@ -22,11 +22,11 @@ def source_path(d):
 
 
 def post_theme(d):
-    """'light' (white band) or 'dark' (purple band). Drafts can set "theme"; otherwise alternate."""
-    if d.get("theme") in ("light", "dark"):
+    """'news' (photo fading to black, default since 20.12), 'light' (white band) or 'dark' (purple band).
+    Drafts can set "theme"."""
+    if d.get("theme") in ("news", "light", "dark"):
         return d["theme"]
-    import zlib
-    return "dark" if zlib.crc32(d["id"].encode()) % 2 else "light"
+    return "news"
 
 
 def make_version(d, new_image=None, reuse_source=False):
@@ -593,7 +593,7 @@ def on_callback(cb):
             telegram.clear_buttons(d["reel_video"]["msg"])
         telegram.answer(cb["id"], "נגנז")
     elif action == "thm":
-        d["theme"] = "light" if post_theme(d) == "dark" else "dark"
+        d["theme"] = {"news": "light", "light": "dark", "dark": "news"}[post_theme(d)]
         telegram.answer(cb["id"], "מחליף צבע…")
         if make_version(d, reuse_source=True):
             telegram.clear_buttons(old_mid)
