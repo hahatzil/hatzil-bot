@@ -16,8 +16,15 @@
   "ai_prompt": "",
   "editor_note": "הגרסה הסופית של יאיר (\"נודרים שקר\"). אפשר לגנוז את 07 ו-08.",
   "tg_message_ids": [
-    2562
+    2562,
+    2564
   ],
   "active_message_id": 2562,
-  "kb": 5
+  "kb": 5,
+  "reel_video": {
+    "n": 1,
+    "media": "media/reels/2026-12-20-09-r1.mp4",
+    "track": "upbeat-summer-pop.mp3",
+    "msg": 2564
+  }
 }
