@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-20-03",
+  "status": "new",
+  "created": "2026-12-20T08:00:00+02:00",
+  "story_url": "",
+  "section": "צרכנות",
+  "headline": "הממשלה חושפת: הדרך הבטוחה להוזיל את סל הקניות - לקנות פחות",
+  "caption": "בממשלה מבטיחים שזה רק השלב הראשון. בשלב השני ייבחן הטריק המהפכני: לא לאכול בכלל.",
+  "visual_brief": "קולאז' של דמויות גזורות עם צל על רקע מטושטש",
+  "image_queries": [
+    "empty shopping cart supermarket",
+    "woman holding one item supermarket"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli supermarket aisle full of products with yellow price tags, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 45 pushing a completely empty shopping cart with one lone cucumber in it, looking at the camera with a proud, responsible expression, each cut-out with a soft drop shadow and no outline. Composition: his face, the cucumber and the shelves are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the empty cart basket and the floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}

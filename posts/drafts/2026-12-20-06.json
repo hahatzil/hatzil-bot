@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-20-06",
+  "status": "new",
+  "created": "2026-12-20T08:00:00+02:00",
+  "story_url": "",
+  "section": "חברה",
+  "headline": "7 סימנים שהתבגרתם (מספר 4 יפתיע אתכם)",
+  "caption": "אל תדאגו, זה עדיין לא מאוחר. זה רק מרגיש ככה כל ערב ב-21:30.",
+  "visual_brief": "קולאז' של דמויות גזורות עם צל על רקע מטושטש",
+  "image_queries": [
+    "tired man couch evening"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a dim Israeli living room at 21:30, TV glowing, a blanket on the sofa, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 38 in pajamas and reading glasses pushed up on his forehead, holding a warm mug with both hands and yawning, looking at the camera, each cut-out with a soft drop shadow and no outline. Composition: his face, the mug and the TV glow are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the pajamas and the sofa cushion, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "carousel": [
+    {
+      "text": "7 סימנים שהתבגרתם (מספר 4 יפתיע אתכם)",
+      "query": "tired man couch evening"
+    },
+    {
+      "text": "אתם מתרגשים ממבצע על נייר טואלט. בצדק, ראיתם את המחיר.",
+      "query": "man supermarket toilet paper"
+    },
+    {
+      "text": "אתם הולכים לישון לפני הילדים של השכנים. וגם לפני השכנים.",
+      "query": "man sleeping early bed"
+    },
+    {
+      "text": "החברים מהתיכון נפגשים רק בחתונות. ובקרוב, רק בקבוצת הוועד.",
+      "query": "old friends wedding table"
+    },
+    {
+      "text": "אתם קוראים רשימה של 7 סימנים, ונעצרים ב-4. כי אין לכם כוח.",
+      "query": "man yawning phone couch"
+    }
+  ]
+}
