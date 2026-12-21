@@ -1,6 +1,6 @@
 {
   "id": "2026-12-21-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-21T08:00:00+02:00",
   "story_url": "",
   "section": "פוליטיקה",
@@ -12,5 +12,65 @@
     "detective magnifying glass computer"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an empty government office with rows of desktop computers showing blank screens, cables hanging, open empty drawers, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli investigator in his 50s in a suit holding a magnifying glass up to a blank computer screen with intense, puzzled concentration, each cut-out with a soft drop shadow and no outline. Composition: his face, the magnifying glass and the blank screens are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his suit and the desk edge, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an empty government office with rows of desktop computers showing blank screens, cables hanging, open empty drawers, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli investigator in his 50s in a suit holding a magnifying glass up to a blank computer screen with intense, puzzled concentration, each cut-out with a soft drop shadow and no outline. Composition: his face, the magnifying glass and the blank screens are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his suit and the desk edge, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8bd0efec097db788aae94791ebcbc9c55a00ad3cbcc4d2b3c6fc84b1c2185d4bab990e6f29ffb8b698026970e1f29952a952f014f965fc64d1bbacfc8c2b6aa5_1280.jpg",
+      "credit": "Pixabay / LoboStudioHamburg"
+    },
+    {
+      "url": "https://pixabay.com/get/g9491506a98de1dc671a2eed5c0abc3c72379dbea99c28b86a8dc9186328514dd0eafd7e10a1f01f6980754364368231fbbb6aa28e4aefb9c257bc6ca2c483664_1280.jpg",
+      "credit": "Pixabay / Bru-nO"
+    },
+    {
+      "url": "https://pixabay.com/get/geec1cb22dd68f874ba9d1d6911a9ffb6c751f74308e21e3ab5ddfd0d481c39d41d1eacb8c9011e5fe4194b49302539b7926c960858f62e46ca6948e92ec45f13_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g1d3fb803bcc37b88471c93476d4a696492a81e658e04f074ae56b0d81f766bf270766223a83feb2cb052b46e15c51074160b60b108bb333e7d0f414e6cf8c9a3_1280.png",
+      "credit": "Pixabay / bluebudgie"
+    },
+    {
+      "url": "https://pixabay.com/get/gc6d955918440b7621c34241f7243ace38d9d641f77166b41c4e4f0c2b43d024542873e00de979670f7801228b33d15d6565d551cf68611ac788e8d0b471c4751_1280.jpg",
+      "credit": "Pixabay / Monoar_CGI_Artist"
+    },
+    {
+      "url": "https://pixabay.com/get/ge71f330f4cba99b1d626ba846bce581c4337fad25bb523038dcb6f0154db8a3a387b695698a0d59392bdf5715d5f36ddf74e7539aa0525e59d86de5dc9eb85d0_1280.jpg",
+      "credit": "Pixabay / viarami"
+    },
+    {
+      "url": "https://pixabay.com/get/g128d107eb0bf2587b6883149f066df615faf4433aa72674d54b77a3de5771324b9b7c545831db2dc695bcef018527801273faa095783563d57ea5b65d654696d_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g13eba096f0102f81929f2b45491c45ec9530db148ee147b9ac512c8e7542c1857be7c10e61bc7d5631baf38ad32529b762faf37ef18a509492519f2222fbbc93_1280.jpg",
+      "credit": "Pixabay / Tumisu"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20empty%20government%20office%20with%20rows%20of%20desktop%20computers%20showing%20blank%20screens%2C%20cables%20hanging%2C%20open%20empty%20drawers%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20investigator%20in%20his%2050s%20in%20a%20suit%20holding%20a%20magnifying%20glass%20up%20to%20a%20blank%20computer%20screen%20with%20intense%2C%20puzzled%20concentration%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20magnifying%20glass%20and%20the%20blank%20screens%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20suit%20and%20the%20desk%20edge%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20empty%20government%20office%20with%20rows%20of%20desktop%20computers%20showing%20blank%20screens%2C%20cables%20hanging%2C%20open%20empty%20drawers%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20investigator%20in%20his%2050s%20in%20a%20suit%20holding%20a%20magnifying%20glass%20up%20to%20a%20blank%20computer%20screen%20with%20intense%2C%20puzzled%20concentration%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20magnifying%20glass%20and%20the%20blank%20screens%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20suit%20and%20the%20desk%20edge%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20empty%20government%20office%20with%20rows%20of%20desktop%20computers%20showing%20blank%20screens%2C%20cables%20hanging%2C%20open%20empty%20drawers%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20investigator%20in%20his%2050s%20in%20a%20suit%20holding%20a%20magnifying%20glass%20up%20to%20a%20blank%20computer%20screen%20with%20intense%2C%20puzzled%20concentration%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20magnifying%20glass%20and%20the%20blank%20screens%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20suit%20and%20the%20desk%20edge%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / LoboStudioHamburg",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-21-03-v1.jpg",
+  "tg_message_ids": [
+    2569,
+    2570
+  ],
+  "active_message_id": 2569,
+  "kb": 5
 }

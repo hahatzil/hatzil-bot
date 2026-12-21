@@ -1,6 +1,6 @@
 {
   "id": "2026-12-21-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-21T08:00:00+02:00",
   "story_url": "",
   "section": "ביטחון",
@@ -12,5 +12,65 @@
     "soldier sleeping bus"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli army base gate at dawn with buses and green duffel bags, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an exhausted Israeli reservist in his late 30s with a beard, uniform and a huge backpack, holding a thermos and staring at the camera with dark circles under his eyes, each cut-out with a soft drop shadow and no outline. Composition: his face, the backpack and the thermos are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his uniform and the gravel, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli army base gate at dawn with buses and green duffel bags, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an exhausted Israeli reservist in his late 30s with a beard, uniform and a huge backpack, holding a thermos and staring at the camera with dark circles under his eyes, each cut-out with a soft drop shadow and no outline. Composition: his face, the backpack and the thermos are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his uniform and the gravel, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge5b49efe7bf967c396723df698efc0737063694c8aeb3c2e3942a46792e01a4d53dedc5dfb9de74ed04eb9ae90559b5e917d9d8f6bcb15a6b074623d3411c27b_1280.jpg",
+      "credit": "Pixabay / Claudio_Scott"
+    },
+    {
+      "url": "https://pixabay.com/get/g8c7a4ca190e3db7422ac7d954228491c5cb527c9836afc735347d3bce19a58dd3999f44deaccec1376b151516c5ce1b1dbd88a187e08b19de0698b20e858aeeb_1280.jpg",
+      "credit": "Pixabay / AlisaDyson"
+    },
+    {
+      "url": "https://pixabay.com/get/g15fa84b745fac022570c8c2882c75c535e41b6cbde9bdcaf11ab1425e3496cef80bbd891e36bdc7ed3eee0c84e2dc6100a3cc60bb2b75b530e5dde9d151188e6_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/ga72ef3ec83e86fb603bf765e1a24cd078722cdd1f23307a630726c629db295ef356d67230ddad5ff91cdb75dc83f2408f536377f1d0b65c457891b2d57ab18d6_1280.jpg",
+      "credit": "Pixabay / RebaSpike"
+    },
+    {
+      "url": "https://pixabay.com/get/g209dc7ea6bcfb5a1b43532e5a84ddee2315a1215fe5d99a4571cfbaebedb478d30a3be7056dc53f6d3a402d3f8102fdb_1280.jpg",
+      "credit": "Pixabay / ArmyAmber"
+    },
+    {
+      "url": "https://pixabay.com/get/g061e70b82bebdd93390ff64fa3ea2c7ccc03f64d6ea06ae4832613e1db59e82d5950add53937111ec6088489a59f48534da01e0c33a0c6a63a85154538e06629_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/gf1298031b22eaf852b238190aa00c480359c514d19bb5f37b7fcd2e01987ba0262804e44b0c8eb7e98e95f526fda797910d802eb144764812dd82f9444d3ea11_1280.jpg",
+      "credit": "Pixabay / Engin_Akyurt"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e97e227b8402a8b078a0ec3051cc781b89c432039aafdb9f201ffabcaad6f23215582033a25dbb6b443f5a7c3b61e916f08f49c3ebdd924d99d35dc509a29dd_1280.jpg",
+      "credit": "Pixabay / Studio_Iris"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20army%20base%20gate%20at%20dawn%20with%20buses%20and%20green%20duffel%20bags%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20exhausted%20Israeli%20reservist%20in%20his%20late%2030s%20with%20a%20beard%2C%20uniform%20and%20a%20huge%20backpack%2C%20holding%20a%20thermos%20and%20staring%20at%20the%20camera%20with%20dark%20circles%20under%20his%20eyes%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20backpack%20and%20the%20thermos%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20uniform%20and%20the%20gravel%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20army%20base%20gate%20at%20dawn%20with%20buses%20and%20green%20duffel%20bags%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20exhausted%20Israeli%20reservist%20in%20his%20late%2030s%20with%20a%20beard%2C%20uniform%20and%20a%20huge%20backpack%2C%20holding%20a%20thermos%20and%20staring%20at%20the%20camera%20with%20dark%20circles%20under%20his%20eyes%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20backpack%20and%20the%20thermos%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20uniform%20and%20the%20gravel%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20army%20base%20gate%20at%20dawn%20with%20buses%20and%20green%20duffel%20bags%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20exhausted%20Israeli%20reservist%20in%20his%20late%2030s%20with%20a%20beard%2C%20uniform%20and%20a%20huge%20backpack%2C%20holding%20a%20thermos%20and%20staring%20at%20the%20camera%20with%20dark%20circles%20under%20his%20eyes%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20backpack%20and%20the%20thermos%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20uniform%20and%20the%20gravel%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Claudio_Scott",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-21-05-v1.jpg",
+  "tg_message_ids": [
+    2573,
+    2574
+  ],
+  "active_message_id": 2573,
+  "kb": 5
 }

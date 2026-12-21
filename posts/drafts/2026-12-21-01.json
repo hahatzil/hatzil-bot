@@ -1,6 +1,6 @@
 {
   "id": "2026-12-21-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-21T08:00:00+02:00",
   "story_url": "",
   "section": "מחאה",
@@ -12,5 +12,65 @@
     "protest highway night flags"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a blocked multi-lane Israeli highway at night full of protesters with flags, a police car burning in the middle with orange flames, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an anonymous Israeli protester in his 40s with a flag over his shoulders, hands pressed together in a calm namaste pose, eyes closed, looking serene, each cut-out with a soft drop shadow and no outline. Composition: his face, the namaste hands and the burning police car are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his flag-draped shoulders and the asphalt, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a blocked multi-lane Israeli highway at night full of protesters with flags, a police car burning in the middle with orange flames, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an anonymous Israeli protester in his 40s with a flag over his shoulders, hands pressed together in a calm namaste pose, eyes closed, looking serene, each cut-out with a soft drop shadow and no outline. Composition: his face, the namaste hands and the burning police car are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his flag-draped shoulders and the asphalt, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g64c45a5d3f3c01dc96cc268acf2afe8b1f9d08bce085e625b30269ca225666e7397208bf8a7ff8b7c0e6bf102758c8da3544f0d98a40d90882512c263d70f062_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g11f5fd6fbdb054bc79017d9d25b5398ddeec7aabc0b69a9189e2e9a10f5448b583b5192f761fb9ece4d2991850ce62e7f366a13a6df7fb69ab31235acac9a081_1280.jpg",
+      "credit": "Pixabay / Surprising_Media"
+    },
+    {
+      "url": "https://pixabay.com/get/g164057200f3d58da64a3cd590c438cea246a7c71a80076b0f46a7399af4c235064da2ba9355016f50324fc728da43a12bdcb01991a3688c84ed00a1542f7b4c1_1280.jpg",
+      "credit": "Pixabay / baoway"
+    },
+    {
+      "url": "https://pixabay.com/get/g03be051183697061c95c78c1082dffed9620e93fbe0f8e2206fee69665c97dd4c4af2e679168cadc45364baacd796765604e0f6c74f1444f9ee899b3636bf847_1280.jpg",
+      "credit": "Pixabay / Carlos_Bonilla_Miranda"
+    },
+    {
+      "url": "https://pixabay.com/get/gfe196fcc7e430cab12280b0f515cf7d76b603a6a7fa58c02d4324febbab52f20f7588ccd542ac4779224f496281f08b8aa3ed1ad872afdf0cf7d74e0edf93b64_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g93957b7cd3b37875bfc01b5c7bf4ae34bcf129021d9716dea31cf5a9de740499899d2d4fa5531a37aed0f561fdd4d5313f57747acd57257b605a844cf8f9316b_1280.jpg",
+      "credit": "Pixabay / Antonio_Cansino"
+    },
+    {
+      "url": "https://pixabay.com/get/g6396eb5eee4f9d39102969911e28bc02858987935935ae7588666fe44cf6d2bd3cb0bf0fd3b8947e0335bab03be5a9567c278f214ba9b38883b81ce7c15deded_1280.jpg",
+      "credit": "Pixabay / 51581"
+    },
+    {
+      "url": "https://pixabay.com/get/g3ec87c222d04dd7a8ec38d5ca7263ea612088d114c185c1c10657885c4f93027f199406f20b76209eec95e1ab9fd38a6e570f92681fb46b56e9d2ef492d374f8_1280.jpg",
+      "credit": "Pixabay / real-napster"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20blocked%20multi-lane%20Israeli%20highway%20at%20night%20full%20of%20protesters%20with%20flags%2C%20a%20police%20car%20burning%20in%20the%20middle%20with%20orange%20flames%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20anonymous%20Israeli%20protester%20in%20his%2040s%20with%20a%20flag%20over%20his%20shoulders%2C%20hands%20pressed%20together%20in%20a%20calm%20namaste%20pose%2C%20eyes%20closed%2C%20looking%20serene%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20namaste%20hands%20and%20the%20burning%20police%20car%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20flag-draped%20shoulders%20and%20the%20asphalt%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20blocked%20multi-lane%20Israeli%20highway%20at%20night%20full%20of%20protesters%20with%20flags%2C%20a%20police%20car%20burning%20in%20the%20middle%20with%20orange%20flames%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20anonymous%20Israeli%20protester%20in%20his%2040s%20with%20a%20flag%20over%20his%20shoulders%2C%20hands%20pressed%20together%20in%20a%20calm%20namaste%20pose%2C%20eyes%20closed%2C%20looking%20serene%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20namaste%20hands%20and%20the%20burning%20police%20car%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20flag-draped%20shoulders%20and%20the%20asphalt%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20blocked%20multi-lane%20Israeli%20highway%20at%20night%20full%20of%20protesters%20with%20flags%2C%20a%20police%20car%20burning%20in%20the%20middle%20with%20orange%20flames%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20anonymous%20Israeli%20protester%20in%20his%2040s%20with%20a%20flag%20over%20his%20shoulders%2C%20hands%20pressed%20together%20in%20a%20calm%20namaste%20pose%2C%20eyes%20closed%2C%20looking%20serene%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20namaste%20hands%20and%20the%20burning%20police%20car%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20flag-draped%20shoulders%20and%20the%20asphalt%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Alexas_Fotos",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-21-01-v1.jpg",
+  "tg_message_ids": [
+    2565,
+    2566
+  ],
+  "active_message_id": 2565,
+  "kb": 5
 }

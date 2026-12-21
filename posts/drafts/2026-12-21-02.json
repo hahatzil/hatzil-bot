@@ -1,6 +1,6 @@
 {
   "id": "2026-12-21-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-21T08:00:00+02:00",
   "story_url": "",
   "section": "מחאה",
@@ -12,5 +12,65 @@
     "injured police officer bandage"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a busy Israeli hospital emergency room corridor with stretchers, upper part of the frame. Foreground, pasted on top like a news collage: cut-out press portraits (head and shoulders) of two anonymous figures sitting side by side on a hospital bench: a protester with a flag holding a protest sign that is blank, looking outraged, and next to him a police officer with a bandaged head and an ice pack, staring at him in silence, each cut-out with a soft drop shadow and no outline. Composition: both faces, the bandage and the blank sign are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their shoulders and the bench, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a busy Israeli hospital emergency room corridor with stretchers, upper part of the frame. Foreground, pasted on top like a news collage: cut-out press portraits (head and shoulders) of two anonymous figures sitting side by side on a hospital bench: a protester with a flag holding a protest sign that is blank, looking outraged, and next to him a police officer with a bandaged head and an ice pack, staring at him in silence, each cut-out with a soft drop shadow and no outline. Composition: both faces, the bandage and the blank sign are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their shoulders and the bench, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ga12f46717de509d0431d13332f960fe4f0ef678957011c6a0836b21df94c5513852acf1b2b7222661c07a0aa19db5f5b4a75866818cede589afb1393ae0cb1cd_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/gf7fa1bba1ff5964197f67e23e2e589ac4166a982ca327439e1aa80c7adb929bb91cf972eeee29dce704b4c823602c2938fc02af3256d949fd8ae21976d0bfd58_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/g2652d72fcb0af2823d030fa3aa63fc32760318c5098620b16fa27e74df8d8002104982bfe41024b959f1a6b61898ec91a131031bb2572edc98ae4a7e3184e0c9_1280.jpg",
+      "credit": "Pixabay / marionbrun"
+    },
+    {
+      "url": "https://pixabay.com/get/gf15de621b7e0f14cc8efcddc7cbb0e42844e9dc2d82a4c13768e115d2f03ed217adf6baa05d94d0864be37dee05abf7f8000541fcae8d7537ac9772a1a1532f0_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g24cf2233883b56f9cbb0d9e8460bce857d6a6e1dd659466a8a7c0a5f1bf21f22bddafd25c1f462aef33ddcf22b6ffd412f9cf75e8d124701911f8009253bb441_1280.jpg",
+      "credit": "Pixabay / baoway"
+    },
+    {
+      "url": "https://pixabay.com/get/gb4db678e44f5b8ecebf713cbf835edceb53338a656dc660e09a207e1e619ea3c6c99d5d84558a70b8fc9f7fbb16ccb4d6f3e63ca978284eeac4aa6d2e707bdd2_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g3de2d79ef500552a62a6a03e48a10fd8d695e3b4376e16237007c7aab8040e173c84bc0551884f4530f128d9a67f6309998797fa695cd28727b3435f8c8669c9_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g89fa1494c577ba27e643cab84e4629be4101b7d7185d5af0f784c108dc897acf5bf15b665943003b605dacf478816aed792dab1324263dd84870b09913ee9b90_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20busy%20Israeli%20hospital%20emergency%20room%20corridor%20with%20stretchers%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20two%20anonymous%20figures%20sitting%20side%20by%20side%20on%20a%20hospital%20bench%3A%20a%20protester%20with%20a%20flag%20holding%20a%20protest%20sign%20that%20is%20blank%2C%20looking%20outraged%2C%20and%20next%20to%20him%20a%20police%20officer%20with%20a%20bandaged%20head%20and%20an%20ice%20pack%2C%20staring%20at%20him%20in%20silence%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20bandage%20and%20the%20blank%20sign%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20shoulders%20and%20the%20bench%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20busy%20Israeli%20hospital%20emergency%20room%20corridor%20with%20stretchers%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20two%20anonymous%20figures%20sitting%20side%20by%20side%20on%20a%20hospital%20bench%3A%20a%20protester%20with%20a%20flag%20holding%20a%20protest%20sign%20that%20is%20blank%2C%20looking%20outraged%2C%20and%20next%20to%20him%20a%20police%20officer%20with%20a%20bandaged%20head%20and%20an%20ice%20pack%2C%20staring%20at%20him%20in%20silence%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20bandage%20and%20the%20blank%20sign%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20shoulders%20and%20the%20bench%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20busy%20Israeli%20hospital%20emergency%20room%20corridor%20with%20stretchers%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20two%20anonymous%20figures%20sitting%20side%20by%20side%20on%20a%20hospital%20bench%3A%20a%20protester%20with%20a%20flag%20holding%20a%20protest%20sign%20that%20is%20blank%2C%20looking%20outraged%2C%20and%20next%20to%20him%20a%20police%20officer%20with%20a%20bandaged%20head%20and%20an%20ice%20pack%2C%20staring%20at%20him%20in%20silence%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20bandage%20and%20the%20blank%20sign%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20shoulders%20and%20the%20bench%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / sasint",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-21-02-v1.jpg",
+  "tg_message_ids": [
+    2567,
+    2568
+  ],
+  "active_message_id": 2567,
+  "kb": 5
 }

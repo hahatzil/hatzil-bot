@@ -1,6 +1,6 @@
 {
   "id": "2026-12-21-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-21T08:00:00+02:00",
   "story_url": "",
   "section": "תחבורה",
@@ -12,5 +12,65 @@
     "man car phone traffic jam"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a frozen traffic jam on a wide Israeli urban highway at night, red brake lights stretching to the horizon, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 40 sitting behind the wheel of his car, watching a live news broadcast on his phone with a tired, flat face, the glow of the screen on his face, each cut-out with a soft drop shadow and no outline. Composition: his face, the phone and the brake lights are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the steering wheel and the dashboard, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a frozen traffic jam on a wide Israeli urban highway at night, red brake lights stretching to the horizon, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 40 sitting behind the wheel of his car, watching a live news broadcast on his phone with a tired, flat face, the glow of the screen on his face, each cut-out with a soft drop shadow and no outline. Composition: his face, the phone and the brake lights are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the steering wheel and the dashboard, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g498afc8f85d94df1596afdeb530f17156557de8a0a7c6bebbf34a71ad1a89780194b835cf1798fd4970cfaadfd6ec7b5410659b894e54861788b247243c31f15_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/ga1442947cbc8be77f3eaffee0490a92da594bcf2429d020dfe097d3a7db96b0ab7caf8d362b7b9d746b3108ded488767293e188194a06f5c4644dfacd47792e4_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/ge58c928cc95e178ea05f9e3d55762f3c15945136b29195f7f615488d4c19762d6ece4c271cbbb7de9d6fa970e3ad42c0ab67a1e70a1604b3ce0e9ae6f6f16163_1280.jpg",
+      "credit": "Pixabay / pixaoppa"
+    },
+    {
+      "url": "https://pixabay.com/get/gd6934aef8b73a00b1a3184071169a343c51dae57392e936ef32f0d4130d82ebdd83936db2513bd08cfc5fb0cf58df7dd0a65d4af0ec373af6a59f6db3d176285_1280.jpg",
+      "credit": "Pixabay / DariuszSankowski"
+    },
+    {
+      "url": "https://pixabay.com/get/g9e656d93a809652ae87662b5454c85eda8062cfa0423ebbefd3a2b1c8aa7be32d9457a632e4513ab894e0c6263af12125932bec189461d1cedf1ca12cffbd0bf_1280.jpg",
+      "credit": "Pixabay / Ralf1403"
+    },
+    {
+      "url": "https://pixabay.com/get/g7d372cfa0953fd22e0901aa3bdec5c190209518114203c7b8ba8d54f0e468a74bab8ea0a71474893eab972ee160363e47c28027cafb31bf7604e4810ce16d65d_1280.jpg",
+      "credit": "Pixabay / Whitechappel79"
+    },
+    {
+      "url": "https://pixabay.com/get/g86764b4ffef504254a5a4abe2c649f0070be21860fd463fa2ee4e6008664ecdb7a76466d2ca765c2f00232a27518f706385b71e00cc43ca2a71a743439bf14c5_1280.jpg",
+      "credit": "Pixabay / Didgeman"
+    },
+    {
+      "url": "https://pixabay.com/get/g7a73c2128fbb89b275249d8b79d8cb08f08f715952159e01543d8ce4e8c0c4f0a77bfd6210c77043a50ad7c448c4686c4d9ad8f41a10b25c18ef4aa23c17af9a_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20frozen%20traffic%20jam%20on%20a%20wide%20Israeli%20urban%20highway%20at%20night%2C%20red%20brake%20lights%20stretching%20to%20the%20horizon%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2040%20sitting%20behind%20the%20wheel%20of%20his%20car%2C%20watching%20a%20live%20news%20broadcast%20on%20his%20phone%20with%20a%20tired%2C%20flat%20face%2C%20the%20glow%20of%20the%20screen%20on%20his%20face%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20phone%20and%20the%20brake%20lights%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20steering%20wheel%20and%20the%20dashboard%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20frozen%20traffic%20jam%20on%20a%20wide%20Israeli%20urban%20highway%20at%20night%2C%20red%20brake%20lights%20stretching%20to%20the%20horizon%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2040%20sitting%20behind%20the%20wheel%20of%20his%20car%2C%20watching%20a%20live%20news%20broadcast%20on%20his%20phone%20with%20a%20tired%2C%20flat%20face%2C%20the%20glow%20of%20the%20screen%20on%20his%20face%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20phone%20and%20the%20brake%20lights%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20steering%20wheel%20and%20the%20dashboard%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20frozen%20traffic%20jam%20on%20a%20wide%20Israeli%20urban%20highway%20at%20night%2C%20red%20brake%20lights%20stretching%20to%20the%20horizon%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2040%20sitting%20behind%20the%20wheel%20of%20his%20car%2C%20watching%20a%20live%20news%20broadcast%20on%20his%20phone%20with%20a%20tired%2C%20flat%20face%2C%20the%20glow%20of%20the%20screen%20on%20his%20face%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20phone%20and%20the%20brake%20lights%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20steering%20wheel%20and%20the%20dashboard%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / wal_172619",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-21-04-v1.jpg",
+  "tg_message_ids": [
+    2571,
+    2572
+  ],
+  "active_message_id": 2571,
+  "kb": 5
 }
