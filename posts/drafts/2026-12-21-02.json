@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-21-02",
+  "status": "new",
+  "created": "2026-12-21T08:00:00+02:00",
+  "story_url": "",
+  "section": "מחאה",
+  "headline": "\"המשטרה אלימה\": מפגיני הימין התלוננו על אלימות שוטרים - בחדר המיון, ליד 13 שוטרים",
+  "caption": "המפגינים ביקשו להבהיר שהם לא נגד השוטרים, הם רק נגד השוטרים שעמדו מולם.",
+  "visual_brief": "קולאז' של דמויות גזורות עם צל על רקע מטושטש",
+  "image_queries": [
+    "hospital emergency room police officers",
+    "injured police officer bandage"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a busy Israeli hospital emergency room corridor with stretchers, upper part of the frame. Foreground, pasted on top like a news collage: cut-out press portraits (head and shoulders) of two anonymous figures sitting side by side on a hospital bench: a protester with a flag holding a protest sign that is blank, looking outraged, and next to him a police officer with a bandaged head and an ice pack, staring at him in silence, each cut-out with a soft drop shadow and no outline. Composition: both faces, the bandage and the blank sign are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their shoulders and the bench, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}

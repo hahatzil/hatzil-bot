@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-21-03",
+  "status": "new",
+  "created": "2026-12-21T08:00:00+02:00",
+  "story_url": "",
+  "section": "פוליטיקה",
+  "headline": "נחשף: הלשכה החדשה מצאה את המחשבים ריקים - החוקרים מעריכים שמישהו מחק אותם",
+  "caption": "צוות מיוחד ממשיך לבדוק את הממצאים, ובינתיים לא שולל אף כיוון חקירה, חוץ מהכיוון הברור.",
+  "visual_brief": "קולאז' של דמויות גזורות עם צל על רקע מטושטש",
+  "image_queries": [
+    "empty office computers government",
+    "detective magnifying glass computer"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an empty government office with rows of desktop computers showing blank screens, cables hanging, open empty drawers, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli investigator in his 50s in a suit holding a magnifying glass up to a blank computer screen with intense, puzzled concentration, each cut-out with a soft drop shadow and no outline. Composition: his face, the magnifying glass and the blank screens are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his suit and the desk edge, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}

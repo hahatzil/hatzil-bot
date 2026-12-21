@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-21-04",
+  "status": "new",
+  "created": "2026-12-21T08:00:00+02:00",
+  "story_url": "",
+  "section": "תחבורה",
+  "headline": "סקר החציל: 71% מהישראלים צפו בחסימת האיילון בשידור חי - מהאיילון",
+  "caption": "אל תתייאשו. לפי הסקר, מי שנתקע בחסימה זכה לחוויה הכי ישראלית שיש: לראות חדשות על עצמו.",
+  "visual_brief": "קולאז' של דמויות גזורות עם צל על רקע מטושטש",
+  "image_queries": [
+    "traffic jam ayalon night",
+    "man car phone traffic jam"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a frozen traffic jam on a wide Israeli urban highway at night, red brake lights stretching to the horizon, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 40 sitting behind the wheel of his car, watching a live news broadcast on his phone with a tired, flat face, the glow of the screen on his face, each cut-out with a soft drop shadow and no outline. Composition: his face, the phone and the brake lights are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the steering wheel and the dashboard, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}
