@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-22-06",
+  "status": "new",
+  "created": "2026-12-22T08:00:00+02:00",
+  "story_url": "",
+  "section": "חברה",
+  "headline": "המדריך לממ\"ד: מה עושים עם החדר הכי יקר בדירה",
+  "caption": "אל תוותרו על החלום. יום אחד יהיה לכם גם חדר רביעי שהוא באמת חדר.",
+  "visual_brief": "קולאז' של דמויות גזורות עם צל על רקע מטושטש",
+  "image_queries": [
+    "safe room steel door apartment"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a small Israeli apartment safe room with a heavy steel door half open, packed with a drying rack, bicycles and boxes, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli woman about 40 squeezed between the boxes holding her phone up searching for signal, with a resigned face, each cut-out with a soft drop shadow and no outline. Composition: her face, the phone and the steel door are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the boxes and the floor tiles, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "carousel": [
+    {
+      "text": "המדריך לממ\"ד: מה עושים עם החדר הכי יקר בדירה",
+      "query": "safe room steel door apartment"
+    },
+    {
+      "text": "בימי שגרה: מחסן לאופניים של הבן שירד לברלין.",
+      "query": "bicycle storage small room"
+    },
+    {
+      "text": "כשחמותך מגיעה: דלת של 100 קילו. ועדיין לא מספיק.",
+      "query": "heavy steel door closing"
+    },
+    {
+      "text": "במודעה ביד2: \"חדר רביעי\". במציאות: חדר כביסה.",
+      "query": "laundry room clothes rack"
+    },
+    {
+      "text": "ובאזעקה: החדר היחיד בבית בלי קליטה, בדיוק כשאמא מתקשרת לשאול אם נכנסתם.",
+      "query": "phone no signal worried"
+    }
+  ]
+}

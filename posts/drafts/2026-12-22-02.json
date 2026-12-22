@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-22-02",
+  "status": "new",
+  "created": "2026-12-22T08:00:00+02:00",
+  "story_url": "",
+  "section": "תעופה",
+  "headline": "פרצה בנתב\"ג: אדם עלה למטוס חונה בלי כרטיס - הלמ\"ס כבר רשמה אותו כיורד",
+  "caption": "לפי ההערכות, הוא עדיין יושב במטוס ומחכה. כמו רוב הישראלים שרוצים לעזוב, הוא פשוט עוד לא יודע לאן.",
+  "visual_brief": "קולאז' של דמויות גזורות עם צל על רקע מטושטש",
+  "image_queries": [
+    "empty parked airplane cabin",
+    "man sitting airplane seat alone"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: the empty cabin of a parked airliner with rows of empty seats and a cleaning cart in the aisle, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man in his 30s sitting alone in a window seat with his seatbelt fastened and a backpack on his lap, looking out the window with calm hope, and a cut-out of two cleaners staring at him from the aisle, each cut-out with a soft drop shadow and no outline. Composition: all three faces and the window are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the seat rows and the aisle carpet, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}
