@@ -1,6 +1,6 @@
 {
   "id": "2026-12-22-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-22T08:00:00+02:00",
   "story_url": "",
   "section": "תעופה",
@@ -12,5 +12,65 @@
     "man sitting airplane seat alone"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: the empty cabin of a parked airliner with rows of empty seats and a cleaning cart in the aisle, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man in his 30s sitting alone in a window seat with his seatbelt fastened and a backpack on his lap, looking out the window with calm hope, and a cut-out of two cleaners staring at him from the aisle, each cut-out with a soft drop shadow and no outline. Composition: all three faces and the window are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the seat rows and the aisle carpet, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: the empty cabin of a parked airliner with rows of empty seats and a cleaning cart in the aisle, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man in his 30s sitting alone in a window seat with his seatbelt fastened and a backpack on his lap, looking out the window with calm hope, and a cut-out of two cleaners staring at him from the aisle, each cut-out with a soft drop shadow and no outline. Composition: all three faces and the window are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the seat rows and the aisle carpet, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb6599f2df04d0a34dea51523334513387ff0fa1c69e559f72cd0e2cab107dd43b759fa98266af6daa96cd10eca13c0c76f81c3c43d656c643b4f6416e5de5308_1280.jpg",
+      "credit": "Pixabay / Javaistan"
+    },
+    {
+      "url": "https://pixabay.com/get/gefaa36680ffb46187811ce9858b4b03b5e2db96a804697ee70e7f8261d38472233b93ac7cd4e7c9e5b74703c69aff0ee357d0dce1d892c750e099b56c7bd129a_1280.jpg",
+      "credit": "Pixabay / wgbieber"
+    },
+    {
+      "url": "https://pixabay.com/get/g8421d79d8e0469bf10542b0dbe0560cb446f362021940c6f605d33b757cae21b64879886ffc42439b5c9d1cbb3e89b5f5ffd7628c545a01618eebf1e76b11a31_1280.jpg",
+      "credit": "Pixabay / moinzon"
+    },
+    {
+      "url": "https://pixabay.com/get/gf9a21bbb5b87c0ac02e4623734936a1e913544b237f50826e5e71ac42ca63385bb00d1b96f5092617665a05fec07f01c35d49ae994f4c03d5b253bfa51cb31d5_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a93d272c01b2760ae67ebe77d40888746856ed0693051ff3fca371182d8255e16673db1ce11bba047befd3ab9a60bb85d14658edf0d71a93c2ba02c89cb032a_1280.jpg",
+      "credit": "Pixabay / StuBaileyPhoto"
+    },
+    {
+      "url": "https://pixabay.com/get/gbb1e65ef62f503c28abd3ddb392561f45e89bb52bba1bca07447c659bc85197490a72a74f6282e41822356ad8df4d9d734aa230ce89d760a3ecbba0a3ac71b7c_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/gf3e1d40e96ce63e2cad457d3b84c694a67c2a2e0bd953d97c5ca8dee4d7ef3f6b54900d7b2a7260eb059d58549e44c4698ba57fae7ab4bf400acfd80d6451bfd_1280.jpg",
+      "credit": "Pixabay / OrnaW"
+    },
+    {
+      "url": "https://pixabay.com/get/ge711cafaefe9e10f3c71a707cadb8299bdc74beb4625891346fb6609c529c01cfd7966412f7b795a830bec4c05de3715bc8f8949995d43da79d88306434d4595_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20the%20empty%20cabin%20of%20a%20parked%20airliner%20with%20rows%20of%20empty%20seats%20and%20a%20cleaning%20cart%20in%20the%20aisle%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20in%20his%2030s%20sitting%20alone%20in%20a%20window%20seat%20with%20his%20seatbelt%20fastened%20and%20a%20backpack%20on%20his%20lap%2C%20looking%20out%20the%20window%20with%20calm%20hope%2C%20and%20a%20cut-out%20of%20two%20cleaners%20staring%20at%20him%20from%20the%20aisle%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20all%20three%20faces%20and%20the%20window%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20seat%20rows%20and%20the%20aisle%20carpet%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20the%20empty%20cabin%20of%20a%20parked%20airliner%20with%20rows%20of%20empty%20seats%20and%20a%20cleaning%20cart%20in%20the%20aisle%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20in%20his%2030s%20sitting%20alone%20in%20a%20window%20seat%20with%20his%20seatbelt%20fastened%20and%20a%20backpack%20on%20his%20lap%2C%20looking%20out%20the%20window%20with%20calm%20hope%2C%20and%20a%20cut-out%20of%20two%20cleaners%20staring%20at%20him%20from%20the%20aisle%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20all%20three%20faces%20and%20the%20window%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20seat%20rows%20and%20the%20aisle%20carpet%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20the%20empty%20cabin%20of%20a%20parked%20airliner%20with%20rows%20of%20empty%20seats%20and%20a%20cleaning%20cart%20in%20the%20aisle%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20in%20his%2030s%20sitting%20alone%20in%20a%20window%20seat%20with%20his%20seatbelt%20fastened%20and%20a%20backpack%20on%20his%20lap%2C%20looking%20out%20the%20window%20with%20calm%20hope%2C%20and%20a%20cut-out%20of%20two%20cleaners%20staring%20at%20him%20from%20the%20aisle%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20all%20three%20faces%20and%20the%20window%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20seat%20rows%20and%20the%20aisle%20carpet%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Javaistan",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-22-02-v1.jpg",
+  "tg_message_ids": [
+    2584,
+    2585
+  ],
+  "active_message_id": 2584,
+  "kb": 5
 }

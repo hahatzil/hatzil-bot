@@ -1,6 +1,6 @@
 {
   "id": "2026-12-22-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-22T08:00:00+02:00",
   "story_url": "",
   "section": "ביטחון",
@@ -12,5 +12,65 @@
     "reservist soldier paperwork"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a dusty Israeli army equipment storeroom with shelves of olive-green helmets, vests and duffel bags, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli reservist in his 40s with gray stubble in uniform, holding up an old dented army helmet in one hand and a long printed bill in the other, staring at the camera in tired disbelief, each cut-out with a soft drop shadow and no outline. Composition: his face, the helmet and the bill are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his uniform and the storeroom floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a dusty Israeli army equipment storeroom with shelves of olive-green helmets, vests and duffel bags, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli reservist in his 40s with gray stubble in uniform, holding up an old dented army helmet in one hand and a long printed bill in the other, staring at the camera in tired disbelief, each cut-out with a soft drop shadow and no outline. Composition: his face, the helmet and the bill are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his uniform and the storeroom floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g7301c8574f4c5fc27953d58f93fbde34655d921b8e61536979044ba49eb9190bc304c4ef0d7a37dbe4f30498f466e96b4a7115b696417dc0d93c2f528ae6cccb_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/g66e110b5b5e3ce696f10fa6ce636aa084c43d4efca936744aa4f744a2f347ad7b45e99575b07c292ce08de15f646fce487bd2799bec9466af697f9e45d1f4ee1_1280.jpg",
+      "credit": "Pixabay / AymaneJed"
+    },
+    {
+      "url": "https://pixabay.com/get/g3a08293746176b3d7d92169d8e02967ac09d4169ece7298f273681ef5bb6ff1580a99da14e980189339ac505f5d0e58dd4104b1c2bcc1ede3b57170e293f4e3b_1280.jpg",
+      "credit": "Pixabay / Quique"
+    },
+    {
+      "url": "https://pixabay.com/get/g5227758ffd93d37977c19910d20c8bf2adcfa431f9a4cb0610f7bf1805787bfbf65e727de332cf30210023bdb5054371b567d2c8febb6ff8efbbceebd3610d46_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/ge03941a5df5310d25ac4ab2c9edaf5e385ea1174aebe3e58af7f3b185b43d4080209491223c588ec0b1f5c2a11c138b33790a59273292076a45d4fc88d1ef59d_1280.jpg",
+      "credit": "Pixabay / ThePixelman"
+    },
+    {
+      "url": "https://pixabay.com/get/g2529c5c2979186c12f6e38ac58bf54d05c426c63287e163ea2849a46a62a184234cade7a86ec95fa28366807bf618c25014533841f8caff32c94362efe67fcc1_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g48758b2155be1238398886d316c5015e571abe85f4b1e2947585eede930d656d097c6fd9247a279c2f53752213abf216bd4dc2ee169d6034842c78fb7fce7da1_1280.jpg",
+      "credit": "Pixabay / ArsAdAstra"
+    },
+    {
+      "url": "https://pixabay.com/get/gb5999b722956ec0f7e3b9de17c1400345fd4672be858d73aefdc705393cf708eef35b51855a517337c3aa584840d280c47d2845fd2af7cb9d0ce3364efca1b23_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20dusty%20Israeli%20army%20equipment%20storeroom%20with%20shelves%20of%20olive-green%20helmets%2C%20vests%20and%20duffel%20bags%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20reservist%20in%20his%2040s%20with%20gray%20stubble%20in%20uniform%2C%20holding%20up%20an%20old%20dented%20army%20helmet%20in%20one%20hand%20and%20a%20long%20printed%20bill%20in%20the%20other%2C%20staring%20at%20the%20camera%20in%20tired%20disbelief%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20helmet%20and%20the%20bill%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20uniform%20and%20the%20storeroom%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20dusty%20Israeli%20army%20equipment%20storeroom%20with%20shelves%20of%20olive-green%20helmets%2C%20vests%20and%20duffel%20bags%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20reservist%20in%20his%2040s%20with%20gray%20stubble%20in%20uniform%2C%20holding%20up%20an%20old%20dented%20army%20helmet%20in%20one%20hand%20and%20a%20long%20printed%20bill%20in%20the%20other%2C%20staring%20at%20the%20camera%20in%20tired%20disbelief%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20helmet%20and%20the%20bill%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20uniform%20and%20the%20storeroom%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20dusty%20Israeli%20army%20equipment%20storeroom%20with%20shelves%20of%20olive-green%20helmets%2C%20vests%20and%20duffel%20bags%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20reservist%20in%20his%2040s%20with%20gray%20stubble%20in%20uniform%2C%20holding%20up%20an%20old%20dented%20army%20helmet%20in%20one%20hand%20and%20a%20long%20printed%20bill%20in%20the%20other%2C%20staring%20at%20the%20camera%20in%20tired%20disbelief%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20helmet%20and%20the%20bill%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20uniform%20and%20the%20storeroom%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 652234",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-22-04-v1.jpg",
+  "tg_message_ids": [
+    2588,
+    2589
+  ],
+  "active_message_id": 2588,
+  "kb": 5
 }

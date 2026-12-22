@@ -1,6 +1,6 @@
 {
   "id": "2026-12-22-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-22T08:00:00+02:00",
   "story_url": "",
   "section": "נדל\"ן",
@@ -12,5 +12,65 @@
     "israeli contractor construction site"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a luxury Miami waterfront mansion with palm trees and a yacht, half the back wall opened up as a building site with a concrete-pouring truck, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of a sunburned Israeli contractor in his 50s in a sweaty T-shirt holding a phone to his ear and raising one hand in a calm 'wait, wait' gesture, and beside him a cut-out of a gray concrete safe-room doorframe, each cut-out with a soft drop shadow and no outline. Composition: his face, the hand gesture and the concrete doorframe are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the dirt and the lawn, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a luxury Miami waterfront mansion with palm trees and a yacht, half the back wall opened up as a building site with a concrete-pouring truck, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of a sunburned Israeli contractor in his 50s in a sweaty T-shirt holding a phone to his ear and raising one hand in a calm 'wait, wait' gesture, and beside him a cut-out of a gray concrete safe-room doorframe, each cut-out with a soft drop shadow and no outline. Composition: his face, the hand gesture and the concrete doorframe are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the dirt and the lawn, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gddc9e051e3e8fd78dc163ffe34c351ee6bd359ae7d1539a62825de56803201f40b21068c2fff2420839e55aafd72b8f1a855eb60fda16f638e9301fa3ef74f0f_1280.jpg",
+      "credit": "Pixabay / pixexid"
+    },
+    {
+      "url": "https://pixabay.com/get/g8f22aa3b576535412cb87217c160b1b4e9d9a91f6a8bac2d09389338a243ce6286d315982b494523139bd0632d902668ac11dc4ccae838a4d2d4c24f00b76043_1280.jpg",
+      "credit": "Pixabay / borevina"
+    },
+    {
+      "url": "https://pixabay.com/get/g51a364a37a33a99aa4033fb00741a6bd700bc8f674851d387908a53b98fd79eb5c8a19f4957497e33ca3facbfc525985b4bc44efce6e8f90fad2edc224652bc6_1280.jpg",
+      "credit": "Pixabay / mrganso"
+    },
+    {
+      "url": "https://pixabay.com/get/gca8ec641514a6bb3b037197390e2f18c8893311d4c52858b3d5ec0256280dadbdb5a5cd5d32f7ca60fe55bd9a136def2681d40a12584bdbaa6bd56d56c605216_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g4804cedeefc3bfb702837ea629c165f0823b2198a32e3c489fc6bc82a0efbaa0532e043a65ac8d993e6440aa416ee90341b941a9bf1cf2cccfda5e55a2585a80_1280.jpg",
+      "credit": "Pixabay / Tama66"
+    },
+    {
+      "url": "https://pixabay.com/get/ge821b47b9cd5e57b60a7cd9d7d69334028232b35e4e1b638e512c23425e208d338ded09cb42c124fc6ee1bb56ae2aaf9df6e8f3c1fb326f0a020a89d11226c6f_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g89ee2c0f53a3d9841384bcc2be0731c7fcf07d6ee41f62460a47b1dd7ce60615ffe9e49609de1f2d53b5e4b5d238be94857f1addf3ce7b3bfe8b8641b6492ede_1280.jpg",
+      "credit": "Pixabay / GregoryButler"
+    },
+    {
+      "url": "https://pixabay.com/get/g0dd09ae3cf900721e54c20e137194d8aa6ff157dca052df7df73f5667747d62c0200f8ccf52b999a5241f38637ce75032b628a8b6c05ae60cd8d7099cf28f11e_1280.jpg",
+      "credit": "Pixabay / bridgesward"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20luxury%20Miami%20waterfront%20mansion%20with%20palm%20trees%20and%20a%20yacht%2C%20half%20the%20back%20wall%20opened%20up%20as%20a%20building%20site%20with%20a%20concrete-pouring%20truck%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20a%20sunburned%20Israeli%20contractor%20in%20his%2050s%20in%20a%20sweaty%20T-shirt%20holding%20a%20phone%20to%20his%20ear%20and%20raising%20one%20hand%20in%20a%20calm%20%27wait%2C%20wait%27%20gesture%2C%20and%20beside%20him%20a%20cut-out%20of%20a%20gray%20concrete%20safe-room%20doorframe%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20hand%20gesture%20and%20the%20concrete%20doorframe%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20dirt%20and%20the%20lawn%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20luxury%20Miami%20waterfront%20mansion%20with%20palm%20trees%20and%20a%20yacht%2C%20half%20the%20back%20wall%20opened%20up%20as%20a%20building%20site%20with%20a%20concrete-pouring%20truck%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20a%20sunburned%20Israeli%20contractor%20in%20his%2050s%20in%20a%20sweaty%20T-shirt%20holding%20a%20phone%20to%20his%20ear%20and%20raising%20one%20hand%20in%20a%20calm%20%27wait%2C%20wait%27%20gesture%2C%20and%20beside%20him%20a%20cut-out%20of%20a%20gray%20concrete%20safe-room%20doorframe%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20hand%20gesture%20and%20the%20concrete%20doorframe%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20dirt%20and%20the%20lawn%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20luxury%20Miami%20waterfront%20mansion%20with%20palm%20trees%20and%20a%20yacht%2C%20half%20the%20back%20wall%20opened%20up%20as%20a%20building%20site%20with%20a%20concrete-pouring%20truck%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20a%20sunburned%20Israeli%20contractor%20in%20his%2050s%20in%20a%20sweaty%20T-shirt%20holding%20a%20phone%20to%20his%20ear%20and%20raising%20one%20hand%20in%20a%20calm%20%27wait%2C%20wait%27%20gesture%2C%20and%20beside%20him%20a%20cut-out%20of%20a%20gray%20concrete%20safe-room%20doorframe%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20hand%20gesture%20and%20the%20concrete%20doorframe%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20dirt%20and%20the%20lawn%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / pixexid",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-22-05-v1.jpg",
+  "tg_message_ids": [
+    2590,
+    2591
+  ],
+  "active_message_id": 2590,
+  "kb": 5
 }

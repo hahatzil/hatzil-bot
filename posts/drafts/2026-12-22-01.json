@@ -1,6 +1,6 @@
 {
   "id": "2026-12-22-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-22T08:00:00+02:00",
   "story_url": "",
   "section": "תעופה",
@@ -12,5 +12,65 @@
     "man airport suitcase embarrassed"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli airport security check line, a security officer at a counter with an open suitcase, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 34 looking down in deep embarrassment, and beside him a cut-out of an open suitcase with perfectly folded clothes, a wrapped sandwich in foil and a small bag of medicines neatly labeled, each cut-out with a soft drop shadow and no outline. Composition: his face, the open suitcase and the sandwich are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his shirt and the counter edge, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli airport security check line, a security officer at a counter with an open suitcase, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 34 looking down in deep embarrassment, and beside him a cut-out of an open suitcase with perfectly folded clothes, a wrapped sandwich in foil and a small bag of medicines neatly labeled, each cut-out with a soft drop shadow and no outline. Composition: his face, the open suitcase and the sandwich are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his shirt and the counter edge, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g081b51190c1c85ea4ad5fb2928396531e01bac8c56273f3e19767b23a108c75690901ea874d8a2856e412fec4492d730292d1ba8b3ef5c992b54ffb570ac0b90_1280.jpg",
+      "credit": "Pixabay / 652234"
+    },
+    {
+      "url": "https://pixabay.com/get/gbffb31d8889d084489478f2656bee5222f11eebbb1eb72f8fd60d614a1176e227ed9984741a0040a1dbaf75bab97362886f3744e72fc8fddf892d7dd20dfba9d_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g4bc484544569087adf71ebff32b27fce867949f7f76b0a706acb0b37a2ebd9f3b50ef472892a327e06cbca54647f9713f53d545de4c0ec19caa452924904053d_1280.jpg",
+      "credit": "Pixabay / AhmadArdity"
+    },
+    {
+      "url": "https://pixabay.com/get/g510a7a48f902c9667476c88bad8b7e10f4e20862d3b13d50ce934a2456564453114745bac55e86d34c11c0a73ac16352c00d742575db387aa43d1400805c7444_1280.jpg",
+      "credit": "Pixabay / JoshuaWoroniecki"
+    },
+    {
+      "url": "https://pixabay.com/get/g29001e544e8d07bc08a2d6b49efc4b92a11fe60d80cd4ee4d671023159bf03e3426701fa4da730edfe7337c0897b6869f1682ead03251eb432d8f8f9affdd2f7_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g12b414fa3cf3b04598bd01d5d7f8b27f9fd412dc503200089199ee9a93562b368316feaba405e6ee13f478124567fd1c11ce788d66be3b259c190f9c6a291b2b_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g83949b5f6c58108de8b37d428cbc9e1a13c56c346fb099309b465ef42869acb12c9457db0a358e4e33dbdc58b8416b92f35f4b9d2676057cea14f141444dd474_1280.jpg",
+      "credit": "Pixabay / JoshuaWoroniecki"
+    },
+    {
+      "url": "https://pixabay.com/get/g0c258a74dee34808101d8637aeca23e949d4d1a6774f92b7633520edf28c9f6c549d0e2baa6d3973600bbe42318a1465990270fe343fc3a386509e75c680ed95_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20airport%20security%20check%20line%2C%20a%20security%20officer%20at%20a%20counter%20with%20an%20open%20suitcase%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2034%20looking%20down%20in%20deep%20embarrassment%2C%20and%20beside%20him%20a%20cut-out%20of%20an%20open%20suitcase%20with%20perfectly%20folded%20clothes%2C%20a%20wrapped%20sandwich%20in%20foil%20and%20a%20small%20bag%20of%20medicines%20neatly%20labeled%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20open%20suitcase%20and%20the%20sandwich%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20shirt%20and%20the%20counter%20edge%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20airport%20security%20check%20line%2C%20a%20security%20officer%20at%20a%20counter%20with%20an%20open%20suitcase%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2034%20looking%20down%20in%20deep%20embarrassment%2C%20and%20beside%20him%20a%20cut-out%20of%20an%20open%20suitcase%20with%20perfectly%20folded%20clothes%2C%20a%20wrapped%20sandwich%20in%20foil%20and%20a%20small%20bag%20of%20medicines%20neatly%20labeled%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20open%20suitcase%20and%20the%20sandwich%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20shirt%20and%20the%20counter%20edge%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20airport%20security%20check%20line%2C%20a%20security%20officer%20at%20a%20counter%20with%20an%20open%20suitcase%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2034%20looking%20down%20in%20deep%20embarrassment%2C%20and%20beside%20him%20a%20cut-out%20of%20an%20open%20suitcase%20with%20perfectly%20folded%20clothes%2C%20a%20wrapped%20sandwich%20in%20foil%20and%20a%20small%20bag%20of%20medicines%20neatly%20labeled%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20open%20suitcase%20and%20the%20sandwich%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20shirt%20and%20the%20counter%20edge%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 652234",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-22-01-v1.jpg",
+  "tg_message_ids": [
+    2582,
+    2583
+  ],
+  "active_message_id": 2582,
+  "kb": 5
 }

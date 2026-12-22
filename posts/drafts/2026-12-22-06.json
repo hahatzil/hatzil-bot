@@ -1,6 +1,6 @@
 {
   "id": "2026-12-22-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-22T08:00:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -33,5 +33,24 @@
       "text": "ובאזעקה: החדר היחיד בבית בלי קליטה, בדיוק כשאמא מתקשרת לשאול אם נכנסתם.",
       "query": "phone no signal worried"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-12-22-06-1.jpg",
+    "media/formats/2026-12-22-06-2.jpg",
+    "media/formats/2026-12-22-06-3.jpg",
+    "media/formats/2026-12-22-06-4.jpg",
+    "media/formats/2026-12-22-06-5.jpg"
+  ],
+  "media": "media/formats/2026-12-22-06-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    2592,
+    2593,
+    2594,
+    2595,
+    2596,
+    2597
+  ],
+  "active_message_id": 2597,
+  "kb": 5
 }

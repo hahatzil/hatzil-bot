@@ -1,6 +1,6 @@
 {
   "id": "2026-12-22-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-22T08:00:00+02:00",
   "story_url": "",
   "section": "דיור",
@@ -12,5 +12,65 @@
     "old couple suitcases airport"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a Jerusalem stone apartment building in Kiryat Yovel with a big 'for sale' style balcony and cranes behind, upper part of the frame. Foreground, pasted on top like a news collage: cut-out press portraits (head and shoulders) of an Israeli couple in their 60s in winter coats holding suitcases and a printed boarding pass, waving goodbye with forced smiles, and a cut-out of their adult son about 33 waving back with relief, each cut-out with a soft drop shadow and no outline. Composition: all three faces, the suitcases and the building are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their coats and the pavement, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a Jerusalem stone apartment building in Kiryat Yovel with a big 'for sale' style balcony and cranes behind, upper part of the frame. Foreground, pasted on top like a news collage: cut-out press portraits (head and shoulders) of an Israeli couple in their 60s in winter coats holding suitcases and a printed boarding pass, waving goodbye with forced smiles, and a cut-out of their adult son about 33 waving back with relief, each cut-out with a soft drop shadow and no outline. Composition: all three faces, the suitcases and the building are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their coats and the pavement, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g1c55fcc6f0b5fcea093e03bbd26f0e87e37d747d196785ee999049026f7238d45eb87e2d113103747ad51a1db48dab3241893e39a50a1f23e0133197db9f8e37_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g7447738596e41a5db46aa13f8f03a1f6e810d2875c9e78e0c69832b67102381a3b71855d8f56309b4a7193d24db4e68e23b7161212cdd7a2bdecce314d5966c9_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/g05ffbd8a7bb85a9406faa79ccb2f17d81aa2ebf0b21e8fc4b35e31794deb018e101578e74c8c7d2800994a34858abfb6453a928e56c01b365143c4c58d1af7b4_1280.jpg",
+      "credit": "Pixabay / urbextrav"
+    },
+    {
+      "url": "https://pixabay.com/get/geb462c8465492faee4186b112f4892015cc1cb162a71633994219794fa5ada721e564e57c35a5fbf25a2abea2d6f58bb109aa6d310ef5f6af023602b7d266cb7_1280.jpg",
+      "credit": "Pixabay / JoshuaWoroniecki"
+    },
+    {
+      "url": "https://pixabay.com/get/g8ee5198a41a609f99c20de0cc005d8fa392ca3f4f338804aa1a77a4f23151efbe900301a2d16639feab6bb06edda4f15a33daa9f8d2982a3c4480e2ee583f567_1280.jpg",
+      "credit": "Pixabay / smartschwarz"
+    },
+    {
+      "url": "https://pixabay.com/get/ge0679f1858d2de705a26d776d667bcaac770616350e8dd184912fd3324ca6c41d833c91f05a6da8d95daf00fe24cd50a6a00262eab7950fdd1ca993c48d3e355_1280.jpg",
+      "credit": "Pixabay / ClickerHappy"
+    },
+    {
+      "url": "https://pixabay.com/get/gdfdecbdf7830fc6f0268b6836ec45d04f596636c98ef7ea517729b570097e543941fab974ec2561d237ffac0f6d79842a756d787af413752f5e2b9e9839cf4c2_1280.jpg",
+      "credit": "Pixabay / leleblad"
+    },
+    {
+      "url": "https://pixabay.com/get/geda247ba58a93cbb72a2f02d6954f1b1562b15a479ba61a03d35134fe67b05ed699b688575e67633c39d5b70943f1560132533e42bc8be655ae1a90e74f0fd12_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20Jerusalem%20stone%20apartment%20building%20in%20Kiryat%20Yovel%20with%20a%20big%20%27for%20sale%27%20style%20balcony%20and%20cranes%20behind%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%2060s%20in%20winter%20coats%20holding%20suitcases%20and%20a%20printed%20boarding%20pass%2C%20waving%20goodbye%20with%20forced%20smiles%2C%20and%20a%20cut-out%20of%20their%20adult%20son%20about%2033%20waving%20back%20with%20relief%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20all%20three%20faces%2C%20the%20suitcases%20and%20the%20building%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20coats%20and%20the%20pavement%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20Jerusalem%20stone%20apartment%20building%20in%20Kiryat%20Yovel%20with%20a%20big%20%27for%20sale%27%20style%20balcony%20and%20cranes%20behind%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%2060s%20in%20winter%20coats%20holding%20suitcases%20and%20a%20printed%20boarding%20pass%2C%20waving%20goodbye%20with%20forced%20smiles%2C%20and%20a%20cut-out%20of%20their%20adult%20son%20about%2033%20waving%20back%20with%20relief%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20all%20three%20faces%2C%20the%20suitcases%20and%20the%20building%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20coats%20and%20the%20pavement%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20Jerusalem%20stone%20apartment%20building%20in%20Kiryat%20Yovel%20with%20a%20big%20%27for%20sale%27%20style%20balcony%20and%20cranes%20behind%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20couple%20in%20their%2060s%20in%20winter%20coats%20holding%20suitcases%20and%20a%20printed%20boarding%20pass%2C%20waving%20goodbye%20with%20forced%20smiles%2C%20and%20a%20cut-out%20of%20their%20adult%20son%20about%2033%20waving%20back%20with%20relief%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20all%20three%20faces%2C%20the%20suitcases%20and%20the%20building%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20coats%20and%20the%20pavement%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-22-03-v1.jpg",
+  "tg_message_ids": [
+    2586,
+    2587
+  ],
+  "active_message_id": 2586,
+  "kb": 5
 }
