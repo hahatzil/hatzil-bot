@@ -1,6 +1,6 @@
 {
   "id": "2026-12-23-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-23T08:00:00+02:00",
   "story_url": "",
   "section": "צרכנות",
@@ -12,5 +12,65 @@
     "man suitcase berlin street"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a Berlin street with a U-Bahn sign-free station entrance and gray winter sky, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 32 in a winter coat holding a phone to his ear with a defeated face, and beside him a cut-out of his Israeli parents in their 60s at home in Israel, holding an old landline phone together, looking confused, each cut-out with a soft drop shadow and no outline. Composition: all three faces and both phones are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the coat and the pavement, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a Berlin street with a U-Bahn sign-free station entrance and gray winter sky, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli man about 32 in a winter coat holding a phone to his ear with a defeated face, and beside him a cut-out of his Israeli parents in their 60s at home in Israel, holding an old landline phone together, looking confused, each cut-out with a soft drop shadow and no outline. Composition: all three faces and both phones are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the coat and the pavement, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gb6dba3519e0d651a0c87a146a25ff43e3372dc744fe89d82834a46c764ea9ce309a59a099d7b52c24aaff38a55d43de13e2370936d22b0befab968545e163e03_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f7a56d3c8aacc149a6100a4e6c61b2de7d899cf7549731a667dfb171b939620d4f23bc2f129a829071ee05b274cdab2_1280.jpg",
+      "credit": "Pixabay / PeterDargatz"
+    },
+    {
+      "url": "https://pixabay.com/get/g720fd41b1acc0bec7973fb6308a9302568440a355c1e5a2d9e2df1c9a673633b81a916fe0f48ed523dcffa8373972549d80300b1b679c2b9861c1106ffda12ab_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/gfa10d0bf0125ad059871d6caa04f845f8a3762ec2a77c1455a1e053aebad6050c9e60a7d2b3e86b6807fc5431c4952cb_1280.jpg",
+      "credit": "Pixabay / PeterDargatz"
+    },
+    {
+      "url": "https://pixabay.com/get/g6d7a73670446b96de0fab0e700c525a01e5240dad6443452a27da6aadc17ac1ceaa7f6f5c5f0a9b6b1a09278442b8c423e74eb5ee2d340102bb0af30a83390f2_1280.png",
+      "credit": "Pixabay / Momentmal"
+    },
+    {
+      "url": "https://pixabay.com/get/g5b2fd9886dd123dea151fcf84584a23d48b1f45c90ea169da7fd6b533c77f9ddd4c3b2cfbe68f612c700e4b3172b5e4f4ae6d81ca820e00af0133407f46cad6f_1280.jpg",
+      "credit": "Pixabay / 3888952"
+    },
+    {
+      "url": "https://pixabay.com/get/g84dfb77e88c5689c1d03de4f1891e3cdab24cc25b981a59bddb58cb13db458ddd33a330b51b4f9d93b3988dcf51f1370faf57d9766c370335cd7dd42a5ba39d7_1280.png",
+      "credit": "Pixabay / Momentmal"
+    },
+    {
+      "url": "https://pixabay.com/get/gdf1c9654a5939d875db8f798a01a345f2c214a61b7939907ca2712fb13bd7b1d689694a26996b2283567f4d953956a4d379b5bc1a34e8b05492970036bcd59e5_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20Berlin%20street%20with%20a%20U-Bahn%20sign-free%20station%20entrance%20and%20gray%20winter%20sky%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2032%20in%20a%20winter%20coat%20holding%20a%20phone%20to%20his%20ear%20with%20a%20defeated%20face%2C%20and%20beside%20him%20a%20cut-out%20of%20his%20Israeli%20parents%20in%20their%2060s%20at%20home%20in%20Israel%2C%20holding%20an%20old%20landline%20phone%20together%2C%20looking%20confused%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20all%20three%20faces%20and%20both%20phones%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20coat%20and%20the%20pavement%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20Berlin%20street%20with%20a%20U-Bahn%20sign-free%20station%20entrance%20and%20gray%20winter%20sky%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2032%20in%20a%20winter%20coat%20holding%20a%20phone%20to%20his%20ear%20with%20a%20defeated%20face%2C%20and%20beside%20him%20a%20cut-out%20of%20his%20Israeli%20parents%20in%20their%2060s%20at%20home%20in%20Israel%2C%20holding%20an%20old%20landline%20phone%20together%2C%20looking%20confused%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20all%20three%20faces%20and%20both%20phones%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20coat%20and%20the%20pavement%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20Berlin%20street%20with%20a%20U-Bahn%20sign-free%20station%20entrance%20and%20gray%20winter%20sky%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20man%20about%2032%20in%20a%20winter%20coat%20holding%20a%20phone%20to%20his%20ear%20with%20a%20defeated%20face%2C%20and%20beside%20him%20a%20cut-out%20of%20his%20Israeli%20parents%20in%20their%2060s%20at%20home%20in%20Israel%2C%20holding%20an%20old%20landline%20phone%20together%2C%20looking%20confused%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20all%20three%20faces%20and%20both%20phones%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20coat%20and%20the%20pavement%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Alexas_Fotos",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-23-02-v1.jpg",
+  "tg_message_ids": [
+    2601,
+    2602
+  ],
+  "active_message_id": 2601,
+  "kb": 5
 }

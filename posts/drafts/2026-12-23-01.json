@@ -1,6 +1,6 @@
 {
   "id": "2026-12-23-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-23T08:00:00+02:00",
   "story_url": "",
   "section": "צבא",
@@ -12,5 +12,65 @@
     "army induction base gate"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli army induction base gate with a long line of nervous 18-year-olds and their parents, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of a bearded Israeli reservist in his late 30s in a faded uniform with a huge backpack, standing among the teenagers holding a new-recruit welcome bag and a paper cup of juice, staring at the camera with dead eyes, each cut-out with a soft drop shadow and no outline. Composition: his face, the welcome bag and the teenagers are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his uniform and the asphalt, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli army induction base gate with a long line of nervous 18-year-olds and their parents, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of a bearded Israeli reservist in his late 30s in a faded uniform with a huge backpack, standing among the teenagers holding a new-recruit welcome bag and a paper cup of juice, staring at the camera with dead eyes, each cut-out with a soft drop shadow and no outline. Composition: his face, the welcome bag and the teenagers are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his uniform and the asphalt, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g47e56e939513ccc5b22179c8125a4147382f568ec81cb50888310f83880f6065dbc1a77deba6bbdea406b45dea7bfe87199767fb68c4548ba7ae19fbfcf5c875_1280.jpg",
+      "credit": "Pixabay / Claudio_Scott"
+    },
+    {
+      "url": "https://pixabay.com/get/gfc6d6c86eca447ebea4719ac717525f9b2b974a95994e1c285b67a43d4b827d811ddd6f098b6a6cd2db09887cb317287115b793e502ca49a8219b6d95e063d2c_1280.jpg",
+      "credit": "Pixabay / analogicus"
+    },
+    {
+      "url": "https://pixabay.com/get/g47f95fedf801acd0a9e281045ed207fc6d6a576acaf82c81cd9995bd3d34afd1e0bf7d33c2e9d342a30d80de635df4dd12db3a7bdc90d74dc7e269f3af54006c_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/g59180544d183e77423e87ae8d68f92dae613f6e5f8f10b4ebb5db8af3c7e73457aca9a9460b959d8c5f3bafcd4bc1b3fbdfbad77fc38c2180cf2978996ff4b3a_1280.jpg",
+      "credit": "Pixabay / YaoMuyu"
+    },
+    {
+      "url": "https://pixabay.com/get/g8478b307f0e3b011a84752ada446d17819f4b2f37ffab0ccb99ba0f84a4b2edbb40367b7755e62b98fa4b22387858763_1280.jpg",
+      "credit": "Pixabay / ArmyAmber"
+    },
+    {
+      "url": "https://pixabay.com/get/g2d5b7bde25fe92bbe93d8c704b5e86a283ca32fd0f5ad18614560b2994761256f95095e561e9795ddda2895ed80483ca44ec289a676ca96476dbd80d4eac7508_1280.jpg",
+      "credit": "Pixabay / pen_ash"
+    },
+    {
+      "url": "https://pixabay.com/get/g7ce4ab0b9ab6baf37deceb509cfa6ba3519d48830ec59fa1f0ef2d96ddb345690959f0e6b81aab048b1002b38c499f762321c32e45f113885d5aeadb729c36ee_1280.jpg",
+      "credit": "Pixabay / Engin_Akyurt"
+    },
+    {
+      "url": "https://pixabay.com/get/g6eadd1f1ad6931c192c5060776d075b0da64ea55d8ce3e9ae38030f325b3ceb6bf2f32abdddfb508be929e8400ec1b29dfbe00bdceb8508405ccd3070eaed2f9_1280.jpg",
+      "credit": "Pixabay / Cianna"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20army%20induction%20base%20gate%20with%20a%20long%20line%20of%20nervous%2018-year-olds%20and%20their%20parents%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20a%20bearded%20Israeli%20reservist%20in%20his%20late%2030s%20in%20a%20faded%20uniform%20with%20a%20huge%20backpack%2C%20standing%20among%20the%20teenagers%20holding%20a%20new-recruit%20welcome%20bag%20and%20a%20paper%20cup%20of%20juice%2C%20staring%20at%20the%20camera%20with%20dead%20eyes%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20welcome%20bag%20and%20the%20teenagers%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20uniform%20and%20the%20asphalt%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20army%20induction%20base%20gate%20with%20a%20long%20line%20of%20nervous%2018-year-olds%20and%20their%20parents%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20a%20bearded%20Israeli%20reservist%20in%20his%20late%2030s%20in%20a%20faded%20uniform%20with%20a%20huge%20backpack%2C%20standing%20among%20the%20teenagers%20holding%20a%20new-recruit%20welcome%20bag%20and%20a%20paper%20cup%20of%20juice%2C%20staring%20at%20the%20camera%20with%20dead%20eyes%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20welcome%20bag%20and%20the%20teenagers%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20uniform%20and%20the%20asphalt%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20army%20induction%20base%20gate%20with%20a%20long%20line%20of%20nervous%2018-year-olds%20and%20their%20parents%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20a%20bearded%20Israeli%20reservist%20in%20his%20late%2030s%20in%20a%20faded%20uniform%20with%20a%20huge%20backpack%2C%20standing%20among%20the%20teenagers%20holding%20a%20new-recruit%20welcome%20bag%20and%20a%20paper%20cup%20of%20juice%2C%20staring%20at%20the%20camera%20with%20dead%20eyes%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20welcome%20bag%20and%20the%20teenagers%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20uniform%20and%20the%20asphalt%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Claudio_Scott",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-23-01-v1.jpg",
+  "tg_message_ids": [
+    2599,
+    2600
+  ],
+  "active_message_id": 2599,
+  "kb": 5
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-23-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-23T08:00:00+02:00",
   "story_url": "",
   "section": "דת ומדינה",
@@ -12,5 +12,65 @@
     "hotel lobby eilat"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a bright Eilat hotel lobby with marble floors and palm trees, a tall decorated Christmas tree in the center with lights, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli kashrut supervisor in his 50s with a kippa and a clipboard, frowning at the tree, and a cut-out of a nervous hotel manager in a suit holding nine candles up beside the tree, each cut-out with a soft drop shadow and no outline. Composition: both faces, the clipboard and the tree are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the marble floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a bright Eilat hotel lobby with marble floors and palm trees, a tall decorated Christmas tree in the center with lights, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli kashrut supervisor in his 50s with a kippa and a clipboard, frowning at the tree, and a cut-out of a nervous hotel manager in a suit holding nine candles up beside the tree, each cut-out with a soft drop shadow and no outline. Composition: both faces, the clipboard and the tree are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the marble floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g02d5b637e0607ed0ec760fbe05f1cf5d7e1f996030b3c8194e8d3cd5f3540475859258172bd5931ac02aeb3fc034c3aa0a7ee844542108758759909c3b969853_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g57cc226ed8ad7acc57b89f1ae32643e9355ec1ba98e55f0f4404bcc1f8ceab9536ba4a1caf4f4baa7508408bf32a864263ed437f30756e6f4708840713dfa288_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/gbe594d0c009d118242f9bb82c1e4c6d0217e81ea92e34ef8fe4b647f68ac27e389996466ddbe1c5089fb64b11b1a27ca7abc516a2582c7fbcd49d7ba372eb59d_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/g1b342f2ec5368aa7b21c6a99da208c7e6e6b7bacb2de22752c51e3d8396d56e6401f1b1ecbd3b384c373efe936d3fc4e2c083163e595e62af40475b9bf9c32e0_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g200ffe4348a916bf91e42930b9d4250ff942d480e45f66fb5d6e4b6f804d9a373d48bfd13dd19f522ad9d6efa47649535cdfdc7a4130a551b710af65cb873712_1280.jpg",
+      "credit": "Pixabay / Rodrigo_SalomonHC"
+    },
+    {
+      "url": "https://pixabay.com/get/gc38893f0e5548573f6cb3e296ef59c168a09824079c3ae0a61f71ae30883f43d374be70d5a9065b49c42f231536b6bbfabf8c191fa4e21973ad837a317031a27_1280.jpg",
+      "credit": "Pixabay / Rodrigo_SalomonHC"
+    },
+    {
+      "url": "https://pixabay.com/get/geda1937971ae46cbebaee610440c21e16260a75fa66892484d32578ce6095b552dd3549ebb8a012c9117cbe1a39b58d914c75414bd3f2f91c326cad03144ac73_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g2d031dcfb41d6a862d811cac8b235578b6b35b8cc4167e380609205590c473dc3d8ed6393bd9e69d297a14e26074889079c0e27e69f6bf6a5da3c52fcbb2ebf9_1280.jpg",
+      "credit": "Pixabay / jdblack"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20bright%20Eilat%20hotel%20lobby%20with%20marble%20floors%20and%20palm%20trees%2C%20a%20tall%20decorated%20Christmas%20tree%20in%20the%20center%20with%20lights%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20kashrut%20supervisor%20in%20his%2050s%20with%20a%20kippa%20and%20a%20clipboard%2C%20frowning%20at%20the%20tree%2C%20and%20a%20cut-out%20of%20a%20nervous%20hotel%20manager%20in%20a%20suit%20holding%20nine%20candles%20up%20beside%20the%20tree%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20clipboard%20and%20the%20tree%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20marble%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20bright%20Eilat%20hotel%20lobby%20with%20marble%20floors%20and%20palm%20trees%2C%20a%20tall%20decorated%20Christmas%20tree%20in%20the%20center%20with%20lights%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20kashrut%20supervisor%20in%20his%2050s%20with%20a%20kippa%20and%20a%20clipboard%2C%20frowning%20at%20the%20tree%2C%20and%20a%20cut-out%20of%20a%20nervous%20hotel%20manager%20in%20a%20suit%20holding%20nine%20candles%20up%20beside%20the%20tree%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20clipboard%20and%20the%20tree%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20marble%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20bright%20Eilat%20hotel%20lobby%20with%20marble%20floors%20and%20palm%20trees%2C%20a%20tall%20decorated%20Christmas%20tree%20in%20the%20center%20with%20lights%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20press%20portrait%20%28head%20and%20shoulders%29%20of%20an%20Israeli%20kashrut%20supervisor%20in%20his%2050s%20with%20a%20kippa%20and%20a%20clipboard%2C%20frowning%20at%20the%20tree%2C%20and%20a%20cut-out%20of%20a%20nervous%20hotel%20manager%20in%20a%20suit%20holding%20nine%20candles%20up%20beside%20the%20tree%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20clipboard%20and%20the%20tree%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20marble%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Sunriseforever",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-23-05-v1.jpg",
+  "tg_message_ids": [
+    2607,
+    2608
+  ],
+  "active_message_id": 2607,
+  "kb": 5
 }

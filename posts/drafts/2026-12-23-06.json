@@ -1,6 +1,6 @@
 {
   "id": "2026-12-23-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-23T08:00:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -33,5 +33,24 @@
       "text": "שלב 4: לא עוזבים לשום מקום. אבל בכל ויכוח בארוחת שישי, מניחים אותו על השולחן.",
       "query": "passport on dinner table"
     }
-  ]
+  ],
+  "slides": [
+    "media/formats/2026-12-23-06-1.jpg",
+    "media/formats/2026-12-23-06-2.jpg",
+    "media/formats/2026-12-23-06-3.jpg",
+    "media/formats/2026-12-23-06-4.jpg",
+    "media/formats/2026-12-23-06-5.jpg"
+  ],
+  "media": "media/formats/2026-12-23-06-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    2609,
+    2610,
+    2611,
+    2612,
+    2613,
+    2614
+  ],
+  "active_message_id": 2614,
+  "kb": 5
 }

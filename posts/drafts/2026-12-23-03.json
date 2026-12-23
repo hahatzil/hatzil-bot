@@ -1,6 +1,6 @@
 {
   "id": "2026-12-23-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-23T08:00:00+02:00",
   "story_url": "",
   "section": "משפחה",
@@ -12,5 +12,65 @@
     "friday night dinner table family"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a crowded Israeli Friday-night dinner table, challah, salads, a soup pot, relatives leaning forward, upper part of the frame. Foreground, pasted on top like a news collage: cut-out press portraits (head and shoulders) of four Israeli relatives of different ages all pointing angrily at the same person, and a cut-out of a young man about 28 raising both palms in a 'calm down' gesture, each cut-out with a soft drop shadow and no outline. Composition: all the faces and the pointing fingers are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their shoulders and the tablecloth, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a crowded Israeli Friday-night dinner table, challah, salads, a soup pot, relatives leaning forward, upper part of the frame. Foreground, pasted on top like a news collage: cut-out press portraits (head and shoulders) of four Israeli relatives of different ages all pointing angrily at the same person, and a cut-out of a young man about 28 raising both palms in a 'calm down' gesture, each cut-out with a soft drop shadow and no outline. Composition: all the faces and the pointing fingers are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their shoulders and the tablecloth, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g92abde2e2b18bd30e7e8e7215aed90a582f38f51bd7123d07db39ac637786605cbeca3cc278c06fbd7dc01c7f820fd29617cdcafa1f9bee9de6fb4ca2fa3e32b_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/g3e0d3f3911a10eb7500d952b04dc81b988938ccf4d349962ee8e51d319883ec900f2c30a93f650dc30007d654d3e7d7ec2143135c6058f6cf278d8264a64781d_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/g5a5a04a9091b710a6af87222c9078ddd6606ec5fb40a1739914314fe51564d851d0d778c633b62ae750f78d02486eab22c5de5f967ca911c385a70cea07b61a4_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g460950b55b276932989c5637c7b09a114e26a6e52c121f4a0a6125a5d34b1eebbe1706e76fef3c23c40cebde7d3b8b587d7d4b4836a40e3649af476175b1697c_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/g688fe8ae92a0e6fdabce2e2d43a06f3c992a73be55f6073c2c9f7905d261cf6ab8ce693b80119437f62e115b5cb2ddaa8bf7d49809c7bab0c4ebe793d076a6ec_1280.jpg",
+      "credit": "Pixabay / suju-foto"
+    },
+    {
+      "url": "https://pixabay.com/get/g7112d4b556337f83f1ec769ed5af40a815b25878c861577790606c3485bb7ef212c5f96b09e210635c9062536c0c451e60b91f78090356db4fb63a8f4d203034_1280.jpg",
+      "credit": "Pixabay / karriezhu"
+    },
+    {
+      "url": "https://pixabay.com/get/g7850913b8d5766c9589b066c400bd338d1c347732a7831e1b524df89c35690b4e813d32c6f564dcda82f3eb1478457f14231a6e872df46c90e6fe5cd58726000_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g1040c61615c4a7d969c5a9e527dca5cd3675ddc24be5fbd27700fc561b67d8b247923910dce7c18b8e773c7f9bf827816df5f90a9fdf551a70100b132cb1cda4_1280.jpg",
+      "credit": "Pixabay / olkbp"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20crowded%20Israeli%20Friday-night%20dinner%20table%2C%20challah%2C%20salads%2C%20a%20soup%20pot%2C%20relatives%20leaning%20forward%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20four%20Israeli%20relatives%20of%20different%20ages%20all%20pointing%20angrily%20at%20the%20same%20person%2C%20and%20a%20cut-out%20of%20a%20young%20man%20about%2028%20raising%20both%20palms%20in%20a%20%27calm%20down%27%20gesture%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20all%20the%20faces%20and%20the%20pointing%20fingers%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20shoulders%20and%20the%20tablecloth%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20crowded%20Israeli%20Friday-night%20dinner%20table%2C%20challah%2C%20salads%2C%20a%20soup%20pot%2C%20relatives%20leaning%20forward%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20four%20Israeli%20relatives%20of%20different%20ages%20all%20pointing%20angrily%20at%20the%20same%20person%2C%20and%20a%20cut-out%20of%20a%20young%20man%20about%2028%20raising%20both%20palms%20in%20a%20%27calm%20down%27%20gesture%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20all%20the%20faces%20and%20the%20pointing%20fingers%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20shoulders%20and%20the%20tablecloth%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20crowded%20Israeli%20Friday-night%20dinner%20table%2C%20challah%2C%20salads%2C%20a%20soup%20pot%2C%20relatives%20leaning%20forward%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20cut-out%20press%20portraits%20%28head%20and%20shoulders%29%20of%20four%20Israeli%20relatives%20of%20different%20ages%20all%20pointing%20angrily%20at%20the%20same%20person%2C%20and%20a%20cut-out%20of%20a%20young%20man%20about%2028%20raising%20both%20palms%20in%20a%20%27calm%20down%27%20gesture%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20all%20the%20faces%20and%20the%20pointing%20fingers%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20shoulders%20and%20the%20tablecloth%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StarFlames",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-23-03-v1.jpg",
+  "tg_message_ids": [
+    2603,
+    2604
+  ],
+  "active_message_id": 2603,
+  "kb": 5
 }
