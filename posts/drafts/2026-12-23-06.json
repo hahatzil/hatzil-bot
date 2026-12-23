@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-23-06",
+  "status": "new",
+  "created": "2026-12-23T08:00:00+02:00",
+  "story_url": "",
+  "section": "חברה",
+  "headline": "דרכון מסבתא: המדריך המלא",
+  "caption": "תודה, סבתא.",
+  "visual_brief": "קולאז' של דמויות גזורות עם צל על רקע מטושטש",
+  "image_queries": [
+    "grandmother old photo album"
+  ],
+  "needs_ai_image": false,
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an old Israeli grandmother's living room with framed black-and-white family photos and a lace tablecloth, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out press portrait (head and shoulders) of an Israeli grandmother in her late 80s holding up an old yellowed document with a suspicious raised eyebrow, and a cut-out of her grandson about 30 smiling too widely while holding a passport application, each cut-out with a soft drop shadow and no outline. Composition: both faces, the document and the photos are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the tablecloth and the sofa, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "carousel": [
+    {
+      "text": "דרכון מסבתא: המדריך המלא",
+      "query": "grandmother old photo album"
+    },
+    {
+      "text": "שלב 1: מגלים שסבתא נולדה בפולין - ומתקשרים אליה בפעם הראשונה מאז הבר מצווה.",
+      "query": "man calling grandmother phone"
+    },
+    {
+      "text": "שלב 2: מבקשים ממנה תעודת לידה. \"עכשיו נזכרתם שאני מפולין?\"",
+      "query": "old woman angry phone"
+    },
+    {
+      "text": "שלב 3: הדרכון מגיע - ונשמר בתיק החירום, בין הפנס לסוללות.",
+      "query": "emergency bag flashlight batteries"
+    },
+    {
+      "text": "שלב 4: לא עוזבים לשום מקום. אבל בכל ויכוח בארוחת שישי, מניחים אותו על השולחן.",
+      "query": "passport on dinner table"
+    }
+  ]
+}
