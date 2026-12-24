@@ -1,6 +1,6 @@
 {
   "id": "2026-12-24-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-24T08:00:00+02:00",
   "story_url": "",
   "section": "נדל\"ן",
@@ -12,5 +12,65 @@
     "empty apartment boxes"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an empty new Israeli apartment with moving boxes and a bare light bulb, upper part of the frame. Foreground, pasted on top like a news collage: cut-out portraits of a young Israeli couple in their early 30s holding new apartment keys, both staring blankly with exhausted faces, and a cut-out of a thick bank mortgage folder, each cut-out with a soft drop shadow and no outline. Composition: their faces, the keys and the folder are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their sweaters and the bare floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an empty new Israeli apartment with moving boxes and a bare light bulb, upper part of the frame. Foreground, pasted on top like a news collage: cut-out portraits of a young Israeli couple in their early 30s holding new apartment keys, both staring blankly with exhausted faces, and a cut-out of a thick bank mortgage folder, each cut-out with a soft drop shadow and no outline. Composition: their faces, the keys and the folder are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their sweaters and the bare floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/ge56fbaa8bc61a3ead2d3e1d1283ddf8a5b3f19d34e65525e982649e1dec24925d502141489a26444a8d3a983027beff5112957517e4659fc7817ea51fe467ba1_1280.jpg",
+      "credit": "Pixabay / muhammadabubakar123"
+    },
+    {
+      "url": "https://pixabay.com/get/gab755fb2228b5690374cf4579a73252f4ae95efcfd54638efcd9c194805b34b29a7f631745fed9feb5663c11d940cb036b24b805089d259894c11d8c9ecac643_1280.jpg",
+      "credit": "Pixabay / nhanhmaimoi"
+    },
+    {
+      "url": "https://pixabay.com/get/g6ea411c5a1a1fea9daee7086b76e81afbd8f292f4448126d6962edb54b7ed12ae30eb3f5539d0998c190da3406d0a01fea2786ded1ff9458e8ac8941b72bcc71_1280.jpg",
+      "credit": "Pixabay / natik_1123"
+    },
+    {
+      "url": "https://pixabay.com/get/g55999e9832972d2a0a15b393cfc462539db435f91faabf7eca284274307847300e57fc0c441433f26740453f89f9083a61ce012223e0992f5292f7c9acad198d_1280.jpg",
+      "credit": "Pixabay / donterase"
+    },
+    {
+      "url": "https://pixabay.com/get/gbfd4a813492aab71f620715ed34b3ff800c1db7508618c03ee3633772fe2710926257ac6254ba4eeee30d083456697c0b9a0287497189a53e2a9cb621175b320_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g4df94d84d329804180f8df09608b6480790e6230e3ed8dd1bb074b88dd8281396c8e34fdb2b2ffe088ccfc921d1bdf3eec2d13a4c79bcecaf2b2592340963e5d_1280.jpg",
+      "credit": "Pixabay / RandyJost"
+    },
+    {
+      "url": "https://pixabay.com/get/g1e797433c85f48dfeee9eecdf70db78f8de30938ba0bbde9bc179bc7cbd0f8196b533e5e6ed9cd59a068d1570cdf592fc20f8819bfba8f4915834d1974449f66_1280.jpg",
+      "credit": "Pixabay / SFX_MUSIC_AND_PHOTOS"
+    },
+    {
+      "url": "https://pixabay.com/get/g76ddd8372d6630c3dfd36f8e2ad275274ae5c623dc85dbf70950191deb595b1b78d753739d9f4691a1c6cfdeee6916b202c45785e935e6fa5fde63136744d0a4_1280.jpg",
+      "credit": "Pixabay / pierre9x6"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20empty%20new%20Israeli%20apartment%20with%20moving%20boxes%20and%20a%20bare%20light%20bulb%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20cut-out%20portraits%20of%20a%20young%20Israeli%20couple%20in%20their%20early%2030s%20holding%20new%20apartment%20keys%2C%20both%20staring%20blankly%20with%20exhausted%20faces%2C%20and%20a%20cut-out%20of%20a%20thick%20bank%20mortgage%20folder%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20their%20faces%2C%20the%20keys%20and%20the%20folder%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20sweaters%20and%20the%20bare%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20empty%20new%20Israeli%20apartment%20with%20moving%20boxes%20and%20a%20bare%20light%20bulb%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20cut-out%20portraits%20of%20a%20young%20Israeli%20couple%20in%20their%20early%2030s%20holding%20new%20apartment%20keys%2C%20both%20staring%20blankly%20with%20exhausted%20faces%2C%20and%20a%20cut-out%20of%20a%20thick%20bank%20mortgage%20folder%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20their%20faces%2C%20the%20keys%20and%20the%20folder%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20sweaters%20and%20the%20bare%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20empty%20new%20Israeli%20apartment%20with%20moving%20boxes%20and%20a%20bare%20light%20bulb%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20cut-out%20portraits%20of%20a%20young%20Israeli%20couple%20in%20their%20early%2030s%20holding%20new%20apartment%20keys%2C%20both%20staring%20blankly%20with%20exhausted%20faces%2C%20and%20a%20cut-out%20of%20a%20thick%20bank%20mortgage%20folder%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20their%20faces%2C%20the%20keys%20and%20the%20folder%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20sweaters%20and%20the%20bare%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / muhammadabubakar123",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-24-02-v1.jpg",
+  "tg_message_ids": [
+    2618,
+    2619
+  ],
+  "active_message_id": 2618,
+  "kb": 5
 }

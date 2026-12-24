@@ -1,6 +1,6 @@
 {
   "id": "2026-12-24-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-24T08:00:00+02:00",
   "story_url": "",
   "section": "כלכלה",
@@ -12,5 +12,65 @@
     "french fries paper bag"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a busy Israeli falafel stand counter with salads and a fryer, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a disappointed Israeli customer in his 40s holding a pita with falafel and no fries, and a cut-out of a separate small paper bag of french fries with a price sticker, each cut-out with a soft drop shadow and no outline. Composition: his face, the pita and the fries bag are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his jacket and the counter, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a busy Israeli falafel stand counter with salads and a fryer, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a disappointed Israeli customer in his 40s holding a pita with falafel and no fries, and a cut-out of a separate small paper bag of french fries with a price sticker, each cut-out with a soft drop shadow and no outline. Composition: his face, the pita and the fries bag are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his jacket and the counter, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd5792818c78b66e91dcc215a3e8211d17ae3070835f2c48157f04770a2150762c4216a0db41c96c327913ec8c8d48b9e764186b1872bd705ee032d79b45b72de_1280.jpg",
+      "credit": "Pixabay / jcvelis"
+    },
+    {
+      "url": "https://pixabay.com/get/gbdea5c8659dff8d69dab5335923d7469b4d4190af174050aa1879d03902baff29d1a7838a7c599b07ba60e51cb21179f838f9191d58927fac12e62ec9235e043_1280.jpg",
+      "credit": "Pixabay / jackmac34"
+    },
+    {
+      "url": "https://pixabay.com/get/gfd5977d9385427c901fb53feec83a4d1d79ebb8d50cd53772588d77d58ce7e11e97d22111d69f34098fc84c28eef3dd06211e1fd83afc25c78a7da9adb2feb22_1280.jpg",
+      "credit": "Pixabay / jcvelis"
+    },
+    {
+      "url": "https://pixabay.com/get/gee4e5c4736a5afcd5d0831d9d994ffddb8a94a8ef4b1d6ebc083ebe07fb96c3cee0aad4488da81d0b00220477b24f7016f609453a6ae5e6f553a00bcac57e7aa_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g7806c4eb8f7855b99abf4e1d9390d875d9a51e2bdbdd1a76ffd2af6f79e7b5a4084be44e3eb6170fab4715015f71959734d7433ccf924c5d77e2c7c1f592df9b_1280.jpg",
+      "credit": "Pixabay / jcvelis"
+    },
+    {
+      "url": "https://pixabay.com/get/gda692e440a7191c4928a0119c4e2dff2ba05aa5d758180178857bfef43c6ded203ef558ea4223ceafff5924da3326a94d73a3b21945f033e51c4fcf02e518dcf_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga2b86c39f817c0efc4f05cdc574000f0eb7f24b451127e4a48eb060eeeea3e7fdf34f08bb1827219f7e77c7a60e25421f95fb7ee5d70e1e6d79ebf479dea360e_1280.jpg",
+      "credit": "Pixabay / luckyhand2010"
+    },
+    {
+      "url": "https://pixabay.com/get/gae85a19dda669ac36ec262373563ff708f754ce6001015d2eb275293742c3cb928b77b04e586f529c2e4702bbc8b1e46a30611f90d233e480fffe5c6fe57f6ea_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20busy%20Israeli%20falafel%20stand%20counter%20with%20salads%20and%20a%20fryer%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20disappointed%20Israeli%20customer%20in%20his%2040s%20holding%20a%20pita%20with%20falafel%20and%20no%20fries%2C%20and%20a%20cut-out%20of%20a%20separate%20small%20paper%20bag%20of%20french%20fries%20with%20a%20price%20sticker%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20pita%20and%20the%20fries%20bag%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20jacket%20and%20the%20counter%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20busy%20Israeli%20falafel%20stand%20counter%20with%20salads%20and%20a%20fryer%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20disappointed%20Israeli%20customer%20in%20his%2040s%20holding%20a%20pita%20with%20falafel%20and%20no%20fries%2C%20and%20a%20cut-out%20of%20a%20separate%20small%20paper%20bag%20of%20french%20fries%20with%20a%20price%20sticker%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20pita%20and%20the%20fries%20bag%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20jacket%20and%20the%20counter%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20busy%20Israeli%20falafel%20stand%20counter%20with%20salads%20and%20a%20fryer%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20disappointed%20Israeli%20customer%20in%20his%2040s%20holding%20a%20pita%20with%20falafel%20and%20no%20fries%2C%20and%20a%20cut-out%20of%20a%20separate%20small%20paper%20bag%20of%20french%20fries%20with%20a%20price%20sticker%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20pita%20and%20the%20fries%20bag%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20jacket%20and%20the%20counter%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / jcvelis",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-24-05-v1.jpg",
+  "tg_message_ids": [
+    2624,
+    2625
+  ],
+  "active_message_id": 2624,
+  "kb": 5
 }

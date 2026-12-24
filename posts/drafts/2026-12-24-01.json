@@ -1,6 +1,6 @@
 {
   "id": "2026-12-24-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-24T08:00:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -12,5 +12,65 @@
     "wedding hall dinner table"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a glitzy Israeli wedding hall with round tables and colored lights, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a serious Israeli man in his 40s in a white shirt holding a small kitchen scale with a wedding main-course plate on it, and a cut-out of a white wedding-cheque envelope with a pen, each cut-out with a soft drop shadow and no outline. Composition: his face, the scale with the plate and the envelope are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his shirt and the tablecloth, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a glitzy Israeli wedding hall with round tables and colored lights, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a serious Israeli man in his 40s in a white shirt holding a small kitchen scale with a wedding main-course plate on it, and a cut-out of a white wedding-cheque envelope with a pen, each cut-out with a soft drop shadow and no outline. Composition: his face, the scale with the plate and the envelope are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his shirt and the tablecloth, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gfde7e114de91899565378dd526b45b7bff77a169e3bdccf77d04415663291119d62aab1c527582998c7768869f79cb3a00497952e32af809541b81552d8bf1e8_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g92131d6c3d060d99c28bd7b9f5c5524def8679edc64024a29a953c9490f8cfb6f767f637ace0178227d81a3b38aba31963d30c5498ca43474e1a37be742bea59_1280.jpg",
+      "credit": "Pixabay / Kleinheinz"
+    },
+    {
+      "url": "https://pixabay.com/get/ga625a403a987d9238844370416c06075a1f19634305fe21359f4715e10c20e0f15a474209318458a632fdf7e9750ab61e71d615ed569790af35cafb4ea6a6a45_1280.jpg",
+      "credit": "Pixabay / ANURAG1112"
+    },
+    {
+      "url": "https://pixabay.com/get/g6073cff7edf6fc69fa7a0cb80598a56ecf3ecc74617b61a2a33862c7165776fac4dafc684b2692731a00cc722f34c53d6c33ec70f369197ab97216bd0db96462_1280.jpg",
+      "credit": "Pixabay / olkbp"
+    },
+    {
+      "url": "https://pixabay.com/get/g599ea3bf6bed0f9b232c8e0d2fd12821b95290adb4effb19fd652eeb191462fb8f67816dd60d6a671ea5b9a9c4194db87cded10646dbb7e593849651189f0c86_1280.jpg",
+      "credit": "Pixabay / jatocreate"
+    },
+    {
+      "url": "https://pixabay.com/get/g3c50ce9c29dfb134c37d5dede976b463dcce58c4502a862076261094737ca7dd8eadbadb949c8bcb59abc399d16cecadb339cb9597806b97e81d56cf444e1327_1280.jpg",
+      "credit": "Pixabay / karriezhu"
+    },
+    {
+      "url": "https://pixabay.com/get/g18d8cd4bf0f9ccc15f2b463b8cab1b6a259e90e2c378bb37f60f83a3483247076346b0002357ef4da065e7bf7f9c785e7461ae1c0280607114816f9c1d9c5c7e_1280.jpg",
+      "credit": "Pixabay / floraboss"
+    },
+    {
+      "url": "https://pixabay.com/get/g7f66a7ffa7ba051c9929e11933d45bcb7826fbc24561a4d22881f0f711356d9608814d05d347f88bacd6990f943a01526d469d4ed9d5c0147a1b1b9c7736a9f7_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20glitzy%20Israeli%20wedding%20hall%20with%20round%20tables%20and%20colored%20lights%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20serious%20Israeli%20man%20in%20his%2040s%20in%20a%20white%20shirt%20holding%20a%20small%20kitchen%20scale%20with%20a%20wedding%20main-course%20plate%20on%20it%2C%20and%20a%20cut-out%20of%20a%20white%20wedding-cheque%20envelope%20with%20a%20pen%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20scale%20with%20the%20plate%20and%20the%20envelope%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20shirt%20and%20the%20tablecloth%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20glitzy%20Israeli%20wedding%20hall%20with%20round%20tables%20and%20colored%20lights%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20serious%20Israeli%20man%20in%20his%2040s%20in%20a%20white%20shirt%20holding%20a%20small%20kitchen%20scale%20with%20a%20wedding%20main-course%20plate%20on%20it%2C%20and%20a%20cut-out%20of%20a%20white%20wedding-cheque%20envelope%20with%20a%20pen%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20scale%20with%20the%20plate%20and%20the%20envelope%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20shirt%20and%20the%20tablecloth%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20glitzy%20Israeli%20wedding%20hall%20with%20round%20tables%20and%20colored%20lights%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20serious%20Israeli%20man%20in%20his%2040s%20in%20a%20white%20shirt%20holding%20a%20small%20kitchen%20scale%20with%20a%20wedding%20main-course%20plate%20on%20it%2C%20and%20a%20cut-out%20of%20a%20white%20wedding-cheque%20envelope%20with%20a%20pen%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20scale%20with%20the%20plate%20and%20the%20envelope%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20shirt%20and%20the%20tablecloth%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-24-01-v1.jpg",
+  "tg_message_ids": [
+    2616,
+    2617
+  ],
+  "active_message_id": 2616,
+  "kb": 5
 }

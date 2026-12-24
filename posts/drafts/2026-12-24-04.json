@@ -1,6 +1,6 @@
 {
   "id": "2026-12-24-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-24T08:00:00+02:00",
   "story_url": "",
   "section": "נדל\"ן",
@@ -12,5 +12,65 @@
     "tel aviv old apartment building"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an old Tel Aviv Bauhaus apartment building with cracked balconies and AC units, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a young Israeli man in his mid 20s holding an empty open wallet, and a cut-out of a small blue house-number street sign, each cut-out with a soft drop shadow and no outline. Composition: his face, the empty wallet and the house-number sign are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his hoodie and the sidewalk, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an old Tel Aviv Bauhaus apartment building with cracked balconies and AC units, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a young Israeli man in his mid 20s holding an empty open wallet, and a cut-out of a small blue house-number street sign, each cut-out with a soft drop shadow and no outline. Composition: his face, the empty wallet and the house-number sign are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his hoodie and the sidewalk, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g1abbd09e6e3666a590c5180f7acaf27d17894a367980e58ea7181fb61b83abaead57fcf55390e189bcf9456412890cf35ce65aa6201652355f2168d85c0a90a6_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/g8681c93413e9c6a617091d71f042bd5bfbe4eccdf410cf096a2558b09b7ab12eb27bfef62d4def7fe62aad69c44538eeac0e19501bcf87111fd0e508e2024e3e_1280.jpg",
+      "credit": "Pixabay / adybert"
+    },
+    {
+      "url": "https://pixabay.com/get/g95b118f6cc015a4f8c1705ee9982adde728c9336e6f214f4fc225c7c9bb6e1342d10e771c8e7afbbf57bf13f5bacdef5d6ab2dbc3141711b1816f14d6eab98fb_1280.jpg",
+      "credit": "Pixabay / donterase"
+    },
+    {
+      "url": "https://pixabay.com/get/g9eb543dbc32805f1b7102664f3b7f39e035490cd393ab0a12bf8f4a8879a9def9c6e97bf4db0b31290949f235ca582bd23485b40b3d432e7366c595b46be5c6e_1280.jpg",
+      "credit": "Pixabay / Pix-Off"
+    },
+    {
+      "url": "https://pixabay.com/get/g73046fe9826760acea6fe4b70809bac925c2febfdfbcae8d5fe8904aea5155750d4fcec1512d6d59af75af91e313219107d59efbb44d6479f3b98b38225cf5c5_1280.jpg",
+      "credit": "Pixabay / RandyJost"
+    },
+    {
+      "url": "https://pixabay.com/get/gb3e0508fbc8f48a71b3d5ca113db04ac8fc4676c51b3a2e3cc0d1734b18434d92a95ce2b35c61127bfd6f350d63e8f5851dc4c5d4e10c78a41f198a5cfc37018_1280.jpg",
+      "credit": "Pixabay / bobrov69"
+    },
+    {
+      "url": "https://pixabay.com/get/gac6c11c7c95f8e9d9b9f9b4b6fd1fe701c5dbed4d57882eecf415f54ab4bccc392fbc111400e4b33ee3eefeb51337e83e425e1b5e48f44f8c68864b62de32a4c_1280.jpg",
+      "credit": "Pixabay / theharpreetbatish"
+    },
+    {
+      "url": "https://pixabay.com/get/g8ee3bdd67b5d489ff3a5c9126ff9b462813ceebe4891843ecdd4d05cc0591e3292cf07f6d8d91f615cadce52c47288e199b56e282c1b58ce1ca4610d9d7c0fbd_1280.jpg",
+      "credit": "Pixabay / stefannyffenegger"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20old%20Tel%20Aviv%20Bauhaus%20apartment%20building%20with%20cracked%20balconies%20and%20AC%20units%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20young%20Israeli%20man%20in%20his%20mid%2020s%20holding%20an%20empty%20open%20wallet%2C%20and%20a%20cut-out%20of%20a%20small%20blue%20house-number%20street%20sign%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20empty%20wallet%20and%20the%20house-number%20sign%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20hoodie%20and%20the%20sidewalk%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20old%20Tel%20Aviv%20Bauhaus%20apartment%20building%20with%20cracked%20balconies%20and%20AC%20units%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20young%20Israeli%20man%20in%20his%20mid%2020s%20holding%20an%20empty%20open%20wallet%2C%20and%20a%20cut-out%20of%20a%20small%20blue%20house-number%20street%20sign%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20empty%20wallet%20and%20the%20house-number%20sign%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20hoodie%20and%20the%20sidewalk%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20old%20Tel%20Aviv%20Bauhaus%20apartment%20building%20with%20cracked%20balconies%20and%20AC%20units%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20young%20Israeli%20man%20in%20his%20mid%2020s%20holding%20an%20empty%20open%20wallet%2C%20and%20a%20cut-out%20of%20a%20small%20blue%20house-number%20street%20sign%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20his%20face%2C%20the%20empty%20wallet%20and%20the%20house-number%20sign%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20hoodie%20and%20the%20sidewalk%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Pexels",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-24-04-v1.jpg",
+  "tg_message_ids": [
+    2622,
+    2623
+  ],
+  "active_message_id": 2622,
+  "kb": 5
 }

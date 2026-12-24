@@ -1,6 +1,6 @@
 {
   "id": "2026-12-24-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-24T08:00:00+02:00",
   "story_url": "",
   "section": "פוליטיקה",
@@ -12,5 +12,65 @@
     "people arguing party"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a crowded Israeli living-room New Year's Eve party with balloons and a TV countdown, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of an Israeli man in his 30s in a party hat mid-shout, pointing a finger, and cut-outs of two friends holding champagne glasses looking at him in horror, each cut-out with a soft drop shadow and no outline. Composition: the three faces, the party hat and the glasses are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their shirts and the sofa, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a crowded Israeli living-room New Year's Eve party with balloons and a TV countdown, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of an Israeli man in his 30s in a party hat mid-shout, pointing a finger, and cut-outs of two friends holding champagne glasses looking at him in horror, each cut-out with a soft drop shadow and no outline. Composition: the three faces, the party hat and the glasses are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their shirts and the sofa, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g2ea32273c3f19dca4edf292eb2004970a3a06fce011ae71360c9e0ab02a5ded91da745027533d1fd29d7705913d9fd2616ef36ae15d422f3247b19423a153999_1280.jpg",
+      "credit": "Pixabay / Bru-nO"
+    },
+    {
+      "url": "https://pixabay.com/get/g6cc89b8c2852fe72054cc56f69ca45a86b8814ba8a6b68839663e0c179e78df713d4bfa1b06cb71e9527474c0e327a47d199064feeca6cbe6598dc210c04753b_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gd6b555fc58eaa355332be7b088b8c34269ac0611c10617b5b1e4440bb1923e9cc72092f7dd4f54d35f76c2365558fb032e26630ca7107ef78886f34abef83675_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gb27997a304da67a17283a73ce4dcb3cdacd7edeb293c64806386564997b7c78f7bd8f9e52ecdf6c6441387f96efafee155e99dadf08ec149c42dafb8eaab184c_1280.jpg",
+      "credit": "Pixabay / JillWellington"
+    },
+    {
+      "url": "https://pixabay.com/get/g58e7117299a41fbe231fa283fb97f70ea10cd9230593729ae8cc140728ad7bcdca89c2608d0360699cab131e74f1089e85b3888dd027c554f094a00c24e49a07_1280.jpg",
+      "credit": "Pixabay / Nennieinszweidrei"
+    },
+    {
+      "url": "https://pixabay.com/get/g4294c798ed20d2057e6c87e423d32629a2e2b36bb862433305e4a8564f6cd4ce2bbe6033153d4cc8e633e1370f70fffb18536ffb7b2d4d5308e8f59993e076c6_1280.jpg",
+      "credit": "Pixabay / pixel2013"
+    },
+    {
+      "url": "https://pixabay.com/get/gc15ab443b551b50e9d56665304ccdbadb054b795fed42b34bcedfa900cba82e451ddd79648a99d61772378ce6592eaee38d89253c2d0a03340d7309166232456_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g6e907f4aa34fa43e0870c874e5b3fe1df52cf47d6a93d30ea4e1dbc5c504b54ccb1981cd3bf66e3463efec39a36165195b23692a64d46b9159b2e74c459168d5_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20crowded%20Israeli%20living-room%20New%20Year%27s%20Eve%20party%20with%20balloons%20and%20a%20TV%20countdown%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20Israeli%20man%20in%20his%2030s%20in%20a%20party%20hat%20mid-shout%2C%20pointing%20a%20finger%2C%20and%20cut-outs%20of%20two%20friends%20holding%20champagne%20glasses%20looking%20at%20him%20in%20horror%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20three%20faces%2C%20the%20party%20hat%20and%20the%20glasses%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20shirts%20and%20the%20sofa%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20crowded%20Israeli%20living-room%20New%20Year%27s%20Eve%20party%20with%20balloons%20and%20a%20TV%20countdown%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20Israeli%20man%20in%20his%2030s%20in%20a%20party%20hat%20mid-shout%2C%20pointing%20a%20finger%2C%20and%20cut-outs%20of%20two%20friends%20holding%20champagne%20glasses%20looking%20at%20him%20in%20horror%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20three%20faces%2C%20the%20party%20hat%20and%20the%20glasses%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20shirts%20and%20the%20sofa%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20crowded%20Israeli%20living-room%20New%20Year%27s%20Eve%20party%20with%20balloons%20and%20a%20TV%20countdown%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20Israeli%20man%20in%20his%2030s%20in%20a%20party%20hat%20mid-shout%2C%20pointing%20a%20finger%2C%20and%20cut-outs%20of%20two%20friends%20holding%20champagne%20glasses%20looking%20at%20him%20in%20horror%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20three%20faces%2C%20the%20party%20hat%20and%20the%20glasses%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20shirts%20and%20the%20sofa%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / Bru-nO",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-24-03-v1.jpg",
+  "tg_message_ids": [
+    2620,
+    2621
+  ],
+  "active_message_id": 2620,
+  "kb": 5
 }
