@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-24-06",
+  "status": "new",
+  "created": "2026-12-24T08:00:00+02:00",
+  "story_url": "",
+  "section": "חברה",
+  "headline": "כמה שמים בצ'ק, 2027",
+  "caption": "תעבירו בביט.",
+  "visual_brief": "קרוסלה",
+  "image_queries": [
+    "wedding cheque envelope"
+  ],
+  "needs_ai_image": false,
+  "carousel": [
+    {
+      "text": "כמה שמים בצ'ק, 2027",
+      "query": "wedding cheque envelope"
+    },
+    {
+      "text": "חבר מהצבא: 500. פחות, אם הוא לא בא לחתונה שלך.",
+      "query": "army friends wedding"
+    },
+    {
+      "text": "בן דוד מהבר מצווה: מחיר המנה, בלי הקינוח.",
+      "query": "wedding dessert table"
+    },
+    {
+      "text": "קולגה: 300 ופתק \"שתזכו לבנות בית\".",
+      "query": "greeting card envelope"
+    },
+    {
+      "text": "הזוג: 180 אלף שקל, כדי לשמוע \"היה חמוד\".",
+      "query": "tired bride groom wedding"
+    }
+  ],
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a glitzy Israeli wedding hall entrance with a cheque box on a table, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out of a white wedding-cheque box stuffed with envelopes, and a cut-out portrait of an Israeli woman in her 30s in an evening dress counting cash with a calculator face, each cut-out with a soft drop shadow and no outline. Composition: her face, the box and the cash are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: her dress and the tablecloth, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}
