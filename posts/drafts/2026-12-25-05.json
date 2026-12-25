@@ -1,6 +1,6 @@
 {
   "id": "2026-12-25-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-25T08:00:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -12,5 +12,65 @@
     "police officer notebook party"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a crowded Israeli apartment New Year's Eve party with balloons and fairy lights, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a serious police detective in his 40s holding a notebook and pen, interviewing, and cut-outs of three party guests in party hats looking guilty and quiet, each cut-out with a soft drop shadow and no outline. Composition: the detective's face, the notebook and the guests are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their clothes and the parquet floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a crowded Israeli apartment New Year's Eve party with balloons and fairy lights, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a serious police detective in his 40s holding a notebook and pen, interviewing, and cut-outs of three party guests in party hats looking guilty and quiet, each cut-out with a soft drop shadow and no outline. Composition: the detective's face, the notebook and the guests are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their clothes and the parquet floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8c9bd6e9952c5e6f03fc2654ad384b7cce54abe9f229c6cacc302102f3beac339959b8d532b60ffbac3e014fcf07f1a66cec32f41b227ba59631bb3fbcc6cd43_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://pixabay.com/get/g39c2c5e014c80701a7ba5830cd52e065a53b15eccee8fd61f3263750ddd22d4757abe2d5d5d65be2a9b4e8e70227b40c64f95ade5ad540daba357cd52d73a256_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g26068989986ff501e5c540e756cc592e5f9170507df3a43787f28f300b850faf3bc037185fe471b5d8daeca9466f4c2d290e814e44a1052ef9d079e04e7e16c6_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/ge3bc15b4dff9f0cb9ff31d42b28c4b8c1ff1f43c5634d84ec2f5f72288752788fdf49b6f3c6e9b2b72a2518f5dc45d157dce14c7e2079e72096c0a7a7e30e85d_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gadb26633a5e96ded34731dd135c75a8254ae1bb79fa4f27c605d74b3a2f2782fbe9d18f9b8afaa6020b5cb88a70969af9466409bd66e1a4d56ec8991e7c7c85d_1280.jpg",
+      "credit": "Pixabay / Pexels"
+    },
+    {
+      "url": "https://pixabay.com/get/ga45a6129dcb53efa1a315942357e6cf4d8f7c5d8e8aa134bc0ce68babc93161f6eb981bcf7dcb0349d0d361e0729012f8246d9e9d0032621b6409ceca48d0c1f_1280.jpg",
+      "credit": "Pixabay / Alexas_Fotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g2ba959ca37e48b0c9e4aa9246326400c07b8a6a92617a9058dcfc226b4b4264242588365cc80b9f1ed4468fee6ee82a6e74a01e7aefe5e841ed7a1f7973036cb_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/gdbc7188307d1352922ad57b837c39b29a84c12a6e06ae84ae18d553a14fcc91207ac202700c3fb49351a3f2ca7658299c0230d174925acaf1ef0ea7387883d6f_1280.jpg",
+      "credit": "Pixabay / Paul_Stachowiak"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20crowded%20Israeli%20apartment%20New%20Year%27s%20Eve%20party%20with%20balloons%20and%20fairy%20lights%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20serious%20police%20detective%20in%20his%2040s%20holding%20a%20notebook%20and%20pen%2C%20interviewing%2C%20and%20cut-outs%20of%20three%20party%20guests%20in%20party%20hats%20looking%20guilty%20and%20quiet%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20detective%27s%20face%2C%20the%20notebook%20and%20the%20guests%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20clothes%20and%20the%20parquet%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20crowded%20Israeli%20apartment%20New%20Year%27s%20Eve%20party%20with%20balloons%20and%20fairy%20lights%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20serious%20police%20detective%20in%20his%2040s%20holding%20a%20notebook%20and%20pen%2C%20interviewing%2C%20and%20cut-outs%20of%20three%20party%20guests%20in%20party%20hats%20looking%20guilty%20and%20quiet%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20detective%27s%20face%2C%20the%20notebook%20and%20the%20guests%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20clothes%20and%20the%20parquet%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20crowded%20Israeli%20apartment%20New%20Year%27s%20Eve%20party%20with%20balloons%20and%20fairy%20lights%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20serious%20police%20detective%20in%20his%2040s%20holding%20a%20notebook%20and%20pen%2C%20interviewing%2C%20and%20cut-outs%20of%20three%20party%20guests%20in%20party%20hats%20looking%20guilty%20and%20quiet%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20detective%27s%20face%2C%20the%20notebook%20and%20the%20guests%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20clothes%20and%20the%20parquet%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / geralt",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-25-05-v1.jpg",
+  "tg_message_ids": [
+    2641,
+    2642
+  ],
+  "active_message_id": 2641,
+  "kb": 5
 }

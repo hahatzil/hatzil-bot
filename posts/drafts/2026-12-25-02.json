@@ -1,6 +1,6 @@
 {
   "id": "2026-12-25-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-25T08:00:00+02:00",
   "story_url": "",
   "section": "צרכנות",
@@ -12,5 +12,65 @@
     "tourist complaining travel agency"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a sunny Greek island harbor with white houses and blue domes, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of an angry Israeli man in his 40s with a sunburned nose, sunglasses on his head and a rolling suitcase, holding up his phone with a furious face, and a cut-out of a confused travel-agency clerk at a desk, each cut-out with a soft drop shadow and no outline. Composition: both faces, the suitcase and the blue domes are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his shorts and the stone pavement, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a sunny Greek island harbor with white houses and blue domes, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of an angry Israeli man in his 40s with a sunburned nose, sunglasses on his head and a rolling suitcase, holding up his phone with a furious face, and a cut-out of a confused travel-agency clerk at a desk, each cut-out with a soft drop shadow and no outline. Composition: both faces, the suitcase and the blue domes are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his shorts and the stone pavement, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gd940d058af68a236ef6dc17f45072656ddb16baaf36cdd7bc357b1124119d17d70a1fb388dd210039b2417100879ef8cf0b82e091c8acf3b38d6819c6cda287b_1280.jpg",
+      "credit": "Pixabay / katermikesch"
+    },
+    {
+      "url": "https://pixabay.com/get/gfe52f88d46c5dea377f8c59fa00d2d67f5b74ac0b43be076b26525fa86f59b2dab566fca30731d9c3a79fac48621a9a925f45ee69834eb8551f4700bb23afa5f_1280.jpg",
+      "credit": "Pixabay / SplitShire"
+    },
+    {
+      "url": "https://pixabay.com/get/g95e78a8ebc90d60ab7083ae87c89bf09ba2194a7daf1ef7bb7d779580c780d06f3b7ab6a3b646f0615e6ab216a5ad97653e43f9cba640e72d46dde6e4e5c9a78_1280.jpg",
+      "credit": "Pixabay / analogicus"
+    },
+    {
+      "url": "https://pixabay.com/get/g53ea3fca1699fdd553e227034b930b1c8a65beb217b25054805051dbe84762a80a035d6705fe10c03da16618d1402bd75c472b07070cbb5a6f35072af8e62ae7_1280.jpg",
+      "credit": "Pixabay / KEAR_770"
+    },
+    {
+      "url": "https://pixabay.com/get/g345e2203a1aae4a38fb2a21ded0d0db160047e45995e22527ce3abf2c7b0fc345ec001b912833c663a1836e486294cc714ebd79a8c94a0c04065adc307a4a39d_1280.jpg",
+      "credit": "Pixabay / FabrizioPonchia"
+    },
+    {
+      "url": "https://pixabay.com/get/g9d75abd628705bbfe8d910106facec39ddf0ab5b47e4d33199094ec8842b1d0e4d180d2ed97c30a1a33c63927bcbe9ec83312ae2d49ae27adb620a6835603735_1280.jpg",
+      "credit": "Pixabay / sbtlneet"
+    },
+    {
+      "url": "https://pixabay.com/get/gc230714af414f32cba27ef1c81274eaf670bcdd966bb9d91d54ed42ece689b3be680e187c6136362725468747e55eb2f8076a73dc3a3c1587e0ff336e779b1e4_1280.jpg",
+      "credit": "Pixabay / brenkee"
+    },
+    {
+      "url": "https://pixabay.com/get/g1ebebb0398de6c2e3f0f31d0a5f25614cc686de8b5cadb3346eefb8b6b9f10e47d60bae7f0bac4270e475e43296baadac1ad46a494455583cfdcada39f9ca18a_1280.jpg",
+      "credit": "Pixabay / Sammy-Sander"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20sunny%20Greek%20island%20harbor%20with%20white%20houses%20and%20blue%20domes%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20angry%20Israeli%20man%20in%20his%2040s%20with%20a%20sunburned%20nose%2C%20sunglasses%20on%20his%20head%20and%20a%20rolling%20suitcase%2C%20holding%20up%20his%20phone%20with%20a%20furious%20face%2C%20and%20a%20cut-out%20of%20a%20confused%20travel-agency%20clerk%20at%20a%20desk%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20suitcase%20and%20the%20blue%20domes%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20shorts%20and%20the%20stone%20pavement%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20sunny%20Greek%20island%20harbor%20with%20white%20houses%20and%20blue%20domes%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20angry%20Israeli%20man%20in%20his%2040s%20with%20a%20sunburned%20nose%2C%20sunglasses%20on%20his%20head%20and%20a%20rolling%20suitcase%2C%20holding%20up%20his%20phone%20with%20a%20furious%20face%2C%20and%20a%20cut-out%20of%20a%20confused%20travel-agency%20clerk%20at%20a%20desk%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20suitcase%20and%20the%20blue%20domes%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20shorts%20and%20the%20stone%20pavement%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20sunny%20Greek%20island%20harbor%20with%20white%20houses%20and%20blue%20domes%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20angry%20Israeli%20man%20in%20his%2040s%20with%20a%20sunburned%20nose%2C%20sunglasses%20on%20his%20head%20and%20a%20rolling%20suitcase%2C%20holding%20up%20his%20phone%20with%20a%20furious%20face%2C%20and%20a%20cut-out%20of%20a%20confused%20travel-agency%20clerk%20at%20a%20desk%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%2C%20the%20suitcase%20and%20the%20blue%20domes%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20his%20shorts%20and%20the%20stone%20pavement%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / katermikesch",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-25-02-v1.jpg",
+  "tg_message_ids": [
+    2635,
+    2636
+  ],
+  "active_message_id": 2635,
+  "kb": 5
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-25-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-25T08:00:00+02:00",
   "story_url": "",
   "section": "ביטחון",
@@ -33,5 +33,24 @@
       "query": "office meeting tired men"
     }
   ],
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a dim intelligence operations room with screens showing a map, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a frustrated agent in his 40s in a dark jacket rubbing his forehead, and a cut-out of a laptop showing an endless angry comment thread, each cut-out with a soft drop shadow and no outline. Composition: his face and the laptop are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his jacket and the desk, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a dim intelligence operations room with screens showing a map, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a frustrated agent in his 40s in a dark jacket rubbing his forehead, and a cut-out of a laptop showing an endless angry comment thread, each cut-out with a soft drop shadow and no outline. Composition: his face and the laptop are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his jacket and the desk, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "slides": [
+    "media/formats/2026-12-25-06-1.jpg",
+    "media/formats/2026-12-25-06-2.jpg",
+    "media/formats/2026-12-25-06-3.jpg",
+    "media/formats/2026-12-25-06-4.jpg",
+    "media/formats/2026-12-25-06-5.jpg"
+  ],
+  "media": "media/formats/2026-12-25-06-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    2643,
+    2644,
+    2645,
+    2646,
+    2647,
+    2648
+  ],
+  "active_message_id": 2648,
+  "kb": 5
 }

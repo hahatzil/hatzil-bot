@@ -1,6 +1,6 @@
 {
   "id": "2026-12-25-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-25T08:00:00+02:00",
   "story_url": "",
   "section": "פוליטיקה",
@@ -12,5 +12,65 @@
     "people arguing politics"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli hospital ward corridor with fluorescent lights, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of an Israeli man in his 50s lying on a hospital bed with an oxygen clip on his finger, looking peaceful, and cut-outs of two worried relatives leaning over him, one holding a newspaper, each cut-out with a soft drop shadow and no outline. Composition: the three faces and the newspaper are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the white blanket and the floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli hospital ward corridor with fluorescent lights, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of an Israeli man in his 50s lying on a hospital bed with an oxygen clip on his finger, looking peaceful, and cut-outs of two worried relatives leaning over him, one holding a newspaper, each cut-out with a soft drop shadow and no outline. Composition: the three faces and the newspaper are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the white blanket and the floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gbb37fd8d130d789f9c7b43301a13ef3a74652ca7cbb7e450433ccff45eb0713a0a96ae9ec6fb999e0d39060fc62d8867247976f13c07b57268807dbb70744e00_1280.jpg",
+      "credit": "Pixabay / elisemertens89"
+    },
+    {
+      "url": "https://pixabay.com/get/g04ca44644e497cf9da09216c4ff2e0e4171013c92de44fdadbacedcb111f506c22316e67dc5cf14e5e8451cd56a4004e81ce34a06b8ed843591ccfeb40091b79_1280.jpg",
+      "credit": "Pixabay / Antonio_Cansino"
+    },
+    {
+      "url": "https://pixabay.com/get/g2bc915a1eeb8cf8bba82bae351923bded3d43963df1a5feacc37ef572fc211518975f419a963f95121a1f552d6f8e741ad1c6983c0104ba141ccc1b78cc695b3_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/g46d3a87307fda1ef1418c7adbb2088936e0cdaf9099c5c60822a186f54f1c9de3ba7034457628796a03a99cb6092117bc00bbf9ae4d4fd1269fadd07bb8d965a_1280.jpg",
+      "credit": "Pixabay / Vilkasss"
+    },
+    {
+      "url": "https://pixabay.com/get/g62c535cecbb9a98c60b433df10102e9fbd2c3e4391cce2eb757612305f6f755e36470cf2e86b528112a9c9d781b3212b4174644b198e9696402d7a05e0883085_1280.jpg",
+      "credit": "Pixabay / Parentingupstream"
+    },
+    {
+      "url": "https://pixabay.com/get/g134db8e71cfc5bccd9689408ba40e995a5a906f6704d819ba2e4296a9b3d188e16a313401e7325ee437b8c4195744fd90262e339e62cf1e91ad1670697dbdfe3_1280.png",
+      "credit": "Pixabay / truthseeker08"
+    },
+    {
+      "url": "https://pixabay.com/get/g5fbd83ec2c627c7a733cf661d1ee289bc1e50d562e95cdefdc37f5545b18ec2d5de628ffe6cdd9bad1b7b68cc1f51b8258965e4b6e0b85492c860f419babef83_1280.jpg",
+      "credit": "Pixabay / erwinbosman"
+    },
+    {
+      "url": "https://pixabay.com/get/gc6144d639cd109bbd6c2fccc0c5b75e7cb22dc4118c8f853763890ee3641db78539696d3d7ee0c8a6aad8b5ee7739df2fce4cd15a2c31b97113d646dc3bbd2e1_1280.jpg",
+      "credit": "Pixabay / trevoykellyphotography"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20hospital%20ward%20corridor%20with%20fluorescent%20lights%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20Israeli%20man%20in%20his%2050s%20lying%20on%20a%20hospital%20bed%20with%20an%20oxygen%20clip%20on%20his%20finger%2C%20looking%20peaceful%2C%20and%20cut-outs%20of%20two%20worried%20relatives%20leaning%20over%20him%2C%20one%20holding%20a%20newspaper%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20three%20faces%20and%20the%20newspaper%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20white%20blanket%20and%20the%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20hospital%20ward%20corridor%20with%20fluorescent%20lights%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20Israeli%20man%20in%20his%2050s%20lying%20on%20a%20hospital%20bed%20with%20an%20oxygen%20clip%20on%20his%20finger%2C%20looking%20peaceful%2C%20and%20cut-outs%20of%20two%20worried%20relatives%20leaning%20over%20him%2C%20one%20holding%20a%20newspaper%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20three%20faces%20and%20the%20newspaper%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20white%20blanket%20and%20the%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20hospital%20ward%20corridor%20with%20fluorescent%20lights%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20Israeli%20man%20in%20his%2050s%20lying%20on%20a%20hospital%20bed%20with%20an%20oxygen%20clip%20on%20his%20finger%2C%20looking%20peaceful%2C%20and%20cut-outs%20of%20two%20worried%20relatives%20leaning%20over%20him%2C%20one%20holding%20a%20newspaper%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20three%20faces%20and%20the%20newspaper%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20white%20blanket%20and%20the%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / elisemertens89",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-25-03-v1.jpg",
+  "tg_message_ids": [
+    2637,
+    2638
+  ],
+  "active_message_id": 2637,
+  "kb": 5
 }

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-25-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-25T08:00:00+02:00",
   "story_url": "",
   "section": "ביטחון",
@@ -12,5 +12,65 @@
     "sandwich in paper bag"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli city bus stopped on a closed street with police tape and a bomb-disposal robot, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out of a brown paper bag with a thick home-made sandwich peeking out, and a cut-out portrait of a heartbroken Israeli high-school boy in his teens with a school bag watching from behind the tape, each cut-out with a soft drop shadow and no outline. Composition: the sandwich bag, the robot and the boy's face are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the asphalt and the police tape, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli city bus stopped on a closed street with police tape and a bomb-disposal robot, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out of a brown paper bag with a thick home-made sandwich peeking out, and a cut-out portrait of a heartbroken Israeli high-school boy in his teens with a school bag watching from behind the tape, each cut-out with a soft drop shadow and no outline. Composition: the sandwich bag, the robot and the boy's face are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the asphalt and the police tape, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g0251ac3aa216d717a7713a4f0bb0c646f9bc45ec3924f41c537acecc5f91121fc3cf722d0d18f594528eb2d0f4c171ffd5a017959c703314ffb24e09e9f9cefa_1280.jpg",
+      "credit": "Pixabay / AlisaDyson"
+    },
+    {
+      "url": "https://pixabay.com/get/gfc20b4d866f829ef40abf9f161a2aa8fcfef9679882ec8db9e12f33193f0257d596e5994b0ba9ae43db9dbb24ac6ccfd032e45329589a5ad2097874d6dc4787b_1280.jpg",
+      "credit": "Pixabay / jackmac34"
+    },
+    {
+      "url": "https://pixabay.com/get/g6a4f711dae698ebaf3ce62b117fe2c480ca70a17f861baab47e0829b345ed54ddcc92253c7f78b71447d1363c2dce1788a7e9d7b8955b04953221fe91d5eeabd_1280.jpg",
+      "credit": "Pixabay / ds-grafikdesign"
+    },
+    {
+      "url": "https://pixabay.com/get/gdce47dc1f7b68465198266644be4c22b164fc1c537f9c96713e670ca86f0f9bb878c0be74114c1391ef3a94632d82a56641a020508442cdaccef2084bc399d3b_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://pixabay.com/get/g5918cf08dcc0b5bc1ba5ffd54190011fb9eafd90c0da6479a837fdf54a80c89737310c7a47b76aef7497db98f5bd9e3c05c3b8fdf1f4cda8aff496ea1defa732_1280.jpg",
+      "credit": "Pixabay / RebaSpike"
+    },
+    {
+      "url": "https://pixabay.com/get/g1a0ed31cdece2eed86a06521c085a4df77bee0478ac60c47ceab4de1c72beedd507d0f9e4ecabfec12fd229985cb17f37d1233c8a9789d928bc12311a73e301b_1280.jpg",
+      "credit": "Pixabay / Atlantios"
+    },
+    {
+      "url": "https://pixabay.com/get/g6db6f3fcd539de4987270c5b5c6fec157ee3fe84b1e1b57555bb63bb17acb8ca01c0e7886dfce046beec83db299168a2f1fcc065c1bfc25b118174a20a6ecaf7_1280.jpg",
+      "credit": "Pixabay / baoway"
+    },
+    {
+      "url": "https://pixabay.com/get/gf95c6a76d277891ab704db3abcc6992ff54509fc1e129b0dd2198165e08a7df3662e121dc7c4378f127ae54d0600080ed7cd4d9f3769a630669c3061161595af_1280.jpg",
+      "credit": "Pixabay / congerdesign"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20city%20bus%20stopped%20on%20a%20closed%20street%20with%20police%20tape%20and%20a%20bomb-disposal%20robot%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20of%20a%20brown%20paper%20bag%20with%20a%20thick%20home-made%20sandwich%20peeking%20out%2C%20and%20a%20cut-out%20portrait%20of%20a%20heartbroken%20Israeli%20high-school%20boy%20in%20his%20teens%20with%20a%20school%20bag%20watching%20from%20behind%20the%20tape%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20sandwich%20bag%2C%20the%20robot%20and%20the%20boy%27s%20face%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20asphalt%20and%20the%20police%20tape%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20city%20bus%20stopped%20on%20a%20closed%20street%20with%20police%20tape%20and%20a%20bomb-disposal%20robot%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20of%20a%20brown%20paper%20bag%20with%20a%20thick%20home-made%20sandwich%20peeking%20out%2C%20and%20a%20cut-out%20portrait%20of%20a%20heartbroken%20Israeli%20high-school%20boy%20in%20his%20teens%20with%20a%20school%20bag%20watching%20from%20behind%20the%20tape%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20sandwich%20bag%2C%20the%20robot%20and%20the%20boy%27s%20face%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20asphalt%20and%20the%20police%20tape%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20city%20bus%20stopped%20on%20a%20closed%20street%20with%20police%20tape%20and%20a%20bomb-disposal%20robot%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20of%20a%20brown%20paper%20bag%20with%20a%20thick%20home-made%20sandwich%20peeking%20out%2C%20and%20a%20cut-out%20portrait%20of%20a%20heartbroken%20Israeli%20high-school%20boy%20in%20his%20teens%20with%20a%20school%20bag%20watching%20from%20behind%20the%20tape%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20sandwich%20bag%2C%20the%20robot%20and%20the%20boy%27s%20face%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20asphalt%20and%20the%20police%20tape%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / AlisaDyson",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-25-04-v1.jpg",
+  "tg_message_ids": [
+    2639,
+    2640
+  ],
+  "active_message_id": 2639,
+  "kb": 5
 }

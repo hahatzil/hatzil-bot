@@ -1,6 +1,6 @@
 {
   "id": "2026-12-25-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-25T08:00:00+02:00",
   "story_url": "",
   "section": "ביטחון",
@@ -12,5 +12,65 @@
     "family dinner argument"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli Friday-night family dinner table in chaos, relatives shouting and pointing at each other across the challah, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a calm security official in his 50s in a dark suit with an earpiece, looking at the camera with a tired, polite expression, and a cut-out of an Iranian-style agent in sunglasses sitting at the table looking confused and ignored, each cut-out with a soft drop shadow and no outline. Composition: both faces and the shouting relatives are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the tablecloth and plates, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli Friday-night family dinner table in chaos, relatives shouting and pointing at each other across the challah, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a calm security official in his 50s in a dark suit with an earpiece, looking at the camera with a tired, polite expression, and a cut-out of an Iranian-style agent in sunglasses sitting at the table looking confused and ignored, each cut-out with a soft drop shadow and no outline. Composition: both faces and the shouting relatives are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the tablecloth and plates, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g775a66e71cee5e5b19bb72239b7710c7f4f2626acc60a697b0365178fc1e1106294e5689c2a21977f063a778ae0da07b67586b6996f23aedcb8d35d45103fd72_1280.jpg",
+      "credit": "Pixabay / 19661338"
+    },
+    {
+      "url": "https://pixabay.com/get/g0625949a2690ab2cc18072c137e0ca93cb1f951f78a69c7be1dc67a67495c8904862943b82a0d6d7fcd388b158202073d6d793abe6f3c8f0048a3798152a10d3_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/ga681e83dca9c0f9327158618fa7f188db261634d2bde311f3fbb490d018db770ca0303e57697076d96c09f787f70c7ed9f6ec83c41dcfc2c44251e947b1987a8_1280.jpg",
+      "credit": "Pixabay / Antonio_Cansino"
+    },
+    {
+      "url": "https://pixabay.com/get/ga1479721478e31d11b28867809a9fa38c83e24f9e53bddd1b96a9f8b2f0e17528ccb32f8a7dbfe23c4c1086bf755195a8a9348a41ec7acaa418adab602406382_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/gcb375feee7b10f1b9d6fbd980c3d30b152ce179bf8caf422124969497451c925408d371e20d07e04f90590ed1af5898d9805775e4fc624353e14a936a1d439af_1280.jpg",
+      "credit": "Pixabay / 19661338"
+    },
+    {
+      "url": "https://pixabay.com/get/gdb49536232273ac86956e864fe3618c5320aa09b1456c7e6d24579349fda82d9b957a5f36cb5571bf59ed33dcdb312100955d77f38478ecbc12a1160e48e1ef1_1280.jpg",
+      "credit": "Pixabay / suju-foto"
+    },
+    {
+      "url": "https://pixabay.com/get/g96354bdf78d30e894343048560a092c27db1661b2f64945d181190c58e819838684f6b49285b58880e63f1455331a07a45c51387308bc1c4bcea9232496fd549_1280.jpg",
+      "credit": "Pixabay / justifotka"
+    },
+    {
+      "url": "https://pixabay.com/get/g8c4e8a31f2b7c8023d936ee4b49a9b2abc3b57afeaad41df272889f1a679e858e585bee8971fc000b9b477aa68bee6cf8a943efa9479bdf3cb30a799baa5f033_1280.jpg",
+      "credit": "Pixabay / geralt"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20Friday-night%20family%20dinner%20table%20in%20chaos%2C%20relatives%20shouting%20and%20pointing%20at%20each%20other%20across%20the%20challah%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20calm%20security%20official%20in%20his%2050s%20in%20a%20dark%20suit%20with%20an%20earpiece%2C%20looking%20at%20the%20camera%20with%20a%20tired%2C%20polite%20expression%2C%20and%20a%20cut-out%20of%20an%20Iranian-style%20agent%20in%20sunglasses%20sitting%20at%20the%20table%20looking%20confused%20and%20ignored%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%20and%20the%20shouting%20relatives%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20tablecloth%20and%20plates%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20Friday-night%20family%20dinner%20table%20in%20chaos%2C%20relatives%20shouting%20and%20pointing%20at%20each%20other%20across%20the%20challah%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20calm%20security%20official%20in%20his%2050s%20in%20a%20dark%20suit%20with%20an%20earpiece%2C%20looking%20at%20the%20camera%20with%20a%20tired%2C%20polite%20expression%2C%20and%20a%20cut-out%20of%20an%20Iranian-style%20agent%20in%20sunglasses%20sitting%20at%20the%20table%20looking%20confused%20and%20ignored%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%20and%20the%20shouting%20relatives%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20tablecloth%20and%20plates%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20Friday-night%20family%20dinner%20table%20in%20chaos%2C%20relatives%20shouting%20and%20pointing%20at%20each%20other%20across%20the%20challah%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20calm%20security%20official%20in%20his%2050s%20in%20a%20dark%20suit%20with%20an%20earpiece%2C%20looking%20at%20the%20camera%20with%20a%20tired%2C%20polite%20expression%2C%20and%20a%20cut-out%20of%20an%20Iranian-style%20agent%20in%20sunglasses%20sitting%20at%20the%20table%20looking%20confused%20and%20ignored%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%20and%20the%20shouting%20relatives%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20tablecloth%20and%20plates%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / 19661338",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-25-01-v1.jpg",
+  "tg_message_ids": [
+    2633,
+    2634
+  ],
+  "active_message_id": 2633,
+  "kb": 5
 }
