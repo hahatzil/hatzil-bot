@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-25-06",
+  "status": "new",
+  "created": "2026-12-25T08:00:00+02:00",
+  "story_url": "",
+  "section": "ביטחון",
+  "headline": "השב\"כ חושף: כך ניסתה איראן לפלג את החברה הישראלית",
+  "caption": "תודה, אנחנו מכוסים.",
+  "visual_brief": "קרוסלה",
+  "image_queries": [
+    "spy sunglasses dark"
+  ],
+  "needs_ai_image": false,
+  "carousel": [
+    {
+      "text": "השב\"כ חושף: כך ניסתה איראן לפלג את החברה הישראלית",
+      "query": "spy sunglasses dark"
+    },
+    {
+      "text": "סוכן איראני ניסה להצית ויכוח בארוחת שישי, ולא הצליח להשחיל מילה.",
+      "query": "family dinner argument"
+    },
+    {
+      "text": "בוט איראני פרסם פוסט מסית, וקיבל 300 תגובות שהוא שמאלני.",
+      "query": "angry comments phone"
+    },
+    {
+      "text": "קמפיין ההסתה בטיקטוק הורד אחרי שסומן כמתון מדי.",
+      "query": "phone social media teen"
+    },
+    {
+      "text": "בטהרן שוקלים לסגור את המבצע: \"הם עושים את זה יותר טוב בלעדינו\".",
+      "query": "office meeting tired men"
+    }
+  ],
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a dim intelligence operations room with screens showing a map, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a frustrated agent in his 40s in a dark jacket rubbing his forehead, and a cut-out of a laptop showing an endless angry comment thread, each cut-out with a soft drop shadow and no outline. Composition: his face and the laptop are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: his jacket and the desk, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}
