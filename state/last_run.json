@@ -5,16 +5,7 @@
   "pixabay_set": true,
   "instagram_set": true,
   "bot": "hatzil_editor_bot",
-  "instagram": {
-    "checked": "2026-12-26",
-    "ok": true,
-    "account": "hahatzil",
-    "error": ""
-  },
-  "result": "ok",
-  "offset": 591262519,
-  "warnings": [
-    "telegram updates: none"
-  ],
-  "time": "2026-12-26T17:23:11.514711Z"
+  "result": "error",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+  "time": "2026-12-26T17:55:57.049909Z"
 }
