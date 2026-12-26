@@ -1,6 +1,6 @@
 {
   "id": "2026-12-26-04",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-26T08:00:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -12,5 +12,65 @@
     "police search forest"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli national park picnic area with eucalyptus trees and families at tables, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a worried Israeli police officer in her 30s holding a radio, and a cut-out of a big blue picnic cooler box shown like an evidence photo, each cut-out with a soft drop shadow and no outline. Composition: her face, the cooler and the trees are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the grass and the path, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli national park picnic area with eucalyptus trees and families at tables, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a worried Israeli police officer in her 30s holding a radio, and a cut-out of a big blue picnic cooler box shown like an evidence photo, each cut-out with a soft drop shadow and no outline. Composition: her face, the cooler and the trees are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the grass and the path, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g32d816686d3c12bd607b3640655674fec0f4e096cc36c16e9d4e4898bb239581095dcfa5fdc546fb16911cb60e9a79063beaac9196d4a13277a1b8f511a962e9_1280.jpg",
+      "credit": "Pixabay / T_Tide"
+    },
+    {
+      "url": "https://pixabay.com/get/g69f65e219b34db02f74e0d7344d8758a6609ade3bb3a9b71aaf48660e49f721c52d074f934f813608b8c7347430d1961f58ec34939507b8b698c0a3bffb8f14f_1280.jpg",
+      "credit": "Pixabay / bayern-reporter_com"
+    },
+    {
+      "url": "https://pixabay.com/get/gb95d2a0e100941bf0a88d09c1fd695bff193e6101c4880f8274b9113cb7de836b39f0ec07e01c0cd626cb8db12044f3dca6feea3b4ae1accb45defef5c150362_1280.jpg",
+      "credit": "Pixabay / 5311692"
+    },
+    {
+      "url": "https://pixabay.com/get/gecc79a07a01d6913388399b5f37713cb756c6095191c4ad26d23761a4b758da3f370a1436f4adf13890d1de20269dd908b66dfec1958bf7cb3265058ce5026d6_1280.jpg",
+      "credit": "Pixabay / fugas3"
+    },
+    {
+      "url": "https://pixabay.com/get/g849629edbad449b5a5107ac295cbdf1d901a5e8960214c61deb1308fe8039cabb6b78195d186c3d810ae7b9679a98c932e476a93ff839bbee22f6be0305c5a0e_1280.jpg",
+      "credit": "Pixabay / 12019"
+    },
+    {
+      "url": "https://pixabay.com/get/gd06b1d5813a1a95d43579bbb61198e7031413a962128c6e9878628cbae500855d86c20b8d87515badaa811d4f9627930a75acb4ad6e7baf22776110aeb08e590_1280.jpg",
+      "credit": "Pixabay / Sparks_Cologne"
+    },
+    {
+      "url": "https://pixabay.com/get/gdeb748ff704cc717e254812a3a727a223af4fe20a1e142f76b2d247328154441104c97bb7789a71304d562d99f8b7cbb9cd9477a7a5f2ffce1cccf3790bb3cd5_1280.jpg",
+      "credit": "Pixabay / Sunriseforever"
+    },
+    {
+      "url": "https://pixabay.com/get/g78dc81cb9b8be757ce94fb4eebdb85eda017950ea6088a7f405f9ef1d03fdbb59e8750681aa3a89eed2a18469b8006eec14e6ce28b271c325bced5e4ed677aa6_1280.jpg",
+      "credit": "Pixabay / baoway"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20national%20park%20picnic%20area%20with%20eucalyptus%20trees%20and%20families%20at%20tables%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20worried%20Israeli%20police%20officer%20in%20her%2030s%20holding%20a%20radio%2C%20and%20a%20cut-out%20of%20a%20big%20blue%20picnic%20cooler%20box%20shown%20like%20an%20evidence%20photo%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20her%20face%2C%20the%20cooler%20and%20the%20trees%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20grass%20and%20the%20path%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20national%20park%20picnic%20area%20with%20eucalyptus%20trees%20and%20families%20at%20tables%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20worried%20Israeli%20police%20officer%20in%20her%2030s%20holding%20a%20radio%2C%20and%20a%20cut-out%20of%20a%20big%20blue%20picnic%20cooler%20box%20shown%20like%20an%20evidence%20photo%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20her%20face%2C%20the%20cooler%20and%20the%20trees%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20grass%20and%20the%20path%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20national%20park%20picnic%20area%20with%20eucalyptus%20trees%20and%20families%20at%20tables%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20worried%20Israeli%20police%20officer%20in%20her%2030s%20holding%20a%20radio%2C%20and%20a%20cut-out%20of%20a%20big%20blue%20picnic%20cooler%20box%20shown%20like%20an%20evidence%20photo%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20her%20face%2C%20the%20cooler%20and%20the%20trees%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20grass%20and%20the%20path%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / T_Tide",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-26-04-v1.jpg",
+  "tg_message_ids": [
+    2656,
+    2657
+  ],
+  "active_message_id": 2656,
+  "kb": 5
 }

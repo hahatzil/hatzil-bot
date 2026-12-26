@@ -1,6 +1,6 @@
 {
   "id": "2026-12-26-05",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-26T08:00:00+02:00",
   "story_url": "",
   "section": "נדל\"ן",
@@ -12,5 +12,65 @@
     "contractor handing keys"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a new apartment tower in Ashdod with cranes around it, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of an Israeli contractor in his 50s with a hard hat handing over a set of keys, looking slightly embarrassed, and a cut-out of a young couple staring at the keys in total disbelief, each cut-out with a soft drop shadow and no outline. Composition: the three faces and the keys are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their jackets and the construction site ground, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a new apartment tower in Ashdod with cranes around it, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of an Israeli contractor in his 50s with a hard hat handing over a set of keys, looking slightly embarrassed, and a cut-out of a young couple staring at the keys in total disbelief, each cut-out with a soft drop shadow and no outline. Composition: the three faces and the keys are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their jackets and the construction site ground, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g05dc9640a1a22c9d9702b632a84ac35dae1999f3e653dd34a45f5fcd52e6a926b62defea4e2e5b939ba7083fe5dbcdbb03c2f02b6281128cd3df1d9ad7ddbbb1_1280.jpg",
+      "credit": "Pixabay / tixonov_valentin"
+    },
+    {
+      "url": "https://pixabay.com/get/g887c5b5d48fb503c1ecf794e91a0903baf3f132faaf41221f91e3902eaab35f68711012a0a235c7011e36711ae9d94f6269be6a1073555e38546ca4489dfcd11_1280.jpg",
+      "credit": "Pixabay / borevina"
+    },
+    {
+      "url": "https://pixabay.com/get/g2c5f16cdad73d1000ed4b0c0a468799122aa9e4fc212c4cd1ec5bea85bf49be4d65dd43b30bdd78a6617ecde951b574c5d9a6e68becf7ac060986f4c68c9701a_1280.jpg",
+      "credit": "Pixabay / TierraMallorca"
+    },
+    {
+      "url": "https://pixabay.com/get/g52f598f10f4cd18d956148a5ffe7f95aa45e10a3bbf04cd2f7e4435a2d822377bfb2aeb84f8e34c65fbd7f2037ba5eeda2097e1523e3d15caae9c59b41b77fad_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g497f26071490ed10401ce5018bc155b6f59018f2e922d104e813a31ab36053247087f5a1a6fa17a28e7a29e6068a8c56cf43e6f1806d2db73df1916ee473dc71_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/g5e03097ed473198e065fde543e6d2e151787fd794d7e9d0c29f787c58590a99c8e6a08b39b2fc0bd0c10151a47d419524d9969a1771d5830b4333009392792be_1280.jpg",
+      "credit": "Pixabay / jarmoluk"
+    },
+    {
+      "url": "https://pixabay.com/get/g6a7dd300bed46e6b73ce4cf63f941ad7fe9759a322a551a1b580dbb98b1635c73a54c1abd56247221fc2649725dfa12d83b57db8fa518b00ecf8e774fc84d31a_1280.jpg",
+      "credit": "Pixabay / picjumbo_com"
+    },
+    {
+      "url": "https://pixabay.com/get/g91e0bfce921ba75c6e6a55181e3a9fbc77fb5269d56324d9da6858f2ffc05a4223fdee0ca0a9bbf6f8b2f28b8cd053bcdadf3a697cd8fff04a00c8f6851e52e7_1280.jpg",
+      "credit": "Pixabay / stevepb"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20new%20apartment%20tower%20in%20Ashdod%20with%20cranes%20around%20it%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20Israeli%20contractor%20in%20his%2050s%20with%20a%20hard%20hat%20handing%20over%20a%20set%20of%20keys%2C%20looking%20slightly%20embarrassed%2C%20and%20a%20cut-out%20of%20a%20young%20couple%20staring%20at%20the%20keys%20in%20total%20disbelief%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20three%20faces%20and%20the%20keys%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20jackets%20and%20the%20construction%20site%20ground%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20new%20apartment%20tower%20in%20Ashdod%20with%20cranes%20around%20it%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20Israeli%20contractor%20in%20his%2050s%20with%20a%20hard%20hat%20handing%20over%20a%20set%20of%20keys%2C%20looking%20slightly%20embarrassed%2C%20and%20a%20cut-out%20of%20a%20young%20couple%20staring%20at%20the%20keys%20in%20total%20disbelief%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20three%20faces%20and%20the%20keys%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20jackets%20and%20the%20construction%20site%20ground%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20new%20apartment%20tower%20in%20Ashdod%20with%20cranes%20around%20it%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20Israeli%20contractor%20in%20his%2050s%20with%20a%20hard%20hat%20handing%20over%20a%20set%20of%20keys%2C%20looking%20slightly%20embarrassed%2C%20and%20a%20cut-out%20of%20a%20young%20couple%20staring%20at%20the%20keys%20in%20total%20disbelief%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20the%20three%20faces%20and%20the%20keys%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20jackets%20and%20the%20construction%20site%20ground%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / tixonov_valentin",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-26-05-v1.jpg",
+  "tg_message_ids": [
+    2658,
+    2659
+  ],
+  "active_message_id": 2658,
+  "kb": 5
 }

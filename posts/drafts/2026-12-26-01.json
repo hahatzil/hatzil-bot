@@ -1,6 +1,6 @@
 {
   "id": "2026-12-26-01",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-26T08:00:00+02:00",
   "story_url": "",
   "section": "עבודה",
@@ -12,5 +12,65 @@
     "man talking office kitchen"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli open-space tech office kitchen with a coffee machine, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a fit Israeli man in his early 30s in a plain black T-shirt holding a mug, leaning in with a meaningful look, and a cut-out of a tired coworker in a hoodie staring at him over a laptop, each cut-out with a soft drop shadow and no outline. Composition: both faces and the mug are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their shirts and the counter, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli open-space tech office kitchen with a coffee machine, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a fit Israeli man in his early 30s in a plain black T-shirt holding a mug, leaning in with a meaningful look, and a cut-out of a tired coworker in a hoodie staring at him over a laptop, each cut-out with a soft drop shadow and no outline. Composition: both faces and the mug are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their shirts and the counter, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g8423a1bf52c2f531c620cce728fb8e2de7895bb08ebebfbb0eb6851251c6307f3cd365f6dcbf9e65ebbad8cc69e62164e56379b8e1248f337472f1d37b6cdd61_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/gd45e8a8e303206550317aeaf98f7abddc30603f66f9bbc6feb54ef9d070812f4b4c8aa11692f5bb8a42d46517949984047a6472cd0f0627107c4544c477d7f52_1280.jpg",
+      "credit": "Pixabay / 089photoshootings"
+    },
+    {
+      "url": "https://pixabay.com/get/g7b3bff5e52629f4db1dcecfe0bcab5bc3f76f697da26897151086ff2baca08be434687f93fabb0055c48be955722d844dbfa71ad2ea34b738eab76428b09ba52_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g066be7cf1f9f186dcb8a93fa6a48105724c4d5ca4b86061c711f38acaaf2967192d41d76bba82268d461b8f9bb5e938cb0b833b7628ce6df800bd2ea78c5cdd2_1280.jpg",
+      "credit": "Pixabay / SnapwireSnaps"
+    },
+    {
+      "url": "https://pixabay.com/get/g2340467dba06ad53aa586350af72d0b1064a062d503b141a4e17a1651ad1d8aed31ee1eb7cfcd7c75c867dd6b52a0a0230681a916411c17b87cd24ae1ecd8097_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g52606d16ef783e157bbcc1b4dd1fb623842f33bda75b374498e27259bb822d0cdda592e209729357af813d98fcf19f7c776c04003e24f7a03a9de721ab479cc7_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://pixabay.com/get/g46b8069090d8108a3510487f099f0d0ece0b58a9313b4629e7cc1b2564e68a6b2cf5eddc51d46cc02f3ec0cd80ab88c5a78cbfbea5ccd70d312f3332e1f5b1f2_1280.jpg",
+      "credit": "Pixabay / StockSnap"
+    },
+    {
+      "url": "https://pixabay.com/get/g3c4f14704f0de0f0e3452fa345632df48ffc0816aa1f886b75134b958f985e54bf95fa1418085597f47fccee7be1dc676a48b40f14b4cbfc03bb6a1aee5b4081_1280.jpg",
+      "credit": "Pixabay / StartupStockPhotos"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20open-space%20tech%20office%20kitchen%20with%20a%20coffee%20machine%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20fit%20Israeli%20man%20in%20his%20early%2030s%20in%20a%20plain%20black%20T-shirt%20holding%20a%20mug%2C%20leaning%20in%20with%20a%20meaningful%20look%2C%20and%20a%20cut-out%20of%20a%20tired%20coworker%20in%20a%20hoodie%20staring%20at%20him%20over%20a%20laptop%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%20and%20the%20mug%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20shirts%20and%20the%20counter%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20open-space%20tech%20office%20kitchen%20with%20a%20coffee%20machine%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20fit%20Israeli%20man%20in%20his%20early%2030s%20in%20a%20plain%20black%20T-shirt%20holding%20a%20mug%2C%20leaning%20in%20with%20a%20meaningful%20look%2C%20and%20a%20cut-out%20of%20a%20tired%20coworker%20in%20a%20hoodie%20staring%20at%20him%20over%20a%20laptop%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%20and%20the%20mug%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20shirts%20and%20the%20counter%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20open-space%20tech%20office%20kitchen%20with%20a%20coffee%20machine%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20fit%20Israeli%20man%20in%20his%20early%2030s%20in%20a%20plain%20black%20T-shirt%20holding%20a%20mug%2C%20leaning%20in%20with%20a%20meaningful%20look%2C%20and%20a%20cut-out%20of%20a%20tired%20coworker%20in%20a%20hoodie%20staring%20at%20him%20over%20a%20laptop%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%20and%20the%20mug%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20shirts%20and%20the%20counter%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StartupStockPhotos",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-26-01-v1.jpg",
+  "tg_message_ids": [
+    2650,
+    2651
+  ],
+  "active_message_id": 2650,
+  "kb": 5
 }

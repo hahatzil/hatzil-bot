@@ -1,6 +1,6 @@
 {
   "id": "2026-12-26-02",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-26T08:00:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -12,5 +12,65 @@
     "young man dinner table"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli family dinner table at dessert time with a malabi and fruit plates, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a young Israeli man in his late 20s with a beanie and round glasses holding a dessert spoon, gesturing knowingly, and a cut-out of his mother in her 60s frozen mid-bite with a pained smile, each cut-out with a soft drop shadow and no outline. Composition: both faces and the dessert are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the tablecloth and plates, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: an Israeli family dinner table at dessert time with a malabi and fruit plates, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a young Israeli man in his late 20s with a beanie and round glasses holding a dessert spoon, gesturing knowingly, and a cut-out of his mother in her 60s frozen mid-bite with a pained smile, each cut-out with a soft drop shadow and no outline. Composition: both faces and the dessert are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the tablecloth and plates, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/gf591bab473ec457145560951498d39715272a14a10d72f70891a5a6082e1edd4559838a6210d707a606e72106fa414aab967365fe94dfdca69f08d30e040f74d_1280.jpg",
+      "credit": "Pixabay / StarFlames"
+    },
+    {
+      "url": "https://pixabay.com/get/g1121ff2a26e6b6f141d7a3385dac890957baabd711b2bef910530db68bd5794287fdb0e018eb56baf7f9e3f0aebd96f181d08c034fd0611185908d627ffae220_1280.jpg",
+      "credit": "Pixabay / sasint"
+    },
+    {
+      "url": "https://pixabay.com/get/gd92973ff5870982376c045aa8007ca868988808b9bbb21fea8d7472fe003a488b6abbbdfdf9bb5a8e3c2bd5ee78304de15a473be3b211eaede9b74bc19d0297f_1280.jpg",
+      "credit": "Pixabay / olkbp"
+    },
+    {
+      "url": "https://pixabay.com/get/gc2c11851b720ee89e3316b8deab6abaa707794635ef32c8bac0a25316fabcfb71901f98f5524bcbe01abfe031ea57825c4dd287667752b99acbabc65643afb85_1280.jpg",
+      "credit": "Pixabay / mairaali1121"
+    },
+    {
+      "url": "https://pixabay.com/get/g862cd9a3593575b7d15aed60a29be34bd295d3d94011445d2d006da5feee28c003a01802a73102c316c232627934834471a7314e3b54bf387eb982ec7324b7a3_1280.jpg",
+      "credit": "Pixabay / Michael_Pointner"
+    },
+    {
+      "url": "https://pixabay.com/get/g64d3d01c8ae7b4b56864a154435166999c65e23acb6604f5a05fcdca86907e67d96a42c8a68a5499f8a43a40fec76bce4f23fbcf85baf4fbc94b6745ea462fdc_1280.jpg",
+      "credit": "Pixabay / juno1412"
+    },
+    {
+      "url": "https://pixabay.com/get/gc71d0bbceb602cf78656bbb520fdb896f3c71e05b5a68cbd3e7c025ce24bfbedb632b745479635b2d7dacc73e477ac6d73e457007ac85b8564680bc8d16c1d32_1280.jpg",
+      "credit": "Pixabay / kan_chansathya"
+    },
+    {
+      "url": "https://pixabay.com/get/g487b7df020cfbf16a4f2b2d86897953eb7f721ad97b17fe1239a97436da1ab1d63e8e7c5937f7a2e9aa1935e984705632f95e3f816d69ad9c4f11ba01818eafb_1280.jpg",
+      "credit": "Pixabay / karriezhu"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20family%20dinner%20table%20at%20dessert%20time%20with%20a%20malabi%20and%20fruit%20plates%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20young%20Israeli%20man%20in%20his%20late%2020s%20with%20a%20beanie%20and%20round%20glasses%20holding%20a%20dessert%20spoon%2C%20gesturing%20knowingly%2C%20and%20a%20cut-out%20of%20his%20mother%20in%20her%2060s%20frozen%20mid-bite%20with%20a%20pained%20smile%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%20and%20the%20dessert%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20tablecloth%20and%20plates%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20family%20dinner%20table%20at%20dessert%20time%20with%20a%20malabi%20and%20fruit%20plates%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20young%20Israeli%20man%20in%20his%20late%2020s%20with%20a%20beanie%20and%20round%20glasses%20holding%20a%20dessert%20spoon%2C%20gesturing%20knowingly%2C%20and%20a%20cut-out%20of%20his%20mother%20in%20her%2060s%20frozen%20mid-bite%20with%20a%20pained%20smile%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%20and%20the%20dessert%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20tablecloth%20and%20plates%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20an%20Israeli%20family%20dinner%20table%20at%20dessert%20time%20with%20a%20malabi%20and%20fruit%20plates%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20a%20young%20Israeli%20man%20in%20his%20late%2020s%20with%20a%20beanie%20and%20round%20glasses%20holding%20a%20dessert%20spoon%2C%20gesturing%20knowingly%2C%20and%20a%20cut-out%20of%20his%20mother%20in%20her%2060s%20frozen%20mid-bite%20with%20a%20pained%20smile%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%20and%20the%20dessert%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20the%20tablecloth%20and%20plates%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / StarFlames",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-26-02-v1.jpg",
+  "tg_message_ids": [
+    2652,
+    2653
+  ],
+  "active_message_id": 2652,
+  "kb": 5
 }

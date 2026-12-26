@@ -1,6 +1,6 @@
 {
   "id": "2026-12-26-03",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-26T08:00:00+02:00",
   "story_url": "",
   "section": "צרכנות",
@@ -12,5 +12,65 @@
     "shocked elderly woman"
   ],
   "needs_ai_image": false,
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a crowded Israeli post office branch with a ticket machine and a long queue, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of an ordinary Israeli man in his 40s standing politely in line with his hands folded, and a cut-out of a shocked elderly woman behind him with her hand on her chest, each cut-out with a soft drop shadow and no outline. Composition: both faces and the queue are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their coats and the tiled floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a crowded Israeli post office branch with a ticket machine and a long queue, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of an ordinary Israeli man in his 40s standing politely in line with his hands folded, and a cut-out of a shocked elderly woman behind him with her hand on her chest, each cut-out with a soft drop shadow and no outline. Composition: both faces and the queue are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: their coats and the tiled floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "candidates": [
+    {
+      "url": "https://pixabay.com/get/g43c7a0e7d362e65cffebc6f093492431715b0f751f5cbc2100b25867369279082665018fe30618f6c4e3bdfa4b777783e4427697c850d0ee8699a2081e7eb404_1280.jpg",
+      "credit": "Pixabay / alibon05"
+    },
+    {
+      "url": "https://pixabay.com/get/g5194515e8b0955c4981e5a6541b246fb6953dd8006d883fc8313bd938ee7c420bc40d8eab1cd4aeae31f2ff707c833c9db972f7809cda6995a6d41214c09590f_1280.jpg",
+      "credit": "Pixabay / whitedaemon"
+    },
+    {
+      "url": "https://pixabay.com/get/g920c4a5011b5744909df8b836cb87d2f5578b90a292a97b2249bac23277496a522197dd8504c7960b4bacc4ad9a91e19b537a5d4f92ecf16d31c8b0818d02872_1280.jpg",
+      "credit": "Pixabay / Peggy_Marco"
+    },
+    {
+      "url": "https://pixabay.com/get/gf10bacb3ad56b52c55ebd5e6fb14948db3e0e87b237799e09771775466b70a47f101f98258d04467a74b0f34e9326e0e6dc4b653269a210f40606ee54b354df6_1280.jpg",
+      "credit": "Pixabay / zhuwei06191973"
+    },
+    {
+      "url": "https://pixabay.com/get/g825ff172a3dbac5383d83579c2657c3207333979d5bfb0c3a323d7645be6db053ccfb48da1a2d6018ed3be473125e4d225d840617aef70372d45abe897e44915_1280.jpg",
+      "credit": "Pixabay / wal_172619"
+    },
+    {
+      "url": "https://pixabay.com/get/gc2f489709fb326405d2fbd9565dd08ca41d71d400292dbe6d7b7db33d09136f556f2245b9a05237823a425c488f86201089691eab22c8c3d9512d430ecec7dc2_1280.jpg",
+      "credit": "Pixabay / pasja1000"
+    },
+    {
+      "url": "https://pixabay.com/get/g7c0b24ac8b29bd4bca9482c08b0b1065eda787f9cc36d6d28a0ecd3635d102bdd42defabe5775358f68a04edad3b46ac31832a9f172f56acf8bd508fca1af238_1280.jpg",
+      "credit": "Pixabay / kirill_makes_pics"
+    },
+    {
+      "url": "https://pixabay.com/get/g894b10af0585428f9db83a03cc67b570f77780ec25e53ce77e3ad6d3158d8c510afbbc252f4e2cd6d0bd5968cb373f8b0aa2bc0e5bf7fa87eb0505f0139e9002_1280.jpg",
+      "credit": "Pixabay / Mnspictures"
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20crowded%20Israeli%20post%20office%20branch%20with%20a%20ticket%20machine%20and%20a%20long%20queue%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20ordinary%20Israeli%20man%20in%20his%2040s%20standing%20politely%20in%20line%20with%20his%20hands%20folded%2C%20and%20a%20cut-out%20of%20a%20shocked%20elderly%20woman%20behind%20him%20with%20her%20hand%20on%20her%20chest%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%20and%20the%20queue%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20coats%20and%20the%20tiled%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=1",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20crowded%20Israeli%20post%20office%20branch%20with%20a%20ticket%20machine%20and%20a%20long%20queue%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20ordinary%20Israeli%20man%20in%20his%2040s%20standing%20politely%20in%20line%20with%20his%20hands%20folded%2C%20and%20a%20cut-out%20of%20a%20shocked%20elderly%20woman%20behind%20him%20with%20her%20hand%20on%20her%20chest%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%20and%20the%20queue%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20coats%20and%20the%20tiled%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=2",
+      "credit": "AI",
+      "ai": true
+    },
+    {
+      "url": "https://image.pollinations.ai/prompt/Vertical%204%3A5%20Israeli%20TV-news%20Instagram%20photo%20collage.%20Background%2C%20full%20bleed%20and%20softly%20blurred%3A%20a%20crowded%20Israeli%20post%20office%20branch%20with%20a%20ticket%20machine%20and%20a%20long%20queue%2C%20upper%20part%20of%20the%20frame.%20Foreground%2C%20pasted%20on%20top%20like%20a%20news%20collage%3A%20a%20cut-out%20portrait%20of%20an%20ordinary%20Israeli%20man%20in%20his%2040s%20standing%20politely%20in%20line%20with%20his%20hands%20folded%2C%20and%20a%20cut-out%20of%20a%20shocked%20elderly%20woman%20behind%20him%20with%20her%20hand%20on%20her%20chest%2C%20each%20cut-out%20with%20a%20soft%20drop%20shadow%20and%20no%20outline.%20Composition%3A%20both%20faces%20and%20the%20queue%20are%20all%20in%20the%20top%2055%25%20of%20the%20frame.%20The%20bottom%2045%25%20shows%20only%20simple%2C%20uncluttered%20continuation%3A%20their%20coats%20and%20the%20tiled%20floor%2C%20with%20nothing%20important%20there.%20Realistic%20press-photo%20quality%2C%20high%20contrast.%20Absolutely%20no%20text%2C%20letters%2C%20captions%2C%20logos%20or%20watermarks%20anywhere.%20No%20recognizable%20real%20people.%2C%20candid%20gritty%20snapshot%20from%20a%202001%202-megapixel%20compact%20digital%20camera%2C%20harsh%20direct%20flash%2C%20blown%20highlights%2C%20greenish-yellow%20tint%2C%20color%20noise%2C%20JPEG%20artifacts%2C%20person%20glancing%20at%20camera%20mid-motion%2C%20medium%20close-up%2C%20Israel%2C%20no%20text?width=1080&height=900&nologo=true&model=flux&seed=3",
+      "credit": "AI",
+      "ai": true
+    }
+  ],
+  "image_index": 0,
+  "image_credit": "Pixabay / alibon05",
+  "ai_image": false,
+  "version": 1,
+  "media": "media/2026-12-26-03-v1.jpg",
+  "tg_message_ids": [
+    2654,
+    2655
+  ],
+  "active_message_id": 2654,
+  "kb": 5
 }

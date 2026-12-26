@@ -1,6 +1,6 @@
 {
   "id": "2026-12-26-06",
-  "status": "new",
+  "status": "sent",
   "created": "2026-12-26T08:00:00+02:00",
   "story_url": "",
   "section": "חברה",
@@ -33,5 +33,24 @@
       "query": "friends tired after party"
     }
   ],
-  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a packed Israeli apartment New Year's Eve party with balloons and fairy lights, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a stressed Israeli host in his 30s in a party hat counting guests on his fingers, and a cut-out of a big wall clock showing one minute to midnight, each cut-out with a soft drop shadow and no outline. Composition: his face, the clock and the crowd are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the parquet floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a packed Israeli apartment New Year's Eve party with balloons and fairy lights, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a stressed Israeli host in his 30s in a party hat counting guests on his fingers, and a cut-out of a big wall clock showing one minute to midnight, each cut-out with a soft drop shadow and no outline. Composition: his face, the clock and the crowd are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the parquet floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people.",
+  "slides": [
+    "media/formats/2026-12-26-06-1.jpg",
+    "media/formats/2026-12-26-06-2.jpg",
+    "media/formats/2026-12-26-06-3.jpg",
+    "media/formats/2026-12-26-06-4.jpg",
+    "media/formats/2026-12-26-06-5.jpg"
+  ],
+  "media": "media/formats/2026-12-26-06-1.jpg",
+  "image_credit": "עיצוב",
+  "tg_message_ids": [
+    2660,
+    2661,
+    2662,
+    2663,
+    2664,
+    2665
+  ],
+  "active_message_id": 2665,
+  "kb": 5
 }
