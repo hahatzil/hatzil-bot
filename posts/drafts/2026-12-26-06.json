@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-26-06",
+  "status": "new",
+  "created": "2026-12-26T08:00:00+02:00",
+  "story_url": "",
+  "section": "חברה",
+  "headline": "סילבסטר בישראל, לפי דקות",
+  "caption": "שנה טובה, כאילו.",
+  "visual_brief": "קרוסלה",
+  "image_queries": [
+    "new year party balloons"
+  ],
+  "needs_ai_image": false,
+  "carousel": [
+    {
+      "text": "סילבסטר בישראל, לפי דקות",
+      "query": "new year party balloons"
+    },
+    {
+      "text": "21:00 - המארח הבטיח \"רק כמה חברים\". הגיעו 140.",
+      "query": "crowded apartment party"
+    },
+    {
+      "text": "23:30 - אורח מסביר שזה בכלל לא החג שלנו, עם כוסית שלישית ביד.",
+      "query": "man holding champagne glass"
+    },
+    {
+      "text": "23:59 - ספירה לאחור. שלוש ספירות במקביל, אף אחת לא מגיעה לאפס.",
+      "query": "new year countdown friends"
+    },
+    {
+      "text": "00:01 - מישהו כבר אומר \"בשנה הבאה עושים את זה בחו\"ל\".",
+      "query": "friends tired after party"
+    }
+  ],
+  "ai_prompt": "Vertical 4:5 Israeli TV-news Instagram photo collage. Background, full bleed and softly blurred: a packed Israeli apartment New Year's Eve party with balloons and fairy lights, upper part of the frame. Foreground, pasted on top like a news collage: a cut-out portrait of a stressed Israeli host in his 30s in a party hat counting guests on his fingers, and a cut-out of a big wall clock showing one minute to midnight, each cut-out with a soft drop shadow and no outline. Composition: his face, the clock and the crowd are all in the top 55% of the frame. The bottom 45% shows only simple, uncluttered continuation: the parquet floor, with nothing important there. Realistic press-photo quality, high contrast. Absolutely no text, letters, captions, logos or watermarks anywhere. No recognizable real people."
+}
